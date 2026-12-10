@@ -60,6 +60,8 @@ added four migrations with these functions: `save_settings(date, smallint, time)
    to learner B equals the admin's total, and each learner sees at least one row.
 5. If a check fails because a migration is wrong, do not change the migration: stop and
    report the object and the failed rule.
+6. S02-T1 is merged before this task starts (`depends_on`); use its harness and do not
+   recreate it.
 
 ## Acceptance criteria
 

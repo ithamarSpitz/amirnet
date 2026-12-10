@@ -59,7 +59,10 @@ the PGlite harness of S02-T1 (`createTestDb`, `createUser`, `asUser`, `asAnon`,
    'Asia/Jerusalem')::date`. If the learner already has a plan for that day, return its
    id and change nothing. Otherwise insert the plan and its tasks with `position` 1..n
    in array order, all in one statement block so a bad task (unknown kind, duplicate
-   id, negative minutes) saves nothing. An empty array saves an empty plan.
+   id, negative minutes) saves nothing. An empty array saves an empty plan. Input is
+   built by the app's planner: a null or non-array `p_tasks`, a blank id, non-integer
+   minutes or a missing field raises `'invalid_tasks'` errcode `'22023'`; extra fields
+   are ignored.
 4. `complete_plan_task(p_plan_id uuid, p_task_id text) returns void`: a task that is
    missing or not the caller's → `raise 'not_found' using errcode = 'P0002'`; a
    `pending` task becomes `done` with `completed_at = now()`; a `done` task is left
@@ -69,6 +72,8 @@ the PGlite harness of S02-T1 (`createTestDb`, `createUser`, `asUser`, `asAnon`,
    to `authenticated`. Both tables: RLS on, `revoke all` from `public`, `anon`,
    `authenticated`, `service_role`, `grant select` to `authenticated`, policy `user_id =
    auth.uid()`.
+6. S02-T1 is merged before this task starts (`depends_on`); use its harness and do not
+   recreate it.
 
 ## Acceptance criteria
 

@@ -85,6 +85,8 @@ and confidence is `knew | hesitated | guessed`. Tests use the PGlite harness of 
    granted to `authenticated`. Both tables: RLS on, `revoke all` from `public`, `anon`,
    `authenticated`, `service_role`, `grant select` to `authenticated`, policy `user_id =
    auth.uid()`. The view: revoke from `public`/`anon`, grant select to `authenticated`.
+7. S02-T1 is merged before this task starts (`depends_on`); use its harness and do not
+   recreate it.
 
 ## Acceptance criteria
 

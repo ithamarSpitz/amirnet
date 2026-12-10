@@ -61,6 +61,8 @@ S02-T1 (`createTestDb`, `createUser`, `asUser`, `asAnon`, `asAdmin` in the
    `updated_at = now()`. Returns the row.
 4. `revoke execute` on the function from `public` and `anon`; `grant execute` to
    `authenticated`.
+5. S02-T1 is merged before this task starts (`depends_on`); use its harness and do not
+   recreate it.
 
 ## Acceptance criteria
 

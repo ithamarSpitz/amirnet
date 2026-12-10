@@ -54,6 +54,8 @@ use the PGlite harness of S02-T1 (`createTestDb`, `createUser`, `asUser`, `asAno
    definer`, `set search_path = public, pg_temp`; no user → `'not_authenticated'` errcode
    `'28000'`; insert with `unlocked_at = now()`, and on conflict return the existing row
    unchanged. Execute revoked from `public`/`anon`, granted to `authenticated`.
+5. S02-T1 is merged before this task starts (`depends_on`); use its harness and do not
+   recreate it.
 
 ## Acceptance criteria
 
