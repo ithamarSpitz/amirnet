@@ -14,8 +14,8 @@ evidence and delayed checks. Source of truth: `docs/spec/` (index in
 
 In scope: sign-in (no public sign-up), diagnosis, daily plan, spaced reviews, mastery
 evidence and country gates, story stations, dictionary and grammar notebook, writing
-with encrypted drafts, weekly simulations, readiness counts, reminders, weekly report,
-backups.
+with encrypted drafts, weekly simulations, readiness counts, reminders, weekly report.
+No backups (DEC-21, user decision).
 
 Non-goals: AI calls of any kind (DEC-04); score or exemption prediction; multiple users;
 offline learning beyond local draft saving; any paid service; copying NITE material.
@@ -61,12 +61,11 @@ Entities (full list in the feature spec): learner settings; content version and 
 (shown/submitted/decided server times, aid, confidence, result); evidence; FSRS memory
 state per sense and knowledge type; daily plan and tasks (immutable ids and order);
 country, chapter, station, append-only unlock log; simulation and sections; draft
-(ciphertext only; key in a separate table excluded from backups; `expires_at` =
+(ciphertext only; key in a separate table; `expires_at` =
 `created_at` + 30 days); reminder log.
 
 Lifecycle rules: events stored in UTC; study day in Asia/Jerusalem; draft text and keys
-denied from `expires_at` and hard-deleted by a 5-minute cron; backups every 12 hours
-without draft text or keys.
+denied from `expires_at` and hard-deleted by a 5-minute cron; no backups (DEC-21).
 
 ## Interfaces and contracts between components
 
@@ -105,5 +104,7 @@ timestamps.
 - 2026-12-10 — TypeScript pinned to 5.9.x for a stable `tsc`.
 - 2026-12-10 — Hosting moved to GitHub Pages and reset email to Supabase's built-in
   sender, leaving one new account (a Supabase project) (DEC-16, DEC-19, DEC-25).
+- 2026-12-10 — No backups and a single repository, by the user's decision (DEC-21,
+  RISK-04).
 - 2026-12-10 — SQL tested in PGlite with a Supabase auth stub; tables are read-only for
   the learner and all writes go through `security definer` functions (DEC-26, DEC-27).

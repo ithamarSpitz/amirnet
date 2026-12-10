@@ -112,13 +112,11 @@ Format: decision — one-line rationale. Spec references in brackets.
   Edge Function, which sends at most one reminder per learner, local day
   (Asia/Jerusalem) and logical device, only while today's plan is incomplete, with a TTL
   that ends at the next local midnight. — Meets Q14 with free components. [§11]
-- **DEC-21 Backups (RPO ≤ 24 h).** A scheduled GitHub Actions workflow in a separate
-  private repository (`amirnet-backups`, not the public app repository of DEC-16) runs
-  every 12 hours: selective `pg_dump` of event, evidence, exposure, plan
-  and achievement tables (never draft text or keys), encrypted with `age`, kept as
-  rotated artifacts; a restore drill is part of the delivery gates. — Free, outside the
-  project, meets Q13 with margin. Needs a private GitHub repository, which waits for the
-  user's yes.
+- **DEC-21 Backups (revised 2026-12-10, user decision).** No backup workflow, no
+  second repository and no restore drill. The user's words: "I want only one repo. I
+  don't want 2 repos." and "We don't need backup in this way". Data lives only in the
+  Supabase project. — The user's call; it drops the spec's RPO ≤ 24 h requirement (Q13,
+  FR-014), recorded as RISK-04.
 - **DEC-22 Spaced repetition.** `ts-fsrs` with a pinned version and desired retention
   0.90 for scheduling only; mastery evidence and the country gate are a separate
   module. — §5 requires the split.
@@ -149,8 +147,8 @@ Format: decision — one-line rationale. Spec references in brackets.
 ## Ownership and accounts
 
 - **DEC-25 Accounts (revised 2026-12-10).** The user owns every account. Only two are
-  needed: the existing GitHub account (public `amirnet` app repository and private
-  `amirnet-backups` repository) and one new free Supabase project (ACCOUNT-OWNER). Nothing is created without the user's yes; secrets never go
+  needed: the existing GitHub account (one public `amirnet` repository, not created yet)
+  and the free Supabase project the user created on 2026-12-10 (ACCOUNT-OWNER). Nothing is created without the user's yes; secrets never go
   into the repository, briefs or chat. — Spec and KICKOFF rule.
 
 ## Deliberate deviations and risks to report
@@ -162,3 +160,8 @@ Format: decision — one-line rationale. Spec references in brackets.
   realistic plan is foundation and engine first, then content batches.
 - **RISK-03** Free-tier limits (Supabase pausing after a week idle, Supabase built-in
   email caps and recipient rule, GitHub schedule delays) stay unverified until the accounts exist.
+- **RISK-04** No backups (DEC-21, user decision 2026-12-10). Losing or corrupting the
+  Supabase project loses all progress; as understood today, the Free plan offers no
+  downloadable automatic backups. Deviates from the spec's RPO ≤ 24 h (Q13, FR-014).
+  Mitigation within the decision: no destructive migrations without review, and the
+  user may export data manually from the Supabase dashboard at any time.

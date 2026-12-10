@@ -168,8 +168,7 @@ sends once, skips a completed day, and never sends for the previous day after mi
   difficulty is recorded (A17, B09).
 - Missing or defective content: a content blocker, never a learning failure (R22, F17).
 - Supabase project paused: a static page with Hebrew reactivation instructions (§11).
-- Backup restored from an older copy: items possibly shown in the lost window are
-  quarantined, not reused as fresh (B06).
+- Backup restore: not applicable, no backups exist (DEC-21).
 
 ## Requirements *(mandatory)*
 
@@ -211,11 +210,10 @@ sends once, skips a completed day, and never sends for the previous day after mi
 - **FR-013**: The system MUST send at most one Web Push reminder per local day and logical
   device, only while today's plan is incomplete, never after local midnight for the
   previous day. [§11, Q14, DEC-20]
-- **FR-014**: The system MUST keep confirmed progress recoverable with at most 24 hours of
-  loss in a disaster, with backups that never contain draft text or keys. [§10.2, Q13,
-  DEC-21]
+- **FR-014**: Dropped by the user's decision of 2026-12-10: no backups (DEC-21,
+  RISK-04). [§10.2, Q13]
 - **FR-015**: The system MUST enforce row-level access so each role reaches only its data
-  (learner, planner, vault, reminder, backup). [§10.1 B07/B14]
+  (learner, planner, vault, reminder). [§10.1 B07/B14]
 - **FR-016**: The system MUST validate all content before release: schema, unique keys,
   separate item families, licence and attribution fields, Hebrew only in Hebrew resource
   files, and complete coverage of every mandatory unit of every country. [§4, §13.4,
@@ -251,7 +249,7 @@ sends once, skips a completed day, and never sends for the previous day after mi
   confirmed answers.
 - **SC-004**: 0 network requests to any AI service in the product.
 - **SC-005**: After 30 days from creation, 0 draft texts are readable through any app
-  path, including after restoring a backup.
+  path.
 - **SC-006**: Monthly running cost is 0.
 - **SC-007**: Content validation fails the build for any mandatory unit without enough
   item families, any item without licence data, or any Hebrew outside Hebrew resource

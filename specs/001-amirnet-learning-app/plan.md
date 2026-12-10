@@ -92,7 +92,7 @@ its own directory when accounts exist.
 | 4 Drafts and privacy | AES-GCM drafts in IndexedDB, vault tables and expiry job, save states, reconnect reconciliation | Supabase |
 | 5 Simulations | profile-driven simulation, deadline clock, error analysis, readiness view | no |
 | 6 Content | Switzerland full pack, then England, Italy, Japan; Piper audio; Commons images; validators green | no |
-| 7 Operations | Web Push reminders, weekly report, backups via GitHub Actions, paused-project page, restore drill | Supabase, GitHub |
+| 7 Operations | Web Push reminders, weekly report, paused-project page, GitHub Pages deploy (no backups, DEC-21) | Supabase, GitHub |
 
 ## Sprint 1 task map
 
