@@ -1,0 +1,31 @@
+{
+  "id": "amirnet-2026-12",
+  "version": 1,
+  "effectiveFrom": "2026-04-19",
+  "sources": [
+    "https://www.nite.org.il/other-tests/amirnet/tips/",
+    "https://www.nite.org.il/other-tests/amirnet/faq/",
+    "https://www.nite.org.il/news/notice-260326/"
+  ],
+  "core": [
+    { "position": 1, "type": "sentence_completion", "questions": 4, "minutes": 4 },
+    { "position": 2, "type": "sentence_completion", "questions": 4, "minutes": 4 },
+    { "position": 3, "type": "reading", "questions": 5, "minutes": 15 },
+    { "position": 4, "type": "restatement", "questions": 3, "minutes": 6 },
+    { "position": 5, "type": "restatement", "questions": 3, "minutes": 6 },
+    { "position": 6, "type": "sentence_completion", "questions": 4, "minutes": 4 }
+  ],
+  "tail": {
+    "experimental": {
+      "count": 2,
+      "sameTypeAllowed": true,
+      "types": [
+        { "type": "lecture_conversation", "questions": 5, "minutes": 7 },
+        { "type": "listening_continuation", "questions": 4, "minutes": 4 },
+        { "type": "word_formation", "questions": 4, "minutes": 3 },
+        { "type": "grammar_in_context", "questions": 4, "minutes": 4 }
+      ]
+    },
+    "writing": { "minutes": 12, "minWords": 90, "maxWords": 120 }
+  }
+}
