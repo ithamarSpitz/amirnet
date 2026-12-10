@@ -176,8 +176,7 @@ sends once, skips a completed day, and never sends for the previous day after mi
 
 - **FR-001**: The system MUST allow anyone to sign up with email and password, activate
   the account only after email confirmation, sign in, and reset the password by email
-  link; sign-up and reset never reveal whether an account exists. A Hebrew privacy
-  notice is linked from sign-up and sign-in. [§3.1, §11, DEC-28]
+  link; sign-up and reset never reveal whether an account exists. [§3.1, §11, DEC-28]
 - **FR-002**: The system MUST present all UI text in Hebrew, right to left, and all English
   learning content left to right marked as English; Hebrew text MUST come only from
   resource files. [§1, §7, DEC-03]

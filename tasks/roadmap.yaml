@@ -130,6 +130,6 @@ sprints:
         stage: 4
         depends_on: [S03-T3, S03-T8, S03-T9, S03-T10, S03-T11, S03-T13]
       S03-T13:
-        file: tasks/sprint-03-learning-ui/13-sign-up-privacy.md
+        file: tasks/sprint-03-learning-ui/13-sign-up.md
         stage: 2
         depends_on: [S03-T4]

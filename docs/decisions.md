@@ -165,10 +165,11 @@ Format: decision — one-line rationale. Spec references in brackets.
   password; the account works only after the email link is confirmed. Every table is
   already per user under RLS (DEC-27, S02-T8), and nothing is shared between users.
   Supabase Auth rate limits (sign-ups, sign-ins, emails per hour) are set in the
-  Supabase dashboard by the operator; no CAPTCHA for now. A short Hebrew privacy notice
-  page (what is stored, where, why, no AI, no ads or sale, how to ask for deletion) is
-  linked from sign-up and sign-in. Sign-up never reveals whether an address already has
-  an account. — Built in sprint 3 (S03-T13); per-user data needs no schema change.
+  Supabase dashboard by the operator at go-live; no CAPTCHA for now. Sign-up never
+  reveals whether an address already has an account. No privacy notice (revised
+  2026-12-10, user decision: "You don't need a privacy policy or stuff like that.
+  Nobody that I don't know will use this app."). — Built in sprint 3 (S03-T13, sign-up
+  screen only); per-user data needs no schema change.
 
 ## Ownership and accounts
 
@@ -192,8 +193,7 @@ Format: decision — one-line rationale. Spec references in brackets.
   downloadable automatic backups. Deviates from the spec's RPO ≤ 24 h (Q13, FR-014).
   Mitigation within the decision: no destructive migrations without review, and the
   user may export data manually from the Supabase dashboard at any time.
-- **RISK-05** Open sign-up without CAPTCHA (DEC-28) invites bot sign-ups and email
-  abuse. Mitigation: email confirmation, Supabase Auth rate limits, Brevo daily cap;
-  add CAPTCHA (free Turnstile or hCaptcha) if abuse appears. With many users' emails
-  stored, the privacy notice must name a real deletion contact before go-live, and
-  self-service account deletion is planned for sprint 4.
+- **RISK-05 (closed 2026-12-10, user decision).** Was: open sign-up without CAPTCHA or
+  privacy notice. Closed because only people the user knows will use the app ("Nobody
+  that I don't know will use this app."). Email confirmation and the Auth rate limits
+  the operator sets at go-live stay.

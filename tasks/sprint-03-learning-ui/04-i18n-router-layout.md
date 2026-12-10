@@ -55,8 +55,7 @@ static site on GitHub Pages (DEC-16), so routing uses the URL hash.
    definition per key).
 3. `src/app/router.ts` exports `type Route = { name: "today" } | { name: "journal" } | {
    name: "dictionary"; query: string } | { name: "notebook" } | { name: "settings" } | {
-   name: "diagnosis" } | { name: "play"; taskId: string } | { name: "signup" } | { name:
-  "privacy" }`, `parseHash(hash: string):
+   name: "diagnosis" } | { name: "play"; taskId: string } | { name: "signup" }`, `parseHash(hash: string):
    Route` (empty or unknown → `today`; `#play/<id>` with a URL-decoded id; `#dictionary?q=`
    with a decoded query) and `routeToHash(r: Route): string`, its inverse.
 4. `src/styles/app.css`: system font stack; `box-sizing: border-box`; `max-width: 100%`
@@ -73,7 +72,7 @@ static site on GitHub Pages (DEC-16), so routing uses the URL hash.
 2. `findDuplicateKeys` returns the duplicated key for two tables sharing one and `[]`
    otherwise; no duplicate exists across the real locale files.
 3. `src/app/router.test.ts`: `parseHash` handles `""`, `"#journal"`, `"#play/abc%2F1"`,
-   `"#dictionary?q=rail%20way"`, `"#signup"`, `"#privacy"` and an unknown hash; `parseHash(routeToHash(r))` equals
+   `"#dictionary?q=rail%20way"`, `"#signup"` and an unknown hash; `parseHash(routeToHash(r))` equals
    `r` for every route kind.
 4. Existing `src/App.test.tsx` and `src/screens/SignIn.test.tsx` still pass unchanged.
 5. `npm run build` succeeds.

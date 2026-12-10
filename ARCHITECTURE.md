@@ -12,7 +12,7 @@ evidence and delayed checks. Source of truth: `docs/spec/` (index in
 
 ## Scope and non-goals
 
-In scope: open sign-up with email confirmation, sign-in, privacy notice, diagnosis, daily plan, spaced reviews, mastery
+In scope: open sign-up with email confirmation, sign-in, diagnosis, daily plan, spaced reviews, mastery
 evidence and country gates, story stations, dictionary and grammar notebook, writing
 with encrypted drafts, weekly simulations, readiness counts, reminders, weekly report.
 No backups (DEC-21, user decision).
@@ -104,7 +104,7 @@ timestamps.
 - 2026-12-10 — TypeScript pinned to 5.9.x for a stable `tsc`.
 - 2026-12-10 — Hosting moved to GitHub Pages and reset email to Supabase's built-in
   sender, leaving one new account (a Supabase project) (DEC-16, DEC-19, DEC-25).
-- 2026-12-10 — Open sign-up for anyone, email confirmation, privacy notice; data
+- 2026-12-10 — Open sign-up with email confirmation, no privacy notice; data
   stays per user under RLS (DEC-28, RISK-05).
 - 2026-12-10 — No backups and a single repository, by the user's decision (DEC-21,
   RISK-04).

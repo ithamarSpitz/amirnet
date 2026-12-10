@@ -89,7 +89,7 @@ its own directory when accounts exist.
 | 1 Foundation | tooling, Hebrew guard, RTL shell, time rules, FSRS wrapper, mastery evidence, country gate, planner, exam profile, content schema and validator | no |
 | 2 Data and auth | PGlite test harness; migrations with RLS and RPCs for settings, opportunities/attempts, daily plans, unlock log; cross-learner security test; Supabase client; sign-in and reset screen | no (Supabase only to deploy, later) |
 | 3 Learning UI | diagnosis, daily plan screen, game templates (suitcase, café, archive, word factory, journal), dictionary and grammar notebook | no |
-| 4 Drafts and privacy | AES-GCM drafts in IndexedDB, vault tables and expiry job, save states, reconnect reconciliation, self-service account deletion (RISK-05) | Supabase |
+| 4 Drafts and privacy | AES-GCM drafts in IndexedDB, vault tables and expiry job, save states, reconnect reconciliation | Supabase |
 | 5 Simulations | profile-driven simulation, deadline clock, error analysis, readiness view | no |
 | 6+ Content | batches of words per brief from NGSL/NAWL (licences recorded), country by country: Switzerland, England, Italy, Japan; written by harness coders, independent cross-provider review, validators green; Piper audio; Commons images; after each sprint, check the run log for same-provider reviews (DEC-29) | no |
 | 7 Operations | Web Push reminders, weekly report, paused-project page, GitHub Pages deploy (no backups, DEC-21) | Supabase, GitHub |
@@ -138,7 +138,7 @@ its own directory when accounts exist.
 | S03-T10 | journal with gate status and missing units | FR-008, §5.2 |
 | S03-T11 | diagnosis with "not yet measured" report | FR-003, §3.1 |
 | S03-T12 | app routing, demo mode and play flow with gate-only unlock | FR-004, FR-008, §6 |
-| S03-T13 | sign-up with email confirmation and Hebrew privacy notice | FR-001, DEC-28 |
+| S03-T13 | sign-up screen with email confirmation | FR-001, DEC-28 |
 
 ## Complexity Tracking
 

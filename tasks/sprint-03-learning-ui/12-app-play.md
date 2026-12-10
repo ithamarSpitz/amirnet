@@ -78,11 +78,10 @@ From sprint 2: `SignIn`, `getSupabase`, `signOut`; `src/screens/SignIn.test.tsx`
 5. All new UI strings come from `t()` with keys in `src/locales/he/play.json` (`play.*`,
    `app.demo`).
 6. The navigation links the six top-level routes (today, journal, dictionary, notebook, diagnosis, settings); play has no link. `#settings` renders `Setup` with `initial` set to the stored settings. `Play` calls `onDone` from its exit action and from the back-to-today button after completion; `App` then sets the hash to today. If `getSettings` rejects, `App` shows a generic error (offline message for `offline`) with a retry button.
-7. Open sign-up (DEC-28; S03-T13 provides `SignUp`, `Privacy` and `SignUpPort`
-   in its sign-up module): `AuthProps` gains an optional `signUp?: SignUpPort`; `main.tsx`
-   passes `client.auth` for it. Signed out, `#signup` renders `SignUp` (when `signUp` is
-   given), `#privacy` renders `Privacy`, anything else renders `SignIn` followed by links
-   to `#signup` and `#privacy`. Signed in, the header has a `#privacy` link too.
+7. Open sign-up (DEC-28; S03-T13 provides `SignUp` and `SignUpPort` in its sign-up
+   module): `AuthProps` gains an optional `signUp?: SignUpPort`; `main.tsx` passes
+   `client.auth` for it. Signed out, `#signup` renders `SignUp` (when `signUp` is given),
+   anything else renders `SignIn` followed by a link to `#signup`. No privacy page.
 
 ## Acceptance criteria
 
@@ -96,7 +95,7 @@ From sprint 2: `SignIn`, `getSupabase`, `signOut`; `src/screens/SignIn.test.tsx`
    retry.
 4. A task id with no exercises shows "content missing" and calls no write method.
 5. `src/screens/SignIn.test.tsx` passes unchanged; signed out, `#signup` shows the sign-up
-   form and `#privacy` the privacy notice; `npm run build` succeeds with no environment
+   form; `npm run build` succeeds with no environment
    variables.
 6. `npm run lint`, `npm run typecheck`, `npm test` and `npm run check:hebrew` pass.
 
