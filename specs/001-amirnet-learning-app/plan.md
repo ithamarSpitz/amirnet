@@ -122,6 +122,23 @@ its own directory when accounts exist.
 | S02-T7 | RTL sign-in and reset screen; App session switch | FR-001, FR-002, §7 |
 | S02-T8 | catalog-driven RLS, grant and isolation sweep | FR-015, B07/B14 |
 
+## Sprint 3 task map
+
+| Task | Deliverable | Spec |
+|---|---|---|
+| S03-T1 | exercise model and deterministic grading | FR-009, §6 |
+| S03-T2 | `LearningStore` interface and in-memory store | DEC-24, DEC-27 |
+| S03-T3 | Supabase store, `server_now` and `get_plan` read functions | DEC-17, DEC-27 |
+| S03-T4 | locale auto-loading, hash router, accessible RTL stylesheet | FR-002, §7 |
+| S03-T5 | original Switzerland sample pack and its validator | §14.2, DEC-11 |
+| S03-T6 | plan-today, task-exercise and answer-recording services | FR-004, FR-006, §3.2, §5.1 |
+| S03-T7 | game shell and four templates with confidence and confirmed save | §6, §7 |
+| S03-T8 | setup (no silent default) and Today screens | FR-017, §3.1–§3.2 |
+| S03-T9 | dictionary and grammar notebook | §7 |
+| S03-T10 | journal with gate status and missing units | FR-008, §5.2 |
+| S03-T11 | diagnosis with "not yet measured" report | FR-003, §3.1 |
+| S03-T12 | app routing, demo mode and play flow with gate-only unlock | FR-004, FR-008, §6 |
+
 ## Complexity Tracking
 
 None.

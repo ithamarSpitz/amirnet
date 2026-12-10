@@ -78,3 +78,54 @@ sprints:
         file: tasks/sprint-02-data-auth/08-security-sweep.md
         stage: 3
         depends_on: [S02-T2, S02-T3, S02-T4, S02-T5]
+  sprint-03-learning-ui:
+    name: Learning UI - exercises, store, games, today, journal, dictionary, diagnosis, play (local demo, no cloud)
+    tasks:
+      S03-T1:
+        file: tasks/sprint-03-learning-ui/01-exercise-grading.md
+        stage: 1
+        depends_on: []
+      S03-T2:
+        file: tasks/sprint-03-learning-ui/02-learning-store.md
+        stage: 1
+        depends_on: []
+      S03-T4:
+        file: tasks/sprint-03-learning-ui/04-i18n-router-layout.md
+        stage: 1
+        depends_on: []
+      S03-T3:
+        file: tasks/sprint-03-learning-ui/03-supabase-store.md
+        stage: 2
+        depends_on: [S03-T2]
+      S03-T5:
+        file: tasks/sprint-03-learning-ui/05-sample-pack.md
+        stage: 2
+        depends_on: [S03-T1]
+      S03-T6:
+        file: tasks/sprint-03-learning-ui/06-learning-services.md
+        stage: 2
+        depends_on: [S03-T1, S03-T2]
+      S03-T7:
+        file: tasks/sprint-03-learning-ui/07-game-templates.md
+        stage: 2
+        depends_on: [S03-T1, S03-T4]
+      S03-T8:
+        file: tasks/sprint-03-learning-ui/08-setup-today.md
+        stage: 3
+        depends_on: [S03-T2, S03-T4, S03-T6]
+      S03-T9:
+        file: tasks/sprint-03-learning-ui/09-dictionary-notebook.md
+        stage: 3
+        depends_on: [S03-T2, S03-T4, S03-T5]
+      S03-T10:
+        file: tasks/sprint-03-learning-ui/10-journal.md
+        stage: 3
+        depends_on: [S03-T2, S03-T4, S03-T5]
+      S03-T11:
+        file: tasks/sprint-03-learning-ui/11-diagnosis.md
+        stage: 3
+        depends_on: [S03-T5, S03-T6, S03-T7]
+      S03-T12:
+        file: tasks/sprint-03-learning-ui/12-app-play.md
+        stage: 4
+        depends_on: [S03-T3, S03-T8, S03-T9, S03-T10, S03-T11]
