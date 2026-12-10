@@ -1,0 +1,14 @@
+{
+  "diagnosis.title": "אבחון קצר",
+  "diagnosis.report.title": "דוח האבחון",
+  "diagnosis.skill.vocabulary": "אוצר מילים",
+  "diagnosis.skill.grammar": "דקדוק",
+  "diagnosis.skill.sentence_completion": "השלמת משפטים",
+  "diagnosis.skill.reading": "הבנת הנקרא",
+  "diagnosis.skill.restatement": "ניסוח מחדש",
+  "diagnosis.answered": "ענית על",
+  "diagnosis.known": "ידעת באופן עצמאי",
+  "diagnosis.of": "מתוך",
+  "diagnosis.not_measured": "עדיין לא נמדד",
+  "diagnosis.finish": "סיום"
+}
