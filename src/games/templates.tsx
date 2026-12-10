@@ -1,0 +1,149 @@
+import { useState } from "react";
+import type {
+  ChoiceExercise,
+  Exercise,
+  MatchExercise,
+  Response,
+  TypedExercise,
+} from "../content/exercise";
+import { t } from "../i18n/index.ts";
+
+export type TemplateProps<E extends Exercise = Exercise> = {
+  exercise: E;
+  disabled: boolean;
+  onAnswer(response: Response): void;
+  glossFor(senseId: string): string;
+};
+
+export function Suitcase({ exercise, disabled, onAnswer, glossFor }: TemplateProps<MatchExercise>) {
+  const [pairs, setPairs] = useState<Record<string, string>>({});
+  const [word, setWord] = useState<string | null>(null);
+  const [sense, setSense] = useState<string | null>(null);
+  const usedSenses = new Set(Object.values(pairs));
+
+  function choose(nextWord: string | null, nextSense: string | null) {
+    if (nextWord !== null && nextSense !== null) {
+      const next = { ...pairs, [nextWord]: nextSense };
+      setPairs(next);
+      setWord(null);
+      setSense(null);
+      if (Object.keys(next).length === exercise.pairs.length) {
+        onAnswer({ kind: "match", pairs: next });
+      }
+    } else {
+      setWord(nextWord);
+      setSense(nextSense);
+    }
+  }
+
+  return (
+    <div>
+      <section aria-label={t("games.match.words")}>
+        {exercise.pairs.map((p) => {
+          const paired = p.english in pairs;
+          return (
+            <button
+              key={p.english}
+              type="button"
+              disabled={disabled || paired}
+              aria-pressed={word === p.english}
+              onClick={() => choose(p.english, sense)}
+            >
+              <span lang="en" dir="ltr">
+                {p.english}
+              </span>
+              {paired ? ` (${t("games.match.paired")})` : ""}
+            </button>
+          );
+        })}
+      </section>
+      <section aria-label={t("games.match.glosses")}>
+        {exercise.pairs.map((p) => (
+          <button
+            key={p.senseId}
+            type="button"
+            disabled={disabled || usedSenses.has(p.senseId)}
+            aria-pressed={sense === p.senseId}
+            onClick={() => choose(word, p.senseId)}
+          >
+            {glossFor(p.senseId)}
+            {usedSenses.has(p.senseId) ? ` (${t("games.match.paired")})` : ""}
+          </button>
+        ))}
+      </section>
+    </div>
+  );
+}
+
+function ChoiceBody({ exercise, disabled, onAnswer }: TemplateProps<ChoiceExercise>) {
+  return (
+    <div>
+      <p lang="en" dir="ltr">
+        {exercise.prompt}
+      </p>
+      <ul>
+        {exercise.options.map((option, index) => (
+          <li key={option}>
+            <button
+              type="button"
+              lang="en"
+              dir="ltr"
+              disabled={disabled}
+              onClick={() => onAnswer({ kind: "choice", index })}
+            >
+              {option}
+            </button>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+export function Cafe(props: TemplateProps<ChoiceExercise>) {
+  return <ChoiceBody {...props} />;
+}
+
+export function Archive(props: TemplateProps<ChoiceExercise>) {
+  return (
+    <div>
+      {props.exercise.passage !== null && (
+        <blockquote lang="en" dir="ltr">
+          {props.exercise.passage}
+        </blockquote>
+      )}
+      <ChoiceBody {...props} />
+    </div>
+  );
+}
+
+export function WordFactory({ exercise, disabled, onAnswer }: TemplateProps<TypedExercise>) {
+  const [text, setText] = useState("");
+  return (
+    <form
+      onSubmit={(e) => {
+        e.preventDefault();
+        if (!disabled) onAnswer({ kind: "typed", text });
+      }}
+    >
+      <p lang="en" dir="ltr">
+        {exercise.prompt}
+      </p>
+      <label>
+        {t("games.typed.label")}
+        <input
+          type="text"
+          lang="en"
+          dir="ltr"
+          value={text}
+          disabled={disabled}
+          autoComplete="off"
+          onChange={(e) => setText(e.target.value)}
+        />
+      </label>
+      <button type="submit" disabled={disabled}>
+        {t("games.typed.submit")}
+      </button>
+    </form>
+  );
+}
