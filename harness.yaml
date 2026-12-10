@@ -26,11 +26,10 @@ cursor:
   command: agent
   output_format: stream-json
   trust_harness_worktrees: true
-  # 2026-12-10 operator: composer-2.5 and cursor-grok-4.6-high report "out of usage"; --model auto works.
   models:
-    worker: auto
-    hard_worker: auto
-    reviewer: auto
+    worker: composer-2.5
+    hard_worker: cursor-grok-4.6-high
+    reviewer: cursor-grok-4.6-high
 
 agy:
   enabled: true  # 2026-12-01 operator: ids verified via agy models 1.5.20 and a test call; quota available despite the old 100% reading
