@@ -1,0 +1,22 @@
+{
+  "dictionary.title": "מילון",
+  "dictionary.search": "חיפוש מילה",
+  "dictionary.hint": "הקלידו מילה באנגלית או בעברית כדי לחפש.",
+  "dictionary.notFound": "לא נמצאה מילה מתאימה.",
+  "dictionary.loading": "טוענים…",
+  "dictionary.pos": "חלק דיבר",
+  "dictionary.gloss": "פירוש",
+  "dictionary.state": "מצב",
+  "dictionary.state.unseen": "עוד לא נראתה",
+  "dictionary.state.learning": "בלמידה",
+  "dictionary.state.waiting": "ממתינה לבדיקה",
+  "dictionary.state.verified": "נבדקה ואומתה",
+  "dictionary.state.relearning": "בלמידה חוזרת",
+  "notebook.title": "מחברת",
+  "notebook.empty": "אין עדיין חוקי דקדוק במחברת.",
+  "notebook.loading": "טוענים…",
+  "notebook.words": "מילים קשורות",
+  "notebook.state.unseen": "עוד לא נלמד",
+  "notebook.state.learned": "נלמד",
+  "notebook.state.progress": "בתהליך"
+}
