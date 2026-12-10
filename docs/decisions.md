@@ -58,13 +58,11 @@ Format: decision — one-line rationale. Spec references in brackets.
 
 ## Content production
 
-- **DEC-11 Content authoring.** Content (sentences, glosses, distractors, story text,
-  simulations) is authored at build time by the coding agents in versioned JSON files
-  and checked by deterministic validators (schema, uniqueness of keys, family
-  separation, licence fields, Hebrew only in `he` files, word-list coverage). A sample
-  of each batch is reviewed by a second agent pass. — No paid service or human editor is
-  available; the spec allows content pre-generated in a terminal. Risk recorded: this is
-  not the independent human QA the spec describes (G1). [§4, §13]
+- **DEC-11 Content authoring (superseded in part by DEC-29).** Content (senses,
+  glosses, contexts, exercise families, distractors, story text, simulations) is
+  written at build time in versioned JSON files and checked by deterministic validators
+  (schema, uniqueness of keys, family separation, licence fields, Hebrew only in `he`
+  files, word-list coverage). Who writes and who reviews: DEC-29. [§4, §13]
 - **DEC-12 Original items only.** No NITE question, transcript or key is copied or
   imitated item-by-item; simulations are original items that follow the published
   structure. — NITE terms restrict copying. [§4.1, A01]
@@ -75,6 +73,23 @@ Format: decision — one-line rationale. Spec references in brackets.
 - **DEC-14 Images.** Realistic photos only from Wikimedia Commons with a licence that
   allows reuse, recorded in an attribution manifest; a readable text fallback when an
   image fails to load. — Free and licence-traceable. [§6, §7]
+
+- **DEC-29 Content QA by the harness (2026-12-10, user decision).** The user's words:
+  "You must change the spec. The harness itself should check the work over there. You
+  have like the coder and the viewer, and they doing everything themselves." Content is
+  written by harness coder agents at build time, one batch of words per task brief, from
+  the free licensed lists (NGSL 1.2, NAWL 1.2; licences recorded in the pack manifest).
+  Every content task has `review: true`, and the harness's independent reviewer must be
+  a different provider from the writer. That review plus the deterministic validators
+  (S01-T10 content validator, sample-pack checks) replaces the spec's "qualified human
+  QA", editor-throughput measurement and person-hour budget. The rule "no reliable
+  reviewer = blocker" is removed. The in-app "report a problem" flag stays: a flagged
+  item is withdrawn without counting as a learning failure. No AI runs in the app: content
+  is generated offline and committed as data (DEC-04 holds). — The harness review
+  prefers another provider but falls back to the writer's own provider when no other
+  has quota (agent-harness `harness/routing.py`, review phase), so after every content
+  sprint the run log is checked and any content task reviewed by its own writer's
+  provider is re-reviewed before release. [§4.3, §13, §13.5, App. A]
 
 ## Technology
 
@@ -164,9 +179,10 @@ Format: decision — one-line rationale. Spec references in brackets.
 
 ## Deliberate deviations and risks to report
 
-- **RISK-01** Content QA by agents plus validators is weaker than the spec's independent
-  human editors and raters (G1). Mitigation: validators, a second-pass review, and the
-  learner can flag any item, which withdraws it without counting as a learning failure.
+- **RISK-01** Content QA by harness agents (DEC-29) has no human linguist in the loop.
+  Mitigation: a writer and an independent reviewer from different providers, the
+  deterministic validators, and the learner's "report a problem" flag, which withdraws an
+  item without counting as a learning failure.
 - **RISK-02** 2026-12-26 is very unlikely for a QA-complete four-country route; the
   realistic plan is foundation and engine first, then content batches.
 - **RISK-03** Free-tier limits (Supabase pausing after a week idle, Supabase built-in

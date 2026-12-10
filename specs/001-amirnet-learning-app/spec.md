@@ -262,6 +262,7 @@ sends once, skips a completed day, and never sends for the previous day after mi
 - An internet connection is needed except for local draft saving.
 - The exam date is unknown; the 2026-12-26 start target is at risk (DEC-02).
 - Content is produced at build time by agents and validators, not by paid services or
-  human editors (DEC-11, RISK-01).
+  human editors; harness coder agents write and an independent reviewer of another
+  provider checks each batch (DEC-29, RISK-01).
 - Cloud accounts (one Supabase project; the existing GitHub account) are created by the user later;
   work that needs them waits (DEC-25).

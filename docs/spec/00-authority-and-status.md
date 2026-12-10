@@ -70,6 +70,7 @@ service was deployed, and no complete country was actually prepared.
 - The new evidence is file-identity verification, source review, focused
   documentation checks and independent calculations. There are no live provider
   tests, reviewer approval, editor-throughput measurement or final route approval.
+  (Editor throughput is no longer required: DEC-29.)
   Demo and model runs described in the second report are the reviewer's runs, not
   the 0.10 author's.
 

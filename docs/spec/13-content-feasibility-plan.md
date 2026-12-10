@@ -56,6 +56,11 @@ re-count review already in t. The assumptions never permit cutting quality contr
 | 2,400 | 3,600 | 21,600 | 25,412 | 1,511 | 2,781 | 5,322 |
 | 3,766 (arithmetic sum of list entries, not a real count) | 5,649 | 33,894 | 39,876 | 2,370 | 4,364 | 8,352 |
 
+> **Amended by DEC-29 (user decision 2026-12-10, `docs/decisions.md`).** The person-hour budget below is historical.
+> Content is produced as harness batches (a batch of words per brief from NGSL/NAWL),
+> written by coder agents and reviewed by an independent reviewer of another provider;
+> capacity is measured in harness runs, not person-hours.
+
 Rounded to the nearest person-hour. The middle column for 1,200 means about 87 work
 days at 16 person-hours/day, or 44 days at 32 person-hours/day, rounded up — an
 illustration of vocabulary load only. Not included: grammar, reading, restatement,
@@ -195,6 +200,10 @@ Every `release_candidate` route includes: `release_id`, `target_exam_profile`,
 not show readiness of the rest of the route.
 
 ## §13.5 Research-country pilot and throughput check (not performed)
+
+> **Amended by DEC-29 (user decision 2026-12-10, `docs/decisions.md`).** Editor availability and person-hour throughput
+> are no longer gates ("no editors → no readiness date" is removed). "QA is never the
+> same AI that wrote the item" stays, as the different-provider reviewer rule.
 
 - Choose a representative pilot country after the scope decision, combining common and
   polysemous senses, abstract concepts, heteronym pronunciation, grammar, reading, open

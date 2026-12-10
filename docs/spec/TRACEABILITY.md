@@ -83,3 +83,10 @@ Status values:
 Product and technical choices the spec left open are decided in `docs/decisions.md`
 (DEC-nn). Those decisions do not edit the translated parts; where a translated part says
 something is open, `docs/decisions.md` records how this repository closes it.
+
+## Amendments after translation
+
+- DEC-29 (2026-12-10): content QA by harness coder and independent reviewer agents;
+  amendment notes in `00-authority-and-status.md`, `04-content-and-quality.md`,
+  `13-content-feasibility-plan.md`, `13b-verification-dependencies-sources.md`,
+  `A-findings-acceptance-decisions.md`.

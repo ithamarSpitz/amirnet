@@ -108,6 +108,11 @@ and test items → signing the version manifest → build.
 - Qualified human QA or a trustworthy professional check is essential at quality
   gates; AI may assist creation/review but is never the only truth. If no reliable
   reviewer is available without payment, that is a blocker, not a proven free service.
+
+> **Amended by DEC-29 (user decision 2026-12-10, `docs/decisions.md`).** Content is written by harness coder agents and
+> checked by the harness's independent reviewer (a different provider from the writer)
+> plus the deterministic validators. That replaces qualified human QA; the "no reviewer
+> = blocker" rule above no longer applies.
 - Licence of every list, dictionary, voice and image is stored; no copying official
   content into the product or training/distribution without suitable permission. A
   free dataset is not necessarily allowed for every use; Wiktionary/Kaikki requires
@@ -156,6 +161,10 @@ minutes = 1,694.7 hours. Templates and pre-generation are allowed, but a variant
 derived from the same exposure family must not count as independent. Do not replace
 content review with AI confidence. If throughput is insufficient, show a blocker; do
 not reduce mastery requirements or invent a schedule.
+
+> **Amended by DEC-29 (user decision 2026-12-10, `docs/decisions.md`).** Review time is not budgeted in person-hours;
+> each batch is one harness task with independent review. Family independence and the
+> mastery requirements are unchanged.
 
 **A/Q11: gradual delivery during use is forbidden.** A country dossier is a research
 pilot / developer check, not a product launch to the client. All planned countries and

@@ -42,6 +42,9 @@ Source: SPEC v0.11 §13.6, §13.7, §13.8.
 | E | UX prototype v0.3 baseline approved (UX-APP-01); product screens, full story, assets and accessibility tests not done |
 | F | Second independent review completed; spec handling in 0.10. Priority now is measurable feasibility trials per §9.1, not more review instead of evidence |
 
+> **Amended by DEC-29 (user decision 2026-12-10, `docs/decisions.md`).** Stage A's person-hour budget and stage B's
+> human QA pace are replaced by harness batches with independent review (DEC-29).
+
 Only after gates close: handover for full implementation. Isolated feasibility trials
 by qualified roles may run before product development, not on personal data and not
 paid. Planning is not a substitute for a trial.

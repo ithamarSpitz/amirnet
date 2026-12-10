@@ -91,7 +91,7 @@ its own directory when accounts exist.
 | 3 Learning UI | diagnosis, daily plan screen, game templates (suitcase, café, archive, word factory, journal), dictionary and grammar notebook | no |
 | 4 Drafts and privacy | AES-GCM drafts in IndexedDB, vault tables and expiry job, save states, reconnect reconciliation, self-service account deletion (RISK-05) | Supabase |
 | 5 Simulations | profile-driven simulation, deadline clock, error analysis, readiness view | no |
-| 6 Content | Switzerland full pack, then England, Italy, Japan; Piper audio; Commons images; validators green | no |
+| 6+ Content | batches of words per brief from NGSL/NAWL (licences recorded), country by country: Switzerland, England, Italy, Japan; written by harness coders, independent cross-provider review, validators green; Piper audio; Commons images; after each sprint, check the run log for same-provider reviews (DEC-29) | no |
 | 7 Operations | Web Push reminders, weekly report, paused-project page, GitHub Pages deploy (no backups, DEC-21) | Supabase, GitHub |
 
 ## Sprint 1 task map

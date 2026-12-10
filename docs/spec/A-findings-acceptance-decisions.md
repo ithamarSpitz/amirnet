@@ -42,6 +42,10 @@ end-to-end verified solution for free writing at the required reliability, and n
 editor-throughput measurement.** Both are central blockers not solved by site code
 alone.
 
+> **Amended by DEC-29 (user decision 2026-12-10, `docs/decisions.md`).** Editor throughput is no longer a blocker;
+> content QA is the harness's independent cross-provider review plus validators. The
+> writing-evaluation blocker is unaffected (writing is practice only, DEC-05).
+
 ## A.4 Extra acceptance tests — all NOT RUN in the product
 
 The table adds to the matrix; it does not claim all 112 requirements are covered by
