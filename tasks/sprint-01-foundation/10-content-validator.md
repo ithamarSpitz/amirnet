@@ -66,6 +66,14 @@ v1 starts at 8 (B04 sensitivity table) and the validator takes it as an option.
 3. An empty result means the pack is valid. Results are sorted by `code`, then `itemId`
    or `senseId`.
 4. Pure functions, no file I/O; loading JSON files from disk comes in a later sprint.
+5. Details: a string counts as empty when `trim()` is empty (prompt, answers and
+   licence fields). `duplicate_item_id` is one problem per duplicated id;
+   `family_spans_types` is one problem per family (`itemId` unset, message names the
+   family). `no_accepted_answers` when the array has no non-blank answer (blank
+   entries alongside a real one are ignored). Only items with no item-level problems
+   count toward `too_few_families`; `unknown_sense` is one problem per item and
+   unknown sense (`itemId` and `senseId` both set); family-level `family_spans_types` does not exclude
+   them.
 
 ## Acceptance criteria
 

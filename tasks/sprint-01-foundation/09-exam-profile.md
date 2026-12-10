@@ -44,8 +44,10 @@ pages listed in `docs/spec/02-exam-profile.md`.
 ## Decisions (do not reopen)
 
 1. `content/exam-profiles/amirnet-2026-12.json` holds `{ "id":
-   "amirnet-2026-12", "version": 1, "effectiveFrom": "2026-04-19", "sources": [ ...NITE
-   URLs from the spec... ], "core": [six sections], "tail": { "experimental": {
+   "amirnet-2026-12", "version": 1, "effectiveFrom": "2026-04-19", "sources":
+   ["https://www.nite.org.il/other-tests/amirnet/tips/",
+   "https://www.nite.org.il/other-tests/amirnet/faq/",
+   "https://www.nite.org.il/news/notice-260326/"], "core": [six sections], "tail": { "experimental": {
    "count": 2, "sameTypeAllowed": true, "types": [four section types] }, "writing": {
    "minutes": 12, "minWords": 90, "maxWords": 120 } } }`. English only.
 2. A section is `{ "position": number, "type": SectionType, "questions": number,
@@ -57,7 +59,8 @@ pages listed in `docs/spec/02-exam-profile.md`.
    imported statically) and `validateExamProfile(p: ExamProfile): string[]` returning
    English error messages, empty when valid.
 4. Validation rules: core positions are exactly 1–6, each once; core questions sum to 23
-   and minutes to 39; position types match Background; experimental `count` is 2 and
+   and minutes to 39; each position's type, questions and minutes match Background;
+   `sameTypeAllowed` is true; experimental `count` is 2 and
    `types` contains the four listening/word/grammar types; writing minutes 12 and words
    90–120; `version` is a positive integer.
 5. Export `coreTotals(p)` returning `{ questions, minutes }`.

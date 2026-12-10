@@ -69,6 +69,21 @@ from `src/core/time.ts` (S01-T4).
 5. `reason` is `prior_work` when any prior task exists, else `obligations` when (c) is
    non-empty, else `new_material` when (d) added tasks, else `empty`.
 6. Pure and deterministic: no ambient clock, no randomness, input arrays not mutated.
+7. Details: `remainingMinutes = max(0, budgetMinutes - minutes of planned tasks that
+   count against the budget)`. After the service period a simulation obligation is
+   treated as an obligation in step (c) order (before reviews) and counts against the
+   budget, deferred with `over_budget` if it does not fit. Steps (c) and (d) scan in
+   canonical order and keep scanning past a task that does not fit (a later smaller one
+   may be planned); any unit in (d) that does not fit is deferred with `over_budget`.
+   Canonical order for simulations, `waiting` and every other list is `order`, then
+   `id`; `deferred` is in the order tasks were considered. The S01-T4 time module is
+   merged before this task starts (`depends_on`); S01-T1 tooling is merged earlier still.
+8. A simulation deferral with prior work present uses `prior_work_first` (checked
+   first), else `not_simulation_day`. `reason` is `obligations` when a simulation is
+   planned or step (c) is non-empty.
+9. Inputs are trusted (built by the app, not the learner): minutes are finite and
+   non-negative, `localDay` is `YYYY-MM-DD`, dates are valid. No validation or
+   normalisation is needed and tests need not cover malformed input.
 
 ## Acceptance criteria
 

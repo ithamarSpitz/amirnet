@@ -78,6 +78,15 @@ confidence types in `src/core/fsrs.ts` (S01-T5).
    otherwise. `nextCheckEarliest` is `t0 + 24h` while waiting for d1, `d1 + 72h` while
    waiting for d2, else `null`. Use `isAtLeastHoursAfter` and `localDay` from the
    S01-T4 time module (read only).
+7. Input contract: callers pass the events of exactly one sense; do not filter or
+   reject by `senseId`. Events with `submittedAt > now` are ignored (filtered out
+   before processing), so the result describes the state as of `now`.
+8. Initial pairing is greedy in canonical order: walk the sorted valid `initial` events;
+   the first one fixes its type and family; the initial phase completes at the first
+   later valid `initial` event of the other type with a different family. Those two
+   families are the cycle's used families.
+9. S01-T4 and S01-T5 are merged before this task starts (`depends_on`); import from
+   their modules, do not recreate them.
 
 ## Acceptance criteria
 

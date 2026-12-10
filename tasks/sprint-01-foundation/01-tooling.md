@@ -27,8 +27,9 @@ verification:
 
 # Goal
 
-The repository is an npm TypeScript project where `npm run lint`, `npm run typecheck`,
-`npm test` and `npm run build` all succeed from a clean `npm ci`.
+The repository is an npm TypeScript project where `npm run lint`, `npm run typecheck`
+and `npm test` succeed from a clean `npm ci`, and the `build` script is defined for
+S01-T3 to make pass.
 
 ## Background
 
