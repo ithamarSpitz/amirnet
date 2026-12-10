@@ -1,0 +1,23 @@
+{
+  "journal.title": "יומן המסע",
+  "journal.loading": "טוען…",
+  "journal.error": "לא הצלחנו לטעון את היומן. נסו שוב.",
+  "journal.country.switzerland": "שווייץ",
+  "journal.country.england": "אנגליה",
+  "journal.country.italy": "איטליה",
+  "journal.country.japan": "יפן",
+  "journal.status.open": "פתוחה",
+  "journal.status.active": "המדינה הפעילה",
+  "journal.status.locked": "נעולה",
+  "journal.locked.reason": "נפתחת רק אחרי שמסיימים את המדינה הקודמת במסלול",
+  "journal.content.notReady": "התוכן עדיין לא מוכן",
+  "journal.missing.title": "מה חסר כדי לפתוח את המדינה הבאה",
+  "journal.missing.no_evidence": "עוד לא התחלתם ללמוד את המילה הזאת",
+  "journal.missing.not_verified": "המילה עוד לא אומתה בבדיקות מרווחות",
+  "journal.missing.grammar": "חסר תנאי דקדוק",
+  "journal.missing.skills": "חסר תנאי מיומנויות",
+  "journal.missing.story": "חסר תנאי סיפור",
+  "journal.nextCheck": "הבדיקה הבאה אפשרית מ־{time}",
+  "journal.nextCheck.unknown": "מועד הבדיקה הבאה עדיין לא ידוע",
+  "journal.ready": "כל התנאים מתקיימים. המדינה הבאה תיפתח במסלול המשחק."
+}
