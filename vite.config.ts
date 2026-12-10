@@ -7,5 +7,8 @@ export default defineConfig({
     environment: "node",
     include: ["src/**/*.test.{ts,tsx}", "scripts/**/*.test.ts"],
     passWithNoTests: true,
+    // PGlite databases take several seconds to start when agents run in parallel.
+    testTimeout: 30000,
+    hookTimeout: 30000,
   },
 });
