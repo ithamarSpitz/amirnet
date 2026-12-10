@@ -81,8 +81,13 @@ Format: decision — one-line rationale. Spec references in brackets.
 - **DEC-15 Front end.** A static PWA: TypeScript, React, Vite. Unit tests with Vitest,
   linting with ESLint, type checks with `tsc`. — Widely known, simple tooling, free
   static output.
-- **DEC-16 Hosting.** Cloudflare Pages Free for the static site. — Unlimited static
-  requests on Free; the spec's own proposal. Account creation waits for the user's yes.
+- **DEC-16 Hosting (revised 2026-12-10).** GitHub Pages from a public `amirnet`
+  repository on the user's existing GitHub account, deployed by a GitHub Actions
+  workflow; Vite `base` is `/amirnet/`. — No new account (`gh` is already signed in on
+  the VM), same setup as BookNook; free Pages needs a public repository, which is safe
+  because the repository holds no secrets (the Supabase anon key is public by design and
+  RLS protects the data) and the Hebrew source spec stays outside it. Replaces
+  Cloudflare Pages. Creating the repository waits for the user's yes.
 - **DEC-17 Back end.** Supabase Free: email/password Auth (sign-ups disabled), Postgres
   with RLS on every table, SQL functions (RPC) for every state change, pg_cron for
   scheduled jobs, one Edge Function for Web Push. No Cloudflare Workers, no KV, no
@@ -96,15 +101,20 @@ Format: decision — one-line rationale. Spec references in brackets.
   memory during an online session only; a draft reopens after the network returns
   (DRAFT-REOPEN). — Avoids KV's 60-second expiry limit (B01); server-side denial enforces
   expiry even if the cron lags or the project is paused. [§10.1, Q07, Q09]
-- **DEC-19 Email.** Supabase custom SMTP through a dedicated Gmail account with an app
-  password, used only for the learner's password-reset link. — Free; the spec's own
-  proposal. The Gmail account is created by the user (ACCOUNT-OWNER).
+- **DEC-19 Email (revised 2026-12-10).** Supabase's built-in email sender, used only
+  for the learner's password-reset link. — One learner and a few emails a month fit its
+  limits; no Gmail account or app password to own and rotate. Its limits as understood
+  today (verify when the project exists, RISK-03): a low hourly send cap, and it sends
+  only to addresses of the Supabase organization's team members, so the learner's
+  sign-in email must be the owner's own address or an invited team member. Custom SMTP
+  stays the fallback if these limits bite. Replaces Gmail SMTP.
 - **DEC-20 Reminders.** Web Push with VAPID; pg_cron runs every 5 minutes and calls the
   Edge Function, which sends at most one reminder per learner, local day
   (Asia/Jerusalem) and logical device, only while today's plan is incomplete, with a TTL
   that ends at the next local midnight. — Meets Q14 with free components. [§11]
-- **DEC-21 Backups (RPO ≤ 24 h).** A scheduled GitHub Actions workflow in a private
-  repository runs every 12 hours: selective `pg_dump` of event, evidence, exposure, plan
+- **DEC-21 Backups (RPO ≤ 24 h).** A scheduled GitHub Actions workflow in a separate
+  private repository (`amirnet-backups`, not the public app repository of DEC-16) runs
+  every 12 hours: selective `pg_dump` of event, evidence, exposure, plan
   and achievement tables (never draft text or keys), encrypted with `age`, kept as
   rotated artifacts; a restore drill is part of the delivery gates. — Free, outside the
   project, meets Q13 with margin. Needs a private GitHub repository, which waits for the
@@ -120,11 +130,27 @@ Format: decision — one-line rationale. Spec references in brackets.
   validators, draft crypto) is pure TypeScript tested with Vitest. SQL migrations are
   written and checked later against a local Postgres. — Lets work start now with no
   account and no cost.
+- **DEC-26 Database tests (2026-12-10).** SQL lives in `supabase/migrations/` (the
+  Supabase CLI layout, deployed later with `supabase db push`). Tests load every
+  migration into PGlite (Postgres compiled to WASM, an npm dev dependency) after a small
+  stub of Supabase's `auth` schema, roles and default grants, and run as two synthetic
+  learners and as `anon`. No Docker, no account, no network. `pg_cron` is not available
+  in PGlite, so cron schedules go in their own migration, outside the tested set. —
+  Simplest free way to prove RLS and RPCs in every harness worktree; verified on the VM
+  (RLS isolation, forged-owner insert and anon read all denied).
+- **DEC-27 Writes and grading (2026-12-10).** Tables grant the learner `select` only,
+  under RLS; every change goes through a `security definer` SQL function that takes the
+  user from `auth.uid()` and the time from the server's `now()`. Answers are graded on
+  the device by the deterministic local checks (DEC-04), and the function records the
+  outcome with server times; answer text is not sent. — One learner studying for
+  themselves has no reason to forge results; this keeps answer text off the server and
+  the device clock out of every timestamp. [§5 time contract, B05, B07]
 
 ## Ownership and accounts
 
-- **DEC-25 Accounts.** The user owns every account: Supabase, Cloudflare, GitHub, Gmail
-  sender (ACCOUNT-OWNER). Nothing is created without the user's yes; secrets never go
+- **DEC-25 Accounts (revised 2026-12-10).** The user owns every account. Only two are
+  needed: the existing GitHub account (public `amirnet` app repository and private
+  `amirnet-backups` repository) and one new free Supabase project (ACCOUNT-OWNER). Nothing is created without the user's yes; secrets never go
   into the repository, briefs or chat. — Spec and KICKOFF rule.
 
 ## Deliberate deviations and risks to report
@@ -134,5 +160,5 @@ Format: decision — one-line rationale. Spec references in brackets.
   learner can flag any item, which withdraws it without counting as a learning failure.
 - **RISK-02** 2026-12-26 is very unlikely for a QA-complete four-country route; the
   realistic plan is foundation and engine first, then content batches.
-- **RISK-03** Free-tier limits (Supabase pausing after a week idle, Gmail sending limits,
-  GitHub schedule delays) stay unverified until the accounts exist.
+- **RISK-03** Free-tier limits (Supabase pausing after a week idle, Supabase built-in
+  email caps and recipient rule, GitHub schedule delays) stay unverified until the accounts exist.

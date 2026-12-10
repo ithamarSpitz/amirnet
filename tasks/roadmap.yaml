@@ -43,3 +43,38 @@ sprints:
         file: tasks/sprint-01-foundation/07-country-gate.md
         stage: 5
         depends_on: [S01-T6]
+  sprint-02-data-auth:
+    name: Data and auth - PGlite-tested migrations with RLS and RPCs, Supabase client, sign-in screen
+    tasks:
+      S02-T1:
+        file: tasks/sprint-02-data-auth/01-db-test-harness.md
+        stage: 1
+        depends_on: []
+      S02-T2:
+        file: tasks/sprint-02-data-auth/02-learner-settings.md
+        stage: 2
+        depends_on: [S02-T1]
+      S02-T3:
+        file: tasks/sprint-02-data-auth/03-attempts.md
+        stage: 2
+        depends_on: [S02-T1]
+      S02-T4:
+        file: tasks/sprint-02-data-auth/04-daily-plans.md
+        stage: 2
+        depends_on: [S02-T1]
+      S02-T5:
+        file: tasks/sprint-02-data-auth/05-unlock-log.md
+        stage: 2
+        depends_on: [S02-T1]
+      S02-T6:
+        file: tasks/sprint-02-data-auth/06-auth-client.md
+        stage: 2
+        depends_on: [S02-T1]
+      S02-T7:
+        file: tasks/sprint-02-data-auth/07-sign-in-screen.md
+        stage: 3
+        depends_on: [S02-T6]
+      S02-T8:
+        file: tasks/sprint-02-data-auth/08-security-sweep.md
+        stage: 3
+        depends_on: [S02-T2, S02-T3, S02-T4, S02-T5]

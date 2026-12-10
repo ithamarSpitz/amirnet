@@ -10,7 +10,7 @@ A Hebrew right-to-left PWA for one learner preparing for AmirNet. The learning c
 (planner, mastery evidence and gate, FSRS scheduling, exam profile, content validation,
 time rules) is pure TypeScript with unit tests, so it can be built and verified before any
 cloud account exists. Supabase Free supplies auth, Postgres with RLS, scheduled jobs and
-one push function; Cloudflare Pages serves the static build. No AI calls. All choices are
+one push function; GitHub Pages serves the static build. No AI calls. All choices are
 in `docs/decisions.md`.
 
 ## Technical Context
@@ -23,7 +23,7 @@ with jsdom and Testing Library, ESLint 10 with typescript-eslint
 **Storage**: Supabase Postgres (later sprints); IndexedDB for encrypted drafts only
 
 **Testing**: `npm run lint`, `npm run typecheck`, `npm test` (Vitest), `npm run
-check:hebrew`; SQL checked against a local Postgres in a later sprint
+check:hebrew`; SQL migrations tested in PGlite with a Supabase auth stub (DEC-26)
 
 **Target Platform**: Chrome on Android and desktop browsers, installable PWA
 
@@ -87,12 +87,12 @@ its own directory when accounts exist.
 | Sprint | Outcome | Needs accounts |
 |---|---|---|
 | 1 Foundation | tooling, Hebrew guard, RTL shell, time rules, FSRS wrapper, mastery evidence, country gate, planner, exam profile, content schema and validator | no |
-| 2 Data and auth | SQL schema with RLS, RPCs for attempts/evidence/plan, local Postgres tests, sign-in and reset screens | Supabase (for deploy only) |
+| 2 Data and auth | PGlite test harness; migrations with RLS and RPCs for settings, opportunities/attempts, daily plans, unlock log; cross-learner security test; Supabase client; sign-in and reset screen | no (Supabase only to deploy, later) |
 | 3 Learning UI | diagnosis, daily plan screen, game templates (suitcase, café, archive, word factory, journal), dictionary and grammar notebook | no |
 | 4 Drafts and privacy | AES-GCM drafts in IndexedDB, vault tables and expiry job, save states, reconnect reconciliation | Supabase |
 | 5 Simulations | profile-driven simulation, deadline clock, error analysis, readiness view | no |
 | 6 Content | Switzerland full pack, then England, Italy, Japan; Piper audio; Commons images; validators green | no |
-| 7 Operations | Web Push reminders, weekly report, backups via GitHub Actions, paused-project page, restore drill | Supabase, GitHub, Gmail, Cloudflare |
+| 7 Operations | Web Push reminders, weekly report, backups via GitHub Actions, paused-project page, restore drill | Supabase, GitHub |
 
 ## Sprint 1 task map
 
@@ -108,6 +108,19 @@ its own directory when accounts exist.
 | S01-T8 | daily planner ordering | FR-004, §3.2, §5.3, B11 |
 | S01-T9 | versioned exam profile | FR-012, §2.1, DEC-10 |
 | S01-T10 | content item schema and validator | FR-016, §4, DEC-11 |
+
+## Sprint 2 task map
+
+| Task | Deliverable | Spec |
+|---|---|---|
+| S02-T1 | PGlite test harness with Supabase auth stub and default grants | DEC-26 |
+| S02-T2 | `learner_settings` table and `save_settings` (no silent default) | FR-017, §3.1 |
+| S02-T3 | opportunities, attempts, `evidence_events` view; idempotent submit with server times | FR-006, §5 time contract, B05 |
+| S02-T4 | immutable daily plans and idempotent task completion | FR-004, §3.2 |
+| S02-T5 | append-only country unlock log | FR-008, §5.2, Q03 |
+| S02-T6 | Supabase client from env; sign-in/reset/sign-out result codes | FR-001, DEC-17, DEC-19 |
+| S02-T7 | RTL sign-in and reset screen; App session switch | FR-001, FR-002, §7 |
+| S02-T8 | catalog-driven RLS, grant and isolation sweep | FR-015, B07/B14 |
 
 ## Complexity Tracking
 

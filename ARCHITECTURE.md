@@ -22,9 +22,11 @@ offline learning beyond local draft saving; any paid service; copying NITE mater
 
 ## Stack
 
-- TypeScript 5.9, React 19, Vite 8, static PWA on Cloudflare Pages Free.
-- Supabase Free: Auth (email/password, sign-ups off), Postgres with RLS, SQL functions,
-  pg_cron, one Edge Function for Web Push.
+- TypeScript 5.9, React 19, Vite 8, static PWA on GitHub Pages (public repository,
+  Vite `base` `/amirnet/`).
+- Supabase Free: Auth (email/password, sign-ups off, built-in email for reset links),
+  Postgres with RLS, SQL functions, pg_cron, one Edge Function for Web Push.
+- `@supabase/supabase-js` in the browser; `@electric-sql/pglite` for database tests.
 - ts-fsrs 5.4 (pinned) for review scheduling.
 - Tooling: Node 22, npm, Vitest 4 (jsdom), ESLint 10, typescript-eslint.
 - Build-time content tools: Piper TTS (audio), JSON content files, validators.
@@ -43,7 +45,10 @@ offline learning beyond local draft saving; any paid service; copying NITE mater
 | i18n | `src/i18n/`, `src/locales/he/` | Hebrew UI strings; the only place for Hebrew UI text |
 | App shell | `src/main.tsx`, `src/App.tsx`, `index.html` | RTL document, screens (later) |
 | Guards | `scripts/` | `check:hebrew` and content validation |
-| Back end (later) | `supabase/` | schema, RLS, RPCs, cron, push function |
+| Database | `supabase/migrations/` | schema, RLS, `security definer` RPCs (one migration file per area) |
+| DB test harness | `src/db/testing/` | PGlite with a Supabase `auth` stub; `asUser` / `asAnon` helpers |
+| Auth | `src/auth/` | Supabase client from `VITE_SUPABASE_*` env; sign-in, reset, sign-out results |
+| Screens | `src/screens/` | sign-in and reset form (sprint 2), learning screens later |
 
 `src/core` is pure: no DOM, no network, no `Date.now()` inside rules — callers pass the
 server time in. This keeps every learning rule unit-testable and keeps the device clock
@@ -83,9 +88,11 @@ without draft text or keys.
 | `npm run typecheck` | TypeScript compiles with `strict` |
 | `npm test` | Vitest unit tests for core rules, shell and validators |
 | `npm run check:hebrew` | no Hebrew characters outside `src/locales/he/**` and `content/**/he/**` |
+| `npm test` (`src/db/*.test.ts`) | migrations apply in order; RLS isolates two learners; anon reads nothing; RPCs enforce the rules |
 | `git diff --check` | no whitespace errors |
 
-Tests never call the network, Supabase or any AI service. Rule tests pass explicit
+Tests never call the network, Supabase or any AI service. Database tests use PGlite
+in-process (DEC-26). Rule tests pass explicit
 timestamps.
 
 ## Decisions (dated, with the reason)
@@ -96,3 +103,7 @@ timestamps.
 - 2026-12-10 — ts-fsrs pinned to 5.4.x because 6.x requires Node 24 and the toolchain is
   Node 22.
 - 2026-12-10 — TypeScript pinned to 5.9.x for a stable `tsc`.
+- 2026-12-10 — Hosting moved to GitHub Pages and reset email to Supabase's built-in
+  sender, leaving one new account (a Supabase project) (DEC-16, DEC-19, DEC-25).
+- 2026-12-10 — SQL tested in PGlite with a Supabase auth stub; tables are read-only for
+  the learner and all writes go through `security definer` functions (DEC-26, DEC-27).
