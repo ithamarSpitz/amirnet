@@ -49,7 +49,13 @@ test.
    sign-up link and signing up with a fake that returns a session leads to Setup.
 3. Neither flow may log a React error or a failed `t()` key: spy on `console.error` and
    fail if it was called.
-4. If the flow exposes a real bug in a screen, do not change the screen: leave the
+4. Clarifications: also fail if any rendered text contains `[[` (a missing `t()` key);
+   the `console.error` spy may ignore only messages containing `not wrapped in act`;
+   leave the clock unpinned (no fake timers) and select every weekday in Setup so any run
+   day is a study day; query by role, label and `t()` text (there are no `data-testid`s).
+   If Today asks the fatigue question again after Play, answer it again and add an
+   `it.todo` for it.
+5. If the flow exposes a real bug in a screen, do not change the screen: leave the
    failing assertion out, add an `it.todo` naming the bug, and report it under
    `OPEN_ISSUES`.
 
