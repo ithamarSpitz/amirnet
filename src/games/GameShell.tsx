@@ -1,0 +1,169 @@
+import { useRef, useState } from "react";
+import type { Confidence } from "../core/fsrs";
+import { grade } from "../core/grading.ts";
+import type { Exercise, Response } from "../content/exercise";
+import { t } from "../i18n/index.ts";
+import { Archive, Cafe, Suitcase, WordFactory } from "./templates.tsx";
+
+export type GameResult = {
+  response: Response;
+  outcome: "correct" | "incorrect";
+  confidence: Confidence | null;
+  aided: boolean;
+};
+
+export type GameShellProps = {
+  exercise: Exercise;
+  askConfidence: boolean;
+  glossFor(senseId: string): string;
+  explanations: string[] | null;
+  onResult(r: GameResult): Promise<void>;
+  onFinish(): void;
+  onExit(): void;
+};
+
+type Step = "instructions" | "answer" | "confidence" | "saving" | "error" | "feedback";
+
+const CONFIDENCE: Confidence[] = ["knew", "hesitated", "guessed"];
+
+function Passage({ text, span }: { text: string; span: { start: number; end: number } | null }) {
+  if (!span) return <blockquote lang="en" dir="ltr">{text}</blockquote>;
+  return (
+    <blockquote lang="en" dir="ltr">
+      {text.slice(0, span.start)}
+      <mark>{text.slice(span.start, span.end)}</mark>
+      {text.slice(span.end)}
+    </blockquote>
+  );
+}
+
+export function GameShell(props: GameShellProps) {
+  const { exercise, askConfidence, glossFor, explanations, onResult, onFinish, onExit } = props;
+  const [step, setStep] = useState<Step>("instructions");
+  const [hint, setHint] = useState<string | null>(null);
+  const [result, setResult] = useState<GameResult | null>(null);
+  const aided = useRef(false);
+  const pending = useRef<{ response: Response; outcome: "correct" | "incorrect" } | null>(null);
+
+  async function save(r: GameResult) {
+    setResult(r);
+    setStep("saving");
+    try {
+      await onResult(r);
+      setStep("feedback");
+    } catch {
+      setStep("error");
+    }
+  }
+
+  function onAnswer(response: Response) {
+    const graded = { response, outcome: grade(exercise, response) };
+    if (askConfidence) {
+      pending.current = graded;
+      setStep("confidence");
+    } else {
+      void save({ ...graded, confidence: null, aided: aided.current });
+    }
+  }
+
+  function showHint() {
+    aided.current = true;
+    setHint(glossFor(exercise.senseIds[0] ?? ""));
+  }
+
+  const viewProps = { disabled: false, onAnswer, glossFor };
+  const { template } = exercise;
+  let view = <p role="alert">{t("games.unsupported")}</p>;
+  if (template === "suitcase" && exercise.kind === "match") view = <Suitcase exercise={exercise} {...viewProps} />;
+  else if (template === "word_factory" && exercise.kind === "typed") view = <WordFactory exercise={exercise} {...viewProps} />;
+  else if (template === "archive" && exercise.kind === "choice") view = <Archive exercise={exercise} {...viewProps} />;
+  else if (template === "cafe" && exercise.kind === "choice") view = <Cafe exercise={exercise} {...viewProps} />;
+
+  let explanation: string | null = null;
+  if (result && explanations && result.response.kind === "choice") {
+    explanation = explanations[result.response.index] ?? null;
+  }
+
+  return (
+    <section>
+      <button type="button" onClick={onExit}>
+        {t("games.exit")}
+      </button>
+
+      {step === "instructions" && (
+        <div>
+          <h2>{t("games.instructions.title")}</h2>
+          <p>{t(`games.instructions.${exercise.template}`)}</p>
+          <button type="button" onClick={() => setStep("answer")}>
+            {t("games.start")}
+          </button>
+        </div>
+      )}
+
+      {step === "answer" && (
+        <div>
+          <button type="button" onClick={showHint}>
+            {t("games.hint")}
+          </button>
+          {hint !== null && (
+            <p role="status">
+              {t("games.hint.label")} {hint}
+            </p>
+          )}
+          {view}
+        </div>
+      )}
+
+      {step === "confidence" && (
+        <div role="group" aria-labelledby="games-confidence-q">
+          <p id="games-confidence-q">{t("games.confidence.question")}</p>
+          {CONFIDENCE.map((c) => (
+            <button
+              key={c}
+              type="button"
+              onClick={() => {
+                const p = pending.current;
+                if (p) void save({ ...p, confidence: c, aided: aided.current });
+              }}
+            >
+              {t(`games.confidence.${c}`)}
+            </button>
+          ))}
+        </div>
+      )}
+
+      {step === "saving" && <p role="status">{t("games.saving")}</p>}
+
+      {step === "error" && result && (
+        <div role="alert">
+          <p>{t("games.error")}</p>
+          <button type="button" onClick={() => void save(result)}>
+            {t("games.retry")}
+          </button>
+        </div>
+      )}
+
+      {step === "feedback" && result && (
+        <div>
+          <p role="status">
+            {result.outcome === "correct" ? t("games.feedback.correct") : t("games.feedback.incorrect")}
+          </p>
+          {explanation !== null && (
+            <p lang="he" dir="rtl">
+              {explanation}
+            </p>
+          )}
+          {exercise.kind === "choice" && exercise.template === "archive" && exercise.passage !== null && (
+            <div>
+              {exercise.evidence && <p>{t("games.feedback.evidence")}</p>}
+              <Passage text={exercise.passage} span={exercise.evidence} />
+            </div>
+          )}
+          <button type="button" onClick={onFinish}>
+            {t("games.continue")}
+          </button>
+        </div>
+      )}
+    </section>
+  );
+}

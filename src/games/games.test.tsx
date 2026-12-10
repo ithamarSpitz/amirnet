@@ -1,0 +1,157 @@
+// @vitest-environment jsdom
+import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
+import { afterEach, describe, expect, it, vi } from "vitest";
+import type { ChoiceExercise, MatchExercise, TypedExercise } from "../content/exercise";
+import { t } from "../i18n/index.ts";
+import { GameShell, type GameResult } from "./GameShell.tsx";
+
+afterEach(cleanup);
+
+const base = {
+  version: 1,
+  familyId: "f",
+  evidenceType: "comprehension" as const,
+  licence: { source: "s", licence: "l", attribution: "a" },
+};
+const cafe: ChoiceExercise = {
+  ...base, id: "c1", kind: "choice", template: "cafe", skill: "vocabulary", senseIds: ["s1"],
+  passage: null, prompt: "Pick brave", options: ["afraid", "brave"], correctIndex: 1, evidence: null,
+};
+const archive: ChoiceExercise = {
+  ...cafe, id: "a1", template: "archive", skill: "reading",
+  passage: "The old clerk kept the ledger.", prompt: "Who kept it?", options: ["clerk", "baker"],
+  correctIndex: 0, evidence: { start: 4, end: 13 },
+};
+const suitcase: MatchExercise = {
+  ...base, id: "m1", kind: "match", template: "suitcase", skill: "vocabulary", senseIds: ["s1", "s2"],
+  pairs: [{ english: "cat", senseId: "s1" }, { english: "dog", senseId: "s2" }],
+};
+const factory: TypedExercise = {
+  ...base, id: "w1", kind: "typed", template: "word_factory", skill: "vocabulary", senseIds: ["s1"],
+  evidenceType: "recall", prompt: "Type cat", acceptedAnswers: ["cat"],
+};
+
+function setup(ex: ChoiceExercise | MatchExercise | TypedExercise, over: Record<string, unknown> = {}) {
+  const props = {
+    exercise: ex,
+    askConfidence: false,
+    glossFor: (id: string) => `gloss-${id}`,
+    explanations: null,
+    onResult: vi.fn<(r: GameResult) => Promise<void>>(async () => {}),
+    onFinish: vi.fn(),
+    onExit: vi.fn(),
+    ...over,
+  };
+  const view = render(<GameShell {...props} />);
+  fireEvent.click(screen.getByText(t("games.start")));
+  return { props, ...view };
+}
+
+describe("GameShell", () => {
+  it("asks confidence before feedback and reports it", async () => {
+    const { props } = setup(cafe, { askConfidence: true });
+    fireEvent.click(screen.getByText("brave"));
+    expect(screen.getByText(t("games.confidence.question"))).toBeTruthy();
+    expect(screen.queryByText(t("games.feedback.correct"))).toBeNull();
+    fireEvent.click(screen.getByText(t("games.confidence.hesitated")));
+    await screen.findByText(t("games.feedback.correct"));
+    expect(props.onResult).toHaveBeenCalledWith({
+      response: { kind: "choice", index: 1 }, outcome: "correct", confidence: "hesitated", aided: false,
+    });
+  });
+
+  it("withholds feedback until saved and retries identically", async () => {
+    const onResult = vi.fn().mockRejectedValueOnce(new Error("x")).mockResolvedValueOnce(undefined);
+    setup(cafe, { onResult });
+    fireEvent.click(screen.getByText("afraid"));
+    await screen.findByText(t("games.error"));
+    expect(screen.queryByText(t("games.feedback.incorrect"))).toBeNull();
+    fireEvent.click(screen.getByText(t("games.retry")));
+    await screen.findByText(t("games.feedback.incorrect"));
+    expect(onResult).toHaveBeenCalledTimes(2);
+    expect(onResult.mock.calls[1]).toEqual(onResult.mock.calls[0]);
+  });
+
+  it("does not show feedback while saving", async () => {
+    let done: () => void = () => {};
+    const onResult = vi.fn(() => new Promise<void>((r) => { done = r; }));
+    setup(cafe, { onResult });
+    fireEvent.click(screen.getByText("brave"));
+    expect(screen.getByText(t("games.saving"))).toBeTruthy();
+    expect(screen.queryByText(t("games.feedback.correct"))).toBeNull();
+    done();
+    await screen.findByText(t("games.feedback.correct"));
+  });
+
+  it("grades a swapped suitcase pair incorrect", async () => {
+    const { props } = setup(suitcase);
+    const catWord = screen.getByText("cat");
+    const catButton = catWord.closest("button");
+    expect(catWord.getAttribute("lang")).toBe("en");
+    expect(catWord.getAttribute("dir")).toBe("ltr");
+    expect(catButton?.hasAttribute("lang")).toBe(false);
+    fireEvent.click(catButton as HTMLButtonElement);
+    fireEvent.click(screen.getByText("gloss-s2"));
+    expect(catButton?.textContent).toContain(t("games.match.paired"));
+    expect(catWord.textContent).toBe("cat");
+    fireEvent.click(screen.getByText("dog"));
+    fireEvent.click(screen.getByText("gloss-s1"));
+    await waitFor(() => expect(props.onResult).toHaveBeenCalled());
+    expect(props.onResult.mock.calls[0]?.[0]).toMatchObject({ outcome: "incorrect" });
+  });
+
+  it("submits typed text", async () => {
+    const { props } = setup(factory);
+    fireEvent.change(screen.getByLabelText(t("games.typed.label")), { target: { value: "Cat" } });
+    fireEvent.click(screen.getByText(t("games.typed.submit")));
+    await screen.findByText(t("games.feedback.correct"));
+    expect(props.onResult.mock.calls[0]?.[0]).toMatchObject({
+      response: { kind: "typed", text: "Cat" }, outcome: "correct",
+    });
+  });
+
+  it("marks the archive evidence and shows the chosen explanation", async () => {
+    const { container } = setup(archive, { explanations: ["he-because", "he-no"] });
+    fireEvent.click(screen.getByText("clerk"));
+    await screen.findByText(t("games.feedback.correct"));
+    expect(container.querySelector("mark")?.textContent).toBe("old clerk");
+    const expl = screen.getByText("he-because");
+    expect(expl.getAttribute("lang")).toBe("he");
+    expect(expl.getAttribute("dir")).toBe("rtl");
+  });
+
+  it("picks the view by template, not kind", () => {
+    const mismatched = { ...factory, template: "cafe" } as TypedExercise;
+    setup(mismatched);
+    expect(screen.getByText(t("games.unsupported"))).toBeTruthy();
+    expect(screen.queryByText(t("games.typed.submit"))).toBeNull();
+  });
+
+  it("hint sets aided", async () => {
+    const { props } = setup(cafe);
+    fireEvent.click(screen.getByText(t("games.hint")));
+    expect(screen.getByText(/gloss-s1/)).toBeTruthy();
+    fireEvent.click(screen.getByText("brave"));
+    await waitFor(() => expect(props.onResult).toHaveBeenCalled());
+    expect(props.onResult.mock.calls[0]?.[0]).toMatchObject({ aided: true });
+  });
+
+  it("exit works from instructions and answer", () => {
+    const { props } = setup(cafe);
+    fireEvent.click(screen.getByText(t("games.exit")));
+    expect(props.onExit).toHaveBeenCalledTimes(1);
+    cleanup();
+    const onExit = vi.fn();
+    render(
+      <GameShell exercise={cafe} askConfidence={false} glossFor={() => ""} explanations={null}
+        onResult={async () => {}} onFinish={() => {}} onExit={onExit} />,
+    );
+    fireEvent.click(screen.getByText(t("games.exit")));
+    expect(onExit).toHaveBeenCalledTimes(1);
+  });
+
+  it("renders English text as LTR", () => {
+    const { container } = setup(cafe);
+    expect(container.querySelector('[lang="en"][dir="ltr"]')?.textContent).toBe("Pick brave");
+  });
+});
