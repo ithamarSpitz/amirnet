@@ -12,6 +12,7 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "check:dist": "node scripts/check-dist.ts",
+    "check:migrations": "node scripts/check-migrations.ts",
     "check:hebrew": "node scripts/check-hebrew.ts"
   },
   "dependencies": {
