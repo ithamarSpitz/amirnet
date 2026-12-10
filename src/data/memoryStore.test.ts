@@ -1,0 +1,239 @@
+import { describe, expect, it } from "vitest";
+import { StoreError, type OpportunityInput } from "./learningStore";
+import { createMemoryStore } from "./memoryStore";
+
+function setup(start = "2027-01-10T10:00:00Z") {
+  let t = new Date(start);
+  const store = createMemoryStore({ now: () => t });
+  return { store, set: (iso: string) => (t = new Date(iso)) };
+}
+
+const opp: OpportunityInput = {
+  taskSlotId: "slot-1",
+  attemptOrdinal: 1,
+  itemId: "item-1",
+  itemVersion: 1,
+  evidenceType: "recall",
+  phase: "initial",
+  familyId: "fam-1",
+  senseIds: ["s1", "s2"],
+};
+
+const OP1 = "00000000-0000-4000-8000-000000000001";
+const OP2 = "00000000-0000-4000-8000-000000000002";
+const OP3 = "00000000-0000-4000-8000-000000000003";
+const MISSING = "00000000-0000-4000-8000-0000000000ff";
+
+const answer = (opportunityId: string, operationId: string) => ({
+  opportunityId,
+  operationId,
+  outcome: "correct" as const,
+  confidence: "knew" as const,
+  aided: false,
+});
+
+async function code(p: Promise<unknown>): Promise<string> {
+  try {
+    await p;
+  } catch (e) {
+    if (e instanceof StoreError) return e.code;
+    throw e;
+  }
+  return "resolved";
+}
+
+describe("settings", () => {
+  it("rejects missing weekday and reads back valid settings", async () => {
+    const { store } = setup();
+    expect(await store.getSettings()).toBeNull();
+    const missing = { examDate: null, reminderTime: "19:00" } as unknown as Parameters<
+      typeof store.saveSettings
+    >[0];
+    expect(await code(store.saveSettings(missing))).toBe("missing_setting");
+    const saved = await store.saveSettings({
+      examDate: "2027-03-01",
+      simulationWeekday: 5,
+      reminderTime: "19:00",
+    });
+    expect(await store.getSettings()).toEqual(saved);
+    expect(saved.setupCompletedAt).toEqual(new Date("2027-01-10T10:00:00Z"));
+  });
+
+  it("rejects an out-of-range weekday and writes nothing", async () => {
+    const { store } = setup();
+    expect(
+      await code(store.saveSettings({ examDate: null, simulationWeekday: 7, reminderTime: "19:00" })),
+    ).toBe("invalid_input");
+    expect(await store.getSettings()).toBeNull();
+  });
+});
+
+describe("plans", () => {
+  const tasks = [
+    { id: "a", kind: "due_review" as const, minutes: 5 },
+    { id: "b", kind: "simulation_obligation" as const, minutes: 20 },
+  ];
+
+  it("keeps the first plan per study day and starts a new day after Israel midnight", async () => {
+    const { store, set } = setup("2027-01-10T10:00:00Z");
+    const id = await store.savePlan(tasks);
+    expect(await store.savePlan([{ id: "z", kind: "due_review", minutes: 1 }])).toBe(id);
+    const plan = await store.getPlan("2027-01-10");
+    expect(plan?.tasks.map((t) => t.taskId)).toEqual(["a", "b"]);
+    expect(plan?.tasks.map((t) => t.position)).toEqual([1, 2]);
+    set("2027-01-10T22:30:00Z"); // 00:30 on the 11th in Israel
+    const next = await store.savePlan(tasks);
+    expect(next).not.toBe(id);
+    expect((await store.getPlan("2027-01-11"))?.id).toBe(next);
+  });
+
+  it("distinguishes malformed tasks from constraint violations", async () => {
+    const { store } = setup();
+    const blankId = [{ id: "", kind: "due_review", minutes: 1 }] as Parameters<
+      typeof store.savePlan
+    >[0];
+    expect(await code(store.savePlan(blankId))).toBe("invalid_tasks");
+    expect(
+      await code(store.savePlan([{ id: "a", kind: "server_only_pending", minutes: 1 }])),
+    ).toBe("invalid_input");
+    expect(await code(store.savePlan([{ ...tasks[0]!, minutes: -1 }]))).toBe("invalid_input");
+    expect(await code(store.savePlan([tasks[0]!, tasks[0]!]))).toBe("invalid_input");
+    expect(await store.getPlan("2027-01-10")).toBeNull();
+  });
+
+  it("completes a task idempotently", async () => {
+    const { store, set } = setup();
+    const id = await store.savePlan(tasks);
+    await store.completeTask(id, "a");
+    set("2027-01-10T11:00:00Z");
+    await store.completeTask(id, "a");
+    const t = (await store.getPlan("2027-01-10"))?.tasks[0];
+    expect(t?.status).toBe("done");
+    expect(t?.completedAt).toEqual(new Date("2027-01-10T10:00:00Z"));
+    expect(await code(store.completeTask(id, "nope"))).toBe("not_found");
+    expect(await code(store.completeTask(MISSING, "a"))).toBe("not_found");
+    expect(await code(store.completeTask("not-a-uuid", "a"))).toBe("invalid_input");
+  });
+
+  it("does not change a task when the completion clock fails", async () => {
+    let clockFails = false;
+    const store = createMemoryStore({
+      now: () => {
+        if (clockFails) throw new Error("boom");
+        return new Date("2027-01-10T10:00:00Z");
+      },
+    });
+    const id = await store.savePlan(tasks);
+    clockFails = true;
+    expect(await code(store.completeTask(id, "a"))).toBe("unknown");
+    expect((await store.getPlan("2027-01-10"))?.tasks[0]).toMatchObject({
+      status: "pending",
+      completedAt: null,
+    });
+  });
+});
+
+describe("opportunities and attempts", () => {
+  it("returns the same id for the same slot", async () => {
+    const { store } = setup();
+    const id = await store.allocateOpportunity(opp);
+    expect(await store.allocateOpportunity(opp)).toBe(id);
+    expect(await store.allocateOpportunity({ ...opp, attemptOrdinal: 2 })).not.toBe(id);
+  });
+
+  it("handles repeated and conflicting submissions", async () => {
+    const { store } = setup();
+    const id = await store.allocateOpportunity(opp);
+    const other = await store.allocateOpportunity({ ...opp, attemptOrdinal: 2 });
+    const first = await store.submitAttempt(answer(id, OP1));
+    expect(await store.submitAttempt(answer(id, OP1))).toEqual(first);
+    expect(await code(store.submitAttempt(answer(id, OP2)))).toBe("already_answered");
+    expect(await code(store.submitAttempt(answer(other, OP1)))).toBe("operation_conflict");
+    expect(await code(store.submitAttempt(answer(MISSING, OP3)))).toBe("not_found");
+  });
+
+  it("rejects invalid input without writing", async () => {
+    const { store } = setup();
+    expect(await code(store.allocateOpportunity({ ...opp, senseIds: [] }))).toBe("invalid_input");
+    expect(await code(store.allocateOpportunity({ ...opp, itemVersion: 0 }))).toBe("invalid_input");
+    const id = await store.allocateOpportunity(opp);
+    const badOutcome = { ...answer(id, OP1), outcome: "bogus" } as unknown as Parameters<
+      typeof store.submitAttempt
+    >[0];
+    expect(await code(store.submitAttempt(badOutcome))).toBe("invalid_input");
+    expect(await store.listEvidenceEvents()).toEqual([]);
+    const first = await store.submitAttempt(answer(id, OP1));
+    expect(await store.submitAttempt(badOutcome)).toEqual(first);
+  });
+
+  it("rejects malformed top-level inputs with StoreError", async () => {
+    const { store } = setup();
+    const missingOpportunity = undefined as unknown as Parameters<
+      typeof store.allocateOpportunity
+    >[0];
+    const nullOpportunity = null as unknown as Parameters<typeof store.allocateOpportunity>[0];
+    const missingAttempt = undefined as unknown as Parameters<typeof store.submitAttempt>[0];
+    const nullAttempt = null as unknown as Parameters<typeof store.submitAttempt>[0];
+
+    expect(await code(store.allocateOpportunity(missingOpportunity))).toBe("invalid_input");
+    expect(await code(store.allocateOpportunity(nullOpportunity))).toBe("invalid_input");
+    expect(await code(store.submitAttempt(missingAttempt))).toBe("invalid_input");
+    expect(await code(store.submitAttempt(nullAttempt))).toBe("invalid_input");
+  });
+
+  it("rejects malformed uuids without writing and accepts Postgres uuid spellings", async () => {
+    const { store } = setup();
+    const id = await store.allocateOpportunity(opp);
+    expect(await code(store.submitAttempt(answer(id, "op-1")))).toBe("invalid_input");
+    expect(await code(store.submitAttempt(answer("missing", OP1)))).toBe("invalid_input");
+    expect(await store.listEvidenceEvents()).toEqual([]);
+    const first = await store.submitAttempt(answer(id, OP1));
+    const braced = `{${OP1.toUpperCase().replace(/-/g, "")}}`;
+    expect(await store.submitAttempt(answer(id.toUpperCase(), braced))).toEqual(first);
+  });
+
+  it("rejects clock failures with a StoreError", async () => {
+    const store = createMemoryStore({
+      now: () => {
+        throw new Error("boom");
+      },
+    });
+    expect(await code(store.serverNow())).toBe("unknown");
+  });
+
+  it("lists one event per sense for initial and none for practice", async () => {
+    const { store, set } = setup();
+    const id = await store.allocateOpportunity(opp);
+    const practice = await store.allocateOpportunity({ ...opp, taskSlotId: "p", phase: "practice" });
+    set("2027-01-10T12:00:00Z");
+    await store.submitAttempt(answer(id, OP1));
+    await store.submitAttempt(answer(practice, OP2));
+    const events = await store.listEvidenceEvents();
+    expect(events.map((e) => e.senseId)).toEqual(["s1", "s2"]);
+    expect(events[0]).toMatchObject({
+      phase: "initial",
+      evidenceType: "recall",
+      outcome: "correct",
+      confidence: "knew",
+      aided: false,
+      itemFamilyId: "fam-1",
+      itemValid: true,
+    });
+    expect(events[0]?.submittedAt).toEqual(new Date("2027-01-10T12:00:00Z"));
+  });
+});
+
+describe("unlocks", () => {
+  it("keeps the first time, rejects unknown countries, returns copies", async () => {
+    const { store, set } = setup();
+    const first = await store.recordUnlock("italy");
+    set("2027-01-11T10:00:00Z");
+    const again = await store.recordUnlock("italy");
+    expect(again.unlockedAt).toEqual(first.unlockedAt);
+    expect(await code(store.recordUnlock("france"))).toBe("not_found");
+    again.unlockedAt.setFullYear(1999);
+    (await store.listUnlocks())[0]!.countryId = "x";
+    const list = await store.listUnlocks();
+    expect(list).toEqual([{ countryId: "italy", unlockedAt: new Date("2027-01-10T10:00:00Z") }]);
+  });
+});
