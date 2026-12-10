@@ -1,0 +1,103 @@
+import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
+import { join } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const NAME = /^\d{14}_[a-z0-9_]+\.sql$/;
+const IDENT = String.raw`(?:public\.)?"?([a-z_][a-z0-9_]*)"?`;
+const CREATE_TABLE = new RegExp(
+  String.raw`\bcreate\s+(?:unlogged\s+)?table\s+(?:if\s+not\s+exists\s+)?${IDENT}`,
+  "gi",
+);
+const ENABLE_RLS = new RegExp(
+  String.raw`\balter\s+table\s+(?:if\s+exists\s+)?(?:only\s+)?${IDENT}\s+enable\s+row\s+level\s+security\b`,
+  "gi",
+);
+const CREATE_FUNCTION = /\bcreate\s+(?:or\s+replace\s+)?function\b/gi;
+const DOLLAR_TAG = /\$[A-Za-z0-9_]*\$/;
+const FORBIDDEN = /\b(drop\s+table|truncate|drop\s+schema)\b/gi;
+
+function stripComments(sql: string): string {
+  return sql.replace(/\/\*[\s\S]*?\*\//g, " ").replace(/--[^\n]*/g, " ");
+}
+
+function functionProblems(sql: string, file: string): string[] {
+  const problems: string[] = [];
+  for (const m of sql.matchAll(CREATE_FUNCTION)) {
+    const start = m.index;
+    const rest = sql.slice(start);
+    const open = DOLLAR_TAG.exec(rest);
+    let header: string;
+    let trailer = "";
+    if (open) {
+      header = rest.slice(0, open.index);
+      const afterOpen = rest.slice(open.index + open[0].length);
+      const close = afterOpen.indexOf(open[0]);
+      if (close >= 0) {
+        const after = afterOpen.slice(close + open[0].length);
+        const semi = after.indexOf(";");
+        trailer = semi >= 0 ? after.slice(0, semi) : after;
+      }
+    } else {
+      const semi = rest.indexOf(";");
+      header = semi >= 0 ? rest.slice(0, semi) : rest;
+    }
+    const decl = `${header} ${trailer}`;
+    if (/\bsecurity\s+definer\b/i.test(decl) && !/\bset\s+search_path\b/i.test(decl)) {
+      const name = /function\s+([\w."]+)/i.exec(header)?.[1] ?? "?";
+      problems.push(`${file}: security definer function ${name} lacks set search_path`);
+    }
+  }
+  return problems;
+}
+
+export function checkMigrations(dir: string): string[] {
+  const files = existsSync(dir)
+    ? readdirSync(dir)
+        .filter((f) => f.endsWith(".sql") && statSync(join(dir, f)).isFile())
+        .sort()
+    : [];
+  if (files.length === 0) return ["no migrations found"];
+
+  const problems: string[] = [];
+  const versions = new Map<string, string>();
+  for (const file of files) {
+    if (!NAME.test(file)) {
+      problems.push(`${file}: name must match ^\\d{14}_[a-z0-9_]+\\.sql$`);
+    }
+    const version = file.split("_")[0] ?? file;
+    const prior = versions.get(version);
+    if (prior !== undefined) {
+      problems.push(`${file}: duplicate version ${version} (also ${prior})`);
+    } else {
+      versions.set(version, file);
+    }
+
+    const sql = stripComments(readFileSync(join(dir, file), "utf8"));
+    const rls = new Set<string>();
+    for (const m of sql.matchAll(ENABLE_RLS)) rls.add((m[1] ?? "").toLowerCase());
+    for (const m of sql.matchAll(CREATE_TABLE)) {
+      const table = (m[1] ?? "").toLowerCase();
+      if (!rls.has(table)) {
+        problems.push(`${file}: table ${table} lacks enable row level security`);
+      }
+    }
+    problems.push(...functionProblems(sql, file));
+    for (const m of sql.matchAll(FORBIDDEN)) {
+      problems.push(`${file}: forbidden statement "${m[1]?.toLowerCase().replace(/\s+/g, " ")}"`);
+    }
+  }
+  return problems;
+}
+
+function main(): void {
+  const problems = checkMigrations("supabase/migrations");
+  if (problems.length > 0) {
+    for (const p of problems) console.log(p);
+    process.exit(1);
+  }
+  console.log("check:migrations OK");
+}
+
+if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
+  main();
+}

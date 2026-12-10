@@ -1,0 +1,76 @@
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { afterEach, describe, expect, it } from "vitest";
+import { checkMigrations } from "./check-migrations.ts";
+
+const dirs: string[] = [];
+
+function make(files: Record<string, string>): string {
+  const dir = mkdtempSync(join(tmpdir(), "mig-"));
+  dirs.push(dir);
+  for (const [name, content] of Object.entries(files)) writeFileSync(join(dir, name), content);
+  return dir;
+}
+
+const TABLE = "create table public.t (id int);\nalter table public.t enable row level security;\n";
+const A = "20261211000100_a.sql";
+const B = "20261211000200_b.sql";
+
+afterEach(() => {
+  for (const d of dirs.splice(0)) rmSync(d, { recursive: true, force: true });
+});
+
+describe("checkMigrations", () => {
+  it("passes a valid pair", () => {
+    const dir = make({ [A]: TABLE, [B]: "create table u (id int);\nALTER TABLE public.u ENABLE ROW LEVEL SECURITY;" });
+    expect(checkMigrations(dir)).toEqual([]);
+  });
+
+  it("fails on a missing or empty directory", () => {
+    expect(checkMigrations(join(tmpdir(), "does-not-exist-mig"))).toEqual(["no migrations found"]);
+    expect(checkMigrations(make({ "notes.txt": "x" }))).toEqual(["no migrations found"]);
+  });
+
+  it("ignores subdirectories", () => {
+    const dir = make({ [A]: TABLE });
+    mkdirSync(join(dir, "sub.sql"));
+    expect(checkMigrations(dir)).toEqual([]);
+  });
+
+  it("fails a bad file name", () => {
+    const problems = checkMigrations(make({ "1_init.sql": TABLE }));
+    expect(problems.some((p) => p.startsWith("1_init.sql"))).toBe(true);
+  });
+
+  it("fails duplicate versions", () => {
+    const problems = checkMigrations(
+      make({ "20261211000100_a.sql": TABLE, "20261211000100_b.sql": "select 1;" }),
+    );
+    expect(problems.some((p) => p.includes("duplicate version"))).toBe(true);
+  });
+
+  it("requires row level security on created tables", () => {
+    const bad = checkMigrations(make({ [A]: "create table public.t (id int);" }));
+    expect(bad).toHaveLength(1);
+    expect(bad[0]).toContain(A);
+    expect(checkMigrations(make({ [A]: TABLE }))).toEqual([]);
+  });
+
+  it("requires search_path on security definer functions", () => {
+    const fn = (extra: string) =>
+      `create or replace function public.f() returns int language sql security definer ${extra} as $$ select 1 $$;`;
+    expect(checkMigrations(make({ [A]: fn("") }))).toHaveLength(1);
+    expect(checkMigrations(make({ [A]: fn("set search_path = public, pg_temp") }))).toEqual([]);
+    expect(
+      checkMigrations(make({ [A]: "create function g() returns int language sql as $$ select 1 $$;" })),
+    ).toEqual([]);
+  });
+
+  it("ignores commented drop table but flags a real one", () => {
+    expect(checkMigrations(make({ [A]: "-- drop table x;\n/* truncate y; */\nselect 1;" }))).toEqual([]);
+    expect(checkMigrations(make({ [A]: "DROP TABLE x;" }))).toHaveLength(1);
+    expect(checkMigrations(make({ [A]: "truncate x;" }))).toHaveLength(1);
+    expect(checkMigrations(make({ [A]: "drop schema s;" }))).toHaveLength(1);
+  });
+});
