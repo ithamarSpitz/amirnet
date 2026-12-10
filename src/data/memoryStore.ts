@@ -1,0 +1,316 @@
+// In-memory LearningStore with the same rules as the SQL functions.
+// Lets the app and tests run with no Supabase project.
+
+import type { EvidenceEvent } from "../core/mastery";
+import type { UnlockEntry } from "../core/gate";
+import type { TaskKind } from "../core/planner";
+import { localDay } from "../core/time";
+import {
+  StoreError,
+  type AttemptInput,
+  type LearningStore,
+  type OpportunityInput,
+  type Settings,
+  type StoredPlan,
+  type StoredTask,
+} from "./learningStore";
+
+const PLAN_KINDS: readonly string[] = [
+  "prior_learner_action",
+  "due_review",
+  "matured_assigned_check",
+  "assigned_replacement",
+  "unassigned_new_skill",
+  "unassigned_new_sense",
+  "simulation_obligation",
+] satisfies TaskKind[];
+const OUTCOMES = ["correct", "incorrect", "uncertain", "pending", "invalid_item", "assisted"];
+const CONFIDENCES = ["knew", "hesitated", "guessed"];
+const COUNTRIES = ["switzerland", "england", "italy", "japan"];
+const MAX_INT = 2147483647;
+
+type Opportunity = OpportunityInput & { id: string; localDay: string };
+type Attempt = {
+  id: string;
+  opportunityId: string;
+  operationId: string;
+  outcome: AttemptInput["outcome"];
+  confidence: AttemptInput["confidence"];
+  aided: boolean;
+  submittedAt: Date;
+};
+type PlanRecord = { id: string; localDay: string; tasks: StoredTask[] };
+
+function bad(message: string): StoreError {
+  return new StoreError("invalid_input", message);
+}
+
+function isValidDate(day: string): boolean {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(day);
+  if (!m) return false;
+  const d = new Date(Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3])));
+  return d.toISOString().slice(0, 10) === day;
+}
+
+// Parses uuid text the way Postgres does (optional braces, optional hyphen
+// after any group of four hex digits, any case) and returns the canonical form.
+function parseUuid(value: unknown): string | null {
+  if (typeof value !== "string") return null;
+  const inner = value.startsWith("{") && value.endsWith("}") ? value.slice(1, -1) : value;
+  if (!/^[0-9a-f]{4}(-?[0-9a-f]{4}){7}$/i.test(inner)) return null;
+  const hex = inner.replace(/-/g, "").toLowerCase();
+  return `${hex.slice(0, 8)}-${hex.slice(8, 12)}-${hex.slice(12, 16)}-${hex.slice(16, 20)}-${hex.slice(20)}`;
+}
+
+function isValidTime(t: string): boolean {
+  return /^([01]\d|2[0-3]):[0-5]\d(:[0-5]\d)?$/.test(t);
+}
+
+function copyTask(t: StoredTask): StoredTask {
+  return { ...t, completedAt: t.completedAt ? new Date(t.completedAt) : null };
+}
+
+function copyPlan(p: PlanRecord): StoredPlan {
+  return { id: p.id, localDay: p.localDay, tasks: p.tasks.map(copyTask) };
+}
+
+function copySettings(s: Settings): Settings {
+  return { ...s, setupCompletedAt: new Date(s.setupCompletedAt) };
+}
+
+export function createMemoryStore(options: { now: () => Date }): LearningStore {
+  const now = (): Date => {
+    let d: Date;
+    try {
+      d = new Date(options.now());
+    } catch {
+      throw new StoreError("unknown", "clock failed");
+    }
+    if (Number.isNaN(d.getTime())) throw new StoreError("unknown", "clock returned an invalid date");
+    return d;
+  };
+  let settings: Settings | null = null;
+  const plans: PlanRecord[] = [];
+  const opportunities: Opportunity[] = [];
+  const attempts: Attempt[] = [];
+  const unlocks: UnlockEntry[] = [];
+
+  const today = (): string => localDay(now());
+
+  return {
+    async serverNow() {
+      return now();
+    },
+
+    async getSettings() {
+      return settings ? copySettings(settings) : null;
+    },
+
+    async saveSettings(s) {
+      const weekday = s?.simulationWeekday as unknown;
+      const reminder = s?.reminderTime as unknown;
+      if (weekday === null || weekday === undefined || reminder === null || reminder === undefined) {
+        throw new StoreError("missing_setting");
+      }
+      if (typeof weekday !== "number" || !Number.isInteger(weekday) || weekday < 0 || weekday > 6) {
+        throw bad("simulationWeekday must be an integer 0..6");
+      }
+      if (typeof reminder !== "string" || !isValidTime(reminder)) {
+        throw bad("reminderTime must be HH:MM or HH:MM:SS");
+      }
+      if (s.examDate !== null && s.examDate !== undefined) {
+        if (typeof s.examDate !== "string" || !isValidDate(s.examDate)) {
+          throw bad("examDate must be YYYY-MM-DD");
+        }
+      }
+      settings = {
+        examDate: s.examDate ?? null,
+        simulationWeekday: weekday,
+        reminderTime: reminder,
+        setupCompletedAt: settings ? settings.setupCompletedAt : now(),
+      };
+      return copySettings(settings);
+    },
+
+    async getPlan(day) {
+      const p = plans.find((x) => x.localDay === day);
+      return p ? copyPlan(p) : null;
+    },
+
+    async savePlan(tasks) {
+      if (!Array.isArray(tasks)) throw new StoreError("invalid_tasks");
+      const ids = new Set<string>();
+      for (const t of tasks) {
+        const structurallyValid =
+          typeof t === "object" &&
+          t !== null &&
+          typeof t.id === "string" &&
+          t.id.trim() !== "" &&
+          typeof t.kind === "string" &&
+          typeof t.minutes === "number" &&
+          Number.isInteger(t.minutes) &&
+          Math.abs(t.minutes) <= MAX_INT;
+        if (!structurallyValid) throw new StoreError("invalid_tasks");
+        if (!PLAN_KINDS.includes(t.kind) || t.minutes < 0 || ids.has(t.id)) {
+          throw new StoreError("invalid_input");
+        }
+        ids.add(t.id);
+      }
+      const day = today();
+      const existing = plans.find((p) => p.localDay === day);
+      if (existing) return existing.id;
+      const plan: PlanRecord = {
+        id: crypto.randomUUID(),
+        localDay: day,
+        tasks: tasks.map((t, i) => ({
+          taskId: t.id,
+          position: i + 1,
+          kind: t.kind,
+          minutes: t.minutes,
+          status: "pending",
+          completedAt: null,
+        })),
+      };
+      plans.push(plan);
+      return plan.id;
+    },
+
+    async completeTask(planId, taskId) {
+      const id = parseUuid(planId);
+      if (id === null) throw bad("planId must be a uuid");
+      if (typeof taskId !== "string") throw bad("taskId must be a string");
+      const task = plans.find((p) => p.id === id)?.tasks.find((t) => t.taskId === taskId);
+      if (!task) throw new StoreError("not_found");
+      if (task.status === "pending") {
+        const completedAt = now();
+        task.status = "done";
+        task.completedAt = completedAt;
+      }
+    },
+
+    async allocateOpportunity(o) {
+      if (typeof o !== "object" || o === null) {
+        throw bad("opportunity must be an object");
+      }
+      if (!Number.isInteger(o.attemptOrdinal) || o.attemptOrdinal < 1 || o.attemptOrdinal > MAX_INT) {
+        throw bad("attemptOrdinal must be an integer >= 1");
+      }
+      if (!Number.isInteger(o.itemVersion) || o.itemVersion < 1 || o.itemVersion > MAX_INT) {
+        throw bad("itemVersion must be an integer >= 1");
+      }
+      if (o.evidenceType !== "recall" && o.evidenceType !== "comprehension") {
+        throw bad("unknown evidenceType");
+      }
+      if (o.phase !== "initial" && o.phase !== "delayed" && o.phase !== "practice") {
+        throw bad("unknown phase");
+      }
+      if (
+        typeof o.taskSlotId !== "string" ||
+        typeof o.itemId !== "string" ||
+        typeof o.familyId !== "string"
+      ) {
+        throw bad("taskSlotId, itemId and familyId must be strings");
+      }
+      if (
+        !Array.isArray(o.senseIds) ||
+        o.senseIds.length === 0 ||
+        o.senseIds.some((s) => typeof s !== "string")
+      ) {
+        throw bad("senseIds must be a non-empty array of strings");
+      }
+      const day = today();
+      const existing = opportunities.find(
+        (x) =>
+          x.localDay === day &&
+          x.taskSlotId === o.taskSlotId &&
+          x.attemptOrdinal === o.attemptOrdinal,
+      );
+      if (existing) return existing.id;
+      const created: Opportunity = {
+        ...o,
+        senseIds: [...o.senseIds],
+        id: crypto.randomUUID(),
+        localDay: day,
+      };
+      opportunities.push(created);
+      return created.id;
+    },
+
+    async submitAttempt(a) {
+      if (typeof a !== "object" || a === null) {
+        throw bad("attempt must be an object");
+      }
+      const opportunityId = parseUuid(a.opportunityId);
+      const operationId = parseUuid(a.operationId);
+      if (opportunityId === null || operationId === null) {
+        throw bad("opportunityId and operationId must be uuids");
+      }
+      if (!opportunities.some((o) => o.id === opportunityId)) {
+        throw new StoreError("not_found");
+      }
+      const sameOp = attempts.find((x) => x.operationId === operationId);
+      if (sameOp) {
+        if (sameOp.opportunityId === opportunityId) {
+          return { id: sameOp.id, submittedAt: new Date(sameOp.submittedAt) };
+        }
+        throw new StoreError("operation_conflict");
+      }
+      if (attempts.some((x) => x.opportunityId === opportunityId)) {
+        throw new StoreError("already_answered");
+      }
+      if (!OUTCOMES.includes(a.outcome)) throw bad("unknown outcome");
+      if (a.confidence !== null && !CONFIDENCES.includes(a.confidence as string)) {
+        throw bad("unknown confidence");
+      }
+      if (typeof a.aided !== "boolean") throw bad("aided must be boolean");
+      const attempt: Attempt = {
+        id: crypto.randomUUID(),
+        opportunityId,
+        operationId,
+        outcome: a.outcome,
+        confidence: a.confidence,
+        aided: a.aided,
+        submittedAt: now(),
+      };
+      attempts.push(attempt);
+      return { id: attempt.id, submittedAt: new Date(attempt.submittedAt) };
+    },
+
+    async listEvidenceEvents() {
+      const events: EvidenceEvent[] = [];
+      for (const a of attempts) {
+        const o = opportunities.find((x) => x.id === a.opportunityId);
+        if (!o || (o.phase !== "initial" && o.phase !== "delayed")) continue;
+        for (const senseId of o.senseIds) {
+          events.push({
+            id: a.id,
+            senseId,
+            phase: o.phase,
+            evidenceType: o.evidenceType,
+            outcome: a.outcome,
+            confidence: a.confidence,
+            aided: a.aided,
+            itemFamilyId: o.familyId,
+            itemValid: true,
+            submittedAt: new Date(a.submittedAt),
+          });
+        }
+      }
+      return events;
+    },
+
+    async listUnlocks() {
+      return unlocks.map((u) => ({ ...u, unlockedAt: new Date(u.unlockedAt) }));
+    },
+
+    async recordUnlock(countryId) {
+      if (!COUNTRIES.includes(countryId)) throw new StoreError("not_found");
+      let entry = unlocks.find((u) => u.countryId === countryId);
+      if (!entry) {
+        entry = { countryId, unlockedAt: now() };
+        unlocks.push(entry);
+      }
+      return { ...entry, unlockedAt: new Date(entry.unlockedAt) };
+    },
+  };
+}
