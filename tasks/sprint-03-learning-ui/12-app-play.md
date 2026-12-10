@@ -80,7 +80,8 @@ From sprint 2: `SignIn`, `getSupabase`, `signOut`; `src/screens/SignIn.test.tsx`
 6. The navigation links the six top-level routes (today, journal, dictionary, notebook, diagnosis, settings); play has no link. `#settings` renders `Setup` with `initial` set to the stored settings. `Play` calls `onDone` from its exit action and from the back-to-today button after completion; `App` then sets the hash to today. If `getSettings` rejects, `App` shows a generic error (offline message for `offline`) with a retry button.
 7. Open sign-up (DEC-28; S03-T13 provides `SignUp` and `SignUpPort` in its sign-up
    module): `AuthProps` gains an optional `signUp?: SignUpPort`; `main.tsx` passes
-   `client.auth` for it. Signed out, `#signup` renders `SignUp` (when `signUp` is given),
+   `client.auth` for it. Signed out, `#signup` renders `SignUp` (when `signUp` is given)
+   with `onSignedIn` switching to the signed-in app and `onBack` returning to sign-in;
    anything else renders `SignIn` followed by a link to `#signup`. No privacy page.
 
 ## Acceptance criteria

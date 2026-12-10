@@ -12,7 +12,7 @@ evidence and delayed checks. Source of truth: `docs/spec/` (index in
 
 ## Scope and non-goals
 
-In scope: open sign-up with email confirmation, sign-in, diagnosis, daily plan, spaced reviews, mastery
+In scope: open sign-up (no email confirmation), sign-in, diagnosis, daily plan, spaced reviews, mastery
 evidence and country gates, story stations, dictionary and grammar notebook, writing
 with encrypted drafts, weekly simulations, readiness counts, reminders, weekly report.
 No backups (DEC-21, user decision).
@@ -24,7 +24,7 @@ offline learning beyond local draft saving; any paid service; copying NITE mater
 
 - TypeScript 5.9, React 19, Vite 8, static PWA on GitHub Pages (public repository,
   Vite `base` `/amirnet/`).
-- Supabase Free: Auth (email/password, open sign-up with email confirmation, custom SMTP via Brevo),
+- Supabase Free: Auth (email/password, open sign-up without email confirmation, no custom SMTP),
   Postgres with RLS, SQL functions, pg_cron, one Edge Function for Web Push.
 - `@supabase/supabase-js` in the browser; `@electric-sql/pglite` for database tests.
 - ts-fsrs 5.4 (pinned) for review scheduling.
@@ -104,7 +104,8 @@ timestamps.
 - 2026-12-10 — TypeScript pinned to 5.9.x for a stable `tsc`.
 - 2026-12-10 — Hosting moved to GitHub Pages and reset email to Supabase's built-in
   sender, leaving one new account (a Supabase project) (DEC-16, DEC-19, DEC-25).
-- 2026-12-10 — Open sign-up with email confirmation, no privacy notice; data
+- 2026-12-10 — Open sign-up, signed in at once (no email confirmation), no privacy
+  notice; forgotten passwords reset by the operator; data
   stays per user under RLS (DEC-28, RISK-05).
 - 2026-12-10 — No backups and a single repository, by the user's decision (DEC-21,
   RISK-04).

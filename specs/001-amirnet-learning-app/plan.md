@@ -138,7 +138,7 @@ its own directory when accounts exist.
 | S03-T10 | journal with gate status and missing units | FR-008, §5.2 |
 | S03-T11 | diagnosis with "not yet measured" report | FR-003, §3.1 |
 | S03-T12 | app routing, demo mode and play flow with gate-only unlock | FR-004, FR-008, §6 |
-| S03-T13 | sign-up screen with email confirmation | FR-001, DEC-28 |
+| S03-T13 | sign-up screen, signed in at once; reset text points to the operator | FR-001, DEC-19, DEC-28 |
 
 ## Complexity Tracking
 

@@ -117,11 +117,11 @@ Format: decision — one-line rationale. Spec references in brackets.
   memory during an online session only; a draft reopens after the network returns
   (DRAFT-REOPEN). — Avoids KV's 60-second expiry limit (B01); server-side denial enforces
   expiry even if the cron lags or the project is paused. [§10.1, Q07, Q09]
-- **DEC-19 Email (revised again 2026-12-10).** Supabase Auth sends sign-up
-  confirmation and password-reset emails through custom SMTP on Brevo's free plan, set
-  up by the operator with the user in the Supabase dashboard; the app code does not
-  change for it. — Open sign-up (DEC-28) needs email to any address, which Supabase's
-  built-in sender does not allow; Brevo's free tier covers the expected volume.
+- **DEC-19 Email (revised again 2026-12-10).** No custom SMTP. Sign-up needs no email
+  (confirmation is off, DEC-28). Supabase's built-in sender reaches only the project's
+  team members, so for everyone else the operator resets a forgotten password on
+  request; the reset screen tells users to ask the person who invited them if no email
+  arrives. — Nothing extra to set up or own; the users are people the user knows.
 - **DEC-20 Reminders.** Web Push with VAPID; pg_cron runs every 5 minutes and calls the
   Edge Function, which sends at most one reminder per learner, local day
   (Asia/Jerusalem) and logical device, only while today's plan is incomplete, with a TTL
@@ -162,11 +162,13 @@ Format: decision — one-line rationale. Spec references in brackets.
 - **DEC-28 Open sign-up (2026-12-10, user decision).** The user's words: "It's better
   to have open sign up that everybody can sign up." This replaces spec §1 "one learner"
   and FR-001's "no public sign-up". Anyone can create an account with email and
-  password; the account works only after the email link is confirmed. Every table is
+  password and is signed in straight away (email confirmation off, revised 2026-12-10,
+  because the built-in sender reaches only team members). Every table is
   already per user under RLS (DEC-27, S02-T8), and nothing is shared between users.
   Supabase Auth rate limits (sign-ups, sign-ins, emails per hour) are set in the
-  Supabase dashboard by the operator at go-live; no CAPTCHA for now. Sign-up never
-  reveals whether an address already has an account. No privacy notice (revised
+  Supabase dashboard by the operator at go-live; no CAPTCHA for now. With confirmation
+  off, Supabase reports an address that is already registered, so sign-up says so and
+  offers sign-in (acceptable for a known group of users). No privacy notice (revised
   2026-12-10, user decision: "You don't need a privacy policy or stuff like that.
   Nobody that I don't know will use this app."). — Built in sprint 3 (S03-T13, sign-up
   screen only); per-user data needs no schema change.
@@ -195,5 +197,5 @@ Format: decision — one-line rationale. Spec references in brackets.
   user may export data manually from the Supabase dashboard at any time.
 - **RISK-05 (closed 2026-12-10, user decision).** Was: open sign-up without CAPTCHA or
   privacy notice. Closed because only people the user knows will use the app ("Nobody
-  that I don't know will use this app."). Email confirmation and the Auth rate limits
-  the operator sets at go-live stay.
+  that I don't know will use this app."). The Auth rate limits the operator sets at
+  go-live stay.
