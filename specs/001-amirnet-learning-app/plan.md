@@ -157,3 +157,13 @@ This list replaces the numbering in the table above from sprint 4 on. Task count
 ## Complexity Tracking
 
 None.
+
+## Sprint 4 task map (deploy path, local only)
+
+| Task | Stage | Output |
+|---|---|---|
+| S04-T1 | 1 | Vite base `/amirnet/` for builds; `check:dist` (base paths, assets present, no service-role key or `.env` in `dist/`) |
+| S04-T5 | 1 | end-to-end jsdom smoke test: demo flow and sign-up flow |
+| S04-T2 | 2 | `check:migrations` (naming, order, RLS on every table, `search_path` on definer functions, no drops) |
+| S04-T3 | 3 | `CI` workflow on push/PR; `Deploy` workflow, manual only, public values from repository variables |
+| S04-T4 | 3 | `docs/GO-LIVE.md` runbook; every remote step marked for operator OK |

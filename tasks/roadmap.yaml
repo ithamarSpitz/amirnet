@@ -133,3 +133,26 @@ sprints:
         file: tasks/sprint-03-learning-ui/13-sign-up.md
         stage: 2
         depends_on: [S03-T4]
+  sprint-04-deploy-path:
+    name: Deploy path - Pages build, dist and migration checks, CI and manual deploy workflows, go-live runbook, app smoke test (local only)
+    tasks:
+      S04-T1:
+        file: tasks/sprint-04-deploy-path/01-pages-build.md
+        stage: 1
+        depends_on: []
+      S04-T5:
+        file: tasks/sprint-04-deploy-path/05-app-smoke.md
+        stage: 1
+        depends_on: []
+      S04-T2:
+        file: tasks/sprint-04-deploy-path/02-migration-check.md
+        stage: 2
+        depends_on: [S04-T1]
+      S04-T3:
+        file: tasks/sprint-04-deploy-path/03-workflows.md
+        stage: 3
+        depends_on: [S04-T1, S04-T2]
+      S04-T4:
+        file: tasks/sprint-04-deploy-path/04-go-live-runbook.md
+        stage: 3
+        depends_on: [S04-T1, S04-T2]
