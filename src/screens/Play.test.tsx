@@ -1,0 +1,94 @@
+// @vitest-environment jsdom
+import { cleanup, fireEvent, render, screen } from "@testing-library/react";
+import { afterEach, describe, expect, it, vi } from "vitest";
+import { loadSamplePack } from "../content/samplePack.ts";
+import { createMemoryStore } from "../data/memoryStore.ts";
+import { StoreError, type LearningStore } from "../data/learningStore.ts";
+import { t } from "../i18n/index.ts";
+import { Play } from "./Play.tsx";
+
+afterEach(cleanup);
+
+const pack = loadSamplePack();
+const NOW = new Date("2027-01-10T10:00:00Z");
+const TASK = "learn:remote";
+
+async function makeStore(tasks = [TASK]): Promise<LearningStore> {
+  const store = createMemoryStore({ now: () => NOW });
+  await store.saveSettings({ examDate: null, simulationWeekday: 5, reminderTime: "20:00" });
+  await store.savePlan(tasks.map((id) => ({ id, kind: "unassigned_new_sense", minutes: 6 })));
+  return store;
+}
+
+async function taskStatus(store: LearningStore) {
+  const plan = await store.getPlan("2027-01-10");
+  return plan?.tasks.find((x) => x.taskId === TASK)?.status;
+}
+
+async function answerChoice() {
+  fireEvent.click(await screen.findByText(t("games.start")));
+  fireEvent.click(await screen.findByText("far away and hard to reach"));
+  fireEvent.click(await screen.findByText(t("games.confidence.knew")));
+}
+
+async function answerTyped() {
+  fireEvent.click(await screen.findByText(t("games.start")));
+  fireEvent.change(await screen.findByLabelText(t("games.typed.label")), {
+    target: { value: "remote" },
+  });
+  fireEvent.click(screen.getByText(t("games.typed.submit")));
+  fireEvent.click(await screen.findByText(t("games.confidence.knew")));
+}
+
+describe("Play", () => {
+  it("shows content missing and calls no write method", async () => {
+    const store = await makeStore(["learn:nope"]);
+    const spies = [
+      vi.spyOn(store, "allocateOpportunity"),
+      vi.spyOn(store, "submitAttempt"),
+      vi.spyOn(store, "completeTask"),
+      vi.spyOn(store, "recordUnlock"),
+    ];
+    render(<Play store={store} pack={pack} taskId="learn:nope" onDone={() => {}} />);
+    await screen.findByText(t("play.missing"));
+    for (const s of spies) expect(s).not.toHaveBeenCalled();
+  });
+
+  it("records two attempts and completes the task only after both are confirmed", async () => {
+    const store = await makeStore();
+    const submit = vi.spyOn(store, "submitAttempt");
+    const onDone = vi.fn();
+    render(<Play store={store} pack={pack} taskId={TASK} onDone={onDone} />);
+    await answerChoice();
+    fireEvent.click(await screen.findByText(t("games.continue")));
+    expect(await taskStatus(store)).toBe("pending");
+    await answerTyped();
+    fireEvent.click(await screen.findByText(t("games.continue")));
+    await screen.findByText(t("play.complete"));
+    expect(submit).toHaveBeenCalledTimes(2);
+    expect(await taskStatus(store)).toBe("done");
+    fireEvent.click(screen.getByText(t("play.backToday")));
+    expect(onDone).toHaveBeenCalledTimes(1);
+  });
+
+  it("keeps the task pending and offers retry when the second submit fails", async () => {
+    const store = await makeStore();
+    const real = store.submitAttempt.bind(store);
+    let calls = 0;
+    store.submitAttempt = async (a) => {
+      calls += 1;
+      if (calls === 2) throw new StoreError("offline");
+      return real(a);
+    };
+    render(<Play store={store} pack={pack} taskId={TASK} onDone={() => {}} />);
+    await answerChoice();
+    fireEvent.click(await screen.findByText(t("games.continue")));
+    await answerTyped();
+    await screen.findByText(t("games.retry"));
+    expect(await taskStatus(store)).toBe("pending");
+    fireEvent.click(screen.getByText(t("games.retry")));
+    fireEvent.click(await screen.findByText(t("games.continue")));
+    await screen.findByText(t("play.complete"));
+    expect(await taskStatus(store)).toBe("done");
+  });
+});

@@ -1,7 +1,9 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
+import "./styles/app.css";
 import App from "./App.tsx";
 import { getSupabase } from "./auth/client.ts";
+import { createSupabaseStore } from "./data/supabaseStore.ts";
 
 const rootEl = document.getElementById("root");
 if (!rootEl) {
@@ -18,11 +20,12 @@ async function start() {
       port: client.auth,
       initialSignedIn: data.session !== null,
       redirectTo: window.location.origin + import.meta.env.BASE_URL,
+      signUp: client.auth,
     };
   }
   root.render(
     <StrictMode>
-      <App auth={auth} />
+      {client && auth ? <App auth={auth} store={createSupabaseStore(client)} /> : <App />}
     </StrictMode>,
   );
 }
