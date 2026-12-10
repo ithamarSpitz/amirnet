@@ -1,0 +1,114 @@
+# Implementation Plan: AmirNet learning app
+
+**Branch**: `001-amirnet-learning-app` | **Date**: 2026-12-10 | **Spec**: [spec.md](spec.md)
+
+**Input**: Feature specification from `specs/001-amirnet-learning-app/spec.md`
+
+## Summary
+
+A Hebrew right-to-left PWA for one learner preparing for AmirNet. The learning core
+(planner, mastery evidence and gate, FSRS scheduling, exam profile, content validation,
+time rules) is pure TypeScript with unit tests, so it can be built and verified before any
+cloud account exists. Supabase Free supplies auth, Postgres with RLS, scheduled jobs and
+one push function; Cloudflare Pages serves the static build. No AI calls. All choices are
+in `docs/decisions.md`.
+
+## Technical Context
+
+**Language/Version**: TypeScript 5.9 (pinned), Node 22 LTS for tooling
+
+**Primary Dependencies**: React 19, Vite 8, ts-fsrs 5.4 (6.x needs Node 24), Vitest 4
+with jsdom and Testing Library, ESLint 10 with typescript-eslint
+
+**Storage**: Supabase Postgres (later sprints); IndexedDB for encrypted drafts only
+
+**Testing**: `npm run lint`, `npm run typecheck`, `npm test` (Vitest), `npm run
+check:hebrew`; SQL checked against a local Postgres in a later sprint
+
+**Target Platform**: Chrome on Android and desktop browsers, installable PWA
+
+**Project Type**: Web application (static front end plus a managed back end)
+
+**Performance Goals**: first screen usable within 3 s on a mid-range Android phone over
+4G; planner computes a day in under 50 ms on the device
+
+**Constraints**: zero cost; Free tiers only; no AI; Hebrew only in resource files; device
+clock never decides a gate; UTC storage, Asia/Jerusalem study day
+
+**Scale/Scope**: one learner, four countries, about 600 entries (≈900 senses), ~25
+screens
+
+## Constitution Check
+
+No project constitution exists (`.specify/memory/constitution.md` absent). The binding
+rules come from `docs/spec/00-authority-and-status.md`, the AGENTS contract and
+`docs/decisions.md`:
+
+- Zero cost, no account created without the user's yes — PASS (sprint 1 uses no cloud).
+- No AI calls — PASS (no AI dependency anywhere in the plan).
+- Hebrew only in resource files — PASS (enforced by `check:hebrew` in every task).
+- Client (A) decisions not reopened — PASS.
+
+## Project Structure
+
+### Documentation (this feature)
+
+```text
+specs/001-amirnet-learning-app/
+├── plan.md
+├── spec.md
+└── checklists/requirements.md
+```
+
+### Source Code (repository root)
+
+```text
+index.html
+src/
+├── main.tsx            # entry
+├── App.tsx             # RTL shell
+├── i18n/               # locale loader (reads src/locales/he)
+├── locales/he/         # Hebrew UI strings (only place for Hebrew UI text)
+├── core/               # pure learning logic: time, fsrs, mastery, gate, planner, examProfile
+└── content/            # content schema and validators
+content/
+├── exam-profiles/      # versioned exam profile records
+└── countries/<id>/     # English items + he/ glosses and story text (later sprints)
+scripts/                # build-time checks (check-hebrew, validate-content)
+supabase/               # migrations and edge function (later sprints)
+```
+
+**Structure Decision**: a single front-end project with a pure `src/core` library, so the
+learning rules are testable without the browser or the cloud. Supabase code arrives in
+its own directory when accounts exist.
+
+## Delivery phases (sprints)
+
+| Sprint | Outcome | Needs accounts |
+|---|---|---|
+| 1 Foundation | tooling, Hebrew guard, RTL shell, time rules, FSRS wrapper, mastery evidence, country gate, planner, exam profile, content schema and validator | no |
+| 2 Data and auth | SQL schema with RLS, RPCs for attempts/evidence/plan, local Postgres tests, sign-in and reset screens | Supabase (for deploy only) |
+| 3 Learning UI | diagnosis, daily plan screen, game templates (suitcase, café, archive, word factory, journal), dictionary and grammar notebook | no |
+| 4 Drafts and privacy | AES-GCM drafts in IndexedDB, vault tables and expiry job, save states, reconnect reconciliation | Supabase |
+| 5 Simulations | profile-driven simulation, deadline clock, error analysis, readiness view | no |
+| 6 Content | Switzerland full pack, then England, Italy, Japan; Piper audio; Commons images; validators green | no |
+| 7 Operations | Web Push reminders, weekly report, backups via GitHub Actions, paused-project page, restore drill | Supabase, GitHub, Gmail, Cloudflare |
+
+## Sprint 1 task map
+
+| Task | Deliverable | Spec |
+|---|---|---|
+| S01-T1 | npm project, TypeScript, Vite, Vitest, ESLint, pinned dependencies | DEC-15 |
+| S01-T2 | `check:hebrew` guard | DEC-03, FR-002 |
+| S01-T3 | RTL app shell with Hebrew locale loader | FR-002, §7 |
+| S01-T4 | time rules (local day, elapsed hours, next local midnight) | DEC-23, §5.4, §11 |
+| S01-T5 | FSRS scheduling wrapper | FR-005, §5.1 |
+| S01-T6 | mastery evidence and delayed-check windows | FR-006, FR-007, §5.1, §5.4 |
+| S01-T7 | country gate with ever-verified-valid | FR-008, §5.2, Q03 |
+| S01-T8 | daily planner ordering | FR-004, §3.2, §5.3, B11 |
+| S01-T9 | versioned exam profile | FR-012, §2.1, DEC-10 |
+| S01-T10 | content item schema and validator | FR-016, §4, DEC-11 |
+
+## Complexity Tracking
+
+None.

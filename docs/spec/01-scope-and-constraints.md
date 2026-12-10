@@ -39,6 +39,7 @@ Source: SPEC v0.11 §1.
 - Not required: 3D world, coins, game scoring, leaderboard, logic puzzles.
 - No advice unrelated to learning. No social network, no open registration.
 
-> Repository note (not from the source): the product UI is Hebrew. Per the project
-> rule, Hebrew user-facing strings may live only in locale/resource files, and that
-> must be confirmed with the user before any are created.
+> Repository note (not from the source): settled by the user on 2026-12-10 — the
+> product UI is Hebrew, right-to-left, with English learning content left-to-right.
+> Hebrew user-facing strings live only in locale/resource files (see
+> `docs/decisions.md`, DEC-03); code, comments, docs and commit messages stay English.

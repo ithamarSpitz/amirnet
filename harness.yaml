@@ -11,7 +11,8 @@ execution:
 
 # One-time commands after each task worktree is created.
 worktree:
-  setup_commands: []
+  setup_commands:
+    - "if [ -f package-lock.json ]; then npm ci --no-audit --no-fund; fi"
   setup_timeout_minutes: 10
 
 # Graphify code map settings (optional `pip install graphifyy`).
@@ -32,7 +33,7 @@ cursor:
 
 # Codex CLI routing; enable when ChatGPT-authenticated Codex is available.
 codex:
-  enabled: false
+  enabled: true
   command: codex
   reasoning_effort: high
   sandbox: workspace-write
@@ -76,6 +77,8 @@ paths:
 context:
   aliases:
     architecture: ARCHITECTURE.md
+    decisions: docs/decisions.md
+    feature_spec: specs/001-amirnet-learning-app/spec.md
 
 # Per-task Docker/Compose isolation (opt in via task environment: docker).
 environment:
@@ -125,7 +128,9 @@ ui_review:
 
 # Project-specific doctor requirements (empty in a fresh project).
 doctor:
-  required_commands: []
+  required_commands:
+    - node
+    - npm
   required_env: []
   min_free_disk_gb: 1.0
   check_cursor_models: true

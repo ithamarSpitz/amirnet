@@ -1,0 +1,138 @@
+# Repository decisions
+
+The user delegated the open product and technical decisions to this repository on
+2026-12-10 ("You can decide it yourself… it must be free, and you should pick easy tools
+that can work"). Each entry closes something the translated spec (`docs/spec/`) leaves
+open. Binding client decisions (tag **A** in the spec) are **not** reopened here.
+Format: decision — one-line rationale. Spec references in brackets.
+
+## Product
+
+- **DEC-01 Release model.** Build one product, released when the whole approved route
+  (DEC-07) and its content pass QA; there is no shortened route for the learner. —
+  Q11 (A) requires every country and its inventory ready before use. [§1, §4.4, §13.4]
+- **DEC-02 Start-date target.** Aim for learning start on 2026-12-26 (START-WINDOW) but
+  treat it as at risk: the product does not exist yet and content must be produced
+  first. If release cannot happen by then, report the measured gap rather than cut
+  gates. — START-WINDOW is a latest-useful date, not a readiness proof. [§0.2, §13.2.2]
+- **DEC-03 Languages.** UI is Hebrew right-to-left; English learning content is
+  left-to-right with `lang="en"`. All Hebrew text (UI strings, glosses, explanations,
+  story text, feedback) lives only in resource files: `src/locales/he/**` for UI and
+  `content/**/he/**` for learning content. Code, comments, docs and commit messages stay
+  English. — Settled by the user; keeps Hebrew out of everything else. [§1, §7]
+- **DEC-04 No AI in v1.** No AI API calls at runtime or in the pipeline the app calls.
+  Feedback comes from local deterministic checks only. Cloudflare Workers AI stays a
+  later option that needs the user's yes. — The user said no AI API; W03 allows
+  deterministic feedback. [§12]
+- **DEC-05 Open writing.** Sentence-level writing and translation tasks with a closed,
+  QA-checked set of accepted answers and patterns are graded deterministically and may
+  produce mastery evidence. Paragraph and essay tasks are practice: deterministic checks
+  (word count 90–120, spelling against the word list, required targets, known error
+  patterns), self-correction and comparison with a model answer; they never produce
+  pass/fail evidence. No country gate depends on paragraph or essay evidence. — §12: with
+  no QA-passed checker there is no decision; a permission failure blocks only the gate
+  that depends on it, so no gate depends on it. [§12, §12.1, W01–W07]
+- **DEC-06 Human rater.** None. No answer text leaves the system. — Q12 allows a free
+  rater only if one exists; none is available. [§12, Q12]
+- **DEC-07 Route size.** Four countries, in this order: Switzerland, England, Italy,
+  Japan. Each country has several internal story chapters. The mandatory vocabulary pool
+  is about 600 entries (≈900 senses) from NGSL 1.2 and NAWL 1.2, minus entries the
+  placement diagnosis shows the learner already knows. — Appendix G: few countries with
+  internal chapters; 600 entries over 3–5 countries finished before 28 Feb at 4 min/sense
+  in the synthetic runs. The prototype already has these four country themes; Switzerland
+  is the approved baseline (UX-APP-01). [§6, App. G]
+- **DEC-08 Story (UX-FINAL).** One fixed story: an old English-language travel journal
+  leads the learner through the four countries; each country has an opening, 3–5
+  chapters of short learning stations, a summary task, a gate test and a saved journal
+  page. Chapters stay open once unlocked. — Matches §6 and the approved v0.3 baseline
+  without inventing new mechanics. [§6, §14]
+- **DEC-09 Exam date and target.** Exam date, simulation day and reminder time are
+  settings in the UI. With no exam date the planner says the risk cannot be estimated
+  (Q10b). 134+ stays a personal target; no institution is chosen and no score or
+  exemption chance is shown. — INSTITUTION is only needed for an institutional
+  determination, which nobody asked for. [§2, §3.3, §8]
+- **DEC-10 Exam profile.** Ship one versioned profile record: core 23 questions /
+  39 minutes (positions 1–6), plus either two experimental sections or a 12-minute
+  writing task. Speaking is not included. — Matches NITE guidance checked in the spec;
+  no basis to add speaking for Feb–Mar 2027. [§2.1]
+
+## Content production
+
+- **DEC-11 Content authoring.** Content (sentences, glosses, distractors, story text,
+  simulations) is authored at build time by the coding agents in versioned JSON files
+  and checked by deterministic validators (schema, uniqueness of keys, family
+  separation, licence fields, Hebrew only in `he` files, word-list coverage). A sample
+  of each batch is reviewed by a second agent pass. — No paid service or human editor is
+  available; the spec allows content pre-generated in a terminal. Risk recorded: this is
+  not the independent human QA the spec describes (G1). [§4, §13]
+- **DEC-12 Original items only.** No NITE question, transcript or key is copied or
+  imitated item-by-item; simulations are original items that follow the published
+  structure. — NITE terms restrict copying. [§4.1, A01]
+- **DEC-13 Audio.** Pre-generate English audio at build time with Piper TTS, using only
+  voices whose model card allows redistribution; pack clips per country with an offsets
+  index. No runtime TTS. — Free, consistent pronunciation, stays within Pages file limits.
+  [§4, background part 18]
+- **DEC-14 Images.** Realistic photos only from Wikimedia Commons with a licence that
+  allows reuse, recorded in an attribution manifest; a readable text fallback when an
+  image fails to load. — Free and licence-traceable. [§6, §7]
+
+## Technology
+
+- **DEC-15 Front end.** A static PWA: TypeScript, React, Vite. Unit tests with Vitest,
+  linting with ESLint, type checks with `tsc`. — Widely known, simple tooling, free
+  static output.
+- **DEC-16 Hosting.** Cloudflare Pages Free for the static site. — Unlimited static
+  requests on Free; the spec's own proposal. Account creation waits for the user's yes.
+- **DEC-17 Back end.** Supabase Free: email/password Auth (sign-ups disabled), Postgres
+  with RLS on every table, SQL functions (RPC) for every state change, pg_cron for
+  scheduled jobs, one Edge Function for Web Push. No Cloudflare Workers, no KV, no
+  Durable Objects. — One free provider covers auth, data, permissions and scheduling,
+  which is the fewest moving parts.
+- **DEC-18 Draft vault (closes "vault provider").** Drafts are stored as AES-GCM
+  ciphertext; a per-draft key lives in a separate Postgres table that is excluded from
+  backups. Server functions deny every read, write and key release from `expires_at`
+  (created_at + 30 days); a pg_cron job every 5 minutes hard-deletes expired keys and
+  ciphertext. Offline: the browser keeps only ciphertext in IndexedDB; the key is held in
+  memory during an online session only; a draft reopens after the network returns
+  (DRAFT-REOPEN). — Avoids KV's 60-second expiry limit (B01); server-side denial enforces
+  expiry even if the cron lags or the project is paused. [§10.1, Q07, Q09]
+- **DEC-19 Email.** Supabase custom SMTP through a dedicated Gmail account with an app
+  password, used only for the learner's password-reset link. — Free; the spec's own
+  proposal. The Gmail account is created by the user (ACCOUNT-OWNER).
+- **DEC-20 Reminders.** Web Push with VAPID; pg_cron runs every 5 minutes and calls the
+  Edge Function, which sends at most one reminder per learner, local day
+  (Asia/Jerusalem) and logical device, only while today's plan is incomplete, with a TTL
+  that ends at the next local midnight. — Meets Q14 with free components. [§11]
+- **DEC-21 Backups (RPO ≤ 24 h).** A scheduled GitHub Actions workflow in a private
+  repository runs every 12 hours: selective `pg_dump` of event, evidence, exposure, plan
+  and achievement tables (never draft text or keys), encrypted with `age`, kept as
+  rotated artifacts; a restore drill is part of the delivery gates. — Free, outside the
+  project, meets Q13 with margin. Needs a private GitHub repository, which waits for the
+  user's yes.
+- **DEC-22 Spaced repetition.** `ts-fsrs` with a pinned version and desired retention
+  0.90 for scheduling only; mastery evidence and the country gate are a separate
+  module. — §5 requires the split.
+- **DEC-23 Time.** All events stored in UTC with server timestamps; the study day,
+  reminders and plan use Asia/Jerusalem; delayed checks are measured in elapsed time
+  (≥24 h and ≥72 h); the device clock never decides a gate. — §5.4, X2-09.
+- **DEC-24 Testing without accounts.** Until the user creates accounts, all logic that
+  does not need the cloud (planner, mastery rules, FSRS wrapper, exam profile, content
+  validators, draft crypto) is pure TypeScript tested with Vitest. SQL migrations are
+  written and checked later against a local Postgres. — Lets work start now with no
+  account and no cost.
+
+## Ownership and accounts
+
+- **DEC-25 Accounts.** The user owns every account: Supabase, Cloudflare, GitHub, Gmail
+  sender (ACCOUNT-OWNER). Nothing is created without the user's yes; secrets never go
+  into the repository, briefs or chat. — Spec and KICKOFF rule.
+
+## Deliberate deviations and risks to report
+
+- **RISK-01** Content QA by agents plus validators is weaker than the spec's independent
+  human editors and raters (G1). Mitigation: validators, a second-pass review, and the
+  learner can flag any item, which withdraws it without counting as a learning failure.
+- **RISK-02** 2026-12-26 is very unlikely for a QA-complete four-country route; the
+  realistic plan is foundation and engine first, then content batches.
+- **RISK-03** Free-tier limits (Supabase pausing after a week idle, Gmail sending limits,
+  GitHub schedule delays) stay unverified until the accounts exist.

@@ -1,9 +1,45 @@
 project: amirnet
 sprints:
-  sprint-01-example:
-    name: Example sprint
+  sprint-01-foundation:
+    name: Foundation - tooling, Hebrew guard, RTL shell and pure learning core
     tasks:
-      EX-T1:
-        file: tasks/sprint-01-example/01-example.md
+      S01-T1:
+        file: tasks/sprint-01-foundation/01-tooling.md
         stage: 1
         depends_on: []
+      S01-T2:
+        file: tasks/sprint-01-foundation/02-hebrew-guard.md
+        stage: 2
+        depends_on: [S01-T1]
+      S01-T3:
+        file: tasks/sprint-01-foundation/03-rtl-shell.md
+        stage: 3
+        depends_on: [S01-T2]
+      S01-T4:
+        file: tasks/sprint-01-foundation/04-time-rules.md
+        stage: 3
+        depends_on: [S01-T2]
+      S01-T5:
+        file: tasks/sprint-01-foundation/05-fsrs-wrapper.md
+        stage: 3
+        depends_on: [S01-T2]
+      S01-T9:
+        file: tasks/sprint-01-foundation/09-exam-profile.md
+        stage: 3
+        depends_on: [S01-T2]
+      S01-T10:
+        file: tasks/sprint-01-foundation/10-content-validator.md
+        stage: 3
+        depends_on: [S01-T2]
+      S01-T6:
+        file: tasks/sprint-01-foundation/06-mastery-evidence.md
+        stage: 4
+        depends_on: [S01-T4, S01-T5]
+      S01-T8:
+        file: tasks/sprint-01-foundation/08-daily-planner.md
+        stage: 4
+        depends_on: [S01-T4]
+      S01-T7:
+        file: tasks/sprint-01-foundation/07-country-gate.md
+        stage: 5
+        depends_on: [S01-T6]
