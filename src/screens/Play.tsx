@@ -1,0 +1,178 @@
+import { useEffect, useRef, useState } from "react";
+import type { SamplePack } from "../content/samplePack.ts";
+import { evaluateGate } from "../core/gate.ts";
+import { evaluateSense } from "../core/mastery.ts";
+import { localDay } from "../core/time.ts";
+import type { LearningStore } from "../data/learningStore.ts";
+import { GameShell, type GameResult } from "../games/GameShell.tsx";
+import { t } from "../i18n/index.ts";
+import { finishTask, recordAnswer } from "../learning/attempt.ts";
+import { exercisesForTask, type TaskExercise } from "../learning/taskExercises.ts";
+
+type Props = {
+  store: LearningStore;
+  pack: SamplePack;
+  taskId: string;
+  onDone(): void;
+};
+
+type Load =
+  | { status: "loading" }
+  | { status: "missing" }
+  | { status: "error" }
+  | { status: "ready"; planId: string; items: TaskExercise[] };
+
+export function Play({ store, pack, taskId, onDone }: Props) {
+  const [load, setLoad] = useState<Load>({ status: "loading" });
+  const [attempt, setAttempt] = useState(0);
+  const [index, setIndex] = useState(0);
+  const [finishing, setFinishing] = useState<"idle" | "busy" | "error" | "done">("idle");
+  const [unlocked, setUnlocked] = useState(false);
+  const operationIds = useRef(new Map<string, string>());
+  const taskFinished = useRef(false);
+
+  useEffect(() => {
+    let cancelled = false;
+    setLoad({ status: "loading" });
+    (async () => {
+      const day = localDay(await store.serverNow());
+      const plan = await store.getPlan(day);
+      const task = plan?.tasks.find((x) => x.taskId === taskId);
+      if (!plan || !task) return { status: "missing" } as const;
+      const events = await store.listEvidenceEvents();
+      const items = exercisesForTask(taskId, pack.exercises, events);
+      if (items.length === 0) return { status: "missing" } as const;
+      return { status: "ready", planId: plan.id, items } as const;
+    })().then(
+      (l) => {
+        if (!cancelled) setLoad(l);
+      },
+      () => {
+        if (!cancelled) setLoad({ status: "error" });
+      },
+    );
+    return () => {
+      cancelled = true;
+    };
+  }, [store, pack, taskId, attempt]);
+
+  async function complete(planId: string) {
+    setFinishing("busy");
+    try {
+      if (!taskFinished.current) {
+        await finishTask(store, planId, taskId);
+        taskFinished.current = true;
+      }
+      const [unlocks, events, now] = await Promise.all([
+        store.listUnlocks(),
+        store.listEvidenceEvents(),
+        store.serverNow(),
+      ]);
+      const senseResults: Record<string, ReturnType<typeof evaluateSense>> = {};
+      for (const s of pack.senses) {
+        const result = evaluateSense(
+          events.filter((e) => e.senseId === s.id),
+          now,
+        );
+        if (result.state !== "unseen") senseResults[s.id] = result;
+      }
+      const gate = evaluateGate({
+        countryId: pack.countryId,
+        mandatorySenseIds: pack.senses.map((s) => s.id),
+        senseResults,
+        conditions: { grammar: true, skills: true, story: true },
+        unlockLog: unlocks,
+      });
+      if (gate.eligible && !gate.alreadyUnlocked) {
+        await store.recordUnlock(pack.countryId);
+        setUnlocked(true);
+      }
+      setFinishing("done");
+    } catch {
+      setFinishing("error");
+    }
+  }
+
+  const allAnswered = load.status === "ready" && index >= load.items.length;
+  const planIdForEffect = load.status === "ready" ? load.planId : "";
+  useEffect(() => {
+    if (allAnswered && finishing === "idle") void complete(planIdForEffect);
+  }, [allAnswered, finishing]);
+
+  if (load.status === "loading") return <p role="status">{t("play.loading")}</p>;
+  if (load.status === "missing") return <p role="alert">{t("play.missing")}</p>;
+  if (load.status === "error") {
+    return (
+      <div role="alert">
+        <p>{t("play.error")}</p>
+        <button type="button" onClick={() => setAttempt((n) => n + 1)}>
+          {t("play.retry")}
+        </button>
+      </div>
+    );
+  }
+
+  const { planId, items } = load;
+  const current = items[index];
+
+  if (current === undefined || finishing !== "idle") {
+    if (finishing === "done") {
+      return (
+        <section>
+          <p role="status">{t("play.complete")}</p>
+          {unlocked && <p role="status">{t("play.unlocked")}</p>}
+          <button type="button" onClick={onDone}>
+            {t("play.backToday")}
+          </button>
+        </section>
+      );
+    }
+    if (finishing === "error") {
+      return (
+        <div role="alert">
+          <p>{t("play.error")}</p>
+          <button type="button" onClick={() => void complete(planId)}>
+            {t("play.retry")}
+          </button>
+        </div>
+      );
+    }
+    return <p role="status">{t("play.finishing")}</p>;
+  }
+
+  const glosses = new Map(pack.senses.map((s) => [s.id, s.gloss]));
+
+  async function onResult(r: GameResult) {
+    if (current === undefined) return;
+    let operationId = operationIds.current.get(current.exercise.id);
+    if (operationId === undefined) {
+      operationId = crypto.randomUUID();
+      operationIds.current.set(current.exercise.id, operationId);
+    }
+    await recordAnswer(store, {
+      taskId,
+      attemptOrdinal: 1,
+      exercise: current.exercise,
+      phase: current.phase,
+      response: r.response,
+      confidence: r.confidence,
+      aided: r.aided,
+      operationId,
+    });
+  }
+
+  return (
+    <GameShell
+      key={current.exercise.id}
+      exercise={current.exercise}
+      askConfidence
+      glossFor={(id) => glosses.get(id) ?? ""}
+      explanations={pack.explanations[current.exercise.id] ?? null}
+      onResult={onResult}
+      onFinish={() => setIndex((i) => i + 1)}
+      onExit={onDone}
+    />
+  );
+}
+
+export default Play;
