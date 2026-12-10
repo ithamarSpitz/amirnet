@@ -1,7 +1,8 @@
 import react from "@vitejs/plugin-react";
 import { defineConfig } from "vitest/config";
 
-export default defineConfig({
+export default defineConfig(({ command }) => ({
+  base: command === "build" ? "/amirnet/" : "/",
   plugins: [react()],
   test: {
     environment: "node",
@@ -11,4 +12,4 @@ export default defineConfig({
     testTimeout: 30000,
     hookTimeout: 30000,
   },
-});
+}));

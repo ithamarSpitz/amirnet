@@ -1,0 +1,76 @@
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { afterEach, describe, expect, it } from "vitest";
+import { checkDist } from "./check-dist.ts";
+
+const BASE = "/amirnet/";
+const dirs: string[] = [];
+
+function jwt(role: string): string {
+  const enc = (o: object) => Buffer.from(JSON.stringify(o)).toString("base64url");
+  return `${enc({ alg: "HS256", typ: "JWT" })}.${enc({ role })}.c2ln`;
+}
+
+function makeDist(
+  html = `<script src="/amirnet/assets/x.js"></script>`,
+  files: Record<string, string> = { "assets/x.js": "console.log(1)" },
+): string {
+  const dir = mkdtempSync(join(tmpdir(), "dist-"));
+  dirs.push(dir);
+  writeFileSync(join(dir, "index.html"), html);
+  for (const [name, content] of Object.entries(files)) {
+    const full = join(dir, name);
+    mkdirSync(join(full, ".."), { recursive: true });
+    writeFileSync(full, content);
+  }
+  return dir;
+}
+
+afterEach(() => {
+  for (const d of dirs.splice(0)) rmSync(d, { recursive: true, force: true });
+});
+
+describe("checkDist", () => {
+  it("passes a correct dist", () => {
+    expect(checkDist(makeDist(), BASE)).toEqual([]);
+  });
+
+  it("fails when index.html is missing", () => {
+    const dir = makeDist();
+    rmSync(join(dir, "index.html"));
+    expect(checkDist(dir, BASE)).not.toEqual([]);
+  });
+
+  it("fails a src that ignores the base", () => {
+    const dir = makeDist(`<script src="/assets/x.js"></script>`);
+    expect(checkDist(dir, BASE)).not.toEqual([]);
+  });
+
+  it("allows absolute urls", () => {
+    const dir = makeDist(`<link href="https://example.com/a.css"><script src="/amirnet/assets/x.js"></script>`);
+    expect(checkDist(dir, BASE)).toEqual([]);
+  });
+
+  it("fails a missing referenced asset", () => {
+    const dir = makeDist(`<script src="/amirnet/assets/gone.js"></script>`);
+    expect(checkDist(dir, BASE)).not.toEqual([]);
+  });
+
+  it("fails a service_role JWT and passes an anon JWT", () => {
+    const bad = makeDist(undefined, { "assets/x.js": `k="${jwt("service_role")}"` });
+    expect(checkDist(bad, BASE)).not.toEqual([]);
+    const ok = makeDist(undefined, { "assets/x.js": `k="${jwt("anon")}"` });
+    expect(checkDist(ok, BASE)).toEqual([]);
+  });
+
+  it("fails the literal service_role", () => {
+    const dir = makeDist(undefined, { "assets/x.js": `var a="service_role"` });
+    expect(checkDist(dir, BASE)).not.toEqual([]);
+  });
+
+  it("fails an env file", () => {
+    const dir = makeDist(undefined, { "assets/x.js": "1", ".env.local": "A=1" });
+    expect(checkDist(dir, BASE)).not.toEqual([]);
+  });
+});
