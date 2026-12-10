@@ -10,7 +10,8 @@
     "build": "tsc --noEmit && vite build",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
-    "test": "vitest run"
+    "test": "vitest run",
+    "check:hebrew": "node scripts/check-hebrew.ts"
   },
   "dependencies": {
     "react": "19.3.1",
