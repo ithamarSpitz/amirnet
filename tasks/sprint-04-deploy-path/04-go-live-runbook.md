@@ -53,12 +53,21 @@ already exists; its URL and anon key are in the gitignored `.env.local`. S04-T1 
    gives the exact command or dashboard path, and what to check afterwards.
 3. No real keys, passwords or project secrets in the file; the project ref is written as
    `<project-ref>`.
+4. Preconditions list exactly the CI commands, in order: `npm ci`, `npm run lint`,
+   `npm run typecheck`, `npm test`, `npm run check:hebrew`, `npm run check:migrations`,
+   `npm run build`, `npm run check:dist`, plus `git status` clean on `main`.
+5. Rate limits: keep Supabase's default values and record the numbers seen in the
+   dashboard (Authentication → Rate Limits) in the checklist; no thresholds are invented.
+6. Rollback of the site: `git revert` the bad commit on `main`, push (Operator OK
+   required), then run `Deploy` again. No tags or workflow inputs.
+7. The smoke test is also **Operator OK required** (it creates an account on the live
+   project); afterwards the operator deletes the test user in Authentication → Users.
 
 ## Acceptance criteria
 
 1. `docs/GO-LIVE.md` exists with the sections of decision 1 in that order.
-2. Every remote step (link, db push, auth settings, variables, push, Pages, deploy) is
-   marked **Operator OK required**.
+2. Every remote step (link, db push, auth settings, variables, push, Pages, deploy,
+   smoke test, rollback) is marked **Operator OK required**.
 3. The file contains no key, JWT or password, and no Hebrew.
 4. `npm run check:hebrew` passes.
 

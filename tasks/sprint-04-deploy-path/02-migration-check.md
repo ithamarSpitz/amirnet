@@ -45,6 +45,9 @@ migration in order; this check is a fast static guard run before any push. S04-T
    empty list means pass) and, run directly, checks
    `supabase/migrations`, prints each problem and exits 1 if any, else prints
    `check:migrations OK`. Node built-ins only.
+   A missing directory or one with no `.sql` files is a problem (`no migrations
+   found`). Only `.sql` files directly in `dir` are checked; subdirectories and
+   other files are ignored.
 2. Rules, each reported with the file name: every file matches
    `^\d{14}_[a-z0-9_]+\.sql$`; version prefixes are unique (string order is apply
    order); every `create table [if not exists] <name>` has a matching
