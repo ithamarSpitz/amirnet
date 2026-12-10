@@ -6,7 +6,7 @@
 
 ## Summary
 
-A Hebrew right-to-left PWA for one learner preparing for AmirNet. The learning core
+A Hebrew right-to-left PWA, open to anyone who signs up, for learners preparing for AmirNet. The learning core
 (planner, mastery evidence and gate, FSRS scheduling, exam profile, content validation,
 time rules) is pure TypeScript with unit tests, so it can be built and verified before any
 cloud account exists. Supabase Free supplies auth, Postgres with RLS, scheduled jobs and
@@ -35,7 +35,7 @@ check:hebrew`; SQL migrations tested in PGlite with a Supabase auth stub (DEC-26
 **Constraints**: zero cost; Free tiers only; no AI; Hebrew only in resource files; device
 clock never decides a gate; UTC storage, Asia/Jerusalem study day
 
-**Scale/Scope**: one learner, four countries, about 600 entries (≈900 senses), ~25
+**Scale/Scope**: open sign-up within Supabase Free limits (DEC-28), four countries, about 600 entries (≈900 senses), ~25
 screens
 
 ## Constitution Check
@@ -89,7 +89,7 @@ its own directory when accounts exist.
 | 1 Foundation | tooling, Hebrew guard, RTL shell, time rules, FSRS wrapper, mastery evidence, country gate, planner, exam profile, content schema and validator | no |
 | 2 Data and auth | PGlite test harness; migrations with RLS and RPCs for settings, opportunities/attempts, daily plans, unlock log; cross-learner security test; Supabase client; sign-in and reset screen | no (Supabase only to deploy, later) |
 | 3 Learning UI | diagnosis, daily plan screen, game templates (suitcase, café, archive, word factory, journal), dictionary and grammar notebook | no |
-| 4 Drafts and privacy | AES-GCM drafts in IndexedDB, vault tables and expiry job, save states, reconnect reconciliation | Supabase |
+| 4 Drafts and privacy | AES-GCM drafts in IndexedDB, vault tables and expiry job, save states, reconnect reconciliation, self-service account deletion (RISK-05) | Supabase |
 | 5 Simulations | profile-driven simulation, deadline clock, error analysis, readiness view | no |
 | 6 Content | Switzerland full pack, then England, Italy, Japan; Piper audio; Commons images; validators green | no |
 | 7 Operations | Web Push reminders, weekly report, paused-project page, GitHub Pages deploy (no backups, DEC-21) | Supabase, GitHub |
@@ -138,6 +138,7 @@ its own directory when accounts exist.
 | S03-T10 | journal with gate status and missing units | FR-008, §5.2 |
 | S03-T11 | diagnosis with "not yet measured" report | FR-003, §3.1 |
 | S03-T12 | app routing, demo mode and play flow with gate-only unlock | FR-004, FR-008, §6 |
+| S03-T13 | sign-up with email confirmation and Hebrew privacy notice | FR-001, DEC-28 |
 
 ## Complexity Tracking
 

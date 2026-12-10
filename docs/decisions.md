@@ -88,7 +88,8 @@ Format: decision — one-line rationale. Spec references in brackets.
   because the repository holds no secrets (the Supabase anon key is public by design and
   RLS protects the data) and the Hebrew source spec stays outside it. Replaces
   Cloudflare Pages. Creating the repository waits for the user's yes.
-- **DEC-17 Back end.** Supabase Free: email/password Auth (sign-ups disabled), Postgres
+- **DEC-17 Back end.** Supabase Free: email/password Auth (open sign-up with email
+  confirmation, DEC-28), Postgres
   with RLS on every table, SQL functions (RPC) for every state change, pg_cron for
   scheduled jobs, one Edge Function for Web Push. No Cloudflare Workers, no KV, no
   Durable Objects. — One free provider covers auth, data, permissions and scheduling,
@@ -101,13 +102,11 @@ Format: decision — one-line rationale. Spec references in brackets.
   memory during an online session only; a draft reopens after the network returns
   (DRAFT-REOPEN). — Avoids KV's 60-second expiry limit (B01); server-side denial enforces
   expiry even if the cron lags or the project is paused. [§10.1, Q07, Q09]
-- **DEC-19 Email (revised 2026-12-10).** Supabase's built-in email sender, used only
-  for the learner's password-reset link. — One learner and a few emails a month fit its
-  limits; no Gmail account or app password to own and rotate. Its limits as understood
-  today (verify when the project exists, RISK-03): a low hourly send cap, and it sends
-  only to addresses of the Supabase organization's team members, so the learner's
-  sign-in email must be the owner's own address or an invited team member. Custom SMTP
-  stays the fallback if these limits bite. Replaces Gmail SMTP.
+- **DEC-19 Email (revised again 2026-12-10).** Supabase Auth sends sign-up
+  confirmation and password-reset emails through custom SMTP on Brevo's free plan, set
+  up by the operator with the user in the Supabase dashboard; the app code does not
+  change for it. — Open sign-up (DEC-28) needs email to any address, which Supabase's
+  built-in sender does not allow; Brevo's free tier covers the expected volume.
 - **DEC-20 Reminders.** Web Push with VAPID; pg_cron runs every 5 minutes and calls the
   Edge Function, which sends at most one reminder per learner, local day
   (Asia/Jerusalem) and logical device, only while today's plan is incomplete, with a TTL
@@ -140,9 +139,21 @@ Format: decision — one-line rationale. Spec references in brackets.
   under RLS; every change goes through a `security definer` SQL function that takes the
   user from `auth.uid()` and the time from the server's `now()`. Answers are graded on
   the device by the deterministic local checks (DEC-04), and the function records the
-  outcome with server times; answer text is not sent. — One learner studying for
-  themselves has no reason to forge results; this keeps answer text off the server and
+  outcome with server times; answer text is not sent. — With open sign-up (DEC-28) a
+  user could still fake only their own results, which affect nobody else (no rankings or
+  shared scores); this keeps answer text off the server and
   the device clock out of every timestamp. [§5 time contract, B05, B07]
+
+- **DEC-28 Open sign-up (2026-12-10, user decision).** The user's words: "It's better
+  to have open sign up that everybody can sign up." This replaces spec §1 "one learner"
+  and FR-001's "no public sign-up". Anyone can create an account with email and
+  password; the account works only after the email link is confirmed. Every table is
+  already per user under RLS (DEC-27, S02-T8), and nothing is shared between users.
+  Supabase Auth rate limits (sign-ups, sign-ins, emails per hour) are set in the
+  Supabase dashboard by the operator; no CAPTCHA for now. A short Hebrew privacy notice
+  page (what is stored, where, why, no AI, no ads or sale, how to ask for deletion) is
+  linked from sign-up and sign-in. Sign-up never reveals whether an address already has
+  an account. — Built in sprint 3 (S03-T13); per-user data needs no schema change.
 
 ## Ownership and accounts
 
@@ -165,3 +176,8 @@ Format: decision — one-line rationale. Spec references in brackets.
   downloadable automatic backups. Deviates from the spec's RPO ≤ 24 h (Q13, FR-014).
   Mitigation within the decision: no destructive migrations without review, and the
   user may export data manually from the Supabase dashboard at any time.
+- **RISK-05** Open sign-up without CAPTCHA (DEC-28) invites bot sign-ups and email
+  abuse. Mitigation: email confirmation, Supabase Auth rate limits, Brevo daily cap;
+  add CAPTCHA (free Turnstile or hCaptcha) if abuse appears. With many users' emails
+  stored, the privacy notice must name a real deletion contact before go-live, and
+  self-service account deletion is planned for sprint 4.

@@ -11,7 +11,7 @@ specification in `docs/spec/` (authoritative parts 00–14, A, G) and the reposi
 decisions in `docs/decisions.md`. Everything must be free, use simple tools, have a Hebrew
 UI and no AI calls."
 
-This feature spec restates what the product must do for one learner. The detailed source
+This feature spec restates what the product must do for each learner (open sign-up, DEC-28). The detailed source
 of truth stays in `docs/spec/`; every requirement below names the part it comes from.
 Where the translated spec leaves something open, `docs/decisions.md` (DEC-nn) closes it.
 
@@ -174,9 +174,10 @@ sends once, skips a completed day, and never sends for the previous day after mi
 
 ### Functional Requirements
 
-- **FR-001**: The system MUST allow sign-in with email and password for accounts created in
-  advance, with no public sign-up, and a password reset by email link that never reveals
-  whether an account exists. [§3.1, §11]
+- **FR-001**: The system MUST allow anyone to sign up with email and password, activate
+  the account only after email confirmation, sign in, and reset the password by email
+  link; sign-up and reset never reveal whether an account exists. A Hebrew privacy
+  notice is linked from sign-up and sign-in. [§3.1, §11, DEC-28]
 - **FR-002**: The system MUST present all UI text in Hebrew, right to left, and all English
   learning content left to right marked as English; Hebrew text MUST come only from
   resource files. [§1, §7, DEC-03]
@@ -257,7 +258,7 @@ sends once, skips a completed day, and never sends for the previous day after mi
 
 ## Assumptions
 
-- One learner; accounts are created by the owner; Android phone and desktop browser.
+- Open sign-up; each learner's data is private to them (DEC-28); Android phone and desktop browser.
 - An internet connection is needed except for local draft saving.
 - The exam date is unknown; the 2026-12-26 start target is at risk (DEC-02).
 - Content is produced at build time by agents and validators, not by paid services or
