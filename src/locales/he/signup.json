@@ -1,0 +1,16 @@
+{
+  "signup.title": "יצירת חשבון",
+  "signup.email": "אימייל",
+  "signup.password": "סיסמה (לפחות 8 תווים)",
+  "signup.repeat": "חזרה על הסיסמה",
+  "signup.submit": "יצירת חשבון",
+  "signup.back": "יש לי כבר חשבון, חזרה לכניסה",
+  "signup.error.already": "כבר יש חשבון עם האימייל הזה",
+  "signup.signIn": "כניסה לחשבון",
+  "signup.error.invalidEmail": "כתובת האימייל אינה תקינה",
+  "signup.error.weak": "הסיסמה חלשה מדי. השתמשו ב-8 תווים לפחות",
+  "signup.error.rateLimited": "יותר מדי ניסיונות. נסו שוב מאוחר יותר",
+  "signup.error.offline": "אין חיבור לאינטרנט. נסו שוב בעוד רגע",
+  "signup.error.generic": "משהו השתבש. נסו שוב",
+  "signup.checkEmail": "החשבון נוצר. בדקו את האימייל כדי לאשר אותו"
+}
