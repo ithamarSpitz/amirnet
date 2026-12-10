@@ -76,6 +76,7 @@ today's plan has no simulation and no `due_review` tasks.
    returns the same result.
 4. `finishTask(store, planId: string, taskId: string): Promise<void>` calls
    `completeTask`; callers use it only after every `recordAnswer` for the task resolved.
+5. The opportunity `taskSlotId` is `${taskId}|${exercise.id}`. A `matured_assigned_check` input uses `order` = the sense's index in `senseIds`. Tasks listed in `depends_on` are merged before this task starts; use their modules and do not recreate them.
 
 ## Acceptance criteria
 

@@ -63,6 +63,7 @@ changes mastery thresholds; for now it is only asked and shown. Read-only module
    code `offline` shows an offline message with a retry button.
 3. All strings come from `t()` with keys in `src/locales/he/today.json` (`today.*` and
    `setup.*`), including a Hebrew label for each task kind.
+4. `Setup` also accepts an optional `initial?: Settings` and prefills the fields from it (editing). On Today, any `StoreError` other than `offline` shows a generic error message with the same retry button.
 
 ## Acceptance criteria
 

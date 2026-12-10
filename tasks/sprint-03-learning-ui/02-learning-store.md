@@ -66,7 +66,7 @@ in `docs/decisions.md`. Sprint 1 types (read only): `EvidenceEvent` in
    Promise<UnlockEntry[]>; recordUnlock(countryId: string): Promise<UnlockEntry> }`.
 3. `class StoreError extends Error` with `code: "not_authenticated" | "not_found" |
    "already_answered" | "operation_conflict" | "missing_setting" | "invalid_tasks" |
-   "offline" | "unknown"`, constructed as `new StoreError(code, message?)`. Store
+   "invalid_input" | "offline" | "unknown"`, constructed as `new StoreError(code, message?)`. Store
    methods reject only with `StoreError`.
 4. `src/data/memoryStore.ts` exports `createMemoryStore(options: { now: () => Date }):
    LearningStore`. It applies every rule listed in Background, takes all times and the
@@ -75,6 +75,7 @@ in `docs/decisions.md`. Sprint 1 types (read only): `EvidenceEvent` in
    `initial` or `delayed` opportunity, `itemValid: true`. `recordUnlock` accepts only
    `switzerland`, `england`, `italy`, `japan` (else `not_found`). Ids come from
    `crypto.randomUUID()`.
+5. `invalid_input` covers every other rejected value the SQL constraints would refuse (weekday outside 0..6, ordinal or version below 1, unknown evidence type, phase or outcome, empty `senseIds`); the memory store checks these and writes nothing.
 
 ## Acceptance criteria
 

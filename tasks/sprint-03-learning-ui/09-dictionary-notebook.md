@@ -55,8 +55,9 @@ and `loadSamplePack` (`src/content/samplePack.ts`: senses with `id`, `lemma`, `p
    (not seen / learning / waiting for a check / verified / relearning). Empty query shows
    a hint; no match shows "not found". Looking up never calls a store write method.
 2. `Notebook({ pack, store })`: one entry per rule with its title and body (Hebrew, from
-   the pack) and the related lemmas in English; a rule is "not yet learned" while any of
-   its senses is `unseen`. A pack with no rules shows an empty-state message.
+   the pack) and the related lemmas in English, with a state in words: "not yet learned"
+   while any of its senses is `unseen`, "learned" when every sense has
+   `everVerifiedValid`, otherwise "in progress". A pack with no rules shows an empty-state message.
 3. All UI strings come from `t()` with keys in `src/locales/he/reference.json`
    (`dictionary.*`, `notebook.*`). No Hebrew in `.tsx` files.
 

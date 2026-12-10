@@ -69,6 +69,7 @@ Real country packs come in a later sprint; this pack is a development and demo f
    list; an explanation list whose length differs from `options`; a station or rule
    naming an unknown exercise or sense; a sense with fewer than three families or
    without both evidence types.
+6. Tasks listed in `depends_on` are merged before this task starts; use their modules and do not recreate them.
 
 ## Acceptance criteria
 

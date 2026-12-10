@@ -69,6 +69,7 @@ function in `public` automatically. DB tests use the PGlite harness in
 4. Error mapping to `StoreError`: a message equal to one of the store codes → that code;
    code `28000` → `not_authenticated`; a thrown `TypeError` or a message containing
    `Failed to fetch` or `fetch failed` → `offline`; anything else → `unknown`.
+5. SQL errcode `23514` (check violation) or `22P02` (invalid text) maps to `invalid_input`.
 
 ## Acceptance criteria
 

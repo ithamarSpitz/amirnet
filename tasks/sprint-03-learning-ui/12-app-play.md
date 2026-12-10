@@ -76,6 +76,7 @@ From sprint 2: `SignIn`, `getSupabase`, `signOut`; `src/screens/SignIn.test.tsx`
    `auth` and `store = createSupabaseStore(client)`; without one, `App` with no props.
 5. All new UI strings come from `t()` with keys in `src/locales/he/play.json` (`play.*`,
    `app.demo`).
+6. The navigation links the six top-level routes (today, journal, dictionary, notebook, diagnosis, settings); play has no link. `#settings` renders `Setup` with `initial` set to the stored settings. `Play` calls `onDone` from its exit action and from the back-to-today button after completion; `App` then sets the hash to today. If `getSettings` rejects, `App` shows a generic error (offline message for `offline`) with a retry button.
 
 ## Acceptance criteria
 
