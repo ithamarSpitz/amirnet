@@ -73,8 +73,16 @@ describe("Diagnosis", () => {
   it("shows every skill as not yet measured after stopping early", async () => {
     const store = createMemoryStore({ now: () => new Date("2026-12-10T10:00:00Z") });
     const pack = loadSamplePack();
+    const submit = vi.spyOn(store, "submitAttempt");
     await answerOne(store, pack);
     fireEvent.click(screen.getByText(t("games.continue")));
+    const second = diagnosisItems(pack.exercises)[1];
+    expect(second?.kind).toBe("choice");
+    fireEvent.click(screen.getByText(t("games.start")));
+    if (second?.kind === "choice") fireEvent.click(screen.getByText(second.options[0] ?? ""));
+    fireEvent.click(screen.getByText(t("games.confidence.knew")));
+    await screen.findByText(t("games.continue"));
+    expect(submit).toHaveBeenCalledTimes(2);
     fireEvent.click(screen.getByText(t("games.exit")));
     expect(screen.getAllByText(new RegExp(t("diagnosis.not_measured")))).toHaveLength(5);
     expect(document.body.textContent ?? "").not.toMatch(/\d\s*%/);
