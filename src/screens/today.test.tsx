@@ -1,0 +1,180 @@
+// @vitest-environment jsdom
+import {
+  cleanup,
+  fireEvent,
+  render,
+  screen,
+  waitFor,
+} from "@testing-library/react";
+import { afterEach, describe, expect, it, vi } from "vitest";
+import { createMemoryStore } from "../data/memoryStore.ts";
+import { StoreError, type LearningStore } from "../data/learningStore.ts";
+import type { TaskKind } from "../core/planner.ts";
+import { t } from "../i18n/index.ts";
+import { Setup } from "./Setup.tsx";
+import { Today } from "./Today.tsx";
+
+afterEach(cleanup);
+
+const NOW = new Date("2026-12-11T08:00:00Z");
+const SENSES = ["s1", "s2"];
+const mk = () => createMemoryStore({ now: () => NOW });
+
+async function answer() {
+  fireEvent.click(
+    screen.getByRole("button", { name: t("today.fatigue.normal") }),
+  );
+  await screen.findByText(t("today.plan.explain"));
+}
+
+describe("Setup", () => {
+  it("disables save until weekday and time are chosen, then stores them", async () => {
+    const store = mk();
+    const onDone = vi.fn();
+    render(<Setup store={store} onDone={onDone} />);
+    const save = screen.getByRole("button", {
+      name: t("setup.save"),
+    }) as HTMLButtonElement;
+    expect(save.disabled).toBe(true);
+    fireEvent.change(screen.getByLabelText(t("setup.examDate")), {
+      target: { value: "2027-03-15" },
+    });
+    fireEvent.change(screen.getByLabelText(t("setup.weekday")), {
+      target: { value: "2" },
+    });
+    expect(save.disabled).toBe(true);
+    fireEvent.change(screen.getByLabelText(t("setup.reminder")), {
+      target: { value: "19:30" },
+    });
+    expect(save.disabled).toBe(false);
+    fireEvent.click(save);
+    await waitFor(() => expect(onDone).toHaveBeenCalledTimes(1));
+    const s = await store.getSettings();
+    expect(s?.simulationWeekday).toBe(2);
+    expect(s?.reminderTime).toBe("19:30");
+    expect(s?.examDate).toBe("2027-03-15");
+  });
+});
+
+describe("task kind labels", () => {
+  it("has a Hebrew label for every task kind", () => {
+    const kinds: Record<TaskKind, true> = {
+      prior_learner_action: true,
+      due_review: true,
+      matured_assigned_check: true,
+      assigned_replacement: true,
+      unassigned_new_skill: true,
+      unassigned_new_sense: true,
+      server_only_pending: true,
+      simulation_obligation: true,
+      optional_existing_practice: true,
+    };
+    for (const k of Object.keys(kinds)) {
+      const label = t(`today.kind.${k}`);
+      expect(label).not.toMatch(/^\[\[/);
+      expect(label.length).toBeGreaterThan(0);
+    }
+  });
+});
+
+describe("Today", () => {
+  it("asks fatigue first, then lists tasks in order with remaining minutes", async () => {
+    const store = mk();
+    render(<Today store={store} senseIds={SENSES} />);
+    expect(screen.getByText(t("today.fatigue.question"))).toBeTruthy();
+    expect(screen.queryByText(t("today.loading"))).toBeNull();
+    await answer();
+    const plan = (await store.getPlan("2026-12-11"))!;
+    expect(plan.tasks.length).toBeGreaterThan(0);
+    const total = plan.tasks.reduce((s, x) => s + x.minutes, 0);
+    expect(screen.getAllByRole("listitem")).toHaveLength(plan.tasks.length);
+    expect(screen.getByText(`${t("today.remaining")} ${total}`)).toBeTruthy();
+  });
+
+  it("renders tasks in position order even when the store returns them shuffled", async () => {
+    const base = mk();
+    await base.savePlan([
+      { id: "a", kind: "due_review", minutes: 2 },
+      { id: "b", kind: "matured_assigned_check", minutes: 3 },
+      { id: "c", kind: "unassigned_new_sense", minutes: 6 },
+    ]);
+    const plan = (await base.getPlan("2026-12-11"))!;
+    const store: LearningStore = {
+      ...base,
+      getPlan: async (day) => {
+        const p = await base.getPlan(day);
+        return p ? { ...p, tasks: [...p.tasks].reverse() } : p;
+      },
+    };
+    render(<Today store={store} senseIds={SENSES} />);
+    await answer();
+    const expected = [...plan.tasks]
+      .sort((a, b) => a.position - b.position)
+      .map(
+        (x) =>
+          `${t(`today.kind.${x.kind}`)} · ${x.minutes} ${t("today.minutes")}`,
+      );
+    const shown = screen
+      .getAllByRole("listitem")
+      .map((li) => li.textContent ?? "");
+    expect(shown).toEqual(expected);
+  });
+
+  it("marks done tasks and links to the next pending one", async () => {
+    const store = mk();
+    const { planToday } = await import("../learning/planToday.ts");
+    const plan = await planToday(store, SENSES);
+    const [first, second] = [...plan.tasks].sort(
+      (a, b) => a.position - b.position,
+    );
+    await store.completeTask(plan.id, first!.taskId);
+    render(<Today store={store} senseIds={SENSES} />);
+    await answer();
+    expect(screen.getAllByText(new RegExp(t("today.done")))).toHaveLength(1);
+    const total =
+      plan.tasks.reduce((s, x) => s + x.minutes, 0) - first!.minutes;
+    expect(screen.getByText(`${t("today.remaining")} ${total}`)).toBeTruthy();
+    const link = screen.getByRole("link", { name: t("today.start") });
+    expect(link.getAttribute("href")).toBe(
+      `#play/${encodeURIComponent(second!.taskId)}`,
+    );
+  });
+
+  it("shows offline message and recovers on retry", async () => {
+    const base = mk();
+    let down = true;
+    const store: LearningStore = {
+      ...base,
+      serverNow: async () => {
+        if (down) throw new StoreError("offline");
+        return base.serverNow();
+      },
+    };
+    render(<Today store={store} senseIds={SENSES} />);
+    await answer0();
+    expect((await screen.findByRole("alert")).textContent).toBe(
+      t("today.offline"),
+    );
+    down = false;
+    fireEvent.click(screen.getByRole("button", { name: t("today.retry") }));
+    await screen.findByText(t("today.plan.explain"));
+  });
+
+  it("shows the completion message and no link when all tasks are done", async () => {
+    const store = mk();
+    const { planToday } = await import("../learning/planToday.ts");
+    const plan = await planToday(store, SENSES);
+    for (const x of plan.tasks) await store.completeTask(plan.id, x.taskId);
+    render(<Today store={store} senseIds={SENSES} />);
+    await answer();
+    expect(screen.getByText(t("today.complete"))).toBeTruthy();
+    expect(screen.queryByRole("link")).toBeNull();
+  });
+});
+
+function answer0() {
+  fireEvent.click(
+    screen.getByRole("button", { name: t("today.fatigue.normal") }),
+  );
+  return Promise.resolve();
+}
