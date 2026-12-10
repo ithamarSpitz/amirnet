@@ -1,0 +1,147 @@
+// @vitest-environment jsdom
+import {
+  cleanup,
+  render,
+  screen,
+  waitFor,
+  within,
+} from "@testing-library/react";
+import { readFileSync } from "node:fs";
+import { afterEach, describe, expect, it } from "vitest";
+import { loadSamplePack } from "../content/samplePack.ts";
+import { createMemoryStore } from "../data/memoryStore.ts";
+import type { LearningStore } from "../data/learningStore.ts";
+import { t } from "../i18n/index.ts";
+import { Journal } from "./Journal.tsx";
+
+afterEach(cleanup);
+
+const pack = loadSamplePack();
+const packs = { switzerland: pack };
+const START = new Date("2027-01-10T10:00:00Z");
+
+function makeStore(): LearningStore {
+  return createMemoryStore({ now: () => START });
+}
+
+async function answer(
+  store: LearningStore,
+  n: number,
+  itemId: string,
+  type: "recall" | "comprehension",
+  familyId: string,
+) {
+  const opportunityId = await store.allocateOpportunity({
+    taskSlotId: "slot-1",
+    attemptOrdinal: n,
+    itemId,
+    itemVersion: 1,
+    evidenceType: type,
+    phase: "initial",
+    familyId,
+    senseIds: ["remote"],
+  });
+  await store.submitAttempt({
+    opportunityId,
+    operationId: `00000000-0000-4000-8000-00000000000${n}`,
+    outcome: "correct",
+    confidence: "knew",
+    aided: false,
+  });
+}
+
+describe("Journal", () => {
+  it("shows Switzerland active, others locked with a reason, six lemmas missing", async () => {
+    render(<Journal store={makeStore()} packs={packs} />);
+    const ch = await screen.findByTestId("country-switzerland");
+    expect(ch.getAttribute("data-state")).toBe("active");
+    for (const id of ["england", "italy", "japan"]) {
+      const el = screen.getByTestId(`country-${id}`);
+      expect(el.getAttribute("data-state")).toBe("locked");
+      expect(within(el).getByText(t("journal.locked.reason"))).toBeTruthy();
+      expect(within(el).getByText(t(`journal.country.${id}`))).toBeTruthy();
+    }
+    const lemmas = [...ch.querySelectorAll('[lang="en"]')].map(
+      (e) => e.textContent,
+    );
+    expect(lemmas.sort()).toEqual(pack.senses.map((s) => s.lemma).sort());
+    expect(
+      within(ch).getAllByText(t("journal.missing.no_evidence")),
+    ).toHaveLength(6);
+  });
+
+  it("shows the earliest next check after initial evidence", async () => {
+    const store = makeStore();
+    await answer(store, 1, "ex-remote-t1", "recall", "fam-ex-remote-t1");
+    await answer(
+      store,
+      2,
+      "ex-remote-choice",
+      "comprehension",
+      "fam-ex-remote-choice",
+    );
+    render(<Journal store={store} packs={packs} />);
+    const el = await screen.findByTestId("next-check-remote");
+    const due = new Date(START.getTime() + 24 * 3_600_000);
+    const expected = new Intl.DateTimeFormat("he-IL", {
+      timeZone: "Asia/Jerusalem",
+      dateStyle: "medium",
+      timeStyle: "short",
+    }).format(due);
+    expect(el.textContent).toBe(
+      t("journal.nextCheck").replace("{time}", expected),
+    );
+    expect(
+      within(screen.getByTestId("missing-remote")).getByText(
+        t("journal.missing.not_verified"),
+      ),
+    ).toBeTruthy();
+  });
+
+  it("moves to England with content not ready once Switzerland is unlocked", async () => {
+    const store = makeStore();
+    await store.recordUnlock("switzerland");
+    render(<Journal store={store} packs={packs} />);
+    const en = await screen.findByTestId("country-england");
+    expect(en.getAttribute("data-state")).toBe("active");
+    expect(within(en).getByText(t("journal.content.notReady"))).toBeTruthy();
+    expect(
+      screen.getByTestId("country-switzerland").getAttribute("data-state"),
+    ).toBe("open");
+    expect(screen.getByTestId("country-italy").getAttribute("data-state")).toBe(
+      "locked",
+    );
+  });
+
+  it("calls no write method on the store", async () => {
+    const store = makeStore();
+    const writes = [
+      "saveSettings",
+      "savePlan",
+      "completeTask",
+      "allocateOpportunity",
+      "submitAttempt",
+      "recordUnlock",
+    ];
+    const called: string[] = [];
+    const spy = new Proxy(store, {
+      get(target, prop, receiver) {
+        if (typeof prop === "string" && writes.includes(prop))
+          called.push(prop);
+        return Reflect.get(target, prop, receiver);
+      },
+    });
+    render(<Journal store={spy} packs={packs} />);
+    await screen.findByTestId("country-switzerland");
+    await waitFor(() => expect(called).toEqual([]));
+  });
+
+  it("contains no Hebrew characters in tsx sources", () => {
+    const hebrew = new RegExp(
+      `[${String.fromCharCode(0x590)}-${String.fromCharCode(0x5ff)}]`,
+    );
+    for (const f of ["Journal.tsx", "Journal.test.tsx"]) {
+      expect(hebrew.test(readFileSync(`src/screens/${f}`, "utf8"))).toBe(false);
+    }
+  });
+});
