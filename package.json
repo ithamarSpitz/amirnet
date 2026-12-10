@@ -11,6 +11,7 @@
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
+    "check:dist": "node scripts/check-dist.ts",
     "check:hebrew": "node scripts/check-hebrew.ts"
   },
   "dependencies": {
