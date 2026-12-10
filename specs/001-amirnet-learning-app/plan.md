@@ -94,6 +94,20 @@ its own directory when accounts exist.
 | 6+ Content | batches of words per brief from NGSL/NAWL (licences recorded), country by country: Switzerland, England, Italy, Japan; written by harness coders, independent cross-provider review, validators green; Piper audio; Commons images; after each sprint, check the run log for same-provider reviews (DEC-29) | no |
 | 7 Operations | Web Push reminders, weekly report, paused-project page, GitHub Pages deploy (no backups, DEC-21) | Supabase, GitHub |
 
+## Remaining sprints to go-live (proposed order)
+
+This list replaces the numbering in the table above from sprint 4 on. Task counts are rough.
+
+| Sprint | Scope | Tasks |
+|---|---|---|
+| 4 Deploy path | Pages build (base path, hash routes), GitHub Actions deploy workflow kept disabled until go-live, production env wiring, migration push checklist, smoke test against a local Supabase stub | ~4 |
+| 5 Content: Switzerland | full first country: word batches from NGSL/NAWL with Hebrew glosses, grammar rules, story scenes, gate test; validators green; cross-provider review (DEC-29) | ~8 |
+| **→ earliest usable go-live** | after sprint 5: sign-up, diagnosis, daily plan, four games, journal and notebook on one full country | |
+| 6 Drafts | journal drafts in IndexedDB (AES-GCM), save states, reconnect reconciliation | ~5 |
+| 7 Simulations | profile-driven simulation, deadline clock, error analysis, readiness view | ~7 |
+| 8–10 Content | England, Italy, Japan: one country per sprint; Piper audio and Commons images | ~8 each |
+| 11 Operations | Web Push reminders, weekly report, paused-project page (no backups, DEC-21) | ~4 |
+
 ## Sprint 1 task map
 
 | Task | Deliverable | Spec |
