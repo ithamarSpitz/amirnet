@@ -58,6 +58,8 @@ static site on GitHub Pages (DEC-16), so routing uses the URL hash.
    name: "diagnosis" } | { name: "play"; taskId: string } | { name: "signup" }`, `parseHash(hash: string):
    Route` (empty or unknown → `today`; `#play/<id>` with a URL-decoded id; `#dictionary?q=`
    with a decoded query) and `routeToHash(r: Route): string`, its inverse.
+   Malformed percent-encoding (`decodeURIComponent` throws) or an empty play id → `today`;
+   `parseHash` never throws.
 4. `src/styles/app.css`: system font stack; `box-sizing: border-box`; `max-width: 100%`
    for images and media; body text at least 16 px; a visible `:focus-visible` outline;
    a single column under 768 px and a two-column `.layout` above it; `overflow-wrap:
