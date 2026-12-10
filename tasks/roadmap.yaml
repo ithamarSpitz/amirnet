@@ -1,0 +1,9 @@
+project: amirnet
+sprints:
+  sprint-01-example:
+    name: Example sprint
+    tasks:
+      EX-T1:
+        file: tasks/sprint-01-example/01-example.md
+        stage: 1
+        depends_on: []

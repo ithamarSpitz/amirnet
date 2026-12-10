@@ -1,0 +1,132 @@
+# Parallel agents, timeouts, retries and integration start guards.
+execution:
+  max_parallel_agents: 3
+  default_max_attempts: 2
+  default_timeout_minutes: 35
+  base_ref: null
+  keep_successful_worktrees: false
+  stall_timeout_minutes: 12
+  watchdog_poll_seconds: 10
+  keep_awake_during_run: true
+
+# One-time commands after each task worktree is created.
+worktree:
+  setup_commands: []
+  setup_timeout_minutes: 10
+
+# Graphify code map settings (optional `pip install graphifyy`).
+code_map:
+  command: graphify
+  build_timeout_minutes: 5
+
+# Cursor CLI routing; disable when using Codex only.
+cursor:
+  enabled: true
+  command: agent
+  output_format: stream-json
+  trust_harness_worktrees: true
+  models:
+    worker: composer-2.5
+    hard_worker: cursor-grok-4.6-high
+    reviewer: cursor-grok-4.6-high
+
+# Codex CLI routing; enable when ChatGPT-authenticated Codex is available.
+codex:
+  enabled: false
+  command: codex
+  reasoning_effort: high
+  sandbox: workspace-write
+  windows_implementation_sandbox: null
+  read_only_sandbox: read-only
+  approval_policy: never
+  network_access: true
+  review_model: gpt-5.6-sol
+  planner_model: gpt-5.6-sol
+
+# Provider order when multiple backends are enabled.
+providers:
+  priority:
+    - codex
+    - cursor
+
+# Automatic model_class sequence for implementation attempts.
+retry:
+  sequence:
+    - worker
+    - hard_worker
+    - hard_worker
+
+# Mechanical checks after each task; edit global_task_commands for your stack.
+verification:
+  global_task_commands:
+    - git diff --check
+  stage_commands: []
+  env: {}
+
+# Files agents must not edit unless allow_protected is true.
+paths:
+  protected:
+    - harness.yaml
+    - tasks/**
+    - AGENTS.md
+    - ARCHITECTURE.md
+  review_required: []
+
+# Stable logical names for task context aliases.
+context:
+  aliases:
+    architecture: ARCHITECTURE.md
+
+# Per-task Docker/Compose isolation (opt in via task environment: docker).
+environment:
+  docker_enabled: false
+  compose_command: docker compose
+  compose_files:
+    - docker-compose.yml
+  project_name_prefix: harness
+  services: []
+  validate_compose: true
+  up_before_agent: false
+  teardown_on_success: true
+  teardown_on_blocked: true
+  remove_volumes: true
+  command_timeout_minutes: 10
+  env: {}
+
+# Cursor included-usage exhaustion handling.
+quota:
+  policy: wait
+  reset_at: null
+  probe_interval_minutes: 60
+  reset_grace_minutes: 5
+  keep_awake: true
+  teardown_environment_while_waiting: true
+
+# Temporary provider capacity / overload handling.
+capacity:
+  policy: wait
+  retry_interval_minutes: 5
+  keep_awake: true
+  teardown_environment_while_waiting: true
+
+# Human-gated roadmap/architecture repair flow.
+plan_repair:
+  enabled: true
+  planner_model_class: hard_worker
+  timeout_minutes: 20
+
+# Optional Playwright MCP UI check during independent review.
+ui_review:
+  enabled: false
+  start_commands: []
+  url: null
+  ports: []
+  playwright_mcp_package: "@playwright/mcp@0.0.84"
+
+# Project-specific doctor requirements (empty in a fresh project).
+doctor:
+  required_commands: []
+  required_env: []
+  min_free_disk_gb: 1.0
+  check_cursor_models: true
+  minimum_versions: {}
