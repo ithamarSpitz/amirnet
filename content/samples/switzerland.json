@@ -1,0 +1,609 @@
+{
+  "packId": "sample-switzerland-v1",
+  "countryId": "switzerland",
+  "senses": [
+    {
+      "id": "remote",
+      "lemma": "remote",
+      "pos": "adjective",
+      "example": "The village is remote, far from the main road."
+    },
+    {
+      "id": "despite",
+      "lemma": "despite",
+      "pos": "preposition",
+      "example": "Despite the rain, we reached the village."
+    },
+    {
+      "id": "although",
+      "lemma": "although",
+      "pos": "conjunction",
+      "example": "Although it rained, we reached the village."
+    },
+    {
+      "id": "reliable",
+      "lemma": "reliable",
+      "pos": "adjective",
+      "example": "The mountain train is reliable."
+    },
+    {
+      "id": "delay",
+      "lemma": "delay",
+      "pos": "noun",
+      "example": "The delay lasted forty minutes."
+    },
+    {
+      "id": "cancel",
+      "lemma": "cancel",
+      "pos": "verb",
+      "example": "They had to cancel the evening train."
+    }
+  ],
+  "rules": [
+    {
+      "id": "despite-although",
+      "senseIds": [
+        "despite",
+        "although"
+      ],
+      "exerciseIds": [
+        "ex-despite-choice",
+        "ex-although-choice",
+        "ex-lesson-choice"
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "station-journal",
+      "exerciseIds": [
+        "ex-remote-choice",
+        "ex-remote-t1",
+        "ex-remote-t2"
+      ]
+    },
+    {
+      "id": "station-notice",
+      "exerciseIds": [
+        "ex-delay-choice",
+        "ex-cancel-choice",
+        "ex-delay-t1",
+        "ex-cancel-t1"
+      ]
+    },
+    {
+      "id": "station-lesson",
+      "exerciseIds": [
+        "ex-despite-choice",
+        "ex-although-choice",
+        "ex-lesson-choice",
+        "ex-despite-t1",
+        "ex-although-t1"
+      ]
+    },
+    {
+      "id": "station-letter",
+      "exerciseIds": [
+        "ex-letter-restate",
+        "ex-reliable-choice",
+        "ex-suitcase-match"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-remote-choice",
+      "version": 1,
+      "familyId": "fam-ex-remote-choice",
+      "senseIds": [
+        "remote"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The traveller wrote: \"The village is remote, so we walked for three hours.\" What does remote mean here?",
+      "options": [
+        "far away and hard to reach",
+        "very old and famous",
+        "small but busy",
+        "dangerous in winter"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ex-despite-choice",
+      "version": 1,
+      "familyId": "fam-ex-despite-choice",
+      "senseIds": [
+        "despite"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "Despite the rain, we reached the village.",
+        "Despite it rained, we reached the village.",
+        "Despite of the rain we reached the village.",
+        "Despite that the rain, we reached the village."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ex-although-choice",
+      "version": 1,
+      "familyId": "fam-ex-although-choice",
+      "senseIds": [
+        "although"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "Although it rained, we reached the village.",
+        "Although the rain, we reached the village.",
+        "Although of the rain, we reached the village.",
+        "Although rain we reached the village."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ex-lesson-choice",
+      "version": 1,
+      "familyId": "fam-ex-lesson-choice",
+      "senseIds": [
+        "despite",
+        "although"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Complete: \"___ the train was late, the guide waited.\"",
+      "options": [
+        "Although",
+        "Despite",
+        "Despite of",
+        "However"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ex-reliable-choice",
+      "version": 1,
+      "familyId": "fam-ex-reliable-choice",
+      "senseIds": [
+        "reliable"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence uses reliable correctly?",
+      "options": [
+        "The mountain train is reliable: it almost never arrives late.",
+        "The mountain is reliable because it is very tall.",
+        "She was reliable to leave early.",
+        "The weather was reliable surprising."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ex-delay-choice",
+      "version": 1,
+      "familyId": "fam-ex-delay-choice",
+      "senseIds": [
+        "delay"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Notice: The 8:15 train to Alpenau is delayed by forty minutes because a landslide has covered the track near the tunnel. Passengers may take the bus from platform 3.",
+      "prompt": "According to the notice, why is the train late?",
+      "options": [
+        "A landslide has covered the track.",
+        "The driver is ill.",
+        "The bus is full.",
+        "The tunnel is closed for repairs."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 62,
+        "end": 119
+      }
+    },
+    {
+      "id": "ex-cancel-choice",
+      "version": 1,
+      "familyId": "fam-ex-cancel-choice",
+      "senseIds": [
+        "cancel"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The storm was so strong that the company had to ___ the evening train.",
+      "options": [
+        "cancel",
+        "reliable",
+        "remote",
+        "although"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ex-letter-restate",
+      "version": 1,
+      "familyId": "fam-ex-letter-restate",
+      "senseIds": [
+        "despite",
+        "reliable"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "restatement",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "\"Although the tickets are expensive, we depend on the train.\" Which sentence keeps the same meaning?",
+      "options": [
+        "Despite the expensive tickets, we depend on the train.",
+        "Because the tickets are expensive, we depend on the train.",
+        "The tickets are cheap, so we depend on the train.",
+        "Despite we depend on the train, the tickets are expensive."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ex-remote-t1",
+      "version": 1,
+      "familyId": "fam-ex-remote-t1",
+      "senseIds": [
+        "remote"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: a village that is far away and hard to reach is a ___ village.",
+      "acceptedAnswers": [
+        "remote"
+      ]
+    },
+    {
+      "id": "ex-remote-t2",
+      "version": 1,
+      "familyId": "fam-ex-remote-t2",
+      "senseIds": [
+        "remote"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The shepherd lives in a ___ valley, far from any road.",
+      "acceptedAnswers": [
+        "remote"
+      ]
+    },
+    {
+      "id": "ex-despite-t1",
+      "version": 1,
+      "familyId": "fam-ex-despite-t1",
+      "senseIds": [
+        "despite"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: ___ the cold, they climbed to the top. (followed by a noun phrase)",
+      "acceptedAnswers": [
+        "despite",
+        "Despite"
+      ]
+    },
+    {
+      "id": "ex-despite-t2",
+      "version": 1,
+      "familyId": "fam-ex-despite-t2",
+      "senseIds": [
+        "despite"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "They enjoyed the trip ___ the long delay.",
+      "acceptedAnswers": [
+        "despite"
+      ]
+    },
+    {
+      "id": "ex-although-t1",
+      "version": 1,
+      "familyId": "fam-ex-although-t1",
+      "senseIds": [
+        "although"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: ___ it was cold, they climbed to the top. (followed by a full clause)",
+      "acceptedAnswers": [
+        "although",
+        "Although"
+      ]
+    },
+    {
+      "id": "ex-although-t2",
+      "version": 1,
+      "familyId": "fam-ex-although-t2",
+      "senseIds": [
+        "although"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "___ the tickets were expensive, she bought two.",
+      "acceptedAnswers": [
+        "Although",
+        "although"
+      ]
+    },
+    {
+      "id": "ex-reliable-t1",
+      "version": 1,
+      "familyId": "fam-ex-reliable-t1",
+      "senseIds": [
+        "reliable"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: a train you can trust to arrive on time is ___.",
+      "acceptedAnswers": [
+        "reliable"
+      ]
+    },
+    {
+      "id": "ex-reliable-t2",
+      "version": 1,
+      "familyId": "fam-ex-reliable-t2",
+      "senseIds": [
+        "reliable"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "A ___ friend always keeps their promises.",
+      "acceptedAnswers": [
+        "reliable"
+      ]
+    },
+    {
+      "id": "ex-delay-t1",
+      "version": 1,
+      "familyId": "fam-ex-delay-t1",
+      "senseIds": [
+        "delay"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: the train arrived forty minutes late, so there was a forty-minute ___.",
+      "acceptedAnswers": [
+        "delay"
+      ]
+    },
+    {
+      "id": "ex-delay-t2",
+      "version": 1,
+      "familyId": "fam-ex-delay-t2",
+      "senseIds": [
+        "delay"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "We apologise for the ___ to your journey.",
+      "acceptedAnswers": [
+        "delay"
+      ]
+    },
+    {
+      "id": "ex-cancel-t1",
+      "version": 1,
+      "familyId": "fam-ex-cancel-t1",
+      "senseIds": [
+        "cancel"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: to decide that a planned train will not run at all is to ___ it.",
+      "acceptedAnswers": [
+        "cancel"
+      ]
+    },
+    {
+      "id": "ex-cancel-t2",
+      "version": 1,
+      "familyId": "fam-ex-cancel-t2",
+      "senseIds": [
+        "cancel"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "If it snows heavily, they will ___ the morning bus.",
+      "acceptedAnswers": [
+        "cancel"
+      ]
+    },
+    {
+      "id": "ex-suitcase-match",
+      "version": 1,
+      "familyId": "fam-ex-suitcase-match",
+      "senseIds": [
+        "remote",
+        "reliable",
+        "delay",
+        "cancel"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "far away and hard to reach",
+          "senseId": "remote"
+        },
+        {
+          "english": "can be trusted",
+          "senseId": "reliable"
+        },
+        {
+          "english": "a time when something is late",
+          "senseId": "delay"
+        },
+        {
+          "english": "to stop a planned event",
+          "senseId": "cancel"
+        }
+      ]
+    }
+  ]
+}
