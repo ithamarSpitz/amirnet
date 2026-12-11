@@ -10,6 +10,7 @@ allowed_paths:
   - supabase/migrations/20261213000100_drafts.sql
   - src/db/drafts.test.ts
   - docs/GO-LIVE.md
+  - src/db/security.test.ts
 context:
   - architecture
   - decisions
@@ -94,6 +95,15 @@ by edit, retry or restore.
      shorter than 16 bytes (the GCM tag) or longer than 65,536 bytes.
    - Check order: `not_authenticated` → `not_found` → `expired` → `invalid_input` →
      `version_conflict`.
+
+6. `src/db/security.test.ts` (existing): its isolation test selects every public
+   table as a learner, so it fails with `permission denied` on the closed draft
+   tables. Change it this way and no other: compute `closedTables` = the public tables
+   where `has_table_privilege('authenticated', table, 'select')` is false; the
+   isolation loop skips `closedTables`; add one test asserting `closedTables` equals
+   exactly `["draft_keys", "draft_versions", "drafts"]` (sorted), so a new table that
+   loses its grant by mistake fails instead of being skipped. Every other test in that
+   file still runs over all tables, views and functions.
 
 ## Acceptance criteria
 
