@@ -83,6 +83,12 @@ story. DEC-03: Hebrew only in `content/**/he/**` and `src/locales/he/**`.
 5. `src/App.tsx`: `pack = loadCountryPack("switzerland", { includePending:
    import.meta.env.VITE_SHOW_PENDING_CONTENT === "true" }) ?? loadSamplePack()`. No
    other App change.
+6. Brief-check answers: a batch id `story` is a problem; the merged pack's `packId` is
+   `country-<countryId>` and App keeps passing the packs map to Journal as today; a
+   story station with no visible exercise is dropped; also check that each file's
+   `countryId` matches its folder and that `version` is a positive integer; no checks on
+   passages or titles (the placeholder story has none); ids are checked for uniqueness
+   per kind only, as `packProblems` does.
 
 ## Acceptance criteria
 

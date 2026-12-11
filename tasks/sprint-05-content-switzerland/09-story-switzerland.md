@@ -59,6 +59,10 @@ build the chapters. `countryPackProblems("switzerland")` in
    chapter's batches. Every exercise of every batch appears in exactly one station.
    Within a station, exercises of the same sense are not adjacent.
 4. `content/countries/switzerland/he/story.json` has a short Hebrew title for every chapter and station.
+5. Brief-check answers: chapter c4 may have up to 30 stations. Lemmas count in
+   inflected forms but must be included senses; each chapter passage also uses at least
+   three. The summary mentions the saved journal page, not the gate. "Not adjacent"
+   applies within a station and where possible; vary station sizes within 4–8 to help.
 
 ## Acceptance criteria
 

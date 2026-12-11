@@ -48,6 +48,10 @@ smoke test (`src/smoke.test.tsx`) records this as an `it.todo` under
 3. In `src/smoke.test.tsx`, remove the `it.todo` and the second fatigue answer in Flow A,
    and assert instead that after returning from Play the fatigue question is not shown
    and the plan is.
+4. Either keep the state in `App` and pass it through `SignedIn` with an explicit reset
+   on sign-out, or keep it in `SignedIn` (reset on unmount); both are fine. Arriving
+   signed in after sign-up also asks. No reset at midnight. The sign-out test may sign
+   back in through the SignIn form with the fake port.
 
 ## Acceptance criteria
 

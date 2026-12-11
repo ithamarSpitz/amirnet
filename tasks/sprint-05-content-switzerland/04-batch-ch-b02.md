@@ -52,7 +52,7 @@ Entries in this batch (rank lemma): 1524 amaze, 1525 device, 1526 birth, 1527 fo
 1. `batchId` `"ch-b02"`, `countryId` `"switzerland"`, `version` 1, `review_status`
    `"pending_cross_provider"`, `source` `{ "list": "NGSL 1.2", "ranks": [1524, 1546] }`.
 2. `coverage` has one entry per rank above, with the lemma exactly as in the CSV.
-   Include every entry useful for the exam; exclude only with a reason from Decision 2. Exclusion reasons: `too_basic`, `technical`, `offensive`, `duplicate`. Each
+   Include every entry useful for the exam; exclude only with a reason from Decision 2. Exclusion reasons: `too_basic`, `technical`, `offensive`, `duplicate`, `over_cap` (Decision 7). Each
    included entry gets one sense, or two when the lemma has two common exam meanings
    (as `decline`: decrease or refuse).
 3. Sense ids are `<lemma>-<pos>`, with a `-2` suffix for a second sense (`decline-v-2`).
@@ -71,6 +71,15 @@ Entries in this batch (rank lemma): 1524 amaze, 1525 device, 1526 birth, 1527 fo
    sense, not a list of all meanings), and for every choice exercise one Hebrew
    explanation per option saying why it is right or wrong. A grammar `rules` entry is
    optional; add one only when two senses in the batch are commonly confused.
+7. Brief-check answers: the sense id's part-of-speech code is short (`n`, `v`, `adj`,
+   `adv`, `prep`, `conj`, `pron`, `det`) while the sense's `pos` field keeps the full
+   word, as in the sample pack. `too_basic` is for words a learner at this level surely
+   knows; at these ranks most words are included. The Hebrew file has no `stations`
+   key. `evidence` offsets are character offsets into `passage`, `end` exclusive,
+   covering the proving sentence. A `suitcase` match exercise takes its `familyId` from
+   its first sense and counts as a family for every sense it lists, but each sense still
+   needs at least two single-sense families of its own. Exclusion reason `over_cap` is
+   allowed only for the 38-entry cap of `ch-b06`.
 
 ## Acceptance criteria
 
