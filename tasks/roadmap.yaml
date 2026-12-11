@@ -226,3 +226,42 @@ sprints:
         file: tasks/sprint-06-drafts/07-writing-wiring.md
         stage: 5
         depends_on: [S06-T6]
+  sprint-07-simulations:
+    name: Simulations - test bank, server deadlines per section, branching engine, sim session, simulation and readiness screens
+    tasks:
+      S07-T1:
+        file: tasks/sprint-07-simulations/01-sim-bank-schema.md
+        stage: 1
+        depends_on: []
+      S07-T3:
+        file: tasks/sprint-07-simulations/03-sim-vault-sql.md
+        stage: 1
+        depends_on: []
+      S07-T4:
+        file: tasks/sprint-07-simulations/04-sim-engine.md
+        stage: 1
+        depends_on: []
+      S07-T2:
+        file: tasks/sprint-07-simulations/02-sim-bank-content.md
+        stage: 2
+        depends_on: [S07-T1]
+      S07-T5:
+        file: tasks/sprint-07-simulations/05-sim-store.md
+        stage: 2
+        depends_on: [S07-T3]
+      S07-T6:
+        file: tasks/sprint-07-simulations/06-sim-session.md
+        stage: 3
+        depends_on: [S07-T1, S07-T4, S07-T5]
+      S07-T8:
+        file: tasks/sprint-07-simulations/08-readiness-screen.md
+        stage: 3
+        depends_on: [S07-T4, S07-T5]
+      S07-T7:
+        file: tasks/sprint-07-simulations/07-simulation-screen.md
+        stage: 4
+        depends_on: [S07-T6]
+      S07-T9:
+        file: tasks/sprint-07-simulations/09-sim-wiring.md
+        stage: 5
+        depends_on: [S07-T2, S07-T7, S07-T8]

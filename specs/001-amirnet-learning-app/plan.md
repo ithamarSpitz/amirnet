@@ -194,3 +194,20 @@ sprint 4 diffs and every sprint 5 batch, with a compact verdict per batch.
 | S06-T7 | 5 | `#writing` route, nav link, demo and Supabase wiring |
 
 Written and reviewed by Claude (operator, 2026-12-11); the diffs join the Sunday Codex review.
+
+## Sprint 7 task map (simulations)
+
+| Task | Stage | Output |
+|---|---|---|
+| S07-T1 | 1 | test bank format, gated loader, validator (separate from practice), inventory rule |
+| S07-T3 | 1 | simulation vault migration: sessions, sections with server deadlines, answers, exposures; pause, disqualify |
+| S07-T4 | 1 | pure branching engine (`branch-e1`), validity, error analysis and readiness summary |
+| S07-T2 | 2 | `bank-v1`: 18 original sections (69 questions), Hebrew explanations, pending review |
+| S07-T5 | 2 | `SimStore` port: memory and Supabase implementations, shared contract tests |
+| S07-T6 | 3 | simulation session: section picking, server clock, expiry, refresh resume, network-loss rule |
+| S07-T8 | 3 | Readiness screen: counts only, not enough data, invalid runs explained |
+| S07-T7 | 4 | Simulation screen: preflight, timed sections without aids, error analysis |
+| S07-T9 | 5 | `#simulation` and `#readiness` routes, nav links, demo and Supabase wiring |
+
+Written and reviewed by Claude (operator, 2026-12-11); the diffs and `bank-v1` join the
+Sunday Codex review. Scope: DEC-31.

@@ -107,6 +107,26 @@ Format: decision — one-line rationale. Spec references in brackets.
   Ranks above 1500 match the exam's intermediate-to-advanced level; the review gate
   enforces DEC-29 when the writer's provider had to review its own work.
 
+- **DEC-31 Simulations v1 scope (2026-12-11, proposed for the operator).** Sprint 7
+  builds the six core sections only (23 questions, 39 minutes). Experimental sections
+  need listening audio (Piper, content sprints) and the writing tail stays on the
+  Writing screen; both join the simulation later, and v1 results are labelled core
+  only. The test bank is separate from practice: `content/simulations/<bankId>.json`
+  with Hebrew explanations in `content/simulations/he/`, ids starting `sim-`, the same
+  `review_status` gate as DEC-30. Seed inventory `bank-v1`: per level (1–3) three
+  sentence-completion, one reading and two restatement sections, enough for one fresh
+  simulation on any path; when inventory runs out the app says so and never repeats a
+  section. Branching `branch-e1` (E): first section medium; cumulative rate over all
+  closed sections with unanswered in the denominator; below 50% down, above 80% up.
+  Server deadline per section from `sim_now()`; a refresh resumes with the same
+  deadline. Readiness needs the learner's desktop confirmation plus a fine pointer;
+  pause, more than 30 seconds offline (E), device, aid or exposure disqualify it
+  without deleting practice. Minimum for a readiness conclusion: 3 valid readiness
+  simulations (E). No readiness % and no estimated score. Simulation obligations and
+  debts (§8.1 Q06) and the weekly report move to sprint 11 (operations); in sprint 7
+  simulations are reached from the navigation. — Keeps the sprint inside one week of
+  work and away from audio.
+
 ## Technology
 
 - **DEC-15 Front end.** A static PWA: TypeScript, React, Vite. Unit tests with Vitest,
