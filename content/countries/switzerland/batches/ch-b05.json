@@ -1,0 +1,1833 @@
+{
+  "batchId": "ch-b05",
+  "countryId": "switzerland",
+  "version": 1,
+  "review_status": "pending_cross_provider",
+  "source": {
+    "list": "NGSL 1.2",
+    "ranks": [
+      1592,
+      1612
+    ]
+  },
+  "coverage": [
+    {
+      "rank": 1592,
+      "lemma": "empty",
+      "status": "included",
+      "senseIds": [
+        "empty-adj"
+      ]
+    },
+    {
+      "rank": 1593,
+      "lemma": "commission",
+      "status": "included",
+      "senseIds": [
+        "commission-n",
+        "commission-n-2"
+      ]
+    },
+    {
+      "rank": 1594,
+      "lemma": "unique",
+      "status": "included",
+      "senseIds": [
+        "unique-adj"
+      ]
+    },
+    {
+      "rank": 1595,
+      "lemma": "association",
+      "status": "included",
+      "senseIds": [
+        "association-n"
+      ]
+    },
+    {
+      "rank": 1596,
+      "lemma": "instrument",
+      "status": "included",
+      "senseIds": [
+        "instrument-n",
+        "instrument-n-2"
+      ]
+    },
+    {
+      "rank": 1597,
+      "lemma": "investor",
+      "status": "included",
+      "senseIds": [
+        "investor-n"
+      ]
+    },
+    {
+      "rank": 1598,
+      "lemma": "practical",
+      "status": "included",
+      "senseIds": [
+        "practical-adj"
+      ]
+    },
+    {
+      "rank": 1599,
+      "lemma": "tea",
+      "status": "included",
+      "senseIds": [
+        "tea-n"
+      ]
+    },
+    {
+      "rank": 1600,
+      "lemma": "lovely",
+      "status": "included",
+      "senseIds": [
+        "lovely-adj"
+      ]
+    },
+    {
+      "rank": 1601,
+      "lemma": "soft",
+      "status": "included",
+      "senseIds": [
+        "soft-adj"
+      ]
+    },
+    {
+      "rank": 1602,
+      "lemma": "row",
+      "status": "included",
+      "senseIds": [
+        "row-n",
+        "row-v"
+      ]
+    },
+    {
+      "rank": 1603,
+      "lemma": "youth",
+      "status": "included",
+      "senseIds": [
+        "youth-n"
+      ]
+    },
+    {
+      "rank": 1604,
+      "lemma": "lock",
+      "status": "included",
+      "senseIds": [
+        "lock-n",
+        "lock-v"
+      ]
+    },
+    {
+      "rank": 1605,
+      "lemma": "fuel",
+      "status": "included",
+      "senseIds": [
+        "fuel-n"
+      ]
+    },
+    {
+      "rank": 1606,
+      "lemma": "expectation",
+      "status": "included",
+      "senseIds": [
+        "expectation-n"
+      ]
+    },
+    {
+      "rank": 1607,
+      "lemma": "employment",
+      "status": "included",
+      "senseIds": [
+        "employment-n"
+      ]
+    },
+    {
+      "rank": 1608,
+      "lemma": "celebrate",
+      "status": "included",
+      "senseIds": [
+        "celebrate-v"
+      ]
+    },
+    {
+      "rank": 1609,
+      "lemma": "sexual",
+      "status": "included",
+      "senseIds": [
+        "sexual-adj"
+      ]
+    },
+    {
+      "rank": 1610,
+      "lemma": "shoulder",
+      "status": "included",
+      "senseIds": [
+        "shoulder-n"
+      ]
+    },
+    {
+      "rank": 1611,
+      "lemma": "breath",
+      "status": "included",
+      "senseIds": [
+        "breath-n"
+      ]
+    },
+    {
+      "rank": 1612,
+      "lemma": "increasingly",
+      "status": "included",
+      "senseIds": [
+        "increasingly-adv"
+      ]
+    }
+  ],
+  "senses": [
+    {
+      "id": "empty-adj",
+      "lemma": "empty",
+      "pos": "adjective",
+      "example": "By ten o'clock the platform was empty, and the last train had gone."
+    },
+    {
+      "id": "commission-n",
+      "lemma": "commission",
+      "pos": "noun",
+      "example": "The village set up a commission to decide how to protect the old bridge."
+    },
+    {
+      "id": "commission-n-2",
+      "lemma": "commission",
+      "pos": "noun",
+      "example": "The shop assistant gets a commission for every watch she sells."
+    },
+    {
+      "id": "unique-adj",
+      "lemma": "unique",
+      "pos": "adjective",
+      "example": "Every watch in the workshop is unique, because each one is made by hand."
+    },
+    {
+      "id": "association-n",
+      "lemma": "association",
+      "pos": "noun",
+      "example": "The local walking association keeps the mountain paths open."
+    },
+    {
+      "id": "instrument-n",
+      "lemma": "instrument",
+      "pos": "noun",
+      "example": "The watchmaker picked up a tiny instrument and opened the back of the watch."
+    },
+    {
+      "id": "instrument-n-2",
+      "lemma": "instrument",
+      "pos": "noun",
+      "example": "In the village hall a girl played the violin, her favourite instrument."
+    },
+    {
+      "id": "investor-n",
+      "lemma": "investor",
+      "pos": "noun",
+      "example": "An investor from Zurich bought the old hotel and plans to repair it."
+    },
+    {
+      "id": "practical-adj",
+      "lemma": "practical",
+      "pos": "adjective",
+      "example": "The guide gave us practical advice: bring warm socks and a map."
+    },
+    {
+      "id": "tea-n",
+      "lemma": "tea",
+      "pos": "noun",
+      "example": "We drank hot tea in the station café while the rain fell."
+    },
+    {
+      "id": "lovely-adj",
+      "lemma": "lovely",
+      "pos": "adjective",
+      "example": "We had a lovely evening by the lake."
+    },
+    {
+      "id": "soft-adj",
+      "lemma": "soft",
+      "pos": "adjective",
+      "example": "The bed in the mountain hut was soft and warm."
+    },
+    {
+      "id": "row-n",
+      "lemma": "row",
+      "pos": "noun",
+      "example": "Our seats were in the third row of the little concert hall."
+    },
+    {
+      "id": "row-v",
+      "lemma": "row",
+      "pos": "verb",
+      "example": "We learned to row a small boat across the lake."
+    },
+    {
+      "id": "youth-n",
+      "lemma": "youth",
+      "pos": "noun",
+      "example": "In his youth, the old guide climbed every peak in the valley."
+    },
+    {
+      "id": "lock-n",
+      "lemma": "lock",
+      "pos": "noun",
+      "example": "The old chest in the museum has a heavy iron lock."
+    },
+    {
+      "id": "lock-v",
+      "lemma": "lock",
+      "pos": "verb",
+      "example": "Please lock the door of the hut when you leave."
+    },
+    {
+      "id": "fuel-n",
+      "lemma": "fuel",
+      "pos": "noun",
+      "example": "The little boat stopped in the middle of the lake because it had no fuel."
+    },
+    {
+      "id": "expectation-n",
+      "lemma": "expectation",
+      "pos": "noun",
+      "example": "The view from the summit was better than my expectations."
+    },
+    {
+      "id": "employment-n",
+      "lemma": "employment",
+      "pos": "noun",
+      "example": "The new factory offered employment to two hundred villagers."
+    },
+    {
+      "id": "celebrate-v",
+      "lemma": "celebrate",
+      "pos": "verb",
+      "example": "The whole village came to celebrate the first snow."
+    },
+    {
+      "id": "shoulder-n",
+      "lemma": "shoulder",
+      "pos": "noun",
+      "example": "She carried a heavy bag on one shoulder."
+    },
+    {
+      "id": "breath-n",
+      "lemma": "breath",
+      "pos": "noun",
+      "example": "At the top of the pass, she stopped to take a deep breath."
+    },
+    {
+      "id": "increasingly-adv",
+      "lemma": "increasingly",
+      "pos": "adverb",
+      "example": "The trains to the mountain villages are increasingly crowded in summer."
+    },
+    {
+      "id": "sexual-adj",
+      "lemma": "sexual",
+      "pos": "adjective",
+      "example": "At the museum, a poster explained sexual reproduction in flowering plants."
+    }
+  ],
+  "rules": [],
+  "exercises": [
+    {
+      "id": "ch-b05-empty-adj-1",
+      "version": 1,
+      "familyId": "empty-adj-f1",
+      "senseIds": [
+        "empty-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The night train was almost ___: only two people sat in the whole carriage. (adjective, starts with e: with nothing or nobody inside)",
+      "acceptedAnswers": [
+        "empty"
+      ]
+    },
+    {
+      "id": "ch-b05-empty-adj-2",
+      "version": 1,
+      "familyId": "empty-adj-f2",
+      "senseIds": [
+        "empty-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence shows that the café was empty?",
+      "options": [
+        "Every table was taken by tourists.",
+        "Nobody was sitting at any of the tables.",
+        "The tables were very small.",
+        "The waiter was friendly."
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-b05-commission-n-1",
+      "version": 1,
+      "familyId": "commission-n-f1",
+      "senseIds": [
+        "commission-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The canton formed a ___ of experts to study the avalanche risk. (noun, starts with comm and ends with ion: an official group chosen to study a problem)",
+      "acceptedAnswers": [
+        "commission"
+      ]
+    },
+    {
+      "id": "ch-b05-commission-n-2",
+      "version": 1,
+      "familyId": "commission-n-f2",
+      "senseIds": [
+        "commission-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The museum's guest book records a visit by a special commission in 1890. Its members, four engineers and a teacher, were asked to study the old rope bridge. After a week they wrote that the bridge was unsafe. The village closed it that same day.",
+      "prompt": "What was the commission?",
+      "options": [
+        "A payment given to the village for the bridge",
+        "A small group asked to study the bridge",
+        "A kind of rope used in the bridge",
+        "A guide who walked across the bridge"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 0,
+        "end": 156
+      }
+    },
+    {
+      "id": "ch-b05-commission-n-2-1",
+      "version": 1,
+      "familyId": "commission-n-2-f1",
+      "senseIds": [
+        "commission-n-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The seller gets a ___ of ten percent on every watch. (noun, starts with comm: extra money paid for each thing you sell)",
+      "acceptedAnswers": [
+        "commission"
+      ]
+    },
+    {
+      "id": "ch-b05-commission-n-2-2",
+      "version": 1,
+      "familyId": "commission-n-2-f2",
+      "senseIds": [
+        "commission-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "A guide earns a commission on every ticket she sells. When does she earn more money?",
+      "options": [
+        "When the weather is warmer",
+        "When the train is late",
+        "When she sells more tickets",
+        "When she walks faster"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-b05-unique-adj-1",
+      "version": 1,
+      "familyId": "unique-adj-f1",
+      "senseIds": [
+        "unique-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The old bridge is ___: there is no other bridge like it in the world. (adjective, starts with u: the only one of its kind)",
+      "acceptedAnswers": [
+        "unique"
+      ]
+    },
+    {
+      "id": "ch-b05-unique-adj-2",
+      "version": 1,
+      "familyId": "unique-adj-f2",
+      "senseIds": [
+        "unique-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence says that the clock is unique?",
+      "options": [
+        "There are hundreds of clocks like this one in the shop.",
+        "This clock is the cheapest in the shop.",
+        "This clock is a little old.",
+        "There is only one clock like this in the whole country."
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "ch-b05-association-n-1",
+      "version": 1,
+      "familyId": "association-n-f1",
+      "senseIds": [
+        "association-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "She joined a hiking ___ that organises free walks every Sunday. (noun, starts with a: an organised group of people with a shared interest)",
+      "acceptedAnswers": [
+        "association"
+      ]
+    },
+    {
+      "id": "ch-b05-association-n-2",
+      "version": 1,
+      "familyId": "association-n-f2",
+      "senseIds": [
+        "association-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "In 1923 a group of villagers formed the Lake Boat Association. Members paid a small fee each year and, in return, could use the old rowing boats. The association also repaired the pier every spring.",
+      "prompt": "What is the Lake Boat Association?",
+      "options": [
+        "A shop that sells boats",
+        "A race across the lake",
+        "A group of villagers who share the boats",
+        "A kind of old pier"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 0,
+        "end": 145
+      }
+    },
+    {
+      "id": "ch-b05-instrument-n-1",
+      "version": 1,
+      "familyId": "instrument-n-f1",
+      "senseIds": [
+        "instrument-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The weather station used a precise ___ to measure the air pressure. (noun, starts with instr: a device for measuring or doing careful work)",
+      "acceptedAnswers": [
+        "instrument"
+      ]
+    },
+    {
+      "id": "ch-b05-instrument-n-2",
+      "version": 1,
+      "familyId": "instrument-n-f2",
+      "senseIds": [
+        "instrument-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The guide read the height from an instrument on the wall. What is an instrument?",
+      "options": [
+        "A path up the mountain",
+        "A device used for measuring or for careful work",
+        "A person who gives advice",
+        "A kind of ticket"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-b05-instrument-n-2-1",
+      "version": 1,
+      "familyId": "instrument-n-2-f1",
+      "senseIds": [
+        "instrument-n-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "In the mountain village an old man played a long wooden ___ called the alphorn. (noun, starts with i: something you play to make music)",
+      "acceptedAnswers": [
+        "instrument"
+      ]
+    },
+    {
+      "id": "ch-b05-instrument-n-2-2",
+      "version": 1,
+      "familyId": "instrument-n-2-f2",
+      "senseIds": [
+        "instrument-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "That evening the writer followed the sound of music to the village hall. A girl was playing the violin, and her grandfather played a long wooden horn. The journal says every family in the village owned at least one instrument.",
+      "prompt": "What does instrument mean in the last sentence?",
+      "options": [
+        "a tool for measuring the weather",
+        "an object you play to make music",
+        "a room where people meet",
+        "a book of old songs"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 73,
+        "end": 226
+      }
+    },
+    {
+      "id": "ch-b05-instrument-n-2-3",
+      "version": 1,
+      "familyId": "instrument-n-2-f3",
+      "senseIds": [
+        "instrument-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "At the village school every child learns an instrument, such as the piano or the flute. What is an instrument here?",
+      "options": [
+        "a tool for measuring",
+        "a foreign language",
+        "a winter sport",
+        "something you play to make music"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "ch-b05-investor-n-1",
+      "version": 1,
+      "familyId": "investor-n-f1",
+      "senseIds": [
+        "investor-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "An ___ from Zurich put money into the new cable car, hoping to make a profit. (noun, starts with i: a person who puts money into a business to earn more)",
+      "acceptedAnswers": [
+        "investor"
+      ]
+    },
+    {
+      "id": "ch-b05-investor-n-2",
+      "version": 1,
+      "familyId": "investor-n-f2",
+      "senseIds": [
+        "investor-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The old watch factory was close to shutting down in 1950. Then an investor from Geneva put a large amount of money into it and asked for a share of the profits. The workers kept their jobs.",
+      "prompt": "What did the investor do?",
+      "options": [
+        "He bought watches from the factory every week",
+        "He worked as a watchmaker in the factory",
+        "He gave money to the factory and wanted a share of the profits",
+        "He closed the factory and sold the building"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 58,
+        "end": 160
+      }
+    },
+    {
+      "id": "ch-b05-practical-adj-1",
+      "version": 1,
+      "familyId": "practical-adj-f1",
+      "senseIds": [
+        "practical-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Her advice was very ___: bring warm socks and a paper map. (adjective, starts with prac: useful in real life, not only in theory)",
+      "acceptedAnswers": [
+        "practical"
+      ]
+    },
+    {
+      "id": "ch-b05-practical-adj-2",
+      "version": 1,
+      "familyId": "practical-adj-f2",
+      "senseIds": [
+        "practical-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which advice is the most practical for a walk in the mountains?",
+      "options": [
+        "Hope that the weather will be perfect.",
+        "Remember that mountains are beautiful.",
+        "Read a long poem about the Alps.",
+        "Take warm clothes and a map in your bag."
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "ch-b05-tea-n-1",
+      "version": 1,
+      "familyId": "tea-n-f1",
+      "senseIds": [
+        "tea-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "On the cold platform she bought a cup of hot ___. (noun, starts with t: a hot drink made from dried leaves)",
+      "acceptedAnswers": [
+        "tea"
+      ]
+    },
+    {
+      "id": "ch-b05-tea-n-2",
+      "version": 1,
+      "familyId": "tea-n-f2",
+      "senseIds": [
+        "tea-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence makes sense?",
+      "options": [
+        "She added milk and sugar to her shoes.",
+        "She added milk and sugar to her tea.",
+        "She added milk and sugar to her map.",
+        "She added milk and sugar to her ticket."
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-b05-lovely-adj-1",
+      "version": 1,
+      "familyId": "lovely-adj-f1",
+      "senseIds": [
+        "lovely-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "We had a ___ evening by the lake. (adjective, starts with l: very pleasant)",
+      "acceptedAnswers": [
+        "lovely"
+      ]
+    },
+    {
+      "id": "ch-b05-lovely-adj-2",
+      "version": 1,
+      "familyId": "lovely-adj-f2",
+      "senseIds": [
+        "lovely-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The journal says the little inn by the lake was lovely. The beds were warm, the soup was hot, and the owner smiled at every guest. The writer stayed three nights instead of one.",
+      "prompt": "What does lovely mean here?",
+      "options": [
+        "very expensive",
+        "very old",
+        "very pleasant",
+        "very small"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 0,
+        "end": 130
+      }
+    },
+    {
+      "id": "ch-b05-soft-adj-1",
+      "version": 1,
+      "familyId": "soft-adj-f1",
+      "senseIds": [
+        "soft-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "She put her head on a ___ pillow. (adjective, starts with s: the opposite of hard)",
+      "acceptedAnswers": [
+        "soft"
+      ]
+    },
+    {
+      "id": "ch-b05-soft-adj-2",
+      "version": 1,
+      "familyId": "soft-adj-f2",
+      "senseIds": [
+        "soft-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which of these things is usually soft?",
+      "options": [
+        "a stone wall",
+        "a steel key",
+        "a wool blanket",
+        "a glass window"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-b05-row-n-1",
+      "version": 1,
+      "familyId": "row-n-f1",
+      "senseIds": [
+        "row-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Our seats were in the front ___ of the theatre. (noun, starts with r: a line of seats or things next to each other)",
+      "acceptedAnswers": [
+        "row"
+      ]
+    },
+    {
+      "id": "ch-b05-row-n-2",
+      "version": 1,
+      "familyId": "row-n-f2",
+      "senseIds": [
+        "row-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence uses row to mean a line of things?",
+      "options": [
+        "They row across the lake every morning.",
+        "She will row the boat to the pier.",
+        "He had a row with his brother.",
+        "The houses stood in a neat row along the lake."
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "ch-b05-row-v-1",
+      "version": 1,
+      "familyId": "row-v-f1",
+      "senseIds": [
+        "row-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "On the lake they learned to ___ a small boat with two oars. (verb, starts with r: to move a boat by pulling oars)",
+      "acceptedAnswers": [
+        "row"
+      ]
+    },
+    {
+      "id": "ch-b05-row-v-2",
+      "version": 1,
+      "familyId": "row-v-f2",
+      "senseIds": [
+        "row-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "How do you row a boat across the lake?",
+      "options": [
+        "By letting the wind fill a large sail",
+        "By turning the key of an engine",
+        "By pulling it along the shore with a rope",
+        "By pulling two oars through the water"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "ch-b05-youth-n-1",
+      "version": 1,
+      "familyId": "youth-n-f1",
+      "senseIds": [
+        "youth-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "In his ___, the old guide climbed every peak in the valley. (noun, starts with y: the time when a person is young)",
+      "acceptedAnswers": [
+        "youth"
+      ]
+    },
+    {
+      "id": "ch-b05-youth-n-2",
+      "version": 1,
+      "familyId": "youth-n-f2",
+      "senseIds": [
+        "youth-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The journal's writer was eighty when she wrote these pages. In her youth she had crossed the same pass on foot, carrying a heavy bag. Now she travelled by train and watched the pass from the window.",
+      "prompt": "When did the writer cross the pass on foot?",
+      "options": [
+        "When she was eighty",
+        "When she was young",
+        "Last week",
+        "On the way to the station"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 60,
+        "end": 133
+      }
+    },
+    {
+      "id": "ch-b05-lock-n-1",
+      "version": 1,
+      "familyId": "lock-n-f1",
+      "senseIds": [
+        "lock-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The key would not turn in the ___ of the old wooden door. (noun, starts with l: a device that keeps a door shut until a key opens it)",
+      "acceptedAnswers": [
+        "lock"
+      ]
+    },
+    {
+      "id": "ch-b05-lock-n-2",
+      "version": 1,
+      "familyId": "lock-n-f2",
+      "senseIds": [
+        "lock-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "What do you usually need to open a lock?",
+      "options": [
+        "a ticket",
+        "an umbrella",
+        "a map",
+        "a key"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "ch-b05-lock-v-1",
+      "version": 1,
+      "familyId": "lock-v-f1",
+      "senseIds": [
+        "lock-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Before they left the hut, she remembered to ___ the door with her key. (verb, starts with l: to close something so that it needs a key to open)",
+      "acceptedAnswers": [
+        "lock"
+      ]
+    },
+    {
+      "id": "ch-b05-lock-v-2",
+      "version": 1,
+      "familyId": "lock-v-f2",
+      "senseIds": [
+        "lock-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The guide locked the cabin door. What does this mean?",
+      "options": [
+        "He painted the door.",
+        "He closed it so that it needs a key to open.",
+        "He left the door wide open.",
+        "He broke the door."
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-b05-fuel-n-1",
+      "version": 1,
+      "familyId": "fuel-n-f1",
+      "senseIds": [
+        "fuel-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The old bus stopped because the driver had forgotten to buy ___. (noun, starts with f: petrol, wood or gas used to make an engine or a fire work)",
+      "acceptedAnswers": [
+        "fuel"
+      ]
+    },
+    {
+      "id": "ch-b05-fuel-n-2",
+      "version": 1,
+      "familyId": "fuel-n-f2",
+      "senseIds": [
+        "fuel-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "At the mountain hut, the guardian kept a pile of wood beside the stove as fuel for the winter. He said it mattered more than food. Without it the hut would be too cold to sleep in.",
+      "prompt": "What is the fuel in the passage?",
+      "options": [
+        "The guardian's food",
+        "The wood for the stove",
+        "The hut's blankets",
+        "The cold winter air"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 0,
+        "end": 94
+      }
+    },
+    {
+      "id": "ch-b05-expectation-n-1",
+      "version": 1,
+      "familyId": "expectation-n-f1",
+      "senseIds": [
+        "expectation-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The hotel was much better than my ___. (noun, starts with e: what you believe or hope will happen)",
+      "acceptedAnswers": [
+        "expectation",
+        "expectations"
+      ]
+    },
+    {
+      "id": "ch-b05-expectation-n-2",
+      "version": 1,
+      "familyId": "expectation-n-f2",
+      "senseIds": [
+        "expectation-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The traveller had read that the glacier was grey and small. Her expectations were low, so she was surprised when she saw a huge blue wall of ice. She took a photograph and wrote \"much better than I thought\" in her journal.",
+      "prompt": "What does \"Her expectations were low\" mean?",
+      "options": [
+        "She was standing in a low place.",
+        "She did not think the glacier would be impressive.",
+        "She had little money for the trip.",
+        "She did not want to take a photograph."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 60,
+        "end": 145
+      }
+    },
+    {
+      "id": "ch-b05-employment-n-1",
+      "version": 1,
+      "familyId": "employment-n-f1",
+      "senseIds": [
+        "employment-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Many people in the valley found ___ in the watch factory. (noun, starts with e: paid work)",
+      "acceptedAnswers": [
+        "employment"
+      ]
+    },
+    {
+      "id": "ch-b05-employment-n-2",
+      "version": 1,
+      "familyId": "employment-n-f2",
+      "senseIds": [
+        "employment-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence is about employment?",
+      "options": [
+        "The hotel is painted bright yellow.",
+        "The hotel has a view of the lake.",
+        "The hotel is very far from the station.",
+        "The hotel is looking for ten new workers this summer."
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "ch-b05-celebrate-v-1",
+      "version": 1,
+      "familyId": "celebrate-v-f1",
+      "senseIds": [
+        "celebrate-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "On 1 August the Swiss ___ their national day with fireworks. (verb, starts with c: to do something enjoyable on a special day)",
+      "acceptedAnswers": [
+        "celebrate",
+        "celebrated"
+      ]
+    },
+    {
+      "id": "ch-b05-celebrate-v-2",
+      "version": 1,
+      "familyId": "celebrate-v-f2",
+      "senseIds": [
+        "celebrate-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "When the new railway line opened, the village had music, cake and fireworks to ___ the opening. Which word fits?",
+      "options": [
+        "cancel",
+        "celebrate",
+        "delay",
+        "mourn"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-b05-shoulder-n-1",
+      "version": 1,
+      "familyId": "shoulder-n-f1",
+      "senseIds": [
+        "shoulder-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "He carried the backpack on one ___. (noun, starts with s: the part of the body between the neck and the arm)",
+      "acceptedAnswers": [
+        "shoulder"
+      ]
+    },
+    {
+      "id": "ch-b05-shoulder-n-2",
+      "version": 1,
+      "familyId": "shoulder-n-f2",
+      "senseIds": [
+        "shoulder-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Where is your shoulder?",
+      "options": [
+        "Between your knee and your foot",
+        "At the end of your finger",
+        "Between your neck and your arm",
+        "Behind your ear"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-b05-breath-n-1",
+      "version": 1,
+      "familyId": "breath-n-f1",
+      "senseIds": [
+        "breath-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "After climbing the hill, he stopped to take a deep ___. (noun, starts with b: the air you take into your lungs)",
+      "acceptedAnswers": [
+        "breath"
+      ]
+    },
+    {
+      "id": "ch-b05-breath-n-2",
+      "version": 1,
+      "familyId": "breath-n-f2",
+      "senseIds": [
+        "breath-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The path up to the hut was steep. Halfway up, Tom was out of breath and sat down on a rock. His sister waited, drank some water, and then they walked on together.",
+      "prompt": "Why did Tom sit down?",
+      "options": [
+        "He had lost his map.",
+        "He saw a rare animal.",
+        "He was tired and breathing hard after the climb.",
+        "His sister was angry."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 34,
+        "end": 91
+      }
+    },
+    {
+      "id": "ch-b05-increasingly-adv-1",
+      "version": 1,
+      "familyId": "increasingly-adv-f1",
+      "senseIds": [
+        "increasingly-adv"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Each summer the village becomes ___ popular with walkers. (adverb, starts with incr: more and more as time passes)",
+      "acceptedAnswers": [
+        "increasingly"
+      ]
+    },
+    {
+      "id": "ch-b05-increasingly-adv-2",
+      "version": 1,
+      "familyId": "increasingly-adv-f2",
+      "senseIds": [
+        "increasingly-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The weather in the valley is increasingly warm. What is happening?",
+      "options": [
+        "It is always the same temperature.",
+        "It is getting colder over time.",
+        "It is warm only at night.",
+        "It is getting warmer and warmer over time."
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "ch-b05-empty-adj-3",
+      "version": 1,
+      "familyId": "empty-adj-f3",
+      "senseIds": [
+        "empty-adj",
+        "unique-adj",
+        "practical-adj",
+        "lovely-adj",
+        "soft-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "with nothing or nobody inside",
+          "senseId": "empty-adj"
+        },
+        {
+          "english": "the only one of its kind",
+          "senseId": "unique-adj"
+        },
+        {
+          "english": "useful in real life",
+          "senseId": "practical-adj"
+        },
+        {
+          "english": "very pleasant",
+          "senseId": "lovely-adj"
+        },
+        {
+          "english": "not hard to the touch",
+          "senseId": "soft-adj"
+        }
+      ]
+    },
+    {
+      "id": "ch-b05-commission-n-3",
+      "version": 1,
+      "familyId": "commission-n-f3",
+      "senseIds": [
+        "commission-n",
+        "association-n",
+        "investor-n",
+        "instrument-n",
+        "youth-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "an official group that studies a problem",
+          "senseId": "commission-n"
+        },
+        {
+          "english": "people who share an interest and meet",
+          "senseId": "association-n"
+        },
+        {
+          "english": "a person who puts money in to earn more",
+          "senseId": "investor-n"
+        },
+        {
+          "english": "a tool for delicate work",
+          "senseId": "instrument-n"
+        },
+        {
+          "english": "the time of being young",
+          "senseId": "youth-n"
+        }
+      ]
+    },
+    {
+      "id": "ch-b05-commission-n-2-3",
+      "version": 1,
+      "familyId": "commission-n-2-f3",
+      "senseIds": [
+        "commission-n-2",
+        "expectation-n",
+        "employment-n",
+        "fuel-n",
+        "shoulder-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "money paid for each sale",
+          "senseId": "commission-n-2"
+        },
+        {
+          "english": "a belief about what will happen",
+          "senseId": "expectation-n"
+        },
+        {
+          "english": "paid work",
+          "senseId": "employment-n"
+        },
+        {
+          "english": "petrol, wood or gas for power or heat",
+          "senseId": "fuel-n"
+        },
+        {
+          "english": "the body part between neck and arm",
+          "senseId": "shoulder-n"
+        }
+      ]
+    },
+    {
+      "id": "ch-b05-tea-n-3",
+      "version": 1,
+      "familyId": "tea-n-f3",
+      "senseIds": [
+        "tea-n",
+        "row-n",
+        "lock-n",
+        "celebrate-v",
+        "increasingly-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "a hot drink made from leaves",
+          "senseId": "tea-n"
+        },
+        {
+          "english": "a line of seats side by side",
+          "senseId": "row-n"
+        },
+        {
+          "english": "a fastening that needs a key",
+          "senseId": "lock-n"
+        },
+        {
+          "english": "to mark a special day with joy",
+          "senseId": "celebrate-v"
+        },
+        {
+          "english": "more and more over time",
+          "senseId": "increasingly-adv"
+        }
+      ]
+    },
+    {
+      "id": "ch-b05-row-v-3",
+      "version": 1,
+      "familyId": "row-v-f3",
+      "senseIds": [
+        "row-v",
+        "lock-v",
+        "breath-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "to move a boat with oars",
+          "senseId": "row-v"
+        },
+        {
+          "english": "to close a door with a key",
+          "senseId": "lock-v"
+        },
+        {
+          "english": "the air you take in",
+          "senseId": "breath-n"
+        }
+      ]
+    },
+    {
+      "id": "ch-b05-sexual-adj-1",
+      "version": 1,
+      "familyId": "sexual-adj-f1",
+      "senseIds": [
+        "sexual-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "At the museum, a poster explained ___ reproduction in flowering plants. (adjective, starts with s: involving two parents)",
+      "acceptedAnswers": [
+        "sexual"
+      ]
+    },
+    {
+      "id": "ch-b05-sexual-adj-2",
+      "version": 1,
+      "familyId": "sexual-adj-f2",
+      "senseIds": [
+        "sexual-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The museum's garden room had a display about sexual reproduction in plants. It showed how pollen from one flower reaches another flower, so that seeds can grow. A guide said that many plants use bees for this.",
+      "prompt": "What does sexual reproduction mean in this display?",
+      "options": [
+        "making new plants with the help of two parents",
+        "cleaning old flowers after the rain",
+        "keeping plants warm in winter",
+        "measuring how tall a plant is"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 160
+      }
+    },
+    {
+      "id": "ch-b05-sexual-adj-3",
+      "version": 1,
+      "familyId": "sexual-adj-f3",
+      "senseIds": [
+        "sexual-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which word completes the biology sentence: \"The chapter compares reproduction with one parent and ___ reproduction with two parents\"?",
+      "options": [
+        "sexual",
+        "empty",
+        "soft",
+        "lovely"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    }
+  ]
+}
