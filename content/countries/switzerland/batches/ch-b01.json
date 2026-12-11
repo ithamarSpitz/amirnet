@@ -1,0 +1,2337 @@
+{
+  "batchId": "ch-b01",
+  "countryId": "switzerland",
+  "version": 1,
+  "review_status": "pending_cross_provider",
+  "source": {
+    "list": "NGSL 1.2",
+    "ranks": [
+      1501,
+      1523
+    ]
+  },
+  "coverage": [
+    {
+      "rank": 1501,
+      "lemma": "asset",
+      "status": "included",
+      "senseIds": [
+        "asset-n"
+      ]
+    },
+    {
+      "rank": 1502,
+      "lemma": "signal",
+      "status": "included",
+      "senseIds": [
+        "signal-n"
+      ]
+    },
+    {
+      "rank": 1503,
+      "lemma": "finger",
+      "status": "included",
+      "senseIds": [
+        "finger-n"
+      ]
+    },
+    {
+      "rank": 1504,
+      "lemma": "relevant",
+      "status": "included",
+      "senseIds": [
+        "relevant-adj"
+      ]
+    },
+    {
+      "rank": 1505,
+      "lemma": "explore",
+      "status": "included",
+      "senseIds": [
+        "explore-v"
+      ]
+    },
+    {
+      "rank": 1506,
+      "lemma": "leadership",
+      "status": "included",
+      "senseIds": [
+        "leadership-n"
+      ]
+    },
+    {
+      "rank": 1507,
+      "lemma": "commitment",
+      "status": "included",
+      "senseIds": [
+        "commitment-n"
+      ]
+    },
+    {
+      "rank": 1508,
+      "lemma": "wake",
+      "status": "included",
+      "senseIds": [
+        "wake-v"
+      ]
+    },
+    {
+      "rank": 1509,
+      "lemma": "necessarily",
+      "status": "included",
+      "senseIds": [
+        "necessarily-adv"
+      ]
+    },
+    {
+      "rank": 1510,
+      "lemma": "bright",
+      "status": "included",
+      "senseIds": [
+        "bright-adj"
+      ]
+    },
+    {
+      "rank": 1511,
+      "lemma": "frame",
+      "status": "included",
+      "senseIds": [
+        "frame-n"
+      ]
+    },
+    {
+      "rank": 1512,
+      "lemma": "slowly",
+      "status": "included",
+      "senseIds": [
+        "slowly-adv"
+      ]
+    },
+    {
+      "rank": 1513,
+      "lemma": "bond",
+      "status": "included",
+      "senseIds": [
+        "bond-n"
+      ]
+    },
+    {
+      "rank": 1514,
+      "lemma": "hire",
+      "status": "included",
+      "senseIds": [
+        "hire-v"
+      ]
+    },
+    {
+      "rank": 1515,
+      "lemma": "hole",
+      "status": "included",
+      "senseIds": [
+        "hole-n"
+      ]
+    },
+    {
+      "rank": 1516,
+      "lemma": "tie",
+      "status": "included",
+      "senseIds": [
+        "tie-v"
+      ]
+    },
+    {
+      "rank": 1517,
+      "lemma": "internal",
+      "status": "included",
+      "senseIds": [
+        "internal-adj"
+      ]
+    },
+    {
+      "rank": 1518,
+      "lemma": "chain",
+      "status": "included",
+      "senseIds": [
+        "chain-n"
+      ]
+    },
+    {
+      "rank": 1519,
+      "lemma": "literature",
+      "status": "included",
+      "senseIds": [
+        "literature-n"
+      ]
+    },
+    {
+      "rank": 1520,
+      "lemma": "victim",
+      "status": "included",
+      "senseIds": [
+        "victim-n"
+      ]
+    },
+    {
+      "rank": 1521,
+      "lemma": "threaten",
+      "status": "included",
+      "senseIds": [
+        "threaten-v"
+      ]
+    },
+    {
+      "rank": 1522,
+      "lemma": "division",
+      "status": "included",
+      "senseIds": [
+        "division-n"
+      ]
+    },
+    {
+      "rank": 1523,
+      "lemma": "secure",
+      "status": "included",
+      "senseIds": [
+        "secure-adj",
+        "secure-v-2"
+      ]
+    }
+  ],
+  "senses": [
+    {
+      "id": "asset-n",
+      "lemma": "asset",
+      "pos": "noun",
+      "example": "The old map is the museum's greatest asset."
+    },
+    {
+      "id": "signal-n",
+      "lemma": "signal",
+      "pos": "noun",
+      "example": "The guard raised a green flag as a signal to the driver."
+    },
+    {
+      "id": "finger-n",
+      "lemma": "finger",
+      "pos": "noun",
+      "example": "She traced the road on the map with one finger."
+    },
+    {
+      "id": "relevant-adj",
+      "lemma": "relevant",
+      "pos": "adjective",
+      "example": "Only the pages about the lake are relevant to our trip."
+    },
+    {
+      "id": "explore-v",
+      "lemma": "explore",
+      "pos": "verb",
+      "example": "In the afternoon we explored the narrow streets of the old town."
+    },
+    {
+      "id": "leadership-n",
+      "lemma": "leadership",
+      "pos": "noun",
+      "example": "The group reached the top thanks to the guide's leadership."
+    },
+    {
+      "id": "commitment-n",
+      "lemma": "commitment",
+      "pos": "noun",
+      "example": "Making a watch by hand needs great commitment."
+    },
+    {
+      "id": "wake-v",
+      "lemma": "wake",
+      "pos": "verb",
+      "example": "The sound of cowbells woke us at dawn."
+    },
+    {
+      "id": "necessarily-adv",
+      "lemma": "necessarily",
+      "pos": "adverb",
+      "example": "A long road is not necessarily a slow one."
+    },
+    {
+      "id": "bright-adj",
+      "lemma": "bright",
+      "pos": "adjective",
+      "example": "The bright sun lit the whole lake."
+    },
+    {
+      "id": "frame-n",
+      "lemma": "frame",
+      "pos": "noun",
+      "example": "The old photograph hung in a wooden frame."
+    },
+    {
+      "id": "slowly-adv",
+      "lemma": "slowly",
+      "pos": "adverb",
+      "example": "The little train climbed slowly up the mountain."
+    },
+    {
+      "id": "bond-n",
+      "lemma": "bond",
+      "pos": "noun",
+      "example": "A strong bond grew between the traveller and the old guide."
+    },
+    {
+      "id": "hire-v",
+      "lemma": "hire",
+      "pos": "verb",
+      "example": "We hired a guide for the day."
+    },
+    {
+      "id": "hole-n",
+      "lemma": "hole",
+      "pos": "noun",
+      "example": "There was a hole in the old wooden bridge."
+    },
+    {
+      "id": "tie-v",
+      "lemma": "tie",
+      "pos": "verb",
+      "example": "He tied the rope to a strong tree."
+    },
+    {
+      "id": "internal-adj",
+      "lemma": "internal",
+      "pos": "adjective",
+      "example": "The watch has an internal spring that cannot be seen."
+    },
+    {
+      "id": "chain-n",
+      "lemma": "chain",
+      "pos": "noun",
+      "example": "A long chain held the old boat to the shore."
+    },
+    {
+      "id": "literature-n",
+      "lemma": "literature",
+      "pos": "noun",
+      "example": "The library has a large section of English literature."
+    },
+    {
+      "id": "victim-n",
+      "lemma": "victim",
+      "pos": "noun",
+      "example": "The village helped the victims of the flood."
+    },
+    {
+      "id": "threaten-v",
+      "lemma": "threaten",
+      "pos": "verb",
+      "example": "Dark clouds threatened to ruin the picnic."
+    },
+    {
+      "id": "division-n",
+      "lemma": "division",
+      "pos": "noun",
+      "example": "The river forms a division between the two villages."
+    },
+    {
+      "id": "secure-adj",
+      "lemma": "secure",
+      "pos": "adjective",
+      "example": "The old safe in the museum is very secure."
+    },
+    {
+      "id": "secure-v-2",
+      "lemma": "secure",
+      "pos": "verb",
+      "example": "She secured two seats on the morning train."
+    }
+  ],
+  "rules": [],
+  "exercises": [
+    {
+      "id": "ch-b01-asset-n-1",
+      "version": 1,
+      "familyId": "asset-n-f1",
+      "senseIds": [
+        "asset-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: a useful and valuable thing that a person or place has, such as a skill or a rare map, is called an ___. (starts with “as”)",
+      "acceptedAnswers": [
+        "asset"
+      ]
+    },
+    {
+      "id": "ch-b01-asset-n-2",
+      "version": 1,
+      "familyId": "asset-n-f2",
+      "senseIds": [
+        "asset-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the watchmaker's workshop, patience is a great asset. What does asset mean here?",
+      "options": [
+        "a heavy tool",
+        "a kind of payment",
+        "something useful and valuable",
+        "a danger to avoid"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-b01-asset-n-3",
+      "version": 1,
+      "familyId": "asset-n-f3",
+      "senseIds": [
+        "asset-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The museum in Lucerne is small, but it has one great asset: a journal written by a traveller in 1890. Visitors come from many countries to read it. The director says the journal is worth more than all the paintings together.",
+      "prompt": "What is the museum's most valuable thing?",
+      "options": [
+        "A journal from 1890",
+        "A large garden",
+        "A collection of paintings",
+        "A new railway"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 101
+      }
+    },
+    {
+      "id": "ch-b01-signal-n-1",
+      "version": 1,
+      "familyId": "signal-n-f1",
+      "senseIds": [
+        "signal-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: a light, flag or sound that tells a train driver to go or stop is a ___. (6 letters)",
+      "acceptedAnswers": [
+        "signal",
+        "signals"
+      ]
+    },
+    {
+      "id": "ch-b01-signal-n-2",
+      "version": 1,
+      "familyId": "signal-n-f2",
+      "senseIds": [
+        "signal-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The guide gave a signal, and the group stopped walking. What is a signal?",
+      "options": [
+        "a sign that gives information or an instruction",
+        "a very steep path",
+        "a map of the area",
+        "a loud argument"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-b01-signal-n-3",
+      "version": 1,
+      "familyId": "signal-n-f3",
+      "senseIds": [
+        "signal-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "At the small station, the red light was still on. \"That is the signal to wait,\" said the guard. A few minutes later the light turned green, and the train slowly left for the lake.",
+      "prompt": "What did the red light tell the train to do?",
+      "options": [
+        "Wait",
+        "Go faster",
+        "Turn back",
+        "Stop at the lake"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 50,
+        "end": 95
+      }
+    },
+    {
+      "id": "ch-b01-finger-n-1",
+      "version": 1,
+      "familyId": "finger-n-f1",
+      "senseIds": [
+        "finger-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: one of the five parts at the end of your hand; you use one to point at a place on the map. (starts with “f”)",
+      "acceptedAnswers": [
+        "finger"
+      ]
+    },
+    {
+      "id": "ch-b01-finger-n-2",
+      "version": 1,
+      "familyId": "finger-n-f2",
+      "senseIds": [
+        "finger-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence uses finger correctly?",
+      "options": [
+        "He pointed at the mountain with one finger.",
+        "She wore a hat on her finger.",
+        "The river has five fingers.",
+        "He walked up the hill on his finger."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-b01-finger-n-3",
+      "version": 1,
+      "familyId": "finger-n-f3",
+      "senseIds": [
+        "finger-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The watchmaker held the tiny wheel between two fingers. \"One finger too hard,\" he said, \"and the whole clock stops.\" The young traveller watched him in silence.",
+      "prompt": "How did the watchmaker hold the tiny wheel?",
+      "options": [
+        "Between two fingers",
+        "In a metal box",
+        "With a pair of tools",
+        "Against the window"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 55
+      }
+    },
+    {
+      "id": "ch-b01-relevant-adj-1",
+      "version": 1,
+      "familyId": "relevant-adj-f1",
+      "senseIds": [
+        "relevant-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: a page of the journal that is closely connected to your question is ___ to it. (starts with “rele”)",
+      "acceptedAnswers": [
+        "relevant"
+      ]
+    },
+    {
+      "id": "ch-b01-relevant-adj-2",
+      "version": 1,
+      "familyId": "relevant-adj-f2",
+      "senseIds": [
+        "relevant-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The guide said: \"Please bring only the relevant papers.\" What should visitors bring?",
+      "options": [
+        "Papers connected to the topic",
+        "Papers of any kind",
+        "Old papers only",
+        "Papers in a foreign language"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-b01-relevant-adj-3",
+      "version": 1,
+      "familyId": "relevant-adj-f3",
+      "senseIds": [
+        "relevant-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Maria searched the library for an hour. Most of the books were about farming, which was not relevant to her question about mountain trains. At last she found a thin book on the old railway, and she began to read.",
+      "prompt": "Why did Maria not use most of the books?",
+      "options": [
+        "They were too old",
+        "They were too thin",
+        "They were in another town",
+        "They were not connected to her question"
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 40,
+        "end": 139
+      }
+    },
+    {
+      "id": "ch-b01-explore-v-1",
+      "version": 1,
+      "familyId": "explore-v-f1",
+      "senseIds": [
+        "explore-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: to walk around a new place in order to learn about it. We want to ___ the old town on foot before the train leaves. (base form, starts with “exp”)",
+      "acceptedAnswers": [
+        "explore"
+      ]
+    },
+    {
+      "id": "ch-b01-explore-v-2",
+      "version": 1,
+      "familyId": "explore-v-f2",
+      "senseIds": [
+        "explore-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "They spent the morning exploring the valley. What did they do?",
+      "options": [
+        "Slept in a hotel",
+        "Walked around to learn about it",
+        "Sold things in the market",
+        "Drew a map from memory at home"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-b01-explore-v-3",
+      "version": 1,
+      "familyId": "explore-v-f3",
+      "senseIds": [
+        "explore-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Tom arrived in the village at noon. He did not want to sit in a cafe, so he decided to explore the lanes and the lake shore. By evening he knew every bridge and had found a bakery that the journal described.",
+      "prompt": "How did Tom learn about the village?",
+      "options": [
+        "He asked the baker",
+        "He walked around it",
+        "He read a guidebook",
+        "He took a boat to town"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 36,
+        "end": 124
+      }
+    },
+    {
+      "id": "ch-b01-leadership-n-1",
+      "version": 1,
+      "familyId": "leadership-n-f1",
+      "senseIds": [
+        "leadership-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: the ability to guide and direct a group of people. A good guide shows ___ when the group is lost in the fog. (starts with “lea”)",
+      "acceptedAnswers": [
+        "leadership"
+      ]
+    },
+    {
+      "id": "ch-b01-leadership-n-2",
+      "version": 1,
+      "familyId": "leadership-n-f2",
+      "senseIds": [
+        "leadership-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Under the leadership of an old guide, the group crossed the pass. What does leadership mean here?",
+      "options": [
+        "carrying heavy bags",
+        "buying tickets",
+        "guiding and directing others",
+        "taking photographs"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-b01-leadership-n-3",
+      "version": 1,
+      "familyId": "leadership-n-f3",
+      "senseIds": [
+        "leadership-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "When the snow began, nobody knew the way. Elena stayed calm and told everyone to hold the rope. Her leadership saved the group, and later the whole village thanked her.",
+      "prompt": "Why did the village thank Elena?",
+      "options": [
+        "She built a new road",
+        "She guided the group safely",
+        "She found the rope",
+        "She sold the tickets"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 96,
+        "end": 168
+      }
+    },
+    {
+      "id": "ch-b01-commitment-n-1",
+      "version": 1,
+      "familyId": "commitment-n-f1",
+      "senseIds": [
+        "commitment-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: a serious promise to give your time and effort to something. Learning the old craft takes time and ___. (starts with “comm”)",
+      "acceptedAnswers": [
+        "commitment"
+      ]
+    },
+    {
+      "id": "ch-b01-commitment-n-2",
+      "version": 1,
+      "familyId": "commitment-n-f2",
+      "senseIds": [
+        "commitment-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The watchmaker's commitment to his work is clear. What does this say about him?",
+      "options": [
+        "He wants to sell the shop",
+        "He gives his work serious time and effort",
+        "He is afraid of clocks",
+        "He works only on Sundays"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-b01-commitment-n-3",
+      "version": 1,
+      "familyId": "commitment-n-f3",
+      "senseIds": [
+        "commitment-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Anna promised to teach the village children to read the old journal. Every Saturday she came, even in the rain. Her commitment surprised everyone, because nobody paid her for it.",
+      "prompt": "What surprised the village about Anna?",
+      "options": [
+        "She asked the village for money",
+        "She stopped teaching when it rained",
+        "She taught only adults",
+        "She kept teaching faithfully without being paid"
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 69,
+        "end": 178
+      }
+    },
+    {
+      "id": "ch-b01-wake-v-1",
+      "version": 1,
+      "familyId": "wake-v-f1",
+      "senseIds": [
+        "wake-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: to end someone's sleep. Please ___ me at six, because the first train leaves early. (base form, starts with “w”)",
+      "acceptedAnswers": [
+        "wake"
+      ]
+    },
+    {
+      "id": "ch-b01-wake-v-2",
+      "version": 1,
+      "familyId": "wake-v-f2",
+      "senseIds": [
+        "wake-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The cold air woke Daniel before sunrise. What happened?",
+      "options": [
+        "He fell asleep",
+        "He lost his way",
+        "He stopped sleeping",
+        "He started to sing"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-b01-wake-v-3",
+      "version": 1,
+      "familyId": "wake-v-f3",
+      "senseIds": [
+        "wake-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The inn was quiet at night. At five in the morning, the loud bell of the church woke every guest. Soon the whole house smelled of fresh bread, and the travellers came down to eat.",
+      "prompt": "What woke the guests?",
+      "options": [
+        "The smell of bread",
+        "The morning train",
+        "The cold wind",
+        "The church bell"
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 28,
+        "end": 97
+      }
+    },
+    {
+      "id": "ch-b01-necessarily-adv-1",
+      "version": 1,
+      "familyId": "necessarily-adv-f1",
+      "senseIds": [
+        "necessarily-adv"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: in every case, or because it must be so. A famous village is not ___ a beautiful one. (starts with “nec”)",
+      "acceptedAnswers": [
+        "necessarily"
+      ]
+    },
+    {
+      "id": "ch-b01-necessarily-adv-2",
+      "version": 1,
+      "familyId": "necessarily-adv-f2",
+      "senseIds": [
+        "necessarily-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "\"The highest mountain is not necessarily the best to climb.\" What does the sentence mean?",
+      "options": [
+        "The highest one is never good",
+        "The highest one may not be the best",
+        "Every mountain is equally high",
+        "Climbing is always necessary"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-b01-necessarily-adv-3",
+      "version": 1,
+      "familyId": "necessarily-adv-f3",
+      "senseIds": [
+        "necessarily-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Lena thought the cheap hotel would be bad. But the room was clean, and the owner was kind. \"Expensive is not necessarily better,\" she wrote in her notebook.",
+      "prompt": "What did Lena learn?",
+      "options": [
+        "Cheap hotels are always bad",
+        "Expensive things are not always better",
+        "Owners are never kind",
+        "Rooms should be clean"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 91,
+        "end": 156
+      }
+    },
+    {
+      "id": "ch-b01-bright-adj-1",
+      "version": 1,
+      "familyId": "bright-adj-f1",
+      "senseIds": [
+        "bright-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: giving or full of a lot of light. In the ___ morning light, the snow on the peaks was almost white as paper. (starts with “br”)",
+      "acceptedAnswers": [
+        "bright"
+      ]
+    },
+    {
+      "id": "ch-b01-bright-adj-2",
+      "version": 1,
+      "familyId": "bright-adj-f2",
+      "senseIds": [
+        "bright-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The lake looked bright in the morning sun. What does bright mean here?",
+      "options": [
+        "very deep",
+        "quite cold",
+        "covered in ice",
+        "full of strong light"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "ch-b01-bright-adj-3",
+      "version": 1,
+      "familyId": "bright-adj-f3",
+      "senseIds": [
+        "bright-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The room in the old museum was dark, except for one window where the sun was so bright that visitors had to close their eyes. The light fell on a glass case. Inside it lay the traveller's journal, open at a page about the lake.",
+      "prompt": "What was special about the window?",
+      "options": [
+        "It was covered by a heavy curtain",
+        "It was too dirty to see through",
+        "It let in very strong light",
+        "It was the only door to the room"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 0,
+        "end": 125
+      }
+    },
+    {
+      "id": "ch-b01-frame-n-1",
+      "version": 1,
+      "familyId": "frame-n-f1",
+      "senseIds": [
+        "frame-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: the border of wood or metal around a picture. The picture of the lake hangs in a gold ___ on the wall. (starts with “fr”)",
+      "acceptedAnswers": [
+        "frame"
+      ]
+    },
+    {
+      "id": "ch-b01-frame-n-2",
+      "version": 1,
+      "familyId": "frame-n-f2",
+      "senseIds": [
+        "frame-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The museum put the old map in a glass frame. Why?",
+      "options": [
+        "To make it larger",
+        "To hide it",
+        "To sell it",
+        "To hold and protect it"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "ch-b01-frame-n-3",
+      "version": 1,
+      "familyId": "frame-n-f3",
+      "senseIds": [
+        "frame-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "On the wall of the inn hung a photograph of the village in 1920. The frame was made of dark wood and had been repaired many times. The owner said it was older than his grandfather.",
+      "prompt": "What had been repaired many times?",
+      "options": [
+        "The photograph of the village",
+        "The roof of the inn",
+        "The owner's old coat",
+        "The wooden border around the photograph"
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 65,
+        "end": 130
+      }
+    },
+    {
+      "id": "ch-b01-slowly-adv-1",
+      "version": 1,
+      "familyId": "slowly-adv-f1",
+      "senseIds": [
+        "slowly-adv"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: at a low speed, not fast. The old train moved ___ because the hill was so steep. (starts with “sl”)",
+      "acceptedAnswers": [
+        "slowly"
+      ]
+    },
+    {
+      "id": "ch-b01-slowly-adv-2",
+      "version": 1,
+      "familyId": "slowly-adv-f2",
+      "senseIds": [
+        "slowly-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The boat moved slowly across the lake. How did it move?",
+      "options": [
+        "At a high speed",
+        "At a low speed",
+        "In a circle",
+        "Backwards"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-b01-slowly-adv-3",
+      "version": 1,
+      "familyId": "slowly-adv-f3",
+      "senseIds": [
+        "slowly-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The mountain train is not made for people in a hurry. It goes slowly, so that tourists can enjoy the view of the lake. Many say the trip is the best part of the holiday.",
+      "prompt": "How does the train travel?",
+      "options": [
+        "At a low speed",
+        "At high speed",
+        "Only in the dark",
+        "Faster than any other train"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 54,
+        "end": 118
+      }
+    },
+    {
+      "id": "ch-b01-bond-n-1",
+      "version": 1,
+      "familyId": "bond-n-f1",
+      "senseIds": [
+        "bond-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: a close connection between people. A close ___ of friendship grew between the two travellers. (starts with “bo”)",
+      "acceptedAnswers": [
+        "bond"
+      ]
+    },
+    {
+      "id": "ch-b01-bond-n-2",
+      "version": 1,
+      "familyId": "bond-n-f2",
+      "senseIds": [
+        "bond-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Sharing the long journey created a bond between the strangers. What is a bond?",
+      "options": [
+        "a heavy bag",
+        "a train ticket",
+        "a close connection",
+        "a quarrel"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-b01-bond-n-3",
+      "version": 1,
+      "familyId": "bond-n-f3",
+      "senseIds": [
+        "bond-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Hans and his grandson rarely talked at home. But on the mountain walk, they laughed and shared stories. By the end of the week, the walk had created a strong bond between them.",
+      "prompt": "What did the walk do for Hans and his grandson?",
+      "options": [
+        "It made them tired",
+        "It made them argue",
+        "It made them closer",
+        "It made them rich"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 104,
+        "end": 176
+      }
+    },
+    {
+      "id": "ch-b01-hire-v-1",
+      "version": 1,
+      "familyId": "hire-v-f1",
+      "senseIds": [
+        "hire-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: to give someone a job and pay them. The hotel needs more cooks, so the owner wants to ___ two people. (base form, starts with “hi”)",
+      "acceptedAnswers": [
+        "hire"
+      ]
+    },
+    {
+      "id": "ch-b01-hire-v-2",
+      "version": 1,
+      "familyId": "hire-v-f2",
+      "senseIds": [
+        "hire-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The hotel hired two new cooks for the summer. What did the hotel do?",
+      "options": [
+        "Taught them to cook",
+        "Fired them",
+        "Visited them",
+        "Gave them jobs"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "ch-b01-hire-v-3",
+      "version": 1,
+      "familyId": "hire-v-f3",
+      "senseIds": [
+        "hire-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The shop needed help for the busy season. The owner hired a young man named Luca to sell tickets and answer questions. On the first day, Luca already knew the timetable by heart.",
+      "prompt": "How did Luca come to work in the shop?",
+      "options": [
+        "He bought the shop",
+        "He borrowed money from the owner",
+        "The owner gave him a job",
+        "He paid the owner for lessons"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 42,
+        "end": 118
+      }
+    },
+    {
+      "id": "ch-b01-hole-n-1",
+      "version": 1,
+      "familyId": "hole-n-f1",
+      "senseIds": [
+        "hole-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: an empty opening in something solid. Be careful, there is a ___ in the path, and you could fall in. (starts with “ho”)",
+      "acceptedAnswers": [
+        "hole"
+      ]
+    },
+    {
+      "id": "ch-b01-hole-n-2",
+      "version": 1,
+      "familyId": "hole-n-f2",
+      "senseIds": [
+        "hole-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The traveller found a hole in his bag. What was the problem?",
+      "options": [
+        "The bag was too heavy",
+        "The bag was new",
+        "The bag was full of water",
+        "Something could fall out of it"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "ch-b01-hole-n-3",
+      "version": 1,
+      "familyId": "hole-n-f3",
+      "senseIds": [
+        "hole-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The climbers stopped at a small cave. At the back of it there was a deep hole in the floor. Nobody wanted to look inside, so they put a stone over it and went on.",
+      "prompt": "What did the climbers find at the back of the cave?",
+      "options": [
+        "A wall of ice",
+        "A narrow bridge",
+        "A deep opening in the floor",
+        "A sleeping animal"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 38,
+        "end": 91
+      }
+    },
+    {
+      "id": "ch-b01-tie-v-1",
+      "version": 1,
+      "familyId": "tie-v-f1",
+      "senseIds": [
+        "tie-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: to fasten something with a rope or string. Please ___ the boat to the post, or it will drift away. (base form, 3 letters)",
+      "acceptedAnswers": [
+        "tie"
+      ]
+    },
+    {
+      "id": "ch-b01-tie-v-2",
+      "version": 1,
+      "familyId": "tie-v-f2",
+      "senseIds": [
+        "tie-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The guide tied the rope around a rock. What did he do?",
+      "options": [
+        "Cut it into pieces",
+        "Threw it away",
+        "Fastened it with a knot",
+        "Counted it"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-b01-tie-v-3",
+      "version": 1,
+      "familyId": "tie-v-f3",
+      "senseIds": [
+        "tie-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Before the long climb, Marco checked everyone's shoes. He told Anna to tie her laces again, because the path was wet and steep. She laughed, but she did it.",
+      "prompt": "What did Marco want Anna to do with her shoes?",
+      "options": [
+        "Take them off",
+        "Clean them",
+        "Fasten the laces again",
+        "Change into boots"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 55,
+        "end": 127
+      }
+    },
+    {
+      "id": "ch-b01-internal-adj-1",
+      "version": 1,
+      "familyId": "internal-adj-f1",
+      "senseIds": [
+        "internal-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: on the inside, not outside. The watchmaker opened the back and showed us the ___ parts of the clock. (starts with “inte”)",
+      "acceptedAnswers": [
+        "internal"
+      ]
+    },
+    {
+      "id": "ch-b01-internal-adj-2",
+      "version": 1,
+      "familyId": "internal-adj-f2",
+      "senseIds": [
+        "internal-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which word is closest in meaning to internal?",
+      "options": [
+        "distant",
+        "public",
+        "inside",
+        "modern"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-b01-internal-adj-3",
+      "version": 1,
+      "familyId": "internal-adj-f3",
+      "senseIds": [
+        "internal-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The old clock looked simple from outside. But when the watchmaker opened it, we saw dozens of tiny wheels. \"The internal parts are the most beautiful,\" he said, \"and nobody ever sees them.\"",
+      "prompt": "Which parts are the most beautiful, according to the watchmaker?",
+      "options": [
+        "The parts inside",
+        "The painted face",
+        "The wooden case",
+        "The golden hands"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 107,
+        "end": 189
+      }
+    },
+    {
+      "id": "ch-b01-chain-n-1",
+      "version": 1,
+      "familyId": "chain-n-f1",
+      "senseIds": [
+        "chain-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: a line of metal rings joined together. A metal ___ kept the boat from drifting across the lake. (starts with “ch”)",
+      "acceptedAnswers": [
+        "chain"
+      ]
+    },
+    {
+      "id": "ch-b01-chain-n-2",
+      "version": 1,
+      "familyId": "chain-n-f2",
+      "senseIds": [
+        "chain-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The guard locked the gate with a chain. What did he use?",
+      "options": [
+        "A single wooden bar",
+        "Metal rings joined in a line",
+        "A strip of cloth",
+        "A bunch of keys"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-b01-chain-n-3",
+      "version": 1,
+      "familyId": "chain-n-f3",
+      "senseIds": [
+        "chain-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "At the harbour, a heavy chain closed the gate every night. The old guard kept the key in his pocket. In the morning he opened the gate, and the first boats left for the far shore.",
+      "prompt": "What closed the harbour gate at night?",
+      "options": [
+        "A wooden bar",
+        "Heavy metal rings joined in a line",
+        "A thick rope",
+        "The guard's hands"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 0,
+        "end": 58
+      }
+    },
+    {
+      "id": "ch-b01-literature-n-1",
+      "version": 1,
+      "familyId": "literature-n-f1",
+      "senseIds": [
+        "literature-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: novels, poems and plays, seen as a subject to read and study. (starts with “lit”)",
+      "acceptedAnswers": [
+        "literature"
+      ]
+    },
+    {
+      "id": "ch-b01-literature-n-2",
+      "version": 1,
+      "familyId": "literature-n-f2",
+      "senseIds": [
+        "literature-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "She studies literature at the university. What does she read?",
+      "options": [
+        "Novels, poems and plays",
+        "Train timetables",
+        "Weather reports",
+        "Road signs"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-b01-literature-n-3",
+      "version": 1,
+      "familyId": "literature-n-f3",
+      "senseIds": [
+        "literature-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The bookshop in Zurich has three floors. The ground floor sells maps and guidebooks. The top floor is for literature, and people sit there for hours reading stories and poems from many countries.",
+      "prompt": "What can visitors find on the top floor?",
+      "options": [
+        "Maps",
+        "Guidebooks",
+        "Stories and poems",
+        "Train tickets"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 85,
+        "end": 195
+      }
+    },
+    {
+      "id": "ch-b01-victim-n-1",
+      "version": 1,
+      "familyId": "victim-n-f1",
+      "senseIds": [
+        "victim-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: a person who is hurt or harmed by a storm, a crime or an accident. Many people gave food and blankets to the ___ of the storm. (starts with “vi”)",
+      "acceptedAnswers": [
+        "victims",
+        "victim"
+      ]
+    },
+    {
+      "id": "ch-b01-victim-n-2",
+      "version": 1,
+      "familyId": "victim-n-f2",
+      "senseIds": [
+        "victim-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The museum collected money for the victims of the fire. Who will receive it?",
+      "options": [
+        "People hurt or harmed by the fire",
+        "The firefighters only",
+        "The museum guards",
+        "Tourists who visit"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-b01-victim-n-3",
+      "version": 1,
+      "familyId": "victim-n-f3",
+      "senseIds": [
+        "victim-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Heavy rain flooded the lower village last night. By morning, volunteers brought bread, water and dry clothes for the victims. The school became a temporary home for families who had lost their houses.",
+      "prompt": "Who did the volunteers help?",
+      "options": [
+        "The people harmed by the flood",
+        "The school teachers",
+        "The tourists in the hotel",
+        "The firefighters"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 49,
+        "end": 125
+      }
+    },
+    {
+      "id": "ch-b01-threaten-v-1",
+      "version": 1,
+      "familyId": "threaten-v-f1",
+      "senseIds": [
+        "threaten-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: to seem likely to cause harm to something. Heavy snow may ___ the small mountain road. (base form, starts with “thr”)",
+      "acceptedAnswers": [
+        "threaten"
+      ]
+    },
+    {
+      "id": "ch-b01-threaten-v-2",
+      "version": 1,
+      "familyId": "threaten-v-f2",
+      "senseIds": [
+        "threaten-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The storm threatens the small village. What does this mean?",
+      "options": [
+        "The storm will make it famous",
+        "The storm may cause harm to it",
+        "The storm has already ended",
+        "The storm will bring tourists"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-b01-threaten-v-3",
+      "version": 1,
+      "familyId": "threaten-v-f3",
+      "senseIds": [
+        "threaten-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The river grew higher every hour. The mayor warned that the water might threaten the old bridge. \"We must move the boats now,\" he said, and everyone hurried to the shore.",
+      "prompt": "What might the water do?",
+      "options": [
+        "Make the bridge famous",
+        "Move the boats",
+        "Clean the river",
+        "Put the old bridge in danger"
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 34,
+        "end": 96
+      }
+    },
+    {
+      "id": "ch-b01-division-n-1",
+      "version": 1,
+      "familyId": "division-n-f1",
+      "senseIds": [
+        "division-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: a line or wall that separates two parts of something. A high wall made a clear ___ between the old and new parts of the town. (starts with “div”)",
+      "acceptedAnswers": [
+        "division"
+      ]
+    },
+    {
+      "id": "ch-b01-division-n-2",
+      "version": 1,
+      "familyId": "division-n-f2",
+      "senseIds": [
+        "division-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The mountain range is a natural division between two regions. What does it do?",
+      "options": [
+        "It joins them",
+        "It names them",
+        "It warms them",
+        "It separates them"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "ch-b01-division-n-3",
+      "version": 1,
+      "familyId": "division-n-f3",
+      "senseIds": [
+        "division-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The country has four languages, and the division between them is not always clear. In one valley, people speak German in the upper villages and Italian in the lower ones. A small stream marks the line between the two groups.",
+      "prompt": "According to the passage, what is not always clear?",
+      "options": [
+        "How many people live in the valley",
+        "Where one language area ends and another begins",
+        "Which road leads to the stream",
+        "What the villages are called"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 0,
+        "end": 82
+      }
+    },
+    {
+      "id": "ch-b01-secure-adj-1",
+      "version": 1,
+      "familyId": "secure-adj-f1",
+      "senseIds": [
+        "secure-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: safe and well protected against danger or theft. The watchmaker keeps the rare watches in a ___ box that nobody can open. (starts with “sec”)",
+      "acceptedAnswers": [
+        "secure"
+      ]
+    },
+    {
+      "id": "ch-b01-secure-adj-2",
+      "version": 1,
+      "familyId": "secure-adj-f2",
+      "senseIds": [
+        "secure-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Make sure the door is secure before you leave. What should you check?",
+      "options": [
+        "That it is closed safely",
+        "That it is painted",
+        "That it is open",
+        "That it is new"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-b01-secure-adj-3",
+      "version": 1,
+      "familyId": "secure-adj-f3",
+      "senseIds": [
+        "secure-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The mountain hut was small but secure. Its thick walls kept the wind out, and the door had a strong lock. That night, the tired climbers slept without fear.",
+      "prompt": "What made the hut secure?",
+      "options": [
+        "Its location",
+        "Thick walls and a strong lock",
+        "A large fire",
+        "Its many windows"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 39,
+        "end": 105
+      }
+    },
+    {
+      "id": "ch-b01-secure-v-2-1",
+      "version": 1,
+      "familyId": "secure-v-2-f1",
+      "senseIds": [
+        "secure-v-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: to succeed in getting something that is hard to get. We must book early to ___ seats on the scenic train. (base form, starts with “sec”)",
+      "acceptedAnswers": [
+        "secure"
+      ]
+    },
+    {
+      "id": "ch-b01-secure-v-2-2",
+      "version": 1,
+      "familyId": "secure-v-2-f2",
+      "senseIds": [
+        "secure-v-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Anna secured a ticket for the last train. What happened?",
+      "options": [
+        "She lost her ticket",
+        "She sold her ticket",
+        "She checked the lock",
+        "She managed to get a ticket"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "ch-b01-secure-v-2-3",
+      "version": 1,
+      "familyId": "secure-v-2-f3",
+      "senseIds": [
+        "secure-v-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Tourists crowded the ticket office on the first sunny day. Kai waited in line for two hours, and finally secured the last room in the village. He was very happy, because the other hotels were all full.",
+      "prompt": "What did Kai get after waiting?",
+      "options": [
+        "A train ticket",
+        "A free breakfast",
+        "A map",
+        "The last room"
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 59,
+        "end": 142
+      }
+    },
+    {
+      "id": "ch-b01-asset-n-4",
+      "version": 1,
+      "familyId": "asset-n-f4",
+      "senseIds": [
+        "asset-n",
+        "signal-n",
+        "finger-n",
+        "relevant-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "something valuable that helps",
+          "senseId": "asset-n"
+        },
+        {
+          "english": "a sign that gives an instruction",
+          "senseId": "signal-n"
+        },
+        {
+          "english": "a part of the hand",
+          "senseId": "finger-n"
+        },
+        {
+          "english": "connected to the topic",
+          "senseId": "relevant-adj"
+        }
+      ]
+    },
+    {
+      "id": "ch-b01-explore-v-4",
+      "version": 1,
+      "familyId": "explore-v-f4",
+      "senseIds": [
+        "explore-v",
+        "leadership-n",
+        "commitment-n",
+        "bond-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "to walk around and learn about a place",
+          "senseId": "explore-v"
+        },
+        {
+          "english": "guiding others",
+          "senseId": "leadership-n"
+        },
+        {
+          "english": "serious effort and promise to a task",
+          "senseId": "commitment-n"
+        },
+        {
+          "english": "a close link between people",
+          "senseId": "bond-n"
+        }
+      ]
+    },
+    {
+      "id": "ch-b01-hire-v-4",
+      "version": 1,
+      "familyId": "hire-v-f4",
+      "senseIds": [
+        "hire-v",
+        "hole-n",
+        "chain-n",
+        "secure-v-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "to give someone a job",
+          "senseId": "hire-v"
+        },
+        {
+          "english": "an empty space in something",
+          "senseId": "hole-n"
+        },
+        {
+          "english": "a line of metal rings",
+          "senseId": "chain-n"
+        },
+        {
+          "english": "to manage to get something",
+          "senseId": "secure-v-2"
+        }
+      ]
+    }
+  ]
+}
