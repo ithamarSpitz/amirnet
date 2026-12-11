@@ -55,6 +55,8 @@ export type StoreErrorCode =
   | "missing_setting"
   | "invalid_tasks"
   | "invalid_input"
+  | "expired"
+  | "version_conflict"
   | "offline"
   | "unknown";
 
