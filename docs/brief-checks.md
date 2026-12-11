@@ -78,7 +78,8 @@ unit, each answering only with a compact verdict to save the fresh weekly quota:
 
 Units: the merged sprint 4 diff (one call); sprint 5 batches `ch-b01`..`ch-b06` (one
 call each, batch file plus its Hebrew partner and the brief); the Switzerland story
-(one call); the S05-T1/T2 code diff (one call). A batch or story moves to
+(one call); the S05-T1/T2 code diff (one call); the merged sprint 6 drafts diff, `7fe762c..81c8577`
+less brief commits (one call for S06-T1 SQL and its tests, one for S06-T2..T7 code). A batch or story moves to
 `review_status: "passed"` only on PASS; FAIL findings are fixed and re-checked.
 
 ## Sprint 6 (2026-12-11)
@@ -101,3 +102,16 @@ passed.
 
 | Task | Implementer | Reviewer | Codex re-review |
 |---|---|---|---|
+| S06-T1 | claude | claude | pending (Sunday 2026-12-13) |
+| S06-T2 | claude | claude | pending (Sunday 2026-12-13) |
+| S06-T3 | claude | claude | pending (Sunday 2026-12-13) |
+| S06-T4 | claude | claude | pending (Sunday 2026-12-13) |
+| S06-T5 | claude | claude | pending (Sunday 2026-12-13) |
+| S06-T6 | claude | claude | pending (Sunday 2026-12-13) |
+| S06-T7 | claude | claude | pending (Sunday 2026-12-13) |
+
+Notes: all seven passed Claude review. S06-T1 used its three attempts on one existing
+test, the `security.test.ts` isolation check, which read every table as a learner and
+hit the closed draft tables. Its brief gained Decision 6 (skip closed tables, pinned to
+exactly the three draft tables) and it passed after `harness retry`. T4, T5 and T6 took
+2, 2 and 3 attempts within budget. Main after merge: 369/369 tests, all checks green.
