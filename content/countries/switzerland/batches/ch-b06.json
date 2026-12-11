@@ -1,0 +1,3591 @@
+{
+  "batchId": "ch-b06",
+  "countryId": "switzerland",
+  "version": 1,
+  "review_status": "pending_cross_provider",
+  "source": {
+    "list": "NAWL 1.2",
+    "ranks": [
+      1,
+      60
+    ]
+  },
+  "coverage": [
+    {
+      "rank": 1,
+      "lemma": "repertoire",
+      "status": "included",
+      "senseIds": [
+        "repertoire-n"
+      ]
+    },
+    {
+      "rank": 2,
+      "lemma": "obtain",
+      "status": "included",
+      "senseIds": [
+        "obtain-v"
+      ]
+    },
+    {
+      "rank": 3,
+      "lemma": "distribution",
+      "status": "included",
+      "senseIds": [
+        "distribution-n"
+      ]
+    },
+    {
+      "rank": 4,
+      "lemma": "parameter",
+      "status": "included",
+      "senseIds": [
+        "parameter-n"
+      ]
+    },
+    {
+      "rank": 5,
+      "lemma": "aspect",
+      "status": "included",
+      "senseIds": [
+        "aspect-n"
+      ]
+    },
+    {
+      "rank": 6,
+      "lemma": "dynamic",
+      "status": "included",
+      "senseIds": [
+        "dynamic-adj"
+      ]
+    },
+    {
+      "rank": 7,
+      "lemma": "impact",
+      "status": "included",
+      "senseIds": [
+        "impact-n"
+      ]
+    },
+    {
+      "rank": 8,
+      "lemma": "domain",
+      "status": "included",
+      "senseIds": [
+        "domain-n"
+      ]
+    },
+    {
+      "rank": 9,
+      "lemma": "publish",
+      "status": "included",
+      "senseIds": [
+        "publish-v"
+      ]
+    },
+    {
+      "rank": 10,
+      "lemma": "denote",
+      "status": "included",
+      "senseIds": [
+        "denote-v"
+      ]
+    },
+    {
+      "rank": 11,
+      "lemma": "authority",
+      "status": "included",
+      "senseIds": [
+        "authority-n"
+      ]
+    },
+    {
+      "rank": 12,
+      "lemma": "semantic",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 13,
+      "lemma": "par",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 14,
+      "lemma": "ion",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 15,
+      "lemma": "matrix",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 16,
+      "lemma": "linear",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 17,
+      "lemma": "cognitive",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 18,
+      "lemma": "graph",
+      "status": "included",
+      "senseIds": [
+        "graph-n"
+      ]
+    },
+    {
+      "rank": 19,
+      "lemma": "correlation",
+      "status": "included",
+      "senseIds": [
+        "correlation-n"
+      ]
+    },
+    {
+      "rank": 20,
+      "lemma": "linguistic",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 21,
+      "lemma": "acid",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 22,
+      "lemma": "induce",
+      "status": "included",
+      "senseIds": [
+        "induce-v"
+      ]
+    },
+    {
+      "rank": 23,
+      "lemma": "velocity",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 24,
+      "lemma": "interval",
+      "status": "included",
+      "senseIds": [
+        "interval-n"
+      ]
+    },
+    {
+      "rank": 25,
+      "lemma": "discourse",
+      "status": "included",
+      "senseIds": [
+        "discourse-n"
+      ]
+    },
+    {
+      "rank": 26,
+      "lemma": "finite",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 27,
+      "lemma": "stimulus",
+      "status": "included",
+      "senseIds": [
+        "stimulus-n"
+      ]
+    },
+    {
+      "rank": 28,
+      "lemma": "vector",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 29,
+      "lemma": "electron",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 30,
+      "lemma": "receptor",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 31,
+      "lemma": "theorem",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 32,
+      "lemma": "algorithm",
+      "status": "included",
+      "senseIds": [
+        "algorithm-n"
+      ]
+    },
+    {
+      "rank": 33,
+      "lemma": "fluid",
+      "status": "included",
+      "senseIds": [
+        "fluid-n"
+      ]
+    },
+    {
+      "rank": 34,
+      "lemma": "developmental",
+      "status": "included",
+      "senseIds": [
+        "developmental-adj"
+      ]
+    },
+    {
+      "rank": 35,
+      "lemma": "bound",
+      "status": "included",
+      "senseIds": [
+        "bound-adj"
+      ]
+    },
+    {
+      "rank": 36,
+      "lemma": "molecular",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 37,
+      "lemma": "transformation",
+      "status": "included",
+      "senseIds": [
+        "transformation-n"
+      ]
+    },
+    {
+      "rank": 38,
+      "lemma": "spatial",
+      "status": "included",
+      "senseIds": [
+        "spatial-adj"
+      ]
+    },
+    {
+      "rank": 39,
+      "lemma": "coefficient",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 40,
+      "lemma": "translation",
+      "status": "included",
+      "senseIds": [
+        "translation-n"
+      ]
+    },
+    {
+      "rank": 41,
+      "lemma": "membrane",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 42,
+      "lemma": "neuron",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 43,
+      "lemma": "simulation",
+      "status": "included",
+      "senseIds": [
+        "simulation-n"
+      ]
+    },
+    {
+      "rank": 44,
+      "lemma": "lexical",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 45,
+      "lemma": "regime",
+      "status": "included",
+      "senseIds": [
+        "regime-n"
+      ]
+    },
+    {
+      "rank": 46,
+      "lemma": "variance",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 47,
+      "lemma": "molecule",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 48,
+      "lemma": "marker",
+      "status": "included",
+      "senseIds": [
+        "marker-n"
+      ]
+    },
+    {
+      "rank": 49,
+      "lemma": "empirical",
+      "status": "included",
+      "senseIds": [
+        "empirical-adj"
+      ]
+    },
+    {
+      "rank": 50,
+      "lemma": "robot",
+      "status": "included",
+      "senseIds": [
+        "robot-n"
+      ]
+    },
+    {
+      "rank": 51,
+      "lemma": "statistical",
+      "status": "included",
+      "senseIds": [
+        "statistical-adj"
+      ]
+    },
+    {
+      "rank": 52,
+      "lemma": "vowel",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 53,
+      "lemma": "equilibrium",
+      "status": "included",
+      "senseIds": [
+        "equilibrium-n"
+      ]
+    },
+    {
+      "rank": 54,
+      "lemma": "intensity",
+      "status": "included",
+      "senseIds": [
+        "intensity-n"
+      ]
+    },
+    {
+      "rank": 55,
+      "lemma": "regression",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 56,
+      "lemma": "diagnosis",
+      "status": "included",
+      "senseIds": [
+        "diagnosis-n"
+      ]
+    },
+    {
+      "rank": 57,
+      "lemma": "identification",
+      "status": "included",
+      "senseIds": [
+        "identification-n"
+      ]
+    },
+    {
+      "rank": 58,
+      "lemma": "node",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 59,
+      "lemma": "partial",
+      "status": "included",
+      "senseIds": [
+        "partial-adj"
+      ]
+    },
+    {
+      "rank": 60,
+      "lemma": "correlate",
+      "status": "included",
+      "senseIds": [
+        "correlate-v"
+      ]
+    }
+  ],
+  "senses": [
+    {
+      "id": "repertoire-n",
+      "lemma": "repertoire",
+      "pos": "noun",
+      "example": "The street singer in Lucerne has a repertoire of forty folk songs."
+    },
+    {
+      "id": "obtain-v",
+      "lemma": "obtain",
+      "pos": "verb",
+      "example": "You can obtain a mountain pass at the station office."
+    },
+    {
+      "id": "distribution-n",
+      "lemma": "distribution",
+      "pos": "noun",
+      "example": "The distribution of rain across the valleys is very uneven."
+    },
+    {
+      "id": "parameter-n",
+      "lemma": "parameter",
+      "pos": "noun",
+      "example": "Time and cost are the two main parameters of our plan."
+    },
+    {
+      "id": "aspect-n",
+      "lemma": "aspect",
+      "pos": "noun",
+      "example": "One aspect of mountain life is the long, quiet winter."
+    },
+    {
+      "id": "dynamic-adj",
+      "lemma": "dynamic",
+      "pos": "adjective",
+      "example": "Basel is a dynamic city, always changing and full of energy."
+    },
+    {
+      "id": "impact-n",
+      "lemma": "impact",
+      "pos": "noun",
+      "example": "The landslide had a big impact on the village."
+    },
+    {
+      "id": "domain-n",
+      "lemma": "domain",
+      "pos": "noun",
+      "example": "Repairing watches is the domain of Herr Keller."
+    },
+    {
+      "id": "publish-v",
+      "lemma": "publish",
+      "pos": "verb",
+      "example": "The museum will publish the old journal next spring."
+    },
+    {
+      "id": "denote-v",
+      "lemma": "denote",
+      "pos": "verb",
+      "example": "On this map, a blue line denotes a river."
+    },
+    {
+      "id": "authority-n",
+      "lemma": "authority",
+      "pos": "noun",
+      "example": "The local authority closed the pass because of snow."
+    },
+    {
+      "id": "graph-n",
+      "lemma": "graph",
+      "pos": "noun",
+      "example": "The graph shows how the temperature falls with height."
+    },
+    {
+      "id": "correlation-n",
+      "lemma": "correlation",
+      "pos": "noun",
+      "example": "There is a correlation between snowfall and train delays."
+    },
+    {
+      "id": "induce-v",
+      "lemma": "induce",
+      "pos": "verb",
+      "example": "The thin mountain air can induce headaches."
+    },
+    {
+      "id": "interval-n",
+      "lemma": "interval",
+      "pos": "noun",
+      "example": "There is a ten-minute interval between trains."
+    },
+    {
+      "id": "discourse-n",
+      "lemma": "discourse",
+      "pos": "noun",
+      "example": "The discourse about the new cable car was polite."
+    },
+    {
+      "id": "stimulus-n",
+      "lemma": "stimulus",
+      "pos": "noun",
+      "example": "The sound of the bell was a stimulus: the cows walked to the barn."
+    },
+    {
+      "id": "algorithm-n",
+      "lemma": "algorithm",
+      "pos": "noun",
+      "example": "The ticket machine uses an algorithm to find the cheapest route."
+    },
+    {
+      "id": "fluid-n",
+      "lemma": "fluid",
+      "pos": "noun",
+      "example": "The watchmaker adds a drop of fluid to the machinery."
+    },
+    {
+      "id": "bound-adj",
+      "lemma": "bound",
+      "pos": "adjective",
+      "example": "The weather is bound to change before noon."
+    },
+    {
+      "id": "transformation-n",
+      "lemma": "transformation",
+      "pos": "noun",
+      "example": "The transformation of the old mill into a hotel took two years."
+    },
+    {
+      "id": "spatial-adj",
+      "lemma": "spatial",
+      "pos": "adjective",
+      "example": "Reading a map takes good spatial thinking."
+    },
+    {
+      "id": "translation-n",
+      "lemma": "translation",
+      "pos": "noun",
+      "example": "The English translation of the journal was printed in Zurich."
+    },
+    {
+      "id": "simulation-n",
+      "lemma": "simulation",
+      "pos": "noun",
+      "example": "The museum has a computer simulation of an avalanche."
+    },
+    {
+      "id": "regime-n",
+      "lemma": "regime",
+      "pos": "noun",
+      "example": "Under the strict regime of the old government, travellers needed special papers."
+    },
+    {
+      "id": "marker-n",
+      "lemma": "marker",
+      "pos": "noun",
+      "example": "A red marker on the tree shows the trail."
+    },
+    {
+      "id": "empirical-adj",
+      "lemma": "empirical",
+      "pos": "adjective",
+      "example": "The guide's advice rests on empirical evidence from many winters."
+    },
+    {
+      "id": "robot-n",
+      "lemma": "robot",
+      "pos": "noun",
+      "example": "A small robot serves coffee at the station café."
+    },
+    {
+      "id": "equilibrium-n",
+      "lemma": "equilibrium",
+      "pos": "noun",
+      "example": "The boat regained its equilibrium after the wave passed."
+    },
+    {
+      "id": "intensity-n",
+      "lemma": "intensity",
+      "pos": "noun",
+      "example": "The intensity of the sun at high altitude surprised her."
+    },
+    {
+      "id": "diagnosis-n",
+      "lemma": "diagnosis",
+      "pos": "noun",
+      "example": "The doctor's diagnosis was simple: a sprained ankle."
+    },
+    {
+      "id": "identification-n",
+      "lemma": "identification",
+      "pos": "noun",
+      "example": "Please show identification at the border."
+    },
+    {
+      "id": "partial-adj",
+      "lemma": "partial",
+      "pos": "adjective",
+      "example": "The view was only partial because of the fog."
+    },
+    {
+      "id": "correlate-v",
+      "lemma": "correlate",
+      "pos": "verb",
+      "example": "Snowfall seems to correlate with the number of skiers."
+    },
+    {
+      "id": "developmental-adj",
+      "lemma": "developmental",
+      "pos": "adjective",
+      "example": "The school studies the developmental stages of young children."
+    },
+    {
+      "id": "statistical-adj",
+      "lemma": "statistical",
+      "pos": "adjective",
+      "example": "The statistical data show that most visitors come in July."
+    }
+  ],
+  "rules": [],
+  "exercises": [
+    {
+      "id": "ch-b06-repertoire-n-1",
+      "version": 1,
+      "senseIds": [
+        "repertoire-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "repertoire-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The hotel pianist can play a huge ___ of songs without any sheet music. (all the pieces a performer knows) Starts with \"r\".",
+      "acceptedAnswers": [
+        "repertoire"
+      ]
+    },
+    {
+      "id": "ch-b06-repertoire-n-2",
+      "version": 1,
+      "senseIds": [
+        "repertoire-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "repertoire-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Lena's accordion ___ includes waltzes, marches and slow mountain songs.",
+      "options": [
+        "repertoire",
+        "souvenir",
+        "platform",
+        "ticket"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-b06-repertoire-n-3",
+      "version": 1,
+      "senseIds": [
+        "repertoire-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "repertoire-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "In Lucerne the traveller heard a street singer. She seemed to know every folk song in the valley. Her repertoire stretched from lullabies to rowdy drinking songs. A small crowd gathered to listen.",
+      "prompt": "What does the passage say about the singer's repertoire?",
+      "options": [
+        "It was limited to lullabies.",
+        "It included many different kinds of songs.",
+        "It was written in a notebook she carried.",
+        "It changed every evening because of the crowd."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 98,
+        "end": 162
+      }
+    },
+    {
+      "id": "ch-b06-obtain-v-1",
+      "version": 1,
+      "senseIds": [
+        "obtain-v"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "obtain-v-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "At the station office you can ___ a ticket for the glacier train. (to get something by asking or paying) Starts with \"o\".",
+      "acceptedAnswers": [
+        "obtain"
+      ]
+    },
+    {
+      "id": "ch-b06-obtain-v-2",
+      "version": 1,
+      "senseIds": [
+        "obtain-v"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "obtain-v-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "To ___ a hiking permit, visitors must fill in a form at the village office.",
+      "options": [
+        "avoid",
+        "obtain",
+        "delay",
+        "praise"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-b06-obtain-v-3",
+      "version": 1,
+      "senseIds": [
+        "obtain-v"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "obtain-v-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The traveller's journal said that skis could not be bought in the village. Visitors had to obtain them from a shop in the next town. The journey took half a day by sledge. She decided to walk instead.",
+      "prompt": "How could visitors get skis, according to the passage?",
+      "options": [
+        "They could buy them in the village.",
+        "They could borrow them from the guide.",
+        "They had to get them from a shop in another town.",
+        "They were delivered to the village by sledge."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 75,
+        "end": 132
+      }
+    },
+    {
+      "id": "ch-b06-distribution-n-1",
+      "version": 1,
+      "senseIds": [
+        "distribution-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "distribution-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The uneven ___ of rain across the valleys means the south is dry and the north is wet. (the way something is spread over an area) Starts with \"d\".",
+      "acceptedAnswers": [
+        "distribution"
+      ]
+    },
+    {
+      "id": "ch-b06-distribution-n-2",
+      "version": 1,
+      "senseIds": [
+        "distribution-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "distribution-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The ___ of snow was uneven: the north slope was buried, but the south slope was almost bare.",
+      "options": [
+        "collection",
+        "invention",
+        "distribution",
+        "decision"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-b06-distribution-n-3",
+      "version": 1,
+      "senseIds": [
+        "distribution-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "distribution-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The museum in Bern has a map showing where cheese factories are found. Most are in the east, and only a few stand in the west. This uneven distribution surprised the traveller. She wrote it down in her journal.",
+      "prompt": "What surprised the traveller about the map?",
+      "options": [
+        "There were no factories in the east.",
+        "The map had been drawn by hand.",
+        "The factories were all close to the museum.",
+        "The factories were spread unevenly across the country."
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 71,
+        "end": 126
+      }
+    },
+    {
+      "id": "ch-b06-parameter-n-1",
+      "version": 1,
+      "senseIds": [
+        "parameter-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "parameter-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "Time and money are the two main ___ of our trip: we have five days and three hundred francs. (limits or factors that shape a plan) Starts with \"p\".",
+      "acceptedAnswers": [
+        "parameters"
+      ]
+    },
+    {
+      "id": "ch-b06-parameter-n-2",
+      "version": 1,
+      "senseIds": [
+        "parameter-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "parameter-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The watchmaker said that the key ___ of a good watch are accuracy, size and strength.",
+      "options": [
+        "passengers",
+        "pastures",
+        "parcels",
+        "parameters"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "ch-b06-parameter-n-3",
+      "version": 1,
+      "senseIds": [
+        "parameter-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "parameter-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The guide set three parameters for the day's walk: it had to be under ten kilometres, finish before dark, and avoid the steep ridge. Anna checked the map. Only one path fitted all three limits.",
+      "prompt": "What was true of the path Anna chose?",
+      "options": [
+        "It met all of the guide's conditions.",
+        "It was the steepest route.",
+        "It was longer than ten kilometres.",
+        "It ended after dark."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 155,
+        "end": 193
+      }
+    },
+    {
+      "id": "ch-b06-aspect-n-1",
+      "version": 1,
+      "senseIds": [
+        "aspect-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "aspect-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "Cost is only one ___ of the plan; the weather is another. (one particular part or feature of a situation) Starts with \"a\".",
+      "acceptedAnswers": [
+        "aspect"
+      ]
+    },
+    {
+      "id": "ch-b06-aspect-n-2",
+      "version": 1,
+      "senseIds": [
+        "aspect-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "aspect-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Weather is an important ___ of travel in the Alps, but not the only one.",
+      "options": [
+        "aspect",
+        "argument",
+        "anchor",
+        "accident"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-b06-aspect-n-3",
+      "version": 1,
+      "senseIds": [
+        "aspect-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "aspect-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The journal describes Zermatt in great detail. One aspect that interested the writer most was the way villagers prepared for winter. Every house had a store of wood, and every family kept dried meat. Tourists rarely noticed such things.",
+      "prompt": "What interested the writer most about Zermatt?",
+      "options": [
+        "How many tourists visited.",
+        "How the villagers got ready for winter.",
+        "The size of the houses.",
+        "The price of dried meat."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 47,
+        "end": 132
+      }
+    },
+    {
+      "id": "ch-b06-dynamic-adj-1",
+      "version": 1,
+      "senseIds": [
+        "dynamic-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "dynamic-adj-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The new tourism director is young and ___, full of energy and fresh ideas. (always active and changing) Starts with \"d\".",
+      "acceptedAnswers": [
+        "dynamic"
+      ]
+    },
+    {
+      "id": "ch-b06-dynamic-adj-2",
+      "version": 1,
+      "senseIds": [
+        "dynamic-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "dynamic-adj-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The harbour on Lake Geneva is a ___ place: new shops open and old ones close every month.",
+      "options": [
+        "stable",
+        "dynamic",
+        "empty",
+        "narrow"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-b06-dynamic-adj-3",
+      "version": 1,
+      "senseIds": [
+        "dynamic-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "dynamic-adj-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The journal's author called Basel a sleepy river town. When the young traveller arrived, she found a dynamic city with new galleries and busy cafés. Students filled the bridges in the evening. She wondered what the author would think.",
+      "prompt": "How did the traveller find Basel?",
+      "options": [
+        "Quiet and sleepy, as in the journal.",
+        "Empty in the evening.",
+        "Full of energy and change.",
+        "Closed for the season."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 55,
+        "end": 148
+      }
+    },
+    {
+      "id": "ch-b06-impact-n-1",
+      "version": 1,
+      "senseIds": [
+        "impact-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "impact-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The closing of the bridge had a serious ___ on local shops. (a strong effect) Starts with \"i\".",
+      "acceptedAnswers": [
+        "impact"
+      ]
+    },
+    {
+      "id": "ch-b06-impact-n-2",
+      "version": 1,
+      "senseIds": [
+        "impact-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "impact-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The new tunnel had a huge ___ on the village: more visitors came, and the old inn grew busy.",
+      "options": [
+        "insurance",
+        "island",
+        "impact",
+        "instrument"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-b06-impact-n-3",
+      "version": 1,
+      "senseIds": [
+        "impact-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "impact-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "In 1890 the railway reached the village of Andermatt. Before that, the journey from the lake took two days. The railway had a great impact on trade, because farmers could sell cheese in the city within hours. Soon the village doubled in size.",
+      "prompt": "How did the railway change life in the village?",
+      "options": [
+        "It made the journey to the lake longer.",
+        "It forced farmers to stop making cheese.",
+        "It reduced trade with the city.",
+        "It let farmers sell their goods quickly, and trade grew."
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 108,
+        "end": 208
+      }
+    },
+    {
+      "id": "ch-b06-domain-n-1",
+      "version": 1,
+      "senseIds": [
+        "domain-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "domain-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "Cheese-making is the ___ of the village dairy; the baker never touches it. (an area of knowledge or responsibility) Starts with \"d\".",
+      "acceptedAnswers": [
+        "domain"
+      ]
+    },
+    {
+      "id": "ch-b06-domain-n-2",
+      "version": 1,
+      "senseIds": [
+        "domain-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "domain-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Repairing watches is Herr Keller's ___, but he knows nothing about boats.",
+      "options": [
+        "dozen",
+        "dealer",
+        "delay",
+        "domain"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "ch-b06-domain-n-3",
+      "version": 1,
+      "senseIds": [
+        "domain-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "domain-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The watchmaker welcomed the traveller into his workshop. Small springs and wheels covered the table. \"Time is my domain,\" he said, \"but I know little about trains.\" She smiled and asked him to explain how a spring drives the hands.",
+      "prompt": "What does the watchmaker mean?",
+      "options": [
+        "Measuring time is the area he knows best.",
+        "He owns the whole village.",
+        "He is always late.",
+        "He dislikes watches."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 101,
+        "end": 164
+      }
+    },
+    {
+      "id": "ch-b06-publish-v-1",
+      "version": 1,
+      "senseIds": [
+        "publish-v"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "publish-v-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The museum plans to ___ the journal as a printed book next spring. (to print and release for the public) Starts with \"p\".",
+      "acceptedAnswers": [
+        "publish"
+      ]
+    },
+    {
+      "id": "ch-b06-publish-v-2",
+      "version": 1,
+      "senseIds": [
+        "publish-v"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "publish-v-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "A small Lucerne company decided to ___ the traveller's letters as a book.",
+      "options": [
+        "publish",
+        "pretend",
+        "punish",
+        "polish"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-b06-publish-v-3",
+      "version": 1,
+      "senseIds": [
+        "publish-v"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "publish-v-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The English writer's journal lay unread in an attic for decades. Then a Zurich press asked to publish it, and it became a bestseller. Readers loved the drawings of lakes and trains.",
+      "prompt": "What happened to the journal after the press became interested?",
+      "options": [
+        "It was lost in a fire.",
+        "It was printed for the public and sold very well.",
+        "It stayed in the attic.",
+        "The writer rewrote it."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 65,
+        "end": 133
+      }
+    },
+    {
+      "id": "ch-b06-denote-v-1",
+      "version": 1,
+      "senseIds": [
+        "denote-v"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "denote-v-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "On the map, a red cross is used to ___ a mountain hut. (to be a sign of something) Starts with \"d\".",
+      "acceptedAnswers": [
+        "denote"
+      ]
+    },
+    {
+      "id": "ch-b06-denote-v-2",
+      "version": 1,
+      "senseIds": [
+        "denote-v"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "denote-v-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "On the trail map, a small triangle ___ a mountain peak.",
+      "options": [
+        "depends",
+        "denotes",
+        "deserves",
+        "divides"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-b06-denote-v-3",
+      "version": 1,
+      "senseIds": [
+        "denote-v"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "denote-v-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The traveller unfolded the old map. A dotted line denoted a footpath, while a solid line showed a road. A tiny bell marked a church. She followed the dotted line toward the lake.",
+      "prompt": "What did the dotted line on the map stand for?",
+      "options": [
+        "A road.",
+        "A church.",
+        "A footpath.",
+        "The lake."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 36,
+        "end": 103
+      }
+    },
+    {
+      "id": "ch-b06-authority-n-1",
+      "version": 1,
+      "senseIds": [
+        "authority-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "authority-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The local ___ closed the mountain road because of snow. (the official body in charge) Starts with \"a\".",
+      "acceptedAnswers": [
+        "authority",
+        "authorities"
+      ]
+    },
+    {
+      "id": "ch-b06-authority-n-2",
+      "version": 1,
+      "senseIds": [
+        "authority-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "authority-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Only the park ___ can give permission to camp beside the lake.",
+      "options": [
+        "audience",
+        "ancestor",
+        "authority",
+        "average"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-b06-authority-n-3",
+      "version": 1,
+      "senseIds": [
+        "authority-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "authority-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "A notice on the station wall said that the lake path was closed. It was signed by the cantonal authority, which is responsible for safety on public paths. Hikers must use the road until further notice. The traveller took the bus.",
+      "prompt": "Who closed the lake path?",
+      "options": [
+        "The bus company.",
+        "A group of hikers.",
+        "The station staff.",
+        "The official body responsible for safety."
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 65,
+        "end": 154
+      }
+    },
+    {
+      "id": "ch-b06-graph-n-1",
+      "version": 1,
+      "senseIds": [
+        "graph-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "graph-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The museum had a ___ of temperatures through the year, with months along the bottom. (a diagram showing how numbers change) Starts with \"g\".",
+      "acceptedAnswers": [
+        "graph"
+      ]
+    },
+    {
+      "id": "ch-b06-graph-n-2",
+      "version": 1,
+      "senseIds": [
+        "graph-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "graph-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The line on the ___ shows that rainfall peaks in July.",
+      "options": [
+        "glacier",
+        "gallery",
+        "garden",
+        "graph"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "ch-b06-graph-n-3",
+      "version": 1,
+      "senseIds": [
+        "graph-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "graph-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "In the museum of weather, a large graph hung on the wall. The horizontal axis showed months, and the vertical axis showed snowfall in centimetres. The line climbed to its highest point in January and dropped by April. The traveller realised why the passes close in winter.",
+      "prompt": "When did snowfall reach its peak?",
+      "options": [
+        "In January.",
+        "In April.",
+        "In July.",
+        "It was the same all year."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 147,
+        "end": 217
+      }
+    },
+    {
+      "id": "ch-b06-correlation-n-1",
+      "version": 1,
+      "senseIds": [
+        "correlation-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "correlation-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "Researchers found a strong ___ between a village's height and its yearly snowfall. (a link between two things that change together) Starts with \"c\".",
+      "acceptedAnswers": [
+        "correlation"
+      ]
+    },
+    {
+      "id": "ch-b06-correlation-n-2",
+      "version": 1,
+      "senseIds": [
+        "correlation-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "correlation-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The guide noticed a ___ between warm evenings and crowded lakeside cafés: the warmer it was, the fuller they were.",
+      "options": [
+        "correlation",
+        "collision",
+        "competition",
+        "collection"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-b06-correlation-n-3",
+      "version": 1,
+      "senseIds": [
+        "correlation-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "correlation-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The hotel manager kept careful records. In every year, the more it snowed in December, the more guests booked rooms for January. He called this a clear correlation, though he admitted he did not know the reason. The traveller thought of skiers.",
+      "prompt": "What did the manager find in his records?",
+      "options": [
+        "Guests booked fewer rooms when it snowed.",
+        "Heavier snow in December went with more January bookings.",
+        "Snow made guests cancel their rooms.",
+        "He knew exactly why guests came."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 40,
+        "end": 128
+      }
+    },
+    {
+      "id": "ch-b06-induce-v-1",
+      "version": 1,
+      "senseIds": [
+        "induce-v"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "induce-v-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "High altitude can ___ headaches in some visitors. (to cause something to happen) Starts with \"i\".",
+      "acceptedAnswers": [
+        "induce"
+      ]
+    },
+    {
+      "id": "ch-b06-induce-v-2",
+      "version": 1,
+      "senseIds": [
+        "induce-v"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "induce-v-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Travelling quickly to a high altitude can ___ headaches in some visitors.",
+      "options": [
+        "inspect",
+        "induce",
+        "insist",
+        "inform"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-b06-induce-v-3",
+      "version": 1,
+      "senseIds": [
+        "induce-v"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "induce-v-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The doctor in Davos warned visitors about the altitude. Rapid ascent can induce headaches and tiredness, he said. He advised them to rest for a day before climbing higher. The traveller followed his advice and spent the afternoon reading.",
+      "prompt": "What can climbing too fast cause, according to the doctor?",
+      "options": [
+        "Hunger and thirst.",
+        "Cold and snow.",
+        "Headaches and tiredness.",
+        "Loss of voice."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 56,
+        "end": 113
+      }
+    },
+    {
+      "id": "ch-b06-interval-n-1",
+      "version": 1,
+      "senseIds": [
+        "interval-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "interval-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The concert had a twenty-minute ___ in the middle, so everyone went for tea. (a gap in time between two parts of an event) Starts with \"i\".",
+      "acceptedAnswers": [
+        "interval"
+      ]
+    },
+    {
+      "id": "ch-b06-interval-n-2",
+      "version": 1,
+      "senseIds": [
+        "interval-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "interval-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Trains to the lake leave at regular ___ of thirty minutes.",
+      "options": [
+        "invitations",
+        "instruments",
+        "intervals",
+        "insects"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-b06-interval-n-3",
+      "version": 1,
+      "senseIds": [
+        "interval-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "interval-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The mountain railway timetable is simple. A train leaves the valley station every hour, and the interval between trains never changes. The last train down leaves at six. The traveller decided to take the five o'clock train.",
+      "prompt": "How often do trains leave the valley station?",
+      "options": [
+        "Twice an hour.",
+        "Once every two hours.",
+        "Only in the morning.",
+        "Once an hour."
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 42,
+        "end": 134
+      }
+    },
+    {
+      "id": "ch-b06-discourse-n-1",
+      "version": 1,
+      "senseIds": [
+        "discourse-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "discourse-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "Public ___ about the new railway filled the newspapers for months. (serious written or spoken discussion of a subject) Starts with \"d\".",
+      "acceptedAnswers": [
+        "discourse"
+      ]
+    },
+    {
+      "id": "ch-b06-discourse-n-2",
+      "version": 1,
+      "senseIds": [
+        "discourse-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "discourse-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "At the town meeting, the ___ about the new road was calm and respectful, although opinions differed.",
+      "options": [
+        "discount",
+        "disaster",
+        "distance",
+        "discourse"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "ch-b06-discourse-n-3",
+      "version": 1,
+      "senseIds": [
+        "discourse-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "discourse-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The village held a meeting about the new cable car. Everyone was allowed to speak, and the discourse remained polite, even when opinions differed. The mayor thanked the villagers for their respect. The traveller took notes.",
+      "prompt": "How was the discussion at the meeting?",
+      "options": [
+        "Polite, even though people disagreed.",
+        "Angry and noisy.",
+        "Very short, because few people spoke.",
+        "Silent, because nobody spoke."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 52,
+        "end": 146
+      }
+    },
+    {
+      "id": "ch-b06-stimulus-n-1",
+      "version": 1,
+      "senseIds": [
+        "stimulus-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "stimulus-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The ringing bell was a ___ that made the cows walk to the barn. (something that causes a reaction) Starts with \"s\".",
+      "acceptedAnswers": [
+        "stimulus"
+      ]
+    },
+    {
+      "id": "ch-b06-stimulus-n-2",
+      "version": 1,
+      "senseIds": [
+        "stimulus-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "stimulus-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The loud church bell acted as a ___: the pigeons flew up at once.",
+      "options": [
+        "stimulus",
+        "solution",
+        "strategy",
+        "souvenir"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-b06-stimulus-n-3",
+      "version": 1,
+      "senseIds": [
+        "stimulus-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "stimulus-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "A scientist at the Zurich museum showed the traveller a simple experiment. When a light flashed, the fish in the tank swam toward the corner where food usually appeared. The light was the stimulus, and the swimming was the response. The traveller laughed and tried the experiment herself.",
+      "prompt": "What was the stimulus in the experiment?",
+      "options": [
+        "The swimming of the fish.",
+        "The flash of light.",
+        "The food in the corner.",
+        "The visit to the museum."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 170,
+        "end": 232
+      }
+    },
+    {
+      "id": "ch-b06-algorithm-n-1",
+      "version": 1,
+      "senseIds": [
+        "algorithm-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "algorithm-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The app follows a clear step-by-step ___ to find the fastest connection. (a set of steps for solving a problem) Starts with \"a\".",
+      "acceptedAnswers": [
+        "algorithm"
+      ]
+    },
+    {
+      "id": "ch-b06-algorithm-n-2",
+      "version": 1,
+      "senseIds": [
+        "algorithm-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "algorithm-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The booking app uses an ___ to find the cheapest route between Geneva and Bern.",
+      "options": [
+        "alphabet",
+        "algorithm",
+        "altitude",
+        "ambulance"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-b06-algorithm-n-3",
+      "version": 1,
+      "senseIds": [
+        "algorithm-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "algorithm-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "Beside the lake, a student showed the traveller a route-planning app. It used an algorithm: first it listed every train, then it removed those that were too slow, and finally it chose the cheapest. The traveller was impressed by how simply it worked. She booked the ticket.",
+      "prompt": "What does the app do first?",
+      "options": [
+        "It chooses the cheapest ticket.",
+        "It removes the slow trains.",
+        "It lists every train.",
+        "It books the ticket."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 70,
+        "end": 197
+      }
+    },
+    {
+      "id": "ch-b06-fluid-n-1",
+      "version": 1,
+      "senseIds": [
+        "fluid-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "fluid-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "Water, oil and milk are all ___; they flow and take the shape of their container. (substances that flow) Starts with \"f\".",
+      "acceptedAnswers": [
+        "fluids"
+      ]
+    },
+    {
+      "id": "ch-b06-fluid-n-2",
+      "version": 1,
+      "senseIds": [
+        "fluid-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "fluid-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The mechanic added a special ___ to the brakes of the mountain train.",
+      "options": [
+        "fabric",
+        "fence",
+        "fluid",
+        "feather"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-b06-fluid-n-3",
+      "version": 1,
+      "senseIds": [
+        "fluid-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "fluid-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The mountain train has brakes that work with a fluid. When the driver presses the pedal, the fluid pushes against the brake, and the train slows. Without enough fluid, the brakes would fail. A mechanic checks it every morning.",
+      "prompt": "Why does the mechanic check the fluid?",
+      "options": [
+        "It makes the train faster.",
+        "It keeps the windows clean.",
+        "Passengers drink it.",
+        "The brakes need enough of it to work."
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 146,
+        "end": 190
+      }
+    },
+    {
+      "id": "ch-b06-bound-adj-1",
+      "version": 1,
+      "senseIds": [
+        "bound-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "bound-adj-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "Dark clouds over the lake mean that it is ___ to rain. (certain) Starts with \"b\".",
+      "acceptedAnswers": [
+        "bound"
+      ]
+    },
+    {
+      "id": "ch-b06-bound-adj-2",
+      "version": 1,
+      "senseIds": [
+        "bound-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "bound-adj-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "With so many visitors this summer, the narrow path is ___ to be crowded.",
+      "options": [
+        "eager",
+        "pleased",
+        "ashamed",
+        "bound"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "ch-b06-bound-adj-3",
+      "version": 1,
+      "senseIds": [
+        "bound-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "bound-adj-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The traveller read that the pass often closes in October. It was already the second of November, and snow lay on the road. The bus driver shrugged. \"The road is bound to be closed,\" he said, \"so we must take the tunnel.\"",
+      "prompt": "What does the driver think about the road?",
+      "options": [
+        "He is sure it will be closed.",
+        "He hopes it will open soon.",
+        "He thinks the tunnel is dangerous.",
+        "He believes the road is open."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 148,
+        "end": 220
+      }
+    },
+    {
+      "id": "ch-b06-transformation-n-1",
+      "version": 1,
+      "senseIds": [
+        "transformation-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "transformation-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The ___ of the old mill into a hotel took two years. (a complete change in form or appearance) Starts with \"t\".",
+      "acceptedAnswers": [
+        "transformation"
+      ]
+    },
+    {
+      "id": "ch-b06-transformation-n-2",
+      "version": 1,
+      "senseIds": [
+        "transformation-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "transformation-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The ___ of the dull grey town into a bright festival site amazed the visitors.",
+      "options": [
+        "transformation",
+        "translation",
+        "transaction",
+        "transport"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-b06-transformation-n-3",
+      "version": 1,
+      "senseIds": [
+        "transformation-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "transformation-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The journal showed a drawing of an old textile mill beside the river. The traveller found the same building today, but it was now a hotel with a glass roof. The transformation was complete: only the chimney remained. She booked a room beneath the old chimney.",
+      "prompt": "What remains of the old mill?",
+      "options": [
+        "The textile machines.",
+        "Only the chimney.",
+        "The glass roof.",
+        "The river wheel."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 157,
+        "end": 216
+      }
+    },
+    {
+      "id": "ch-b06-spatial-adj-1",
+      "version": 1,
+      "senseIds": [
+        "spatial-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "spatial-adj-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "Pilots and mapmakers need strong ___ skills: the ability to imagine objects and places in space. (relating to space) Starts with \"s\".",
+      "acceptedAnswers": [
+        "spatial"
+      ]
+    },
+    {
+      "id": "ch-b06-spatial-adj-2",
+      "version": 1,
+      "senseIds": [
+        "spatial-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "spatial-adj-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Reading a mountain map takes good ___ awareness: you must imagine how flat lines become hills.",
+      "options": [
+        "seasonal",
+        "spatial",
+        "spiral",
+        "sudden"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-b06-spatial-adj-3",
+      "version": 1,
+      "senseIds": [
+        "spatial-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "spatial-adj-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The museum's puzzle room tested spatial thinking. Visitors had to fit wooden pieces into a box without looking at the picture. Marta found it easy, because she had spent years reading maps. Her brother, however, kept turning the pieces the wrong way.",
+      "prompt": "Why did Marta find the puzzle easy?",
+      "options": [
+        "She looked at the picture.",
+        "She had built the box.",
+        "Reading maps had trained her to imagine shapes in space.",
+        "Her brother helped her."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 127,
+        "end": 189
+      }
+    },
+    {
+      "id": "ch-b06-translation-n-1",
+      "version": 1,
+      "senseIds": [
+        "translation-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "translation-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "She read the journal in an English ___ because she did not speak German. (text changed from one language into another) Starts with \"t\".",
+      "acceptedAnswers": [
+        "translation"
+      ]
+    },
+    {
+      "id": "ch-b06-translation-n-2",
+      "version": 1,
+      "senseIds": [
+        "translation-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "translation-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The menu has an English ___ beneath each German dish name.",
+      "options": [
+        "transaction",
+        "transformation",
+        "translation",
+        "transition"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-b06-translation-n-3",
+      "version": 1,
+      "senseIds": [
+        "translation-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "translation-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The village museum kept a German diary from 1850. The curator had written an English translation next to each page. The traveller compared them and found one mistake: the word for \"pass\" had been translated as \"ticket\". She told the curator, who thanked her.",
+      "prompt": "What mistake did the traveller find?",
+      "options": [
+        "A page was missing from the diary.",
+        "The date of the diary was wrong.",
+        "The curator forgot to translate it.",
+        "A German word had been given the wrong English meaning."
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 116,
+        "end": 219
+      }
+    },
+    {
+      "id": "ch-b06-simulation-n-1",
+      "version": 1,
+      "senseIds": [
+        "simulation-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "simulation-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "Pilots practise in a flight ___ that copies real flying without leaving the ground. (an imitation of a real situation) Starts with \"s\".",
+      "acceptedAnswers": [
+        "simulation"
+      ]
+    },
+    {
+      "id": "ch-b06-simulation-n-2",
+      "version": 1,
+      "senseIds": [
+        "simulation-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "simulation-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the safety centre, a computer ___ shows how an avalanche moves down a slope.",
+      "options": [
+        "sensation",
+        "situation",
+        "solution",
+        "simulation"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "ch-b06-simulation-n-3",
+      "version": 1,
+      "senseIds": [
+        "simulation-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "simulation-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "At the mountain rescue centre, trainees watched a computer simulation of an avalanche. The screen showed snow sliding down a slope and covering a hut, but nobody was in danger. The instructor then explained how to move out of its path.",
+      "prompt": "Why was nobody in danger?",
+      "options": [
+        "The avalanche was only an imitation on a screen.",
+        "The trainees had left the hut.",
+        "The snow had melted.",
+        "The instructor stopped the avalanche."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 87,
+        "end": 176
+      }
+    },
+    {
+      "id": "ch-b06-regime-n-1",
+      "version": 1,
+      "senseIds": [
+        "regime-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "regime-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The old ___ closed the borders, and travellers needed special papers. (a government or system in power) Starts with \"r\".",
+      "acceptedAnswers": [
+        "regime"
+      ]
+    },
+    {
+      "id": "ch-b06-regime-n-2",
+      "version": 1,
+      "senseIds": [
+        "regime-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "regime-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Under the strict ___ of the old government, travellers needed special papers to cross the border.",
+      "options": [
+        "regime",
+        "region",
+        "recipe",
+        "recess"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-b06-regime-n-3",
+      "version": 1,
+      "senseIds": [
+        "regime-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "regime-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The journal mentions a border town where the writer had to show her papers three times. Under the strict regime of the time, nobody could cross without permission. The traveller found the old checkpoint, now a café. She ordered coffee and read the page again.",
+      "prompt": "Why did the writer show her papers three times?",
+      "options": [
+        "She had lost them earlier.",
+        "The government of the time controlled crossings strictly.",
+        "The town was a tourist attraction.",
+        "The café was closed."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 88,
+        "end": 163
+      }
+    },
+    {
+      "id": "ch-b06-marker-n-1",
+      "version": 1,
+      "senseIds": [
+        "marker-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "marker-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "Red-and-white paint on a rock is a trail ___ that shows hikers the way. (a sign that shows where something is) Starts with \"m\".",
+      "acceptedAnswers": [
+        "marker"
+      ]
+    },
+    {
+      "id": "ch-b06-marker-n-2",
+      "version": 1,
+      "senseIds": [
+        "marker-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "marker-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Follow the yellow ___ painted on the rocks and you will not lose the path.",
+      "options": [
+        "market",
+        "marker",
+        "mirror",
+        "master"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-b06-marker-n-3",
+      "version": 1,
+      "senseIds": [
+        "marker-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "marker-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The footpath above the lake was not shown on the map. Luckily, someone had painted small white stripes on the rocks. The traveller followed each marker until she reached the hut. There, a warm fire was waiting.",
+      "prompt": "How did the traveller find the way?",
+      "options": [
+        "By using the path on the map.",
+        "By asking someone at the hut.",
+        "By following painted stripes on the rocks.",
+        "By following a guide."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 117,
+        "end": 178
+      }
+    },
+    {
+      "id": "ch-b06-empirical-adj-1",
+      "version": 1,
+      "senseIds": [
+        "empirical-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "empirical-adj-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "A claim based on observation and experiment, not just theory, is supported by ___ evidence. (based on observation) Starts with \"e\".",
+      "acceptedAnswers": [
+        "empirical"
+      ]
+    },
+    {
+      "id": "ch-b06-empirical-adj-2",
+      "version": 1,
+      "senseIds": [
+        "empirical-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "empirical-adj-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The doctor does not trust old stories; she wants ___ evidence, collected by careful measurement.",
+      "options": [
+        "emotional",
+        "elegant",
+        "empirical",
+        "enormous"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-b06-empirical-adj-3",
+      "version": 1,
+      "senseIds": [
+        "empirical-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "empirical-adj-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "Old villagers said that swallows flying low meant rain. A young scientist wanted empirical proof, so she counted the swallows and recorded the weather for a whole summer. Her notes showed that rain followed low flying in most cases. The villagers nodded; they had known it all along.",
+      "prompt": "How did the scientist test the saying?",
+      "options": [
+        "She asked the villagers to vote.",
+        "She read an old book.",
+        "She flew a kite.",
+        "She counted swallows and recorded the weather for a summer."
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 56,
+        "end": 170
+      }
+    },
+    {
+      "id": "ch-b06-robot-n-1",
+      "version": 1,
+      "senseIds": [
+        "robot-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "robot-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "A machine that can do tasks by itself, such as carrying coffee to a table, is a ___. (a machine that works automatically) Starts with \"r\".",
+      "acceptedAnswers": [
+        "robot"
+      ]
+    },
+    {
+      "id": "ch-b06-robot-n-2",
+      "version": 1,
+      "senseIds": [
+        "robot-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "robot-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "At the watch museum, a friendly ___ greets visitors and hands out maps.",
+      "options": [
+        "rooster",
+        "rabbit",
+        "referee",
+        "robot"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "ch-b06-robot-n-3",
+      "version": 1,
+      "senseIds": [
+        "robot-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "robot-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The station café had a surprise: a small robot carried the coffee to each table. It moved slowly on wheels and stopped whenever someone stood in its way. The traveller laughed when it brought her a cup with a tiny paper flag. She left a large tip for the human cook.",
+      "prompt": "What did the robot do when someone stood in its way?",
+      "options": [
+        "It stopped.",
+        "It turned around and left.",
+        "It spilled the coffee.",
+        "It called the cook."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 81,
+        "end": 153
+      }
+    },
+    {
+      "id": "ch-b06-equilibrium-n-1",
+      "version": 1,
+      "senseIds": [
+        "equilibrium-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "equilibrium-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "A tightrope walker must keep her ___, or she will fall. (a state of balance) Starts with \"e\".",
+      "acceptedAnswers": [
+        "equilibrium"
+      ]
+    },
+    {
+      "id": "ch-b06-equilibrium-n-2",
+      "version": 1,
+      "senseIds": [
+        "equilibrium-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "equilibrium-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "After the sudden wave, the little boat slowly regained its ___ and floated level again.",
+      "options": [
+        "equilibrium",
+        "elevation",
+        "expedition",
+        "entrance"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-b06-equilibrium-n-3",
+      "version": 1,
+      "senseIds": [
+        "equilibrium-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "equilibrium-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The ferry rocked in the wind. Passengers held on to the rails, and the captain turned the wheel gently. In a few minutes the boat regained its equilibrium and moved smoothly across the lake. The traveller let go of the rail and smiled.",
+      "prompt": "What happened after a few minutes?",
+      "options": [
+        "The ferry returned to the shore.",
+        "The ferry became steady again.",
+        "The captain left the wheel.",
+        "The wind grew stronger."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 104,
+        "end": 190
+      }
+    },
+    {
+      "id": "ch-b06-intensity-n-1",
+      "version": 1,
+      "senseIds": [
+        "intensity-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "intensity-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "At high altitude, the ___ of the sunlight is much stronger, so you need sun cream. (strength or force) Starts with \"i\".",
+      "acceptedAnswers": [
+        "intensity"
+      ]
+    },
+    {
+      "id": "ch-b06-intensity-n-2",
+      "version": 1,
+      "senseIds": [
+        "intensity-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "intensity-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The ___ of the storm grew until the guide told everyone to go inside.",
+      "options": [
+        "invention",
+        "intensity",
+        "interview",
+        "insurance"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-b06-intensity-n-3",
+      "version": 1,
+      "senseIds": [
+        "intensity-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "intensity-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "At first, the rain over the lake was light. By evening, its intensity had doubled, and the streets turned into streams. Shopkeepers brought sandbags to their doors. The traveller watched from her window and wrote three pages in her journal.",
+      "prompt": "What happened to the rain by evening?",
+      "options": [
+        "It stopped.",
+        "It stayed light.",
+        "It became much stronger.",
+        "It turned to snow."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 44,
+        "end": 119
+      }
+    },
+    {
+      "id": "ch-b06-diagnosis-n-1",
+      "version": 1,
+      "senseIds": [
+        "diagnosis-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "diagnosis-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "After the examination, the doctor gave her ___: it was only a mild cold. (a decision about what illness a person has) Starts with \"d\".",
+      "acceptedAnswers": [
+        "diagnosis"
+      ]
+    },
+    {
+      "id": "ch-b06-diagnosis-n-2",
+      "version": 1,
+      "senseIds": [
+        "diagnosis-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "diagnosis-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The mountain doctor made a quick ___: the traveller had a sprained ankle, not a broken one.",
+      "options": [
+        "discussion",
+        "decoration",
+        "diagnosis",
+        "direction"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-b06-diagnosis-n-3",
+      "version": 1,
+      "senseIds": [
+        "diagnosis-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "diagnosis-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "On the second day, the traveller twisted her ankle. A doctor in the village examined it carefully and gave his diagnosis: a sprain, not a break. He bandaged it and told her to rest for three days. She did not enjoy the news, but she was relieved.",
+      "prompt": "What did the doctor decide?",
+      "options": [
+        "Her ankle was broken.",
+        "She needed an operation.",
+        "She could climb the next day.",
+        "The injury was a sprain."
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 52,
+        "end": 144
+      }
+    },
+    {
+      "id": "ch-b06-identification-n-1",
+      "version": 1,
+      "senseIds": [
+        "identification-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "identification-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "Visitors must show some form of ___, such as a passport, at the hotel desk. (official proof of who you are) Starts with \"i\".",
+      "acceptedAnswers": [
+        "identification"
+      ]
+    },
+    {
+      "id": "ch-b06-identification-n-2",
+      "version": 1,
+      "senseIds": [
+        "identification-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "identification-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The clerk at the hotel asked for ___ before handing over the room key: a passport or an ID card.",
+      "options": [
+        "imagination",
+        "invitation",
+        "instruction",
+        "identification"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "ch-b06-identification-n-3",
+      "version": 1,
+      "senseIds": [
+        "identification-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "identification-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "At the lake hotel, the receptionist asked for identification. The traveller had left her passport in her other bag, so she showed a student card instead. The receptionist checked the photo and nodded. Then she handed over a heavy brass key.",
+      "prompt": "What did the traveller show the receptionist?",
+      "options": [
+        "A student card.",
+        "Her passport.",
+        "A train ticket.",
+        "A photograph of the hotel."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 62,
+        "end": 153
+      }
+    },
+    {
+      "id": "ch-b06-partial-adj-1",
+      "version": 1,
+      "senseIds": [
+        "partial-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "partial-adj-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "Only ___ views of the peak were possible because clouds covered the top. (not complete) Starts with \"p\".",
+      "acceptedAnswers": [
+        "partial"
+      ]
+    },
+    {
+      "id": "ch-b06-partial-adj-2",
+      "version": 1,
+      "senseIds": [
+        "partial-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "partial-adj-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The fog gave us only a ___ view of the lake: we could see the shore but not the far side.",
+      "options": [
+        "partial",
+        "perfect",
+        "popular",
+        "private"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-b06-partial-adj-3",
+      "version": 1,
+      "senseIds": [
+        "partial-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "partial-adj-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The first photograph in the journal was torn. Only a partial image survived: the left half of a church tower and a few roofs. The traveller searched the village until she found the same tower. Standing before it, she could imagine the missing half.",
+      "prompt": "What does the surviving photograph show?",
+      "options": [
+        "The whole church.",
+        "Only part of a church tower and some roofs.",
+        "The right half of the tower.",
+        "A view of the lake."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 46,
+        "end": 125
+      }
+    },
+    {
+      "id": "ch-b06-correlate-v-1",
+      "version": 1,
+      "senseIds": [
+        "correlate-v"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "correlate-v-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "Hotel prices and snowfall tend to ___: when one rises, the other usually rises too. (to be linked by changing together) Starts with \"c\".",
+      "acceptedAnswers": [
+        "correlate"
+      ]
+    },
+    {
+      "id": "ch-b06-correlate-v-2",
+      "version": 1,
+      "senseIds": [
+        "correlate-v"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "correlate-v-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In winter, the number of tourists ___ with the depth of snow: more snow, more visitors.",
+      "options": [
+        "contradicts",
+        "correlates",
+        "collapses",
+        "cancels"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-b06-correlate-v-3",
+      "version": 1,
+      "senseIds": [
+        "correlate-v"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "correlate-v-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "A statistician in Bern studied the village's sales records. She found that ice-cream sales correlate with sunny weather, since both rise in July. She also noted that sales fell on cloudy days. The traveller bought an ice cream to support the research.",
+      "prompt": "What did the statistician find?",
+      "options": [
+        "Cloudy days boosted sales.",
+        "Sales were unrelated to the weather.",
+        "Ice-cream sales rise and fall with the weather.",
+        "Sales were highest in winter."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 60,
+        "end": 145
+      }
+    },
+    {
+      "id": "ch-b06-developmental-adj-1",
+      "version": 1,
+      "senseIds": [
+        "developmental-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "developmental-adj-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "Learning to walk is an important ___ stage in a baby's life. (relating to growth and change over time) Starts with \"d\".",
+      "acceptedAnswers": [
+        "developmental"
+      ]
+    },
+    {
+      "id": "ch-b06-developmental-adj-2",
+      "version": 1,
+      "senseIds": [
+        "developmental-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "developmental-adj-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The school in Lausanne studies the ___ stages of children, from first words to first books.",
+      "options": [
+        "departmental",
+        "dangerous",
+        "developmental",
+        "decisive"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-b06-developmental-adj-3",
+      "version": 1,
+      "senseIds": [
+        "developmental-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "developmental-adj-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The town's school museum shows how children learn. A panel explains that babies pass through developmental stages: first they sit, then crawl, then walk. Each child moves at a different speed. The traveller read it twice and thought of her young cousin.",
+      "prompt": "What does the panel say about the stages?",
+      "options": [
+        "All children reach them at the same age.",
+        "Only girls pass through them.",
+        "They end before babies learn to sit.",
+        "Children go through them at different speeds."
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 154,
+        "end": 192
+      }
+    },
+    {
+      "id": "ch-b06-statistical-adj-1",
+      "version": 1,
+      "senseIds": [
+        "statistical-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "statistical-adj-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "___ data, such as averages and percentages, show that July is the busiest month. (relating to statistics) Starts with \"s\".",
+      "acceptedAnswers": [
+        "statistical"
+      ]
+    },
+    {
+      "id": "ch-b06-statistical-adj-2",
+      "version": 1,
+      "senseIds": [
+        "statistical-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "statistical-adj-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The tourist office keeps ___ records: the average number of visitors per month and the percentage from each country.",
+      "options": [
+        "stationary",
+        "sensible",
+        "spiritual",
+        "statistical"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "ch-b06-statistical-adj-3",
+      "version": 1,
+      "senseIds": [
+        "statistical-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "statistical-adj-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The tourist office published a statistical report. It showed that forty percent of visitors came from Germany, twenty percent from France and ten percent from Italy. The rest came from other countries. The manager said this helped her decide which languages to print on signs.",
+      "prompt": "What did the manager use the report for?",
+      "options": [
+        "To decide which languages to put on signs.",
+        "To raise ticket prices.",
+        "To hire more guides.",
+        "To choose the opening date."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 202,
+        "end": 276
+      }
+    },
+    {
+      "id": "ch-b06-m1-1",
+      "version": 1,
+      "familyId": "obtain-v-f4",
+      "senseIds": [
+        "obtain-v",
+        "authority-n",
+        "publish-v",
+        "identification-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "to get something by asking or paying",
+          "senseId": "obtain-v"
+        },
+        {
+          "english": "the official body in charge",
+          "senseId": "authority-n"
+        },
+        {
+          "english": "to print something and release it to the public",
+          "senseId": "publish-v"
+        },
+        {
+          "english": "proof of who you are",
+          "senseId": "identification-n"
+        }
+      ]
+    },
+    {
+      "id": "ch-b06-m2-1",
+      "version": 1,
+      "familyId": "graph-n-f4",
+      "senseIds": [
+        "graph-n",
+        "interval-n",
+        "marker-n",
+        "algorithm-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "a drawing that shows how numbers change",
+          "senseId": "graph-n"
+        },
+        {
+          "english": "a gap in time between two events",
+          "senseId": "interval-n"
+        },
+        {
+          "english": "a sign that shows where something is",
+          "senseId": "marker-n"
+        },
+        {
+          "english": "a set of steps for solving a problem",
+          "senseId": "algorithm-n"
+        }
+      ]
+    },
+    {
+      "id": "ch-b06-m3-1",
+      "version": 1,
+      "familyId": "diagnosis-n-f4",
+      "senseIds": [
+        "diagnosis-n",
+        "empirical-adj",
+        "partial-adj",
+        "equilibrium-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "a doctor's decision about what illness a person has",
+          "senseId": "diagnosis-n"
+        },
+        {
+          "english": "based on observation and experiment",
+          "senseId": "empirical-adj"
+        },
+        {
+          "english": "not complete",
+          "senseId": "partial-adj"
+        },
+        {
+          "english": "a state of balance",
+          "senseId": "equilibrium-n"
+        }
+      ]
+    }
+  ]
+}
