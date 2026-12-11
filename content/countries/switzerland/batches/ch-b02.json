@@ -1,0 +1,2259 @@
+{
+  "batchId": "ch-b02",
+  "countryId": "switzerland",
+  "version": 1,
+  "review_status": "pending_cross_provider",
+  "source": {
+    "list": "NGSL 1.2",
+    "ranks": [
+      1524,
+      1546
+    ]
+  },
+  "coverage": [
+    {
+      "rank": 1524,
+      "lemma": "amaze",
+      "status": "included",
+      "senseIds": [
+        "amaze-v"
+      ]
+    },
+    {
+      "rank": 1525,
+      "lemma": "device",
+      "status": "included",
+      "senseIds": [
+        "device-n"
+      ]
+    },
+    {
+      "rank": 1526,
+      "lemma": "birth",
+      "status": "included",
+      "senseIds": [
+        "birth-n"
+      ]
+    },
+    {
+      "rank": 1527,
+      "lemma": "forest",
+      "status": "included",
+      "senseIds": [
+        "forest-n"
+      ]
+    },
+    {
+      "rank": 1528,
+      "lemma": "label",
+      "status": "included",
+      "senseIds": [
+        "label-n"
+      ]
+    },
+    {
+      "rank": 1529,
+      "lemma": "root",
+      "status": "included",
+      "senseIds": [
+        "root-n"
+      ]
+    },
+    {
+      "rank": 1530,
+      "lemma": "factory",
+      "status": "included",
+      "senseIds": [
+        "factory-n"
+      ]
+    },
+    {
+      "rank": 1531,
+      "lemma": "expense",
+      "status": "included",
+      "senseIds": [
+        "expense-n"
+      ]
+    },
+    {
+      "rank": 1532,
+      "lemma": "channel",
+      "status": "included",
+      "senseIds": [
+        "channel-n",
+        "channel-n-2"
+      ]
+    },
+    {
+      "rank": 1533,
+      "lemma": "investigate",
+      "status": "included",
+      "senseIds": [
+        "investigate-v"
+      ]
+    },
+    {
+      "rank": 1534,
+      "lemma": "recommendation",
+      "status": "included",
+      "senseIds": [
+        "recommendation-n"
+      ]
+    },
+    {
+      "rank": 1535,
+      "lemma": "rank",
+      "status": "included",
+      "senseIds": [
+        "rank-n"
+      ]
+    },
+    {
+      "rank": 1536,
+      "lemma": "typical",
+      "status": "included",
+      "senseIds": [
+        "typical-adj"
+      ]
+    },
+    {
+      "rank": 1537,
+      "lemma": "west",
+      "status": "included",
+      "senseIds": [
+        "west-n"
+      ]
+    },
+    {
+      "rank": 1538,
+      "lemma": "friendly",
+      "status": "included",
+      "senseIds": [
+        "friendly-adj"
+      ]
+    },
+    {
+      "rank": 1539,
+      "lemma": "resident",
+      "status": "included",
+      "senseIds": [
+        "resident-n"
+      ]
+    },
+    {
+      "rank": 1540,
+      "lemma": "provision",
+      "status": "included",
+      "senseIds": [
+        "provision-n"
+      ]
+    },
+    {
+      "rank": 1541,
+      "lemma": "concentrate",
+      "status": "included",
+      "senseIds": [
+        "concentrate-v"
+      ]
+    },
+    {
+      "rank": 1542,
+      "lemma": "plenty",
+      "status": "included",
+      "senseIds": [
+        "plenty-n"
+      ]
+    },
+    {
+      "rank": 1543,
+      "lemma": "export",
+      "status": "included",
+      "senseIds": [
+        "export-v"
+      ]
+    },
+    {
+      "rank": 1544,
+      "lemma": "entirely",
+      "status": "included",
+      "senseIds": [
+        "entirely-adv"
+      ]
+    },
+    {
+      "rank": 1545,
+      "lemma": "strongly",
+      "status": "included",
+      "senseIds": [
+        "strongly-adv"
+      ]
+    },
+    {
+      "rank": 1546,
+      "lemma": "bridge",
+      "status": "included",
+      "senseIds": [
+        "bridge-n"
+      ]
+    }
+  ],
+  "senses": [
+    {
+      "id": "amaze-v",
+      "lemma": "amaze",
+      "pos": "verb",
+      "example": "The first view of the lake amazed the young traveller."
+    },
+    {
+      "id": "device-n",
+      "lemma": "device",
+      "pos": "noun",
+      "example": "The guide showed her a small device that measures the height of a mountain."
+    },
+    {
+      "id": "birth-n",
+      "lemma": "birth",
+      "pos": "noun",
+      "example": "The old journal records the birth of a famous watchmaker in this village."
+    },
+    {
+      "id": "forest-n",
+      "lemma": "forest",
+      "pos": "noun",
+      "example": "A dark forest of pine trees covers the hill above the village."
+    },
+    {
+      "id": "label-n",
+      "lemma": "label",
+      "pos": "noun",
+      "example": "Every cheese in the shop had a label with its name and date."
+    },
+    {
+      "id": "root-n",
+      "lemma": "root",
+      "pos": "noun",
+      "example": "The old tree's roots had cracked the stone path."
+    },
+    {
+      "id": "factory-n",
+      "lemma": "factory",
+      "pos": "noun",
+      "example": "Over two hundred people work in the chocolate factory by the river."
+    },
+    {
+      "id": "expense-n",
+      "lemma": "expense",
+      "pos": "noun",
+      "example": "The train ticket was a big expense for the young traveller."
+    },
+    {
+      "id": "channel-n",
+      "lemma": "channel",
+      "pos": "noun",
+      "example": "The hotel television has one channel that shows the weather map all day."
+    },
+    {
+      "id": "channel-n-2",
+      "lemma": "channel",
+      "pos": "noun",
+      "example": "The river cut a deep channel through the rock."
+    },
+    {
+      "id": "investigate-v",
+      "lemma": "investigate",
+      "pos": "verb",
+      "example": "The guard went to investigate the strange noise in the museum."
+    },
+    {
+      "id": "recommendation-n",
+      "lemma": "recommendation",
+      "pos": "noun",
+      "example": "The hotel owner gave us a recommendation for a quiet restaurant."
+    },
+    {
+      "id": "rank-n",
+      "lemma": "rank",
+      "pos": "noun",
+      "example": "The lake village has a high rank among the most beautiful places in the country."
+    },
+    {
+      "id": "typical-adj",
+      "lemma": "typical",
+      "pos": "adjective",
+      "example": "A typical Swiss house has a wide roof and wooden balconies."
+    },
+    {
+      "id": "west-n",
+      "lemma": "west",
+      "pos": "noun",
+      "example": "The sun sets in the west, behind the lake."
+    },
+    {
+      "id": "friendly-adj",
+      "lemma": "friendly",
+      "pos": "adjective",
+      "example": "The friendly woman at the inn gave us hot soup."
+    },
+    {
+      "id": "resident-n",
+      "lemma": "resident",
+      "pos": "noun",
+      "example": "Most residents of the village work on farms."
+    },
+    {
+      "id": "provision-n",
+      "lemma": "provision",
+      "pos": "noun",
+      "example": "The hut's provision of hot meals helps tired walkers."
+    },
+    {
+      "id": "concentrate-v",
+      "lemma": "concentrate",
+      "pos": "verb",
+      "example": "It was hard to concentrate on the map because of the noise."
+    },
+    {
+      "id": "plenty-n",
+      "lemma": "plenty",
+      "pos": "noun",
+      "example": "There is plenty of time before the train leaves."
+    },
+    {
+      "id": "export-v",
+      "lemma": "export",
+      "pos": "verb",
+      "example": "Switzerland exports watches and chocolate to many countries."
+    },
+    {
+      "id": "entirely-adv",
+      "lemma": "entirely",
+      "pos": "adverb",
+      "example": "The old bridge was entirely covered with snow."
+    },
+    {
+      "id": "strongly-adv",
+      "lemma": "strongly",
+      "pos": "adverb",
+      "example": "The guide strongly advised us not to climb in the storm."
+    },
+    {
+      "id": "bridge-n",
+      "lemma": "bridge",
+      "pos": "noun",
+      "example": "A wooden bridge crosses the river just outside the village."
+    }
+  ],
+  "rules": [],
+  "exercises": [
+    {
+      "id": "ch-b02-amaze-v-1",
+      "version": 1,
+      "familyId": "amaze-v-f1",
+      "senseIds": [
+        "amaze-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The journal says: \"The size of the glacier amazed me.\" How did the writer feel?",
+      "options": [
+        "Very surprised and impressed",
+        "Bored and sleepy",
+        "Afraid of the cold",
+        "Angry with the guide"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-b02-amaze-v-2",
+      "version": 1,
+      "familyId": "amaze-v-f2",
+      "senseIds": [
+        "amaze-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with am): the huge waterfall will ___ you. It will surprise you very much.",
+      "acceptedAnswers": [
+        "amaze"
+      ]
+    },
+    {
+      "id": "ch-b02-amaze-v-3",
+      "version": 1,
+      "familyId": "amaze-v-f3",
+      "senseIds": [
+        "amaze-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The tiny, perfect watches in the workshop ___ every visitor. (a verb starting with am, present tense)",
+      "acceptedAnswers": [
+        "amaze"
+      ]
+    },
+    {
+      "id": "ch-b02-device-n-1",
+      "version": 1,
+      "familyId": "device-n-f1",
+      "senseIds": [
+        "device-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "At the museum, a guide held up a brass device. It measured the pressure of the air and so showed the height of a mountain. Visitors were allowed to turn its small handle.",
+      "prompt": "What did the brass device do?",
+      "options": [
+        "It told the time in three cities.",
+        "It opened the museum doors.",
+        "It recorded the visitors' names.",
+        "It measured air pressure to show height."
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 47,
+        "end": 122
+      }
+    },
+    {
+      "id": "ch-b02-device-n-2",
+      "version": 1,
+      "familyId": "device-n-f2",
+      "senseIds": [
+        "device-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with d): a small machine or tool made for one job, such as a phone, is a ___.",
+      "acceptedAnswers": [
+        "device"
+      ]
+    },
+    {
+      "id": "ch-b02-device-n-3",
+      "version": 1,
+      "familyId": "device-n-f3",
+      "senseIds": [
+        "device-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "She put the electronic ___ in her bag before the train left. (starts with d, singular)",
+      "acceptedAnswers": [
+        "device"
+      ]
+    },
+    {
+      "id": "ch-b02-birth-n-1",
+      "version": 1,
+      "familyId": "birth-n-f1",
+      "senseIds": [
+        "birth-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "A sign in the museum says \"Date of birth: 4 May 1790.\" What does it give?",
+      "options": [
+        "The day the person married",
+        "The day the person moved away",
+        "The day the person was born",
+        "The day the person died"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-b02-birth-n-2",
+      "version": 1,
+      "familyId": "birth-n-f2",
+      "senseIds": [
+        "birth-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with b): the moment when a baby comes into the world is its ___.",
+      "acceptedAnswers": [
+        "birth"
+      ]
+    },
+    {
+      "id": "ch-b02-birth-n-3",
+      "version": 1,
+      "familyId": "birth-n-f3",
+      "senseIds": [
+        "birth-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The museum has a letter written on the day of his ___ in 1790. (starts with b)",
+      "acceptedAnswers": [
+        "birth"
+      ]
+    },
+    {
+      "id": "ch-b02-forest-n-1",
+      "version": 1,
+      "familyId": "forest-n-f1",
+      "senseIds": [
+        "forest-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The path left the village and entered a dark forest. Tall pine trees stood so close together that little light reached the ground. After an hour the travellers came out beside a quiet lake.",
+      "prompt": "Why was the forest dark?",
+      "options": [
+        "The lake was nearby.",
+        "The trees stood very close together.",
+        "It was already night.",
+        "Clouds covered the sky."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 53,
+        "end": 130
+      }
+    },
+    {
+      "id": "ch-b02-forest-n-2",
+      "version": 1,
+      "familyId": "forest-n-f2",
+      "senseIds": [
+        "forest-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with f): a large area covered with trees is a ___.",
+      "acceptedAnswers": [
+        "forest"
+      ]
+    },
+    {
+      "id": "ch-b02-forest-n-3",
+      "version": 1,
+      "familyId": "forest-n-f3",
+      "senseIds": [
+        "forest-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Deer and foxes live in the ___ above the village. (starts with f)",
+      "acceptedAnswers": [
+        "forest",
+        "forests"
+      ]
+    },
+    {
+      "id": "ch-b02-label-n-1",
+      "version": 1,
+      "familyId": "label-n-f1",
+      "senseIds": [
+        "label-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Where would you most likely find a label?",
+      "options": [
+        "On a jar of honey, giving its name and ingredients",
+        "At the top of a mountain, giving a view",
+        "Under a bridge, giving shade",
+        "Inside a train engine, giving power"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-b02-label-n-2",
+      "version": 1,
+      "familyId": "label-n-f2",
+      "senseIds": [
+        "label-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with l): a small piece of paper on a product that gives information about it is a ___.",
+      "acceptedAnswers": [
+        "label"
+      ]
+    },
+    {
+      "id": "ch-b02-label-n-3",
+      "version": 1,
+      "familyId": "label-n-f3",
+      "senseIds": [
+        "label-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Check the ___ on the jam jar: it says the jam contains no sugar. (starts with l, singular)",
+      "acceptedAnswers": [
+        "label"
+      ]
+    },
+    {
+      "id": "ch-b02-root-n-1",
+      "version": 1,
+      "familyId": "root-n-f1",
+      "senseIds": [
+        "root-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which part of a tree is the root?",
+      "options": [
+        "The part that carries the leaves",
+        "The part that gives fruit",
+        "The rough outside layer",
+        "The part that grows under the ground"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "ch-b02-root-n-2",
+      "version": 1,
+      "familyId": "root-n-f2",
+      "senseIds": [
+        "root-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with r): the part of a plant that grows under the ground and takes in water is the ___.",
+      "acceptedAnswers": [
+        "root"
+      ]
+    },
+    {
+      "id": "ch-b02-root-n-3",
+      "version": 1,
+      "familyId": "root-n-f3",
+      "senseIds": [
+        "root-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Strong ___ held the old tree on the steep hill. (starts with r, plural)",
+      "acceptedAnswers": [
+        "roots"
+      ]
+    },
+    {
+      "id": "ch-b02-factory-n-1",
+      "version": 1,
+      "familyId": "factory-n-f1",
+      "senseIds": [
+        "factory-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Before breakfast, the young traveller visited the chocolate factory by the river. Over two hundred people worked there, and the machines made thousands of bars a day. The manager said the factory was founded in 1880.",
+      "prompt": "What does the passage say about the factory's production?",
+      "options": [
+        "It stopped making chocolate in 1880.",
+        "It makes bars only for the manager.",
+        "It makes thousands of bars every day.",
+        "It makes only two hundred bars a week."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 82,
+        "end": 166
+      }
+    },
+    {
+      "id": "ch-b02-factory-n-2",
+      "version": 1,
+      "familyId": "factory-n-f2",
+      "senseIds": [
+        "factory-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with f): a building where workers and machines make goods is a ___.",
+      "acceptedAnswers": [
+        "factory"
+      ]
+    },
+    {
+      "id": "ch-b02-factory-n-3",
+      "version": 1,
+      "familyId": "factory-n-f3",
+      "senseIds": [
+        "factory-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "He works in a watch ___ near Geneva. (starts with f)",
+      "acceptedAnswers": [
+        "factory"
+      ]
+    },
+    {
+      "id": "ch-b02-expense-n-1",
+      "version": 1,
+      "familyId": "expense-n-f1",
+      "senseIds": [
+        "expense-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "A traveller writes: \"The hotel was a large expense, so we slept in a hut.\" What does expense mean here?",
+      "options": [
+        "A place to rest",
+        "Money that must be spent",
+        "A pleasant surprise",
+        "A long delay"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-b02-expense-n-2",
+      "version": 1,
+      "familyId": "expense-n-f2",
+      "senseIds": [
+        "expense-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with e): money that you spend on something, such as food or travel, is an ___.",
+      "acceptedAnswers": [
+        "expense"
+      ]
+    },
+    {
+      "id": "ch-b02-expense-n-3",
+      "version": 1,
+      "familyId": "expense-n-f3",
+      "senseIds": [
+        "expense-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The cost of the ticket was a big ___ for the students. (starts with e, singular)",
+      "acceptedAnswers": [
+        "expense"
+      ]
+    },
+    {
+      "id": "ch-b02-channel-n-1",
+      "version": 1,
+      "familyId": "channel-n-f1",
+      "senseIds": [
+        "channel-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the hotel, Dana switched to another channel to watch the weather forecast. What did she switch?",
+      "options": [
+        "The television station she was watching",
+        "The room she was staying in",
+        "The map she was reading",
+        "The train she planned to take"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-b02-channel-n-2",
+      "version": 1,
+      "familyId": "channel-n-f2",
+      "senseIds": [
+        "channel-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with ch): a television or radio station that you can switch to is a ___.",
+      "acceptedAnswers": [
+        "channel"
+      ]
+    },
+    {
+      "id": "ch-b02-channel-n-3",
+      "version": 1,
+      "familyId": "channel-n-f3",
+      "senseIds": [
+        "channel-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The remote control lets you change the ___ on the TV. (starts with ch)",
+      "acceptedAnswers": [
+        "channel",
+        "channels"
+      ]
+    },
+    {
+      "id": "ch-b02-channel-n-2-1",
+      "version": 1,
+      "familyId": "channel-n-2-f1",
+      "senseIds": [
+        "channel-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The old canal ran through the village in a narrow channel of stone. In spring, melting snow filled the channel and carried water down to the lake. Children sailed paper boats along it.",
+      "prompt": "What filled the channel in spring?",
+      "options": [
+        "Rain from the lake",
+        "Water from the factory",
+        "Buckets carried by workers",
+        "Melting snow"
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 68,
+        "end": 146
+      }
+    },
+    {
+      "id": "ch-b02-channel-n-2-2",
+      "version": 1,
+      "familyId": "channel-n-2-f2",
+      "senseIds": [
+        "channel-n-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with ch): a long, narrow passage along which water flows is a ___.",
+      "acceptedAnswers": [
+        "channel"
+      ]
+    },
+    {
+      "id": "ch-b02-channel-n-2-3",
+      "version": 1,
+      "familyId": "channel-n-2-f3",
+      "senseIds": [
+        "channel-n-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The farmers dug a ___ to carry water from the stream to their fields. (starts with ch)",
+      "acceptedAnswers": [
+        "channel"
+      ]
+    },
+    {
+      "id": "ch-b02-investigate-v-1",
+      "version": 1,
+      "familyId": "investigate-v-f1",
+      "senseIds": [
+        "investigate-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "A small bell rang in the museum at night. The guard decided to investigate and walked slowly down the dark hall. He found an open window and a cat on the floor.",
+      "prompt": "Why did the guard walk down the hall?",
+      "options": [
+        "He wanted to close the museum early.",
+        "He was looking for the window cleaner.",
+        "He wanted to find out what caused the bell.",
+        "He was taking the cat home."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 42,
+        "end": 112
+      }
+    },
+    {
+      "id": "ch-b02-investigate-v-2",
+      "version": 1,
+      "familyId": "investigate-v-f2",
+      "senseIds": [
+        "investigate-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with inv): to look carefully to find out the facts about something is to ___ it.",
+      "acceptedAnswers": [
+        "investigate"
+      ]
+    },
+    {
+      "id": "ch-b02-investigate-v-3",
+      "version": 1,
+      "familyId": "investigate-v-f3",
+      "senseIds": [
+        "investigate-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The police will ___ why the mountain train stopped. (a verb starting with inv)",
+      "acceptedAnswers": [
+        "investigate"
+      ]
+    },
+    {
+      "id": "ch-b02-recommendation-n-1",
+      "version": 1,
+      "familyId": "recommendation-n-f1",
+      "senseIds": [
+        "recommendation-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The guide says: \"My recommendation is to start the walk before sunrise.\" What is the guide doing?",
+      "options": [
+        "Describing the weather",
+        "Suggesting what is best to do",
+        "Warning that the walk is closed",
+        "Asking for payment"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-b02-recommendation-n-2",
+      "version": 1,
+      "familyId": "recommendation-n-f2",
+      "senseIds": [
+        "recommendation-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with rec): advice that says what is good or best to choose is a ___.",
+      "acceptedAnswers": [
+        "recommendation"
+      ]
+    },
+    {
+      "id": "ch-b02-recommendation-n-3",
+      "version": 1,
+      "familyId": "recommendation-n-f3",
+      "senseIds": [
+        "recommendation-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "On the owner's ___, we ate at the small café by the lake. (starts with rec, singular)",
+      "acceptedAnswers": [
+        "recommendation"
+      ]
+    },
+    {
+      "id": "ch-b02-rank-n-1",
+      "version": 1,
+      "familyId": "rank-n-f1",
+      "senseIds": [
+        "rank-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the guidebook, the village has a high rank. What does this tell you?",
+      "options": [
+        "It is near the top of a list of places.",
+        "It is far from the nearest city.",
+        "It was built very recently.",
+        "It has few visitors."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-b02-rank-n-2",
+      "version": 1,
+      "familyId": "rank-n-f2",
+      "senseIds": [
+        "rank-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with r): a person's or thing's position in a list from best to worst is its ___.",
+      "acceptedAnswers": [
+        "rank"
+      ]
+    },
+    {
+      "id": "ch-b02-rank-n-3",
+      "version": 1,
+      "familyId": "rank-n-f3",
+      "senseIds": [
+        "rank-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Her ___ among the best skiers in the country is third. (four letters, starts with r, singular)",
+      "acceptedAnswers": [
+        "rank"
+      ]
+    },
+    {
+      "id": "ch-b02-typical-adj-1",
+      "version": 1,
+      "familyId": "typical-adj-f1",
+      "senseIds": [
+        "typical-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "\"It was a typical day in the mountains: cold in the morning and sunny at noon.\" What does typical mean here?",
+      "options": [
+        "Very unusual",
+        "Extremely dangerous",
+        "Completely silent",
+        "Like most others of its kind"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "ch-b02-typical-adj-2",
+      "version": 1,
+      "familyId": "typical-adj-f2",
+      "senseIds": [
+        "typical-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with t): something that is normal and has the usual features of its kind is ___.",
+      "acceptedAnswers": [
+        "typical"
+      ]
+    },
+    {
+      "id": "ch-b02-typical-adj-3",
+      "version": 1,
+      "familyId": "typical-adj-f3",
+      "senseIds": [
+        "typical-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Cheese and bread are a ___ breakfast in the village. (adjective starting with t)",
+      "acceptedAnswers": [
+        "typical"
+      ]
+    },
+    {
+      "id": "ch-b02-west-n-1",
+      "version": 1,
+      "familyId": "west-n-f1",
+      "senseIds": [
+        "west-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The map shows Geneva in the west of Switzerland. Where is Geneva?",
+      "options": [
+        "In the far north",
+        "In the centre",
+        "On the western side of the country",
+        "On the eastern side of the country"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-b02-west-n-2",
+      "version": 1,
+      "familyId": "west-n-f2",
+      "senseIds": [
+        "west-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with w): on a compass, the direction opposite to east is ___.",
+      "acceptedAnswers": [
+        "west"
+      ]
+    },
+    {
+      "id": "ch-b02-west-n-3",
+      "version": 1,
+      "familyId": "west-n-f3",
+      "senseIds": [
+        "west-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The sun rises in the east and sets in the ___. (starts with w)",
+      "acceptedAnswers": [
+        "west"
+      ]
+    },
+    {
+      "id": "ch-b02-friendly-adj-1",
+      "version": 1,
+      "familyId": "friendly-adj-f1",
+      "senseIds": [
+        "friendly-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "\"The people in the village were friendly.\" What does friendly mean here?",
+      "options": [
+        "Old and tired",
+        "Kind and pleasant to others",
+        "Rich and busy",
+        "Strange and silent"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-b02-friendly-adj-2",
+      "version": 1,
+      "familyId": "friendly-adj-f2",
+      "senseIds": [
+        "friendly-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with fr): a person who is kind and pleasant to others is ___.",
+      "acceptedAnswers": [
+        "friendly"
+      ]
+    },
+    {
+      "id": "ch-b02-friendly-adj-3",
+      "version": 1,
+      "familyId": "friendly-adj-f3",
+      "senseIds": [
+        "friendly-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The ___ guide smiled and helped us with our bags. (adjective starting with fr)",
+      "acceptedAnswers": [
+        "friendly"
+      ]
+    },
+    {
+      "id": "ch-b02-resident-n-1",
+      "version": 1,
+      "familyId": "resident-n-f1",
+      "senseIds": [
+        "resident-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The village has only about three hundred residents. Most of them work on farms or in the small cheese shop. Every summer, the residents welcome visitors with a festival.",
+      "prompt": "According to the passage, what do most residents do?",
+      "options": [
+        "Work on farms or in the cheese shop",
+        "Run the summer festival alone",
+        "Travel to the city every day",
+        "Rent rooms to visitors"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 52,
+        "end": 107
+      }
+    },
+    {
+      "id": "ch-b02-resident-n-2",
+      "version": 1,
+      "familyId": "resident-n-f2",
+      "senseIds": [
+        "resident-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with res): a person who lives in a particular place is a ___ of that place.",
+      "acceptedAnswers": [
+        "resident"
+      ]
+    },
+    {
+      "id": "ch-b02-resident-n-3",
+      "version": 1,
+      "familyId": "resident-n-f3",
+      "senseIds": [
+        "resident-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Only ___ may park in front of the old houses. (starts with res, plural)",
+      "acceptedAnswers": [
+        "residents"
+      ]
+    },
+    {
+      "id": "ch-b02-provision-n-1",
+      "version": 1,
+      "familyId": "provision-n-f1",
+      "senseIds": [
+        "provision-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The mountain hut was far from any shop. The provision of food for walkers is done by helicopter once a week. Without it, the hut would have to close.",
+      "prompt": "How does the hut get its food?",
+      "options": [
+        "Walkers bring it every day.",
+        "A train delivers it daily.",
+        "The hut grows all its food.",
+        "A helicopter brings it every week."
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 40,
+        "end": 108
+      }
+    },
+    {
+      "id": "ch-b02-provision-n-2",
+      "version": 1,
+      "familyId": "provision-n-f2",
+      "senseIds": [
+        "provision-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with pro): the act of supplying something that people need, such as water, is the ___ of it.",
+      "acceptedAnswers": [
+        "provision"
+      ]
+    },
+    {
+      "id": "ch-b02-provision-n-3",
+      "version": 1,
+      "familyId": "provision-n-f3",
+      "senseIds": [
+        "provision-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The council is responsible for the ___ of clean water to every house. (starts with pro, singular)",
+      "acceptedAnswers": [
+        "provision"
+      ]
+    },
+    {
+      "id": "ch-b02-concentrate-v-1",
+      "version": 1,
+      "familyId": "concentrate-v-f1",
+      "senseIds": [
+        "concentrate-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "\"I could not concentrate on my book because the train was so noisy.\" What does the writer mean?",
+      "options": [
+        "Could not afford the book",
+        "Could not carry the book",
+        "Could not keep attention on the book",
+        "Could not find the book"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-b02-concentrate-v-2",
+      "version": 1,
+      "familyId": "concentrate-v-f2",
+      "senseIds": [
+        "concentrate-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with con): to give all your attention to one thing is to ___ on it.",
+      "acceptedAnswers": [
+        "concentrate"
+      ]
+    },
+    {
+      "id": "ch-b02-concentrate-v-3",
+      "version": 1,
+      "familyId": "concentrate-v-f3",
+      "senseIds": [
+        "concentrate-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Please be quiet so that I can ___ on my map. (a verb starting with con)",
+      "acceptedAnswers": [
+        "concentrate"
+      ]
+    },
+    {
+      "id": "ch-b02-plenty-n-1",
+      "version": 1,
+      "familyId": "plenty-n-f1",
+      "senseIds": [
+        "plenty-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "\"We have plenty of bread, so please take more.\" What does plenty of mean?",
+      "options": [
+        "Too old to eat",
+        "More than enough",
+        "Almost none",
+        "Exactly one"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-b02-plenty-n-2",
+      "version": 1,
+      "familyId": "plenty-n-f2",
+      "senseIds": [
+        "plenty-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with p): when there is more than you need, you say there is ___ of it.",
+      "acceptedAnswers": [
+        "plenty"
+      ]
+    },
+    {
+      "id": "ch-b02-plenty-n-3",
+      "version": 1,
+      "familyId": "plenty-n-f3",
+      "senseIds": [
+        "plenty-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The market had ___ of fresh fruit, so nobody went hungry. (starts with p)",
+      "acceptedAnswers": [
+        "plenty"
+      ]
+    },
+    {
+      "id": "ch-b02-export-v-1",
+      "version": 1,
+      "familyId": "export-v-f1",
+      "senseIds": [
+        "export-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "\"The factory exports most of its cheese to Germany.\" Where does the cheese go?",
+      "options": [
+        "It is sold abroad, in another country",
+        "It is eaten in the factory café",
+        "It is bought from Germany",
+        "It is kept in the cellar"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-b02-export-v-2",
+      "version": 1,
+      "familyId": "export-v-f2",
+      "senseIds": [
+        "export-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with ex): to sell goods to another country is to ___ them.",
+      "acceptedAnswers": [
+        "export"
+      ]
+    },
+    {
+      "id": "ch-b02-export-v-3",
+      "version": 1,
+      "familyId": "export-v-f3",
+      "senseIds": [
+        "export-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The company will ___ its watches to Japan next year. (a verb starting with ex)",
+      "acceptedAnswers": [
+        "export"
+      ]
+    },
+    {
+      "id": "ch-b02-entirely-adv-1",
+      "version": 1,
+      "familyId": "entirely-adv-f1",
+      "senseIds": [
+        "entirely-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "\"The village was entirely covered with snow.\" What does entirely mean here?",
+      "options": [
+        "Partly",
+        "Slowly",
+        "Lightly",
+        "Completely"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "ch-b02-entirely-adv-2",
+      "version": 1,
+      "familyId": "entirely-adv-f2",
+      "senseIds": [
+        "entirely-adv"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with ent): another word for completely is ___.",
+      "acceptedAnswers": [
+        "entirely"
+      ]
+    },
+    {
+      "id": "ch-b02-entirely-adv-3",
+      "version": 1,
+      "familyId": "entirely-adv-f3",
+      "senseIds": [
+        "entirely-adv"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The bell tower was ___ made of wood, with no stone at all. (adverb starting with ent)",
+      "acceptedAnswers": [
+        "entirely"
+      ]
+    },
+    {
+      "id": "ch-b02-strongly-adv-1",
+      "version": 1,
+      "familyId": "strongly-adv-f1",
+      "senseIds": [
+        "strongly-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "\"The guide strongly advised us to stay inside.\" How did the guide advise?",
+      "options": [
+        "In a joking way",
+        "In a very quiet voice",
+        "In a firm and serious way",
+        "In an unsure way"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-b02-strongly-adv-2",
+      "version": 1,
+      "familyId": "strongly-adv-f2",
+      "senseIds": [
+        "strongly-adv"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with str): if you believe something very much, you believe it ___.",
+      "acceptedAnswers": [
+        "strongly"
+      ]
+    },
+    {
+      "id": "ch-b02-strongly-adv-3",
+      "version": 1,
+      "familyId": "strongly-adv-f3",
+      "senseIds": [
+        "strongly-adv"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The wind blew ___ across the lake, and the boats rocked. (adverb starting with str)",
+      "acceptedAnswers": [
+        "strongly"
+      ]
+    },
+    {
+      "id": "ch-b02-bridge-n-1",
+      "version": 1,
+      "familyId": "bridge-n-f1",
+      "senseIds": [
+        "bridge-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "A wooden bridge crosses the river just outside the village. It was built in 1720 and is covered by a roof to protect it from snow. Many visitors walk across it to take photographs.",
+      "prompt": "Why does the bridge have a roof?",
+      "options": [
+        "To hide it from visitors",
+        "To protect it from snow",
+        "To give shade to walkers",
+        "To keep photographers dry"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 60,
+        "end": 130
+      }
+    },
+    {
+      "id": "ch-b02-bridge-n-2",
+      "version": 1,
+      "familyId": "bridge-n-f2",
+      "senseIds": [
+        "bridge-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with b): a structure that lets people cross a river is a ___.",
+      "acceptedAnswers": [
+        "bridge"
+      ]
+    },
+    {
+      "id": "ch-b02-bridge-n-3",
+      "version": 1,
+      "familyId": "bridge-n-f3",
+      "senseIds": [
+        "bridge-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "We crossed the old stone ___ over the river on foot. (starts with b)",
+      "acceptedAnswers": [
+        "bridge"
+      ]
+    },
+    {
+      "id": "ch-b02-amaze-v-4",
+      "version": 1,
+      "familyId": "amaze-v-f4",
+      "senseIds": [
+        "amaze-v",
+        "device-n",
+        "birth-n",
+        "forest-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "to surprise someone very much",
+          "senseId": "amaze-v"
+        },
+        {
+          "english": "a small machine made for one job",
+          "senseId": "device-n"
+        },
+        {
+          "english": "the moment a baby is born",
+          "senseId": "birth-n"
+        },
+        {
+          "english": "a large area covered with trees",
+          "senseId": "forest-n"
+        }
+      ]
+    },
+    {
+      "id": "ch-b02-label-n-4",
+      "version": 1,
+      "familyId": "label-n-f4",
+      "senseIds": [
+        "label-n",
+        "root-n",
+        "factory-n",
+        "expense-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "a note on a product that gives information",
+          "senseId": "label-n"
+        },
+        {
+          "english": "the part of a plant under the ground",
+          "senseId": "root-n"
+        },
+        {
+          "english": "a building where machines make goods",
+          "senseId": "factory-n"
+        },
+        {
+          "english": "money that you spend",
+          "senseId": "expense-n"
+        }
+      ]
+    },
+    {
+      "id": "ch-b02-channel-n-4",
+      "version": 1,
+      "familyId": "channel-n-f4",
+      "senseIds": [
+        "channel-n",
+        "channel-n-2",
+        "investigate-v",
+        "recommendation-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "a television or radio station",
+          "senseId": "channel-n"
+        },
+        {
+          "english": "a long narrow path for flowing water",
+          "senseId": "channel-n-2"
+        },
+        {
+          "english": "to look carefully to find the facts",
+          "senseId": "investigate-v"
+        },
+        {
+          "english": "advice about what is best to choose",
+          "senseId": "recommendation-n"
+        }
+      ]
+    },
+    {
+      "id": "ch-b02-rank-n-4",
+      "version": 1,
+      "familyId": "rank-n-f4",
+      "senseIds": [
+        "rank-n",
+        "typical-adj",
+        "west-n",
+        "friendly-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "a position in a list from best to worst",
+          "senseId": "rank-n"
+        },
+        {
+          "english": "usual, like most others of its kind",
+          "senseId": "typical-adj"
+        },
+        {
+          "english": "the direction where the sun sets",
+          "senseId": "west-n"
+        },
+        {
+          "english": "kind and pleasant to others",
+          "senseId": "friendly-adj"
+        }
+      ]
+    },
+    {
+      "id": "ch-b02-resident-n-4",
+      "version": 1,
+      "familyId": "resident-n-f4",
+      "senseIds": [
+        "resident-n",
+        "provision-n",
+        "concentrate-v",
+        "plenty-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "a person who lives in a place",
+          "senseId": "resident-n"
+        },
+        {
+          "english": "the supply of something people need",
+          "senseId": "provision-n"
+        },
+        {
+          "english": "to give all your attention to one thing",
+          "senseId": "concentrate-v"
+        },
+        {
+          "english": "more than enough",
+          "senseId": "plenty-n"
+        }
+      ]
+    },
+    {
+      "id": "ch-b02-export-v-4",
+      "version": 1,
+      "familyId": "export-v-f4",
+      "senseIds": [
+        "export-v",
+        "entirely-adv",
+        "strongly-adv",
+        "bridge-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "to sell goods to another country",
+          "senseId": "export-v"
+        },
+        {
+          "english": "completely",
+          "senseId": "entirely-adv"
+        },
+        {
+          "english": "in a firm, powerful way",
+          "senseId": "strongly-adv"
+        },
+        {
+          "english": "a structure for crossing a river",
+          "senseId": "bridge-n"
+        }
+      ]
+    }
+  ]
+}
