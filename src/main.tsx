@@ -4,6 +4,7 @@ import "./styles/app.css";
 import App from "./App.tsx";
 import { getSupabase } from "./auth/client.ts";
 import { createSupabaseDraftStore } from "./drafts/supabaseDraftStore.ts";
+import { createSupabaseSimStore } from "./sim/supabaseSimStore.ts";
 import { createSupabaseStore } from "./data/supabaseStore.ts";
 
 const rootEl = document.getElementById("root");
@@ -31,6 +32,7 @@ async function start() {
           auth={auth}
           store={createSupabaseStore(client)}
           drafts={createSupabaseDraftStore(client)}
+          sims={createSupabaseSimStore(client)}
         />
       ) : <App />}
     </StrictMode>,

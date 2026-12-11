@@ -3,5 +3,7 @@
   "nav.notebook": "מחברת",
   "nav.settings": "הגדרות",
   "nav.diagnosis": "אבחון",
-  "nav.writing": "כתיבה"
+  "nav.writing": "כתיבה",
+  "nav.simulation": "סימולציה",
+  "nav.readiness": "מוכנות"
 }
