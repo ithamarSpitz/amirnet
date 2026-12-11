@@ -69,6 +69,13 @@ whose message equals a code.
    errors; `serverNow` uses the same RPC as the learning store.
 5. `simStore.test.ts` runs one contract suite against the memory store and against the
    Supabase store over a PGlite-backed fake client, following `draftStore.test.ts`.
+6. Brief-check answers:
+   - S07-T3 is merged before this task starts (stage 2); copy the return shapes from its migration (`close_section` returns text). Where S07-T3 differs from this brief, the migration wins; the memory store copies it exactly.
+   - The contract suite does not compare `serverNow` with the replaced clock for the PGlite store; check it for the memory store only.
+   - `createMemorySimStore({ now, state? })`; export `createMemorySimState()` so two store instances can share one state (the refresh test).
+   - `start` returns `{ id, startedAt }`. `mode`, `status`, `closeReason` and `outcome` are literal unions. `SimSessionRow` also has `pausedRemainingMs: number | null`.
+   - The test may import the PGlite test harness (DEC-26) read-only; the PGlite start delay is fine.
+   - `supabaseSimStore.ts` keeps private row helpers, as `supabaseDraftStore.ts` does; do not export them from `supabaseStore.ts`.
 
 ## Acceptance criteria
 

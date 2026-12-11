@@ -65,6 +65,13 @@ Strings come from `t()`, which loads every `src/locales/he/*.json`.
    calls `onDone`.
 5. `no_inventory` shows a message that no fresh simulation is available and nothing is
    repeated.
+6. Brief-check answers:
+   - The screen calls `begin(mode)` with the preflight choice; a resumed session keeps its own mode.
+   - `state.section` is the bank `SimSection` (S07-T6).
+   - The confirmation box only enables readiness; nothing else is recorded.
+   - After answering, stay on the same question. The clock is shown by default.
+   - The readiness verdict line shows only for readiness runs.
+   - Add an exit control in a section: a first click shows an in-page confirm button (never a browser dialog); the confirm calls `abandon()`.
 
 ## Acceptance criteria
 

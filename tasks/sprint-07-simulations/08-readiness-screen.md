@@ -57,6 +57,12 @@ aggregated as equivalent. S07-T4 `readinessSummary`, `formatRatio` and
    style alert with a retry button.
 3. Per-section answer data needs the bank to compute correctness of saved answers only
    if `outcome` is missing; use the stored `outcome` first.
+4. Brief-check answers:
+   - The screen builds the `readinessSummary` input (S07-T4 Brief-check answers) from `SimSessionFull`: correct = stored `outcome` `correct`; allocated = the bank section's question count, else the `CORE_PLAN` count for that position.
+   - Use new `readiness.error` and `readiness.retry` keys with the same alert-plus-button pattern.
+   - Under each type, show one line per level from `byTypeLevel`; never one merged figure across levels without its per-level lines.
+   - Active sessions appear in the other list with `not_finished`.
+   - The ban on "score" is on the English word only; Hebrew text may say it is not an exam score.
 
 ## Acceptance criteria
 

@@ -108,6 +108,14 @@ both learners must have rows in every table that learners can read).
    only in `seed()`: for each learner, start a practice simulation, open position 1
    with section id `sim-sc-l2-1`, save one answer and pause it, so all four new tables
    have rows. Change nothing else in it.
+5. Brief-check answers:
+   - `close_section` on a paused session raises `not_active`.
+   - An answer for a `question_id` already saved under a different position raises `invalid_input`.
+   - `finish_simulation` (not abandoning) first closes a sixth section past its deadline as `expired`.
+   - `disqualify_simulation` on a finished or abandoned session raises `not_active`.
+   - `simulation_exposures.session_id` references `simulation_sessions` with `on delete cascade`.
+   - `sim_now()` is also `security definer` with `set search_path = public, pg_temp`, like `draft_now()`.
+   - `save_sim_answer` on a session that is not active raises `not_active`; on a paused active session it raises `section_closed`.
 
 ## Acceptance criteria
 

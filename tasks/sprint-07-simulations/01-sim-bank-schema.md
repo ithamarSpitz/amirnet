@@ -74,7 +74,7 @@ the question count per core section type.
    - `sentence_completion` stems contain exactly one blank written `____` (four
      underscores);
    - every question has a non-empty Hebrew explanation and `he` has no extra keys;
-   - no stem, option set or passage repeats a practice text: a stem or passage whose
+   - no stem or passage repeats a practice text: a stem or passage whose
      normalised form (lower-case, whitespace collapsed, punctuation removed) equals any
      normalised `practiceTexts` entry is a problem;
    - `review_status` is one of the three values.
@@ -83,6 +83,14 @@ the question count per core section type.
    sections.
 5. `loadSimBank` skips a bank with any `bankProblems` (with an empty `practiceTexts`
    list) and never throws on malformed JSON shapes; it treats them as problems.
+6. Brief-check answers:
+   - Option sets are not compared: only stems and passages are checked against practice texts.
+   - `includePending` reveals `pending_cross_provider` only; `rejected` banks are never loaded.
+   - Section ids and question ids share one namespace; each id appears once in the bank.
+   - A Hebrew partner is matched by its `bankId` field; a partner file whose basename differs from its `bankId` is a problem.
+   - Passage words = whitespace-separated tokens that contain a letter. A missing or non-string passage gives one message.
+   - Bank and section `version` are positive integers; section versions are independent of the bank version. On a version tie the bank whose `bankId` sorts last wins.
+   - `inventoryProblems` does not block loading; only `bankProblems` does.
 
 ## Acceptance criteria
 

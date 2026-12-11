@@ -74,6 +74,11 @@ from them may be reused here.
    `practiceTexts` = every `prompt` and non-null `passage` of every choice and typed
    exercise in the Switzerland batches and the sample pack (read the JSON files with
    `import.meta.glob`, pending included).
+6. Brief-check answers:
+   - S07-T1 is merged before this task starts (stage 2); use its real exports.
+   - `practiceTexts` also includes every sense `example` in the Switzerland batches and sample pack and every chapter `passage` in the Switzerland story files.
+   - The test also enforces 180–260 words per reading passage and the right-answer spread; vocabulary level bands are left to the cross-provider review.
+   - Sample pack: every JSON file directly in the samples folder (not its `he/` folder).
 
 ## Acceptance criteria
 

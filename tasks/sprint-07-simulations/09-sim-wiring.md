@@ -54,6 +54,12 @@ wires Supabase when configured.
 3. The nav gets two links, `nav.simulation` and `nav.readiness`, in `nav.json` (nine
    links). `onDone` returns to Today. `src/main.tsx` passes
    `createSupabaseSimStore(client)` when the Supabase client exists.
+4. Brief-check answers:
+   - `App` also takes an optional `simBank?: SimBank | null` for tests; `undefined` means `loadSimBank()`. Tests pass `simBank={null}` for the unavailable case.
+   - S07-T7 and S07-T8 are merged before this task; read their locale keys from their `simulation` and `readiness` locale files.
+   - Without `sims`, App uses its memory sim store whether or not `store` is injected.
+   - The settings gate applies to the new routes too.
+   - `loadSimBank()` uses its own default for pending content.
 
 ## Acceptance criteria
 

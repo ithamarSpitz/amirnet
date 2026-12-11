@@ -115,3 +115,26 @@ test, the `security.test.ts` isolation check, which read every table as a learne
 hit the closed draft tables. Its brief gained Decision 6 (skip closed tables, pinned to
 exactly the three draft tables) and it passed after `harness retry`. T4, T5 and T6 took
 2, 2 and 3 attempts within budget. Main after merge: 369/369 tests, all checks green.
+
+## Sprint 7 (2026-12-11)
+
+Fresh Claude readers on all nine briefs after the 17:10 reset (Codex and agy out of
+quota). Every question was answered in the brief's "Brief-check answers" decision;
+cross-task shapes (summary input, store rows, session API) were fixed in the briefs.
+
+| Task | Questions | Answer summary |
+|---|---|---|
+| S07-T1 | 7 | stems and passages only; `rejected` never loads; one id namespace; partner by `bankId` |
+| S07-T2 | 4 | practice texts include sense examples and story passages; 180–260 words enforced |
+| S07-T3 | 6 | paused close → `not_active`; finish auto-expires position 6; `sim_now` definer |
+| S07-T4 | 6 | `readinessSummary` input shape; `byTypeLevel`; status strings; reason order |
+| S07-T5 | 7 | migration wins on shapes; shared memory state; `pausedRemainingMs`; private helpers |
+| S07-T6 | 7 | `subscribe`/`getState`; `begin(mode)`; `paused`; `disqualify`; abandon re-inits |
+| S07-T7 | 6 | `begin(mode)`; stay on question; clock shown; in-page exit confirm |
+| S07-T8 | 6 | allocated from bank else `CORE_PLAN`; per-level lines; own error keys |
+| S07-T9 | 5 | `simBank` test prop; memory sim fallback; settings gate kept |
+
+### Same-provider reviews (DEC-29)
+
+| Task | Implementer | Reviewer | Codex re-review |
+|---|---|---|---|

@@ -83,6 +83,13 @@ the summary says "not enough data"; never a readiness % or an estimated score.
      apply. Never returns a percentage or score field.
    - `formatRatio({ num, den })` → `"3/6"`; a zero denominator → `null`, which the UI
      shows as "not measured".
+3. Brief-check answers:
+   - `readinessSummary(sessions)` input: `{ sessionId, mode, status, disqualified: string[], closedPositions, sections: { type, level, allocated, correct, answered }[] }[]`. It also returns `byTypeLevel`: an array of `{ type, level, allocated, correct, answered }` over valid sessions, so the UI never has to merge levels.
+   - Per type-and-level results in `errorAnalysis` are an array of `{ type, level, ... }`.
+   - `primaryStatus` returns `"invalid" | "unanswered" | "assisted" | "undecided" | "independent_correct" | "independent_wrong"`.
+   - "Last level" is the level of the last element of `closed`.
+   - Invalid reasons: `disqualified` entries first, then `practice_mode`, `not_finished`, `incomplete`; no duplicates.
+   - Importing `DEFAULT_PROFILE` is allowed; the modules stay pure (no I/O, clock or React).
 
 ## Acceptance criteria
 

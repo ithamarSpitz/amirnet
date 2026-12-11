@@ -71,6 +71,16 @@ an object with `subscribe`, a state snapshot and commands, with injectable `now`
    `pause()` is allowed in both modes (the server disqualifies readiness).
 8. On finish: `report` = `errorAnalysis` of the closed sections with the bank's
    questions and the saved answers, plus `readinessValid` for this session.
+9. Brief-check answers:
+   - The object exposes `subscribe(fn) => unsubscribe` and `getState()`.
+   - S07-T5 is merged before this task (stage 3); the store input objects use the camelCase of the SQL `p_` names.
+   - State also has `paused: boolean`. While paused the ticker stops and `remainingMs` is the session's `pausedRemainingMs` (also after a refresh). `answer` while paused does nothing.
+   - `createSimSession`'s `mode` is optional (default `practice`); `begin(mode?)` sets it. A resumed session uses its stored mode.
+   - Add a `disqualify(reason)` command that passes through to the store (for `device` or `aid`).
+   - `abandon()` finishes with abandon, then runs `init()` again (phase `preflight` or `no_inventory`). `close()` only disposes timers and listeners.
+   - `DEFAULT_PROFILE` has `id` and `version`. `CORE_PLAN` is an array ordered by position with `{ position, type, questions, minutes }`; the six total 23 questions.
+   - The session advances on either close reason. `state.section` is the bank `SimSection` (with passage and questions).
+   - `no_inventory` applies both at init and when `pickSection` returns `null` mid-run (abandon first).
 
 ## Acceptance criteria
 
