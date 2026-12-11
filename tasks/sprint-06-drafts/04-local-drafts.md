@@ -59,6 +59,10 @@ need an in-memory implementation.
 4. `requestPersistence(): Promise<"granted" | "denied" | "unavailable">` uses
    `navigator.storage.persisted()` and then `persist()`, and returns `"unavailable"`
    when the API is missing.
+5. Brief-check answers: the default factory is `globalThis.indexedDB`, and a missing
+   API rejects with `unavailable`. Read failures (`get`, `list`, `delete`) map to
+   `unavailable`. `put` stores records as given, without validation. Add one quota test
+   with a stubbed store whose `put` throws `QuotaExceededError`.
 
 ## Acceptance criteria
 

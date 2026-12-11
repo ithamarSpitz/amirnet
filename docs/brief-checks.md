@@ -80,3 +80,24 @@ Units: the merged sprint 4 diff (one call); sprint 5 batches `ch-b01`..`ch-b06` 
 call each, batch file plus its Hebrew partner and the brief); the Switzerland story
 (one call); the S05-T1/T2 code diff (one call). A batch or story moves to
 `review_status: "passed"` only on PASS; FAIL findings are fixed and re-checked.
+
+## Sprint 6 (2026-12-11)
+
+Fresh Claude readers on all seven briefs (Codex and agy out of quota). Every question was
+answered in the brief's "Brief-check answers" decision; dependency-only questions count as
+passed.
+
+| Task | Questions | Answer summary |
+|---|---|---|
+| S06-T1 | 5 | `invalid_input` (22023) for bad bytes; check order; `draft_now` grants; backups moot (DEC-21) |
+| S06-T2 | 5 | array-or-object RPC results; memory store enforces byte limits; no list order |
+| S06-T3 | 3 | UUID and positive-integer checks before crypto; bad IV → `DraftDecryptError` |
+| S06-T4 | 4 | `globalThis.indexedDB`; read errors `unavailable`; stubbed quota test |
+| S06-T5 | 8 | `schedule` returns cancel; save-time conflict; ignore updates while locked; `deleteExpired` on start |
+| S06-T6 | 7 | optional `schedule`/`persistence`; `local` may be null; done needs cloud save |
+| S06-T7 | 5 | lazy IndexedDB open; null `local` on failure; memory draft fallback |
+
+### Same-provider reviews (DEC-29)
+
+| Task | Implementer | Reviewer | Codex re-review |
+|---|---|---|---|

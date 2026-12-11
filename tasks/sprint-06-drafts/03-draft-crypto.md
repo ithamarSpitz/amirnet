@@ -46,6 +46,10 @@ available in browsers over HTTPS and in Node 22, where Vitest runs.
    AAD. Any failure throws `DraftDecryptError` (exported), with no plaintext and no key
    material in its message.
 4. Nothing in this module logs, stores or caches keys or text.
+5. Brief-check answers: `version` is a `number`, and must be a positive integer;
+   `draftId` must match a UUID (`/^[0-9a-f-]{36}$/i`); anything else throws before any
+   crypto. A wrong-length IV in `decryptDraft` throws `DraftDecryptError`. A bad key
+   length in `importDraftKey` may throw a plain `Error`.
 
 ## Acceptance criteria
 

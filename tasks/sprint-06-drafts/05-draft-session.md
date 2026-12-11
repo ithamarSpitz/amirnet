@@ -88,6 +88,18 @@ The building blocks:
 4. Expiry: if `serverNow() >= expiresAt` at `start`, or any call raises `expired`,
    the session sets status `expired`, drops the key and text from memory, and deletes
    the local record. `close()` also drops the key and text.
+5. Brief-check answers:
+   - `schedule(fn, ms)` returns a cancel function.
+   - A `version_conflict` on a debounced save fetches the latest version and enters
+     `conflict`.
+   - A server version below `local.baseVersion` is also a conflict.
+   - AC2 should hold both for a second `start()` and for a fresh session over the same
+     `LocalDrafts`.
+   - `update` is ignored before `start` completes and in `offline_locked`, `expired`
+     and `conflict` (the learner chooses first).
+   - `expiresAt` is a `Date`, or `null` before `start` and after expiry.
+   - `start` also calls `local.deleteExpired(serverNow)`.
+   - A decryption failure sets `error` and keeps the local record.
 
 ## Acceptance criteria
 

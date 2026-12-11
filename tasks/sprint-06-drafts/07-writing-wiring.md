@@ -53,6 +53,14 @@ wires Supabase when configured. Nav labels live in `src/locales/he/nav.json`.
    existing `localDay` helper (read-only use). `onDone` returns to Today.
 4. The nav gets a seventh link, `nav.writing`, in `nav.json`. `src/main.tsx` passes
    `createSupabaseDraftStore(client)` when the Supabase client exists.
+5. Brief-check answers:
+   - `LocalDrafts` opens lazily on the first `#writing` visit, once per App.
+   - If it fails, App passes `local={null}` and Writing shows its error state (S06-T6
+     allows `null`).
+   - The slot day comes from the `LearningStore`'s `serverNow`; if that rejects, show
+     the existing `app.error` alert.
+   - Without `drafts`, App falls back to a memory draft store.
+   - `fake-indexeddb` comes from S06-T4.
 
 ## Acceptance criteria
 

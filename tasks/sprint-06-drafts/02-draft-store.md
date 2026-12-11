@@ -68,6 +68,14 @@ S06-T1 added `start_draft`, `get_draft_key`, `save_draft_version`, `get_draft`,
 5. One contract test suite runs against the memory store and against the Supabase store
    over a fake `DbClient` that wraps a memory store's behaviour, so both meet the same
    cases.
+6. Brief-check answers:
+   - Accept a row array or a single object from the RPCs.
+   - `serverNow` uses `server_now`.
+   - The memory store enforces a 12-byte IV and 16–65,536-byte ciphertext, failing with
+     `invalid_input`, and uses `crypto.randomUUID()` ids.
+   - No ordering is asserted for `listDrafts`, and `not_found` is tested with an
+     unknown id.
+   - `getLatest` may drop `expiresAt`.
 
 ## Acceptance criteria
 

@@ -68,6 +68,16 @@ come from `t()`, which loads every `src/locales/he/*.json` automatically.
    - `expired`: a message that the draft expired and a new writing task will be
      offered, with no text shown;
    - `deviceOnly`: the status says saved on this device only, never saved.
+4. Brief-check answers:
+   - Extra optional props: `schedule`, passed to the session, and `persistence`
+     (default `requestPersistence`).
+   - `local` may be `null`: the screen then shows its error status and no editor.
+   - Tests check outcomes through the memory store (no mocking of
+     `createDraftSession`).
+   - Done needs `saved_cloud` and `!deviceOnly`, and calls `close()` before
+     `onDone`.
+   - `saving_device` shows as typing/saving.
+   - `ready` shows no status line.
 
 ## Acceptance criteria
 

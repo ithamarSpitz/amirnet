@@ -86,6 +86,14 @@ by edit, retry or restore.
    **Operator OK required**: enable `pg_cron` (Dashboard → Database → Extensions), then
    run `select cron.schedule('purge-expired-drafts', '*/5 * * * *', 'select
    public.purge_expired_drafts()');` and check it in `cron.job`.
+5. Brief-check answers:
+   - Backups are moot: DEC-21 has none, so nothing needs excluding.
+   - `draft_now()`: revoke execute from `public` and `anon`; grant to `authenticated`.
+   - Bad input raises `invalid_input` (errcode 22023) from the function, before any
+     insert. That covers malformed base64, an IV that is not 12 bytes, and ciphertext
+     shorter than 16 bytes (the GCM tag) or longer than 65,536 bytes.
+   - Check order: `not_authenticated` → `not_found` → `expired` → `invalid_input` →
+     `version_conflict`.
 
 ## Acceptance criteria
 
