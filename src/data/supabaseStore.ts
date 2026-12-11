@@ -25,11 +25,13 @@ const STORE_CODES: readonly string[] = [
   "missing_setting",
   "invalid_tasks",
   "invalid_input",
+  "expired",
+  "version_conflict",
   "offline",
   "unknown",
 ] satisfies StoreErrorCode[];
 
-function mapError(e: unknown): StoreError {
+export function mapError(e: unknown): StoreError {
   if (e instanceof StoreError) return e;
   if (e instanceof TypeError) return new StoreError("offline", e.message);
   const err = (e ?? {}) as { code?: unknown; message?: unknown };
