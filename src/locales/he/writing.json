@@ -1,0 +1,21 @@
+{
+  "writing.title": "כתיבה ביומן",
+  "writing.instruction": "כתבו 3 עד 5 משפטים באנגלית על התחנה של היום ביומן",
+  "writing.editor.label": "הטקסט שלכם באנגלית",
+  "writing.wordCount": "מילים:",
+  "writing.persistence.warning": "האחסון במכשיר הזה לא מובטח, ולכן הטקסט עלול לא לשרוד כאן עד שיישמר בענן",
+  "writing.status.loading": "טוענים את הטיוטה",
+  "writing.status.saving": "מקלידים, שומרים במכשיר",
+  "writing.status.saved_device": "נשמר במכשיר הזה",
+  "writing.status.device_only": "נשמר במכשיר הזה בלבד, עוד לא בענן",
+  "writing.status.saved_cloud": "נשמר בענן",
+  "writing.status.error": "השמירה נכשלה. הטקסט לא נשמר",
+  "writing.status.expired": "הטיוטה פגה. תוצע לכם משימת כתיבה חדשה",
+  "writing.status.offline_locked": "אין חיבור. התחברו לרשת כדי לפתוח שוב את הטיוטה",
+  "writing.status.conflict": "יש שתי גרסאות שונות. בחרו איזו לשמור",
+  "writing.conflict.device": "הגרסה במכשיר הזה",
+  "writing.conflict.cloud": "הגרסה בענן",
+  "writing.conflict.chooseDevice": "לשמור את הגרסה מהמכשיר",
+  "writing.conflict.chooseCloud": "לשמור את הגרסה מהענן",
+  "writing.done": "סיימתי"
+}
