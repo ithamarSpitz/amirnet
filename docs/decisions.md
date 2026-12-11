@@ -107,7 +107,7 @@ Format: decision — one-line rationale. Spec references in brackets.
   Ranks above 1500 match the exam's intermediate-to-advanced level; the review gate
   enforces DEC-29 when the writer's provider had to review its own work.
 
-- **DEC-31 Simulations v1 scope (2026-12-11, proposed for the operator).** Sprint 7
+- **DEC-31 Simulations v1 scope (2026-12-11, operator-approved).** Sprint 7
   builds the six core sections only (23 questions, 39 minutes). Experimental sections
   need listening audio (Piper, content sprints) and the writing tail stays on the
   Writing screen; both join the simulation later, and v1 results are labelled core
