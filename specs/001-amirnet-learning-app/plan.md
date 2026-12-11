@@ -167,3 +167,16 @@ None.
 | S04-T2 | 2 | `check:migrations` (naming, order, RLS on every table, `search_path` on definer functions, no drops) |
 | S04-T3 | 3 | `CI` workflow on push/PR; `Deploy` workflow, manual only, public values from repository variables |
 | S04-T4 | 3 | `docs/GO-LIVE.md` runbook; every remote step marked for operator OK |
+
+## Sprint 5 task map (content: Switzerland)
+
+| Task | Stage | Output |
+|---|---|---|
+| S05-T1 | 1 | fatigue answer kept by App for the session; smoke `it.todo` becomes a real test |
+| S05-T2 | 2 | country-pack loader: batches and story with `review_status`; only `passed` shown (DEC-30); `countryPackProblems` validator |
+| S05-T3..T8 | 3 | batches `ch-b01`..`ch-b05` (NGSL 1501–1612) and `ch-b06` (NAWL 1–60, ≤38 kept); all `pending_cross_provider` |
+| S05-T9 | 4 | Switzerland story: opening, four chapters of stations, summary |
+
+All sprint 5 content is written and reviewed by Claude (operator approval, 2026-12-11) and
+stays hidden until the Codex cross-provider review passes. That review covers the
+sprint 4 diffs and every sprint 5 batch, with a compact verdict per batch.

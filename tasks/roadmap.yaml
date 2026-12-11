@@ -156,3 +156,42 @@ sprints:
         file: tasks/sprint-04-deploy-path/04-go-live-runbook.md
         stage: 3
         depends_on: [S04-T1, S04-T2]
+  sprint-05-content-switzerland:
+    name: Content Switzerland - fatigue fix, reviewed country-pack loader, six word batches (NGSL 1501-1612, NAWL 1-60), story
+    tasks:
+      S05-T1:
+        file: tasks/sprint-05-content-switzerland/01-fatigue-once.md
+        stage: 1
+        depends_on: []
+      S05-T2:
+        file: tasks/sprint-05-content-switzerland/02-country-pack.md
+        stage: 2
+        depends_on: [S05-T1]
+      S05-T3:
+        file: tasks/sprint-05-content-switzerland/03-batch-ch-b01.md
+        stage: 3
+        depends_on: [S05-T2]
+      S05-T4:
+        file: tasks/sprint-05-content-switzerland/04-batch-ch-b02.md
+        stage: 3
+        depends_on: [S05-T2]
+      S05-T5:
+        file: tasks/sprint-05-content-switzerland/05-batch-ch-b03.md
+        stage: 3
+        depends_on: [S05-T2]
+      S05-T6:
+        file: tasks/sprint-05-content-switzerland/06-batch-ch-b04.md
+        stage: 3
+        depends_on: [S05-T2]
+      S05-T7:
+        file: tasks/sprint-05-content-switzerland/07-batch-ch-b05.md
+        stage: 3
+        depends_on: [S05-T2]
+      S05-T8:
+        file: tasks/sprint-05-content-switzerland/08-batch-ch-b06.md
+        stage: 3
+        depends_on: [S05-T2]
+      S05-T9:
+        file: tasks/sprint-05-content-switzerland/09-story-switzerland.md
+        stage: 4
+        depends_on: [S05-T3, S05-T4, S05-T5, S05-T6, S05-T7, S05-T8]

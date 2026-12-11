@@ -90,6 +90,22 @@ Format: decision — one-line rationale. Spec references in brackets.
   has quota (agent-harness `harness/routing.py`, review phase), so after every content
   sprint the run log is checked and any content task reviewed by its own writer's
   provider is re-reviewed before release. [§4.3, §13, §13.5, App. A]
+- **DEC-30 Word selection and review gating (2026-12-11, operator for the user).** The
+  mandatory pool (DEC-07, about 600 entries) is NGSL 1.2 ranks 1501–1950 (450 entries)
+  plus about 150 NAWL 1.2 entries, split by rank across the four countries. Switzerland:
+  NGSL ranks 1501–1612 in five batches, plus NAWL ranks 1–60 in a sixth batch that keeps
+  at most 38 entries useful to a general academic reader. England, Italy and Japan take
+  the next ranges (NGSL 1613–1725, 1726–1837 and 1838–1950; NAWL 61–120, 121–180 and
+  181–240). Every source entry in a batch's range is recorded as included (with its
+  sense ids) or excluded with a reason (too basic or technical for the exam, offensive,
+  or a duplicate). Source files and licence (CC BY-SA 4.0): `content/sources/`. Every
+  batch and story file carries `review_status`: it is `pending_cross_provider` when
+  written and becomes `passed` only after a different provider's review passes; the app
+  shows only `passed` content (pending content only with
+  `VITE_SHOW_PENDING_CONTENT=true`, for local checks) and falls back to the sample pack
+  when none has passed. Audio (DEC-13) and images (DEC-14) come in a later sprint. —
+  Ranks above 1500 match the exam's intermediate-to-advanced level; the review gate
+  enforces DEC-29 when the writer's provider had to review its own work.
 
 ## Technology
 
