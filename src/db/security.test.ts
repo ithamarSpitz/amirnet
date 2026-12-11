@@ -43,6 +43,22 @@ async function seed(user: string, slot: string) {
     plan[0]!.id,
   ]);
   await t.asUser(user, "select * from public.record_unlock('switzerland')");
+  const sim = await t.asUser<{ session_id: string }>(
+    user,
+    "select * from public.start_simulation('practice', 'p1', 1, 1, 'alg')",
+  );
+  const sid = sim[0]!.session_id;
+  await t.asUser(
+    user,
+    "select * from public.open_section($1, 1, 'sim-sc-l2-1', 'sc', 2, 20)",
+    [sid],
+  );
+  await t.asUser(
+    user,
+    "select public.save_sim_answer($1, 1, 'q1', 0, 'correct', false)",
+    [sid],
+  );
+  await t.asUser(user, "select public.pause_simulation($1)", [sid]);
 }
 
 beforeAll(async () => {
