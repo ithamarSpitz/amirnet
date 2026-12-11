@@ -109,9 +109,7 @@ describe("smoke: whole app", () => {
     await setHash(window.location.hash);
     await waitFor(() => expect(screen.queryByText(t("play.complete"))).toBeNull());
 
-    // Today asks the fatigue question again after Play (see the it.todo below).
-    const again = screen.queryByText(t("today.fatigue.question"));
-    if (again) await answerFatigue();
+    expect(screen.queryByText(t("today.fatigue.question"))).toBeNull();
     await screen.findByText(t("today.plan.explain"));
     expect(screen.getAllByText(new RegExp(t("today.done"))).length).toBeGreaterThan(0);
 
@@ -158,10 +156,4 @@ describe("smoke: whole app", () => {
     await screen.findByText(t("setup.title"));
     expectClean();
   });
-});
-
-describe("smoke: known issues", () => {
-  it.todo(
-    "Today asks the fatigue question again after returning from Play (fatigue is local useState in Today and is lost when the play route unmounts it)",
-  );
 });

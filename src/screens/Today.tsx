@@ -11,6 +11,8 @@ import { t } from "../i18n/index.ts";
 type Props = {
   store: LearningStore;
   senseIds: string[];
+  fatigue: string | null;
+  onFatigue(id: string): void;
 };
 
 const FATIGUE = [
@@ -25,8 +27,7 @@ type Load =
   | { status: "ready"; plan: StoredPlan }
   | { status: "error"; offline: boolean };
 
-export function Today({ store, senseIds }: Props) {
-  const [fatigue, setFatigue] = useState<string | null>(null);
+export function Today({ store, senseIds, fatigue, onFatigue }: Props) {
   const [attempt, setAttempt] = useState(0);
   const [load, setLoad] = useState<Load>({ status: "loading" });
 
@@ -57,7 +58,7 @@ export function Today({ store, senseIds }: Props) {
         <h1>{t("today.title")}</h1>
         <p>{t("today.fatigue.question")}</p>
         {FATIGUE.map((f) => (
-          <button key={f.id} type="button" onClick={() => setFatigue(f.id)}>
+          <button key={f.id} type="button" onClick={() => onFatigue(f.id)}>
             {t(f.key)}
           </button>
         ))}
