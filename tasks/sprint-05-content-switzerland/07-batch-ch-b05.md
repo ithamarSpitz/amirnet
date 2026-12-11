@@ -86,6 +86,13 @@ Entries in this batch (rank lemma): 1592 empty, 1593 commission, 1594 unique, 15
    inflections of the target, never rival words. (Earlier attempts failed review on
    `lovely`, `practical`, `unique` and `increasingly`.) Evidence offsets cover the
    sentence that actually proves the answer.
+9. Include rank 1609 `sexual` (`sexual-adj`) as a neutral academic word, for example
+   "sexual reproduction" in a plant or biology context at a museum or university. Keep
+   every sentence neutral and level-appropriate. `offensive` is only for slurs or vulgar
+   words. `evidence` spans must include the sentence that uses the target word, and
+   also the proving sentence when that is a different one (for example
+   `ch-b05-lovely-adj-2`). Keep the rest of the current work, which already passed
+   review on every other point.
 
 ## Acceptance criteria
 
