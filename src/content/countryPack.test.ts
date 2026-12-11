@@ -1,0 +1,171 @@
+import { describe, expect, it } from "vitest";
+import {
+  countryPackProblems,
+  countryPackProblemsFromFiles,
+  loadCountryPackFromFiles,
+  type CountryPackFiles,
+} from "./countryPack";
+import { loadSamplePack } from "./samplePack";
+
+function fixture(reviewStatus: string = "pending_cross_provider"): CountryPackFiles {
+  const sample = loadSamplePack();
+  const senses = sample.senses.map((sense) => ({ id: sense.id, lemma: sense.lemma, pos: sense.pos, example: sense.example }));
+  const rules = sample.rules.map((rule) => ({ id: rule.id, senseIds: rule.senseIds, exerciseIds: rule.exerciseIds }));
+  const hebrewRules = Object.fromEntries(
+    sample.rules.map((rule) => [rule.id, { title: "Rule title", body: "Rule body" }]),
+  );
+
+  return {
+    batches: {
+      "/content/countries/switzerland/batches/b1.json": {
+        batchId: "b1",
+        countryId: "switzerland",
+        version: 1,
+        review_status: reviewStatus,
+        source: { list: "NGSL 1.2", ranks: [1, 1] },
+        coverage: [{ rank: 1, lemma: "alpha", status: "included", senseIds: [senses[0]!.id] }],
+        senses,
+        rules,
+        exercises: structuredClone(sample.exercises),
+      },
+    },
+    hebrew: {
+      "/content/countries/switzerland/he/b1.json": {
+        title: "Batch title",
+        glosses: Object.fromEntries(sample.senses.map((sense) => [sense.id, `Gloss ${sense.id}`])),
+        rules: hebrewRules,
+        explanations: structuredClone(sample.explanations),
+      },
+      "/content/countries/switzerland/he/story.json": {
+        chapters: { c1: "Chapter" },
+        stations: Object.fromEntries(sample.stations.map((station) => [station.id, "Station"])),
+      },
+    },
+    stories: {
+      "/content/countries/switzerland/story.json": {
+        countryId: "switzerland",
+        version: 1,
+        review_status: "pending_cross_provider",
+        opening: "",
+        chapters: [
+          {
+            id: "c1",
+            batchIds: ["b1"],
+            passage: "",
+            stations: sample.stations.map(({ id, exerciseIds }) => ({ id, exerciseIds })),
+          },
+        ],
+        summary: "",
+      },
+    },
+    sources: {
+      "NGSL 1.2": "Lemma,SFI Rank\nalpha,1\n",
+      "NAWL 1.2": "Word,Rank\nbeta,1\n",
+    },
+  };
+}
+
+function batch(files: CountryPackFiles): Record<string, unknown> {
+  return files.batches["/content/countries/switzerland/batches/b1.json"] as Record<string, unknown>;
+}
+
+describe("country pack loading", () => {
+  it("hides a pending batch by default and shows it when requested", () => {
+    const files = fixture();
+    expect(loadCountryPackFromFiles(files, "switzerland", { includePending: false })).toBeNull();
+    expect(loadCountryPackFromFiles(files, "switzerland", { includePending: true })?.packId).toBe(
+      "country-switzerland",
+    );
+  });
+
+  it("always shows a passed batch", () => {
+    const pack = loadCountryPackFromFiles(fixture("passed"), "switzerland", {
+      includePending: false,
+    });
+    expect(pack?.countryId).toBe("switzerland");
+    expect(pack?.senses).toHaveLength(loadSamplePack().senses.length);
+  });
+
+  it("returns null when the country has no visible batch", () => {
+    expect(
+      loadCountryPackFromFiles(fixture("rejected"), "switzerland", { includePending: false }),
+    ).toBeNull();
+    expect(
+      loadCountryPackFromFiles(
+        { ...fixture(), batches: {} },
+        "switzerland",
+        { includePending: true },
+      ),
+    ).toBeNull();
+  });
+
+  it("drops empty story stations and adds a fallback station for an unassigned batch", () => {
+    const files = fixture("passed");
+    const story = files.stories["/content/countries/switzerland/story.json"] as {
+      chapters: { stations: { exerciseIds: string[] }[] }[];
+    };
+    story.chapters[0]!.stations.forEach((station) => {
+      station.exerciseIds = ["not-visible"];
+    });
+    const pack = loadCountryPackFromFiles(files, "switzerland", { includePending: false });
+    expect(pack?.stations).toEqual([
+      { id: "b1", exerciseIds: pack?.exercises.map((exercise) => exercise.id), title: "Batch title" },
+    ]);
+  });
+});
+
+describe("country pack validation", () => {
+  it("reports a coverage gap and a duplicate rank", () => {
+    const gap = fixture();
+    batch(gap).coverage = [];
+    expect(countryPackProblemsFromFiles(gap, "switzerland").some((p) => p.includes("missing rank"))).toBe(
+      true,
+    );
+
+    const duplicate = fixture();
+    const coverage = batch(duplicate).coverage as unknown[];
+    coverage.push(structuredClone(coverage[0]));
+    expect(
+      countryPackProblemsFromFiles(duplicate, "switzerland").some((p) => p.includes("duplicates rank")),
+    ).toBe(true);
+  });
+
+  it("reports a lemma that differs from the source CSV", () => {
+    const files = fixture();
+    const coverage = batch(files).coverage as { lemma: string }[];
+    coverage[0]!.lemma = "wrong";
+    expect(
+      countryPackProblemsFromFiles(files, "switzerland").some((p) => p.includes("source CSV")),
+    ).toBe(true);
+  });
+
+  it("reports a missing Hebrew partner", () => {
+    const files = fixture();
+    delete files.hebrew["/content/countries/switzerland/he/b1.json"];
+    expect(
+      countryPackProblemsFromFiles(files, "switzerland").some((p) => p.includes("Hebrew partner")),
+    ).toBe(true);
+  });
+
+  it("reports an invalid review status", () => {
+    const files = fixture("unreviewed");
+    expect(
+      countryPackProblemsFromFiles(files, "switzerland").some((p) => p.includes("review_status")),
+    ).toBe(true);
+  });
+
+  it("reserves story as a batch id and validates folder metadata", () => {
+    const files = fixture();
+    batch(files).batchId = "story";
+    batch(files).countryId = "england";
+    batch(files).version = 0;
+    const problems = countryPackProblemsFromFiles(files, "switzerland");
+    expect(problems.some((p) => p.includes("reserved"))).toBe(true);
+    expect(problems.some((p) => p.includes("countryId"))).toBe(true);
+    expect(problems.some((p) => p.includes("positive integer"))).toBe(true);
+  });
+
+  it("has no problems in the repository placeholder", () => {
+    expect(countryPackProblems("switzerland")).toEqual([]);
+  });
+});

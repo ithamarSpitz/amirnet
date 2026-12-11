@@ -1,0 +1,282 @@
+import type { Exercise } from "./exercise";
+import { packProblems, type SamplePack } from "./samplePack";
+import ngslRaw from "../../content/sources/ngsl-1.2-stats.csv?raw";
+import nawlRaw from "../../content/sources/nawl-1.2-stats.csv?raw";
+
+const REVIEW_STATUSES = new Set(["pending_cross_provider", "passed", "rejected"]);
+
+type ReviewStatus = "pending_cross_provider" | "passed" | "rejected";
+
+type BatchFile = {
+  batchId: string;
+  countryId: string;
+  version: number;
+  review_status: ReviewStatus;
+  source: { list: "NGSL 1.2" | "NAWL 1.2"; ranks: [number, number] };
+  coverage: (
+    | { rank: number; lemma: string; status: "included"; senseIds: string[] }
+    | { rank: number; lemma: string; status: "excluded"; reason: string }
+  )[];
+  senses: { id: string; lemma: string; pos: string; example: string }[];
+  rules: { id: string; senseIds: string[]; exerciseIds: string[] }[];
+  exercises: Exercise[];
+};
+
+type HebrewBatchFile = {
+  title: string;
+  glosses: Record<string, string>;
+  rules: Record<string, { title: string; body: string }>;
+  explanations: Record<string, string[]>;
+};
+
+type StoryFile = {
+  countryId: string;
+  version: number;
+  review_status: ReviewStatus;
+  opening: string;
+  chapters: {
+    id: string;
+    batchIds: string[];
+    passage: string;
+    stations: { id: string; exerciseIds: string[] }[];
+  }[];
+  summary: string;
+};
+
+type HebrewStoryFile = {
+  chapters: Record<string, string>;
+  stations: Record<string, string>;
+};
+
+export type CountryPackFiles = {
+  batches: Record<string, unknown>;
+  hebrew: Record<string, unknown>;
+  stories: Record<string, unknown>;
+  sources: Record<"NGSL 1.2" | "NAWL 1.2", string>;
+};
+
+const repositoryFiles: CountryPackFiles = {
+  batches: import.meta.glob("../../content/countries/*/batches/*.json", {
+    eager: true,
+    import: "default",
+  }),
+  hebrew: import.meta.glob("../../content/countries/*/he/*.json", {
+    eager: true,
+    import: "default",
+  }),
+  stories: import.meta.glob("../../content/countries/*/story.json", {
+    eager: true,
+    import: "default",
+  }),
+  sources: { "NGSL 1.2": ngslRaw, "NAWL 1.2": nawlRaw },
+};
+
+function pathParts(path: string): { countryId: string; fileId: string } | null {
+  const match = path.match(/\/countries\/([^/]+)\/(?:batches\/|he\/)?([^/]+)\.json$/);
+  return match?.[1] && match[2] ? { countryId: match[1], fileId: match[2] } : null;
+}
+
+function entriesForCountry<T>(files: Record<string, unknown>, countryId: string): [string, T][] {
+  return Object.entries(files)
+    .filter(([path]) => pathParts(path)?.countryId === countryId)
+    .map(([path, value]) => [path, value as T]);
+}
+
+function hebrewFile<T>(files: CountryPackFiles, countryId: string, fileId: string): T | undefined {
+  return entriesForCountry<T>(files.hebrew, countryId).find(
+    ([path]) => pathParts(path)?.fileId === fileId,
+  )?.[1];
+}
+
+function storyFile(files: CountryPackFiles, countryId: string): StoryFile | undefined {
+  return entriesForCountry<StoryFile>(files.stories, countryId)[0]?.[1];
+}
+
+function batchesForCountry(files: CountryPackFiles, countryId: string): [string, BatchFile][] {
+  return entriesForCountry<BatchFile>(files.batches, countryId);
+}
+
+export function loadCountryPackFromFiles(
+  files: CountryPackFiles,
+  countryId: string,
+  { includePending }: { includePending: boolean },
+): SamplePack | null {
+  const batches = batchesForCountry(files, countryId).filter(
+    ([, batch]) => includePending || batch.review_status === "passed",
+  );
+  if (batches.length === 0) return null;
+
+  const visibleExerciseIds = new Set(batches.flatMap(([, batch]) => batch.exercises.map((e) => e.id)));
+  const story = storyFile(files, countryId);
+  const storyHebrew = hebrewFile<HebrewStoryFile>(files, countryId, "story");
+  const stations: SamplePack["stations"] = [];
+
+  for (const chapter of story?.chapters ?? []) {
+    for (const station of chapter.stations) {
+      const exerciseIds = station.exerciseIds.filter((id) => visibleExerciseIds.has(id));
+      if (exerciseIds.length > 0) {
+        stations.push({ id: station.id, exerciseIds, title: storyHebrew?.stations[station.id] ?? "" });
+      }
+    }
+  }
+
+  const assignedExerciseIds = new Set(stations.flatMap((station) => station.exerciseIds));
+  for (const [path, batch] of batches) {
+    if (!batch.exercises.some((exercise) => assignedExerciseIds.has(exercise.id))) {
+      const fileId = pathParts(path)?.fileId ?? batch.batchId;
+      const he = hebrewFile<HebrewBatchFile>(files, countryId, fileId);
+      stations.push({
+        id: batch.batchId,
+        exerciseIds: batch.exercises.map((exercise) => exercise.id),
+        title: he?.title ?? "",
+      });
+    }
+  }
+
+  return {
+    packId: `country-${countryId}`,
+    countryId,
+    senses: batches.flatMap(([path, batch]) => {
+      const fileId = pathParts(path)?.fileId ?? batch.batchId;
+      const he = hebrewFile<HebrewBatchFile>(files, countryId, fileId);
+      return batch.senses.map((sense) => ({ ...sense, gloss: he?.glosses[sense.id] ?? "" }));
+    }),
+    rules: batches.flatMap(([path, batch]) => {
+      const fileId = pathParts(path)?.fileId ?? batch.batchId;
+      const he = hebrewFile<HebrewBatchFile>(files, countryId, fileId);
+      return batch.rules.map((rule) => ({
+        ...rule,
+        title: he?.rules[rule.id]?.title ?? "",
+        body: he?.rules[rule.id]?.body ?? "",
+      }));
+    }),
+    stations,
+    exercises: batches.flatMap(([, batch]) => batch.exercises),
+    explanations: Object.assign(
+      {},
+      ...batches.map(([path, batch]) => {
+        const fileId = pathParts(path)?.fileId ?? batch.batchId;
+        return hebrewFile<HebrewBatchFile>(files, countryId, fileId)?.explanations ?? {};
+      }),
+    ) as Record<string, string[]>,
+  };
+}
+
+export function loadCountryPack(
+  countryId: string,
+  options: { includePending: boolean },
+): SamplePack | null {
+  return loadCountryPackFromFiles(repositoryFiles, countryId, options);
+}
+
+function csvLemmas(raw: string): Map<number, string> {
+  const result = new Map<number, string>();
+  for (const line of raw.replace(/^\uFEFF/, "").split(/\r?\n/).slice(1)) {
+    if (line.trim() === "") continue;
+    const [lemma, rankText] = line.split(",");
+    const rank = Number(rankText);
+    if (lemma !== undefined && Number.isInteger(rank)) result.set(rank, lemma);
+  }
+  return result;
+}
+
+function duplicates(ids: string[]): string[] {
+  const seen = new Set<string>();
+  const duplicate = new Set<string>();
+  for (const id of ids) (seen.has(id) ? duplicate : seen).add(id);
+  return [...duplicate];
+}
+
+export function countryPackProblemsFromFiles(files: CountryPackFiles, countryId: string): string[] {
+  const problems: string[] = [];
+  const batches = batchesForCountry(files, countryId);
+  const storyEntry = entriesForCountry<StoryFile>(files.stories, countryId)[0];
+  const story = storyEntry?.[1];
+
+  for (const [path, batch] of batches) {
+    const fileId = pathParts(path)?.fileId ?? batch.batchId;
+    if (!REVIEW_STATUSES.has(batch.review_status)) {
+      problems.push(`Batch "${batch.batchId}" has invalid review_status "${batch.review_status}".`);
+    }
+    if (batch.batchId === "story") problems.push('Batch id "story" is reserved.');
+    if (batch.countryId !== countryId) {
+      problems.push(`Batch "${batch.batchId}" countryId does not match folder "${countryId}".`);
+    }
+    if (!Number.isInteger(batch.version) || batch.version <= 0) {
+      problems.push(`Batch "${batch.batchId}" version must be a positive integer.`);
+    }
+    if (!hebrewFile<HebrewBatchFile>(files, countryId, fileId)) {
+      problems.push(`Batch "${batch.batchId}" is missing its Hebrew partner.`);
+    }
+
+    const [first, last] = batch.source.ranks;
+    const counts = new Map<number, number>();
+    for (const item of batch.coverage) counts.set(item.rank, (counts.get(item.rank) ?? 0) + 1);
+    for (let rank = first; rank <= last; rank += 1) {
+      const count = counts.get(rank) ?? 0;
+      if (count === 0) problems.push(`Batch "${batch.batchId}" coverage is missing rank ${rank}.`);
+      if (count > 1) problems.push(`Batch "${batch.batchId}" coverage duplicates rank ${rank}.`);
+    }
+    for (const item of batch.coverage) {
+      if (item.rank < first || item.rank > last) {
+        problems.push(`Batch "${batch.batchId}" coverage has rank ${item.rank} outside its source range.`);
+      }
+      const expected = csvLemmas(files.sources[batch.source.list]).get(item.rank);
+      if (expected === undefined || item.lemma !== expected) {
+        problems.push(
+          `Batch "${batch.batchId}" rank ${item.rank} lemma "${item.lemma}" does not match the source CSV.`,
+        );
+      }
+      if (item.status === "included") {
+        const senseIds = new Set(batch.senses.map((sense) => sense.id));
+        for (const senseId of item.senseIds) {
+          if (!senseIds.has(senseId)) {
+            problems.push(`Batch "${batch.batchId}" coverage names unknown sense "${senseId}".`);
+          }
+        }
+      }
+    }
+  }
+
+  if (story) {
+    if (!REVIEW_STATUSES.has(story.review_status)) {
+      problems.push(`Story has invalid review_status "${story.review_status}".`);
+    }
+    if (story.countryId !== countryId) problems.push(`Story countryId does not match folder "${countryId}".`);
+    if (!Number.isInteger(story.version) || story.version <= 0) {
+      problems.push("Story version must be a positive integer.");
+    }
+    const batchIds = new Set(batches.map(([, batch]) => batch.batchId));
+    const exerciseIds = new Set(batches.flatMap(([, batch]) => batch.exercises.map((exercise) => exercise.id)));
+    for (const chapter of story.chapters) {
+      for (const batchId of chapter.batchIds) {
+        if (!batchIds.has(batchId)) problems.push(`Story names unknown batch "${batchId}".`);
+      }
+      for (const station of chapter.stations) {
+        for (const exerciseId of station.exerciseIds) {
+          if (!exerciseIds.has(exerciseId)) {
+            problems.push(`Story station "${station.id}" names unknown exercise "${exerciseId}".`);
+          }
+        }
+      }
+    }
+  }
+
+  const idGroups: [string, string[]][] = [
+    ["batch", batches.map(([, batch]) => batch.batchId)],
+    ["sense", batches.flatMap(([, batch]) => batch.senses.map((sense) => sense.id))],
+    ["rule", batches.flatMap(([, batch]) => batch.rules.map((rule) => rule.id))],
+    ["exercise", batches.flatMap(([, batch]) => batch.exercises.map((exercise) => exercise.id))],
+  ];
+  for (const [kind, ids] of idGroups) {
+    for (const id of duplicates(ids)) problems.push(`Duplicate ${kind} id "${id}" across batches.`);
+  }
+
+  const pack = loadCountryPackFromFiles(files, countryId, { includePending: true });
+  if (pack) problems.push(...packProblems(pack));
+  return problems;
+}
+
+export function countryPackProblems(countryId: string): string[] {
+  return countryPackProblemsFromFiles(repositoryFiles, countryId);
+}
