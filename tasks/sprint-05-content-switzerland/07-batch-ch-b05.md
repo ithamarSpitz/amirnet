@@ -80,6 +80,12 @@ Entries in this batch (rank lemma): 1592 empty, 1593 commission, 1594 unique, 15
    its first sense and counts as a family for every sense it lists, but each sense still
    needs at least two single-sense families of its own. Exclusion reason `over_cap` is
    allowed only for the 38-entry cap of `ch-b06`.
+8. Every typed recall prompt has exactly one natural answer. Besides the first letter,
+   it gives a short English meaning cue for the sense, for example "We had a ___ evening
+   by the lake. (adjective, starts with l: very pleasant)". `acceptedAnswers` lists only
+   inflections of the target, never rival words. (Earlier attempts failed review on
+   `lovely`, `practical`, `unique` and `increasingly`.) Evidence offsets cover the
+   sentence that actually proves the answer.
 
 ## Acceptance criteria
 
