@@ -28,3 +28,8 @@ step.
 
 | Task | Implementer | Reviewer | Codex re-review |
 |---|---|---|---|
+| S04-T1 | claude | claude (Cursor tried first, out of quota) | pending (Sunday 2026-12-13) |
+| S04-T5 | claude | claude (Cursor tried first, out of quota; 2 attempts) | pending |
+| S04-T2 | claude | claude | pending |
+| S04-T3 | claude | claude | pending |
+| S04-T4 | claude | claude | pending |
