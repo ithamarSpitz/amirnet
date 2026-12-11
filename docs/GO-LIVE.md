@@ -51,6 +51,13 @@ Stop here if anything fails. Do not continue to the remote steps.
    ```
    Check: the command ends without error. In the dashboard (Table Editor) the expected
    tables exist. Running `supabase db push --dry-run` again lists nothing to push.
+4. Schedule the draft purge. **Operator OK required** (changes the live project).
+   Enable `pg_cron` (Dashboard → Database → Extensions), then run in the SQL editor:
+   ```
+   select cron.schedule('purge-expired-drafts', '*/5 * * * *', 'select public.purge_expired_drafts()');
+   ```
+   Check: `select jobname, schedule, active from cron.job;` lists `purge-expired-drafts`
+   with `*/5 * * * *` and `active = true`.
 
 ## 3. Auth settings in the dashboard
 
