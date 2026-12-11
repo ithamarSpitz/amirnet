@@ -1,0 +1,2137 @@
+{
+  "batchId": "ch-b03",
+  "countryId": "switzerland",
+  "version": 1,
+  "review_status": "pending_cross_provider",
+  "source": {
+    "list": "NGSL 1.2",
+    "ranks": [1547, 1569]
+  },
+  "coverage": [
+    {
+      "rank": 1547,
+      "lemma": "consist",
+      "status": "included",
+      "senseIds": ["consist-v"]
+    },
+    {
+      "rank": 1548,
+      "lemma": "graduate",
+      "status": "included",
+      "senseIds": ["graduate-v"]
+    },
+    {
+      "rank": 1549,
+      "lemma": "brand",
+      "status": "included",
+      "senseIds": ["brand-n"]
+    },
+    {
+      "rank": 1550,
+      "lemma": "moral",
+      "status": "included",
+      "senseIds": ["moral-adj"]
+    },
+    {
+      "rank": 1551,
+      "lemma": "insist",
+      "status": "included",
+      "senseIds": ["insist-v"]
+    },
+    {
+      "rank": 1552,
+      "lemma": "combination",
+      "status": "included",
+      "senseIds": ["combination-n"]
+    },
+    {
+      "rank": 1553,
+      "lemma": "abuse",
+      "status": "included",
+      "senseIds": ["abuse-n"]
+    },
+    {
+      "rank": 1554,
+      "lemma": "ice",
+      "status": "included",
+      "senseIds": ["ice-n"]
+    },
+    {
+      "rank": 1555,
+      "lemma": "principal",
+      "status": "included",
+      "senseIds": ["principal-adj"]
+    },
+    {
+      "rank": 1556,
+      "lemma": "master",
+      "status": "included",
+      "senseIds": ["master-n"]
+    },
+    {
+      "rank": 1557,
+      "lemma": "definitely",
+      "status": "included",
+      "senseIds": ["definitely-adv"]
+    },
+    {
+      "rank": 1558,
+      "lemma": "session",
+      "status": "included",
+      "senseIds": ["session-n"]
+    },
+    {
+      "rank": 1559,
+      "lemma": "grade",
+      "status": "included",
+      "senseIds": ["grade-n"]
+    },
+    {
+      "rank": 1560,
+      "lemma": "nevertheless",
+      "status": "included",
+      "senseIds": ["nevertheless-adv"]
+    },
+    {
+      "rank": 1561,
+      "lemma": "predict",
+      "status": "included",
+      "senseIds": ["predict-v"]
+    },
+    {
+      "rank": 1562,
+      "lemma": "previously",
+      "status": "included",
+      "senseIds": ["previously-adv"]
+    },
+    {
+      "rank": 1563,
+      "lemma": "protection",
+      "status": "included",
+      "senseIds": ["protection-n"]
+    },
+    {
+      "rank": 1564,
+      "lemma": "largely",
+      "status": "included",
+      "senseIds": ["largely-adv"]
+    },
+    {
+      "rank": 1565,
+      "lemma": "wed",
+      "status": "included",
+      "senseIds": ["wed-v"]
+    },
+    {
+      "rank": 1566,
+      "lemma": "rent",
+      "status": "included",
+      "senseIds": ["rent-v"]
+    },
+    {
+      "rank": 1567,
+      "lemma": "shot",
+      "status": "included",
+      "senseIds": ["shot-n", "shot-n-2"]
+    },
+    {
+      "rank": 1568,
+      "lemma": "appearance",
+      "status": "included",
+      "senseIds": ["appearance-n"]
+    },
+    {
+      "rank": 1569,
+      "lemma": "reasonable",
+      "status": "included",
+      "senseIds": ["reasonable-adj"]
+    }
+  ],
+  "senses": [
+    {
+      "id": "consist-v",
+      "lemma": "consist",
+      "pos": "verb",
+      "example": "The old journal consists of forty pages and a folded map."
+    },
+    {
+      "id": "graduate-v",
+      "lemma": "graduate",
+      "pos": "verb",
+      "example": "My cousin will graduate from the university in Zurich next June."
+    },
+    {
+      "id": "brand-n",
+      "lemma": "brand",
+      "pos": "noun",
+      "example": "The watchmaker's brand is engraved on the back of every watch."
+    },
+    {
+      "id": "moral-adj",
+      "lemma": "moral",
+      "pos": "adjective",
+      "example": "The old journal ends with a moral lesson about honesty."
+    },
+    {
+      "id": "insist-v",
+      "lemma": "insist",
+      "pos": "verb",
+      "example": "The guide insisted on carrying my heavy bag up the hill."
+    },
+    {
+      "id": "combination-n",
+      "lemma": "combination",
+      "pos": "noun",
+      "example": "The safe opens with a combination of four numbers."
+    },
+    {
+      "id": "abuse-n",
+      "lemma": "abuse",
+      "pos": "noun",
+      "example": "The museum fined the visitor for abuse of a rare instrument."
+    },
+    {
+      "id": "ice-n",
+      "lemma": "ice",
+      "pos": "noun",
+      "example": "A thin layer of ice covered the lake."
+    },
+    {
+      "id": "principal-adj",
+      "lemma": "principal",
+      "pos": "adjective",
+      "example": "The principal street of the village runs beside the river."
+    },
+    {
+      "id": "master-n",
+      "lemma": "master",
+      "pos": "noun",
+      "example": "The watchmaker is a master of his craft."
+    },
+    {
+      "id": "definitely-adv",
+      "lemma": "definitely",
+      "pos": "adverb",
+      "example": "We will definitely take the morning train."
+    },
+    {
+      "id": "session-n",
+      "lemma": "session",
+      "pos": "noun",
+      "example": "The morning session at the museum starts at ten."
+    },
+    {
+      "id": "grade-n",
+      "lemma": "grade",
+      "pos": "noun",
+      "example": "The teacher gave my essay a high grade."
+    },
+    {
+      "id": "nevertheless-adv",
+      "lemma": "nevertheless",
+      "pos": "adverb",
+      "example": "The pass was closed; nevertheless, we decided to walk to the top."
+    },
+    {
+      "id": "predict-v",
+      "lemma": "predict",
+      "pos": "verb",
+      "example": "Nobody could predict how long the snow would last."
+    },
+    {
+      "id": "previously-adv",
+      "lemma": "previously",
+      "pos": "adverb",
+      "example": "The shop had previously been a post office."
+    },
+    {
+      "id": "protection-n",
+      "lemma": "protection",
+      "pos": "noun",
+      "example": "The stone hut gave us protection from the wind."
+    },
+    {
+      "id": "largely-adv",
+      "lemma": "largely",
+      "pos": "adverb",
+      "example": "The valley is largely covered by forest."
+    },
+    {
+      "id": "wed-v",
+      "lemma": "wed",
+      "pos": "verb",
+      "example": "The couple will wed in the mountain church next spring."
+    },
+    {
+      "id": "rent-v",
+      "lemma": "rent",
+      "pos": "verb",
+      "example": "We decided to rent a small boat for the afternoon."
+    },
+    {
+      "id": "shot-n",
+      "lemma": "shot",
+      "pos": "noun",
+      "example": "The photographer took a perfect shot of the mountain at sunrise."
+    },
+    {
+      "id": "shot-n-2",
+      "lemma": "shot",
+      "pos": "noun",
+      "example": "I failed the first time, but I will give the climb another shot."
+    },
+    {
+      "id": "appearance-n",
+      "lemma": "appearance",
+      "pos": "noun",
+      "example": "The traveller's appearance surprised the villagers: he wore a long coat and carried a huge pack."
+    },
+    {
+      "id": "reasonable-adj",
+      "lemma": "reasonable",
+      "pos": "adjective",
+      "example": "The price of the room was reasonable."
+    }
+  ],
+  "rules": [],
+  "exercises": [
+    {
+      "id": "ch-b03-consist-v-1",
+      "version": 1,
+      "familyId": "consist-v-f1",
+      "senseIds": ["consist-v"],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The traveller's lunch ___ of bread, cheese and an apple. (consist; present tense)",
+      "acceptedAnswers": ["consists"]
+    },
+    {
+      "id": "ch-b03-consist-v-2",
+      "version": 1,
+      "familyId": "consist-v-f2",
+      "senseIds": ["consist-v"],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence uses consist correctly?",
+      "options": [
+        "The train consists of six old carriages.",
+        "The train consists six old carriages.",
+        "The train consist of six old carriages.",
+        "The train consists with six old carriages."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-b03-consist-v-3",
+      "version": 1,
+      "familyId": "consist-v-f3",
+      "senseIds": ["consist-v"],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The museum guide opened a glass case. \"This clock consists of more than two hundred tiny parts,\" she said. \"A single watchmaker once made every one of them by hand.\"",
+      "prompt": "What does the guide say about the clock?",
+      "options": [
+        "It was built by over two hundred watchmakers.",
+        "It is made of over two hundred tiny parts.",
+        "It has stopped working and needs repair.",
+        "It is more than two hundred years old."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 38,
+        "end": 106
+      }
+    },
+    {
+      "id": "ch-b03-graduate-v-1",
+      "version": 1,
+      "familyId": "graduate-v-f1",
+      "senseIds": ["graduate-v"],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "She worked in the mountain hotel after she ___ from university. (graduate; past tense)",
+      "acceptedAnswers": ["graduated"]
+    },
+    {
+      "id": "ch-b03-graduate-v-2",
+      "version": 1,
+      "familyId": "graduate-v-f2",
+      "senseIds": ["graduate-v"],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The young guide graduated in May. What did she do in May?",
+      "options": [
+        "She began a new course at the university.",
+        "She left her job at the hotel where she worked.",
+        "She moved to a new city to find work.",
+        "She finished her studies and got a degree."
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "ch-b03-graduate-v-3",
+      "version": 1,
+      "familyId": "graduate-v-f3",
+      "senseIds": ["graduate-v"],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Mara spent four years studying geography in Basel. In June she graduated, and her family took her to the lake for a celebration dinner. The next day she packed a bag and bought a train ticket to the mountains.",
+      "prompt": "Why did Mara's family take her to the lake?",
+      "options": [
+        "To celebrate the end of her studies.",
+        "To say goodbye before she left on a long trip.",
+        "To help her to find a good job in Basel.",
+        "To show her the new school beside the lake."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 51,
+        "end": 135
+      }
+    },
+    {
+      "id": "ch-b03-brand-n-1",
+      "version": 1,
+      "familyId": "brand-n-f1",
+      "senseIds": ["brand-n"],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "That shop sells only one ___ of cheese, made in the next valley. (noun, a trade name; starts with br)",
+      "acceptedAnswers": ["brand"]
+    },
+    {
+      "id": "ch-b03-brand-n-2",
+      "version": 1,
+      "familyId": "brand-n-f2",
+      "senseIds": ["brand-n"],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Complete: \"Many tourists buy this ___ of Swiss chocolate because of its famous name.\"",
+      "options": ["branch", "bridge", "brand", "border"],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-b03-brand-n-3",
+      "version": 1,
+      "familyId": "brand-n-f3",
+      "senseIds": ["brand-n"],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "In the old town, a small shop sold watches with a name nobody knew. The owner said the brand was new, but the quality was already better than many famous ones. Tourists who bought one rarely came back to complain.",
+      "prompt": "What does the owner say about the watches?",
+      "options": [
+        "Their name is famous all over Europe.",
+        "They are cheaper than all other watches.",
+        "They are made by tourists who visit the shop.",
+        "Their name is new, but they are very good."
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 68,
+        "end": 159
+      }
+    },
+    {
+      "id": "ch-b03-moral-adj-1",
+      "version": 1,
+      "familyId": "moral-adj-f1",
+      "senseIds": ["moral-adj"],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "It is not only legal but also ___ to return a lost wallet. (adjective, about right and wrong; starts with mor)",
+      "acceptedAnswers": ["moral"]
+    },
+    {
+      "id": "ch-b03-moral-adj-2",
+      "version": 1,
+      "familyId": "moral-adj-f2",
+      "senseIds": ["moral-adj"],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which situation shows a moral choice?",
+      "options": [
+        "A guide buys a new pair of boots for the long walk.",
+        "A guide returns money that a tourist paid by mistake.",
+        "A guide checks the weather map before the morning walk.",
+        "A guide walks much faster when the path goes uphill."
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-b03-moral-adj-3",
+      "version": 1,
+      "familyId": "moral-adj-f3",
+      "senseIds": ["moral-adj"],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The traveller found a purse on the platform. She felt it was her moral duty to hand it in, even though nobody had seen her pick it up. At the ticket office, the clerk thanked her and wrote the owner's name in a book.",
+      "prompt": "Why did the traveller hand in the purse?",
+      "options": [
+        "She hoped to get a reward from the owner.",
+        "The clerk asked her to bring it to the office.",
+        "She believed it was the right thing to do.",
+        "She was afraid that someone had seen her."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 45,
+        "end": 134
+      }
+    },
+    {
+      "id": "ch-b03-insist-v-1",
+      "version": 1,
+      "familyId": "insist-v-f1",
+      "senseIds": ["insist-v"],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The old man ___ on paying for our tea. (insist; past tense)",
+      "acceptedAnswers": ["insisted"]
+    },
+    {
+      "id": "ch-b03-insist-v-2",
+      "version": 1,
+      "familyId": "insist-v-f2",
+      "senseIds": ["insist-v"],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence uses insist correctly?",
+      "options": [
+        "She insisted on waiting for the last train.",
+        "She insisted to wait for the last train.",
+        "She insisted wait for the last train.",
+        "She insisted in waiting for the last train."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-b03-insist-v-3",
+      "version": 1,
+      "familyId": "insist-v-f3",
+      "senseIds": ["insist-v"],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The hotel owner offered us a free room because of the snow. We said it was too generous, but he insisted. \"No guest sleeps in the cold in my village,\" he said.",
+      "prompt": "What did the owner do when the travellers hesitated?",
+      "options": [
+        "He asked them to leave.",
+        "He firmly repeated his offer.",
+        "He raised the price of the room.",
+        "He called another hotel."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 60,
+        "end": 105
+      }
+    },
+    {
+      "id": "ch-b03-combination-n-1",
+      "version": 1,
+      "familyId": "combination-n-f1",
+      "senseIds": ["combination-n"],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "A ___ of snow and strong wind made the pass dangerous. (noun, a mix of two things; starts with comb)",
+      "acceptedAnswers": ["combination"]
+    },
+    {
+      "id": "ch-b03-combination-n-2",
+      "version": 1,
+      "familyId": "combination-n-f2",
+      "senseIds": ["combination-n"],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The room had a combination of old and modern furniture. What does this mean?",
+      "options": [
+        "It had only old furniture from the village.",
+        "It had only modern furniture and a new lamp.",
+        "It had no furniture at all in the main room.",
+        "It had both old and modern furniture."
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "ch-b03-combination-n-3",
+      "version": 1,
+      "familyId": "combination-n-f3",
+      "senseIds": ["combination-n"],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The lock on the watchmaker's cupboard has no key. It opens only with the right combination of three numbers. The watchmaker keeps those numbers in his head and has never written them down.",
+      "prompt": "How is the cupboard opened?",
+      "options": [
+        "By entering the right three numbers.",
+        "With a small silver key from his desk.",
+        "With a note from the watchmaker.",
+        "By calling the watchmaker on the phone."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 50,
+        "end": 108
+      }
+    },
+    {
+      "id": "ch-b03-abuse-n-1",
+      "version": 1,
+      "familyId": "abuse-n-f1",
+      "senseIds": ["abuse-n"],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The newspaper wrote about the ___ of power by the village mayor. (noun, wrong or harmful use; starts with ab)",
+      "acceptedAnswers": ["abuse"]
+    },
+    {
+      "id": "ch-b03-abuse-n-2",
+      "version": 1,
+      "familyId": "abuse-n-f2",
+      "senseIds": ["abuse-n"],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The council investigated \"the abuse of the village fund.\" What had happened?",
+      "options": [
+        "Someone had added a lot more money to it.",
+        "Someone had counted the money twice by mistake.",
+        "Someone had used the money in a harmful way.",
+        "Someone had moved out of the village last year."
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-b03-abuse-n-3",
+      "version": 1,
+      "familyId": "abuse-n-f3",
+      "senseIds": ["abuse-n"],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The old journal tells of a ferry owner who charged travellers far too much in winter. When the villagers learned of this abuse, they asked the mayor to set a fair price. From then on, a sign at the pier showed the cost of every crossing.",
+      "prompt": "What did the villagers do after they learned of the abuse?",
+      "options": [
+        "They bought another ferry to cross the lake.",
+        "They stopped crossing the lake until spring.",
+        "They paid the owner more to cross the lake.",
+        "They asked the mayor to set a fair price."
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 86,
+        "end": 169
+      }
+    },
+    {
+      "id": "ch-b03-ice-n-1",
+      "version": 1,
+      "familyId": "ice-n-f1",
+      "senseIds": ["ice-n"],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "In January the lake was covered with thick ___, so people walked across it. (noun, frozen water)",
+      "acceptedAnswers": ["ice"]
+    },
+    {
+      "id": "ch-b03-ice-n-2",
+      "version": 1,
+      "familyId": "ice-n-f2",
+      "senseIds": ["ice-n"],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Complete: \"Be careful: the path is covered with ___ and is very slippery.\"",
+      "options": ["icy", "ice", "an ice", "ices"],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-b03-ice-n-3",
+      "version": 1,
+      "familyId": "ice-n-f3",
+      "senseIds": ["ice-n"],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "At dawn the lake looked like glass. The boatman told us that the ice was too thin to hold a person, so we took the path around the shore instead. It added an hour to our walk, but nobody complained.",
+      "prompt": "Why did the travellers walk around the shore?",
+      "options": [
+        "The boat was broken.",
+        "The shore path was shorter.",
+        "The ice was not strong enough.",
+        "They wanted to see the village."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 36,
+        "end": 145
+      }
+    },
+    {
+      "id": "ch-b03-principal-adj-1",
+      "version": 1,
+      "familyId": "principal-adj-f1",
+      "senseIds": ["principal-adj"],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The ___ reason for the delay was the snow. (adjective, first in importance; starts with prin)",
+      "acceptedAnswers": ["principal"]
+    },
+    {
+      "id": "ch-b03-principal-adj-2",
+      "version": 1,
+      "familyId": "principal-adj-f2",
+      "senseIds": ["principal-adj"],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which word is closest in meaning to principal in \"the principal square of the town\"?",
+      "options": ["main", "smallest", "oldest", "quietest"],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-b03-principal-adj-3",
+      "version": 1,
+      "familyId": "principal-adj-f3",
+      "senseIds": ["principal-adj"],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The village has three squares, but visitors gather in one. The principal square has the fountain, the church and the oldest bakery. The other two are quiet, and most days only pigeons visit them.",
+      "prompt": "What is true of the principal square?",
+      "options": [
+        "It is the quietest square of the three.",
+        "It is the main square, with a fountain.",
+        "Only a few pigeons visit it each day.",
+        "It is the smallest of the three squares."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 59,
+        "end": 131
+      }
+    },
+    {
+      "id": "ch-b03-master-n-1",
+      "version": 1,
+      "familyId": "master-n-f1",
+      "senseIds": ["master-n"],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "After forty years of work, she is a ___ of her craft: nobody makes better watches. (noun, a person with great skill; starts with mas)",
+      "acceptedAnswers": ["master"]
+    },
+    {
+      "id": "ch-b03-master-n-2",
+      "version": 1,
+      "familyId": "master-n-f2",
+      "senseIds": ["master-n"],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "What does master mean in \"a master clockmaker\"?",
+      "options": [
+        "A complete beginner at work",
+        "A lazy and careless worker",
+        "A rich customer of the shop",
+        "A highly skilled expert"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "ch-b03-master-n-3",
+      "version": 1,
+      "familyId": "master-n-f3",
+      "senseIds": ["master-n"],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The young apprentice watched the old man's hands. \"He is a true master,\" said the shop owner, \"because he can repair any watch in the valley.\" The apprentice hoped to learn half as much in ten years.",
+      "prompt": "Why does the shop owner call the old man a master?",
+      "options": [
+        "He can repair any watch in the valley.",
+        "He owns the shop where the apprentice works.",
+        "He is the oldest man in the whole town.",
+        "He teaches ten apprentices at the shop."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 50,
+        "end": 142
+      }
+    },
+    {
+      "id": "ch-b03-definitely-adv-1",
+      "version": 1,
+      "familyId": "definitely-adv-f1",
+      "senseIds": ["definitely-adv"],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "I am ___ coming back to this village next summer. (adverb, without any doubt; starts with def)",
+      "acceptedAnswers": ["definitely"]
+    },
+    {
+      "id": "ch-b03-definitely-adv-2",
+      "version": 1,
+      "familyId": "definitely-adv-f2",
+      "senseIds": ["definitely-adv"],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence shows that the speaker is completely sure?",
+      "options": [
+        "The bridge may be open, but I am not sure.",
+        "The bridge is probably open, but nobody has checked.",
+        "The bridge is definitely open; I just crossed it.",
+        "The bridge might be open if the snow melts."
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-b03-definitely-adv-3",
+      "version": 1,
+      "familyId": "definitely-adv-f3",
+      "senseIds": ["definitely-adv"],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Lena checked the timetable twice. \"The last bus definitely leaves at nine,\" she told her friends, \"so we have time for one more coffee.\" They ordered, and a quiet hour passed by the window.",
+      "prompt": "What does Lena say about the last bus?",
+      "options": [
+        "She thinks that it may leave a little early.",
+        "She says that it was cancelled today.",
+        "She does not know the time of the last bus.",
+        "She is sure that it leaves at nine."
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 34,
+        "end": 136
+      }
+    },
+    {
+      "id": "ch-b03-session-n-1",
+      "version": 1,
+      "familyId": "session-n-f1",
+      "senseIds": ["session-n"],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The guide gave a two-hour ___ about Swiss clocks. (noun, a period set aside for an activity; starts with ses)",
+      "acceptedAnswers": ["session"]
+    },
+    {
+      "id": "ch-b03-session-n-2",
+      "version": 1,
+      "familyId": "session-n-f2",
+      "senseIds": ["session-n"],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Complete: \"The museum offers a drawing ___ for children every Saturday.\"",
+      "options": ["season", "session", "position", "sensation"],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-b03-session-n-3",
+      "version": 1,
+      "familyId": "session-n-f3",
+      "senseIds": ["session-n"],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The museum runs two sessions each day for visitors who want to try making a watch part. The morning session is for adults, and the afternoon one is for children. Both need a booking at the front desk.",
+      "prompt": "Who can join the afternoon session?",
+      "options": ["Adults", "Only watchmakers", "Children", "Nobody"],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 88,
+        "end": 161
+      }
+    },
+    {
+      "id": "ch-b03-grade-n-1",
+      "version": 1,
+      "familyId": "grade-n-f1",
+      "senseIds": ["grade-n"],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "She worked hard and received a high ___ on her geography test. (noun, a result given for schoolwork; starts with gra)",
+      "acceptedAnswers": ["grade"]
+    },
+    {
+      "id": "ch-b03-grade-n-2",
+      "version": 1,
+      "familyId": "grade-n-f2",
+      "senseIds": ["grade-n"],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Complete: \"Her ___ in the exam was ninety out of a hundred.\"",
+      "options": ["grade", "grave", "grain", "graph"],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-b03-grade-n-3",
+      "version": 1,
+      "familyId": "grade-n-f3",
+      "senseIds": ["grade-n"],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Tom's report from the mountain school arrived by post. His grade in geography was the highest in the class, but his handwriting still needed work. His mother pinned the report to the kitchen wall.",
+      "prompt": "What was Tom's best result?",
+      "options": [
+        "His neat handwriting",
+        "His geography grade",
+        "His maths grade",
+        "His painting skills"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 55,
+        "end": 146
+      }
+    },
+    {
+      "id": "ch-b03-nevertheless-adv-1",
+      "version": 1,
+      "familyId": "nevertheless-adv-f1",
+      "senseIds": ["nevertheless-adv"],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The path was steep and icy. ___, we reached the top before noon. (adverb, in spite of that; starts with nev)",
+      "acceptedAnswers": ["nevertheless"]
+    },
+    {
+      "id": "ch-b03-nevertheless-adv-2",
+      "version": 1,
+      "familyId": "nevertheless-adv-f2",
+      "senseIds": ["nevertheless-adv"],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Choose the best word: \"The ticket was expensive. ___, she bought it.\"",
+      "options": ["Therefore", "Because", "Similarly", "Nevertheless"],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "ch-b03-nevertheless-adv-3",
+      "version": 1,
+      "familyId": "nevertheless-adv-f3",
+      "senseIds": ["nevertheless-adv"],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The weather report promised heavy rain on Saturday. Nevertheless, the hikers left the hut at six in the morning. By noon they were soaked, but the view from the ridge made up for it.",
+      "prompt": "What did the hikers do despite the forecast?",
+      "options": [
+        "They started their hike early.",
+        "They stayed in the hut.",
+        "They went home by train.",
+        "They waited for the rain to stop."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 52,
+        "end": 112
+      }
+    },
+    {
+      "id": "ch-b03-predict-v-1",
+      "version": 1,
+      "familyId": "predict-v-f1",
+      "senseIds": ["predict-v"],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Scientists cannot ___ exactly when the next storm will arrive. (verb, say what will happen; starts with pre)",
+      "acceptedAnswers": ["predict"]
+    },
+    {
+      "id": "ch-b03-predict-v-2",
+      "version": 1,
+      "familyId": "predict-v-f2",
+      "senseIds": ["predict-v"],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which situation shows someone predicting?",
+      "options": [
+        "She says that it snowed in the valley yesterday.",
+        "She wishes that it would snow tomorrow.",
+        "She says that it will snow tomorrow.",
+        "She asks whether it will snow tomorrow."
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-b03-predict-v-3",
+      "version": 1,
+      "familyId": "predict-v-f3",
+      "senseIds": ["predict-v"],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The boatman looked at the sky over the lake. \"I predict a storm before evening,\" he said. An hour later the first dark clouds rolled over the mountains, and he was proved right.",
+      "prompt": "What did the boatman think would happen?",
+      "options": [
+        "The lake would freeze during the night.",
+        "The old boat would sink near the pier.",
+        "The sun would shine all week long.",
+        "A storm would arrive before evening."
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 45,
+        "end": 89
+      }
+    },
+    {
+      "id": "ch-b03-previously-adv-1",
+      "version": 1,
+      "familyId": "previously-adv-f1",
+      "senseIds": ["previously-adv"],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The hotel was ___ a farm; the new owners changed it two years ago. (adverb, before now; starts with pre)",
+      "acceptedAnswers": ["previously"]
+    },
+    {
+      "id": "ch-b03-previously-adv-2",
+      "version": 1,
+      "familyId": "previously-adv-f2",
+      "senseIds": ["previously-adv"],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence means that the café used to be a school?",
+      "options": [
+        "The café will soon be a school.",
+        "The café was previously a school.",
+        "The café is next to a school.",
+        "The café is nearly a school."
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-b03-previously-adv-3",
+      "version": 1,
+      "familyId": "previously-adv-f3",
+      "senseIds": ["previously-adv"],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The watchmaker's workshop looks new, but it has a long history. Previously, the building was a mill that ground flour for the whole valley. Only the old wheel by the door remains from that time.",
+      "prompt": "What was the building before it became a workshop?",
+      "options": ["A school", "A farm", "A mill", "A church"],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 64,
+        "end": 139
+      }
+    },
+    {
+      "id": "ch-b03-protection-n-1",
+      "version": 1,
+      "familyId": "protection-n-f1",
+      "senseIds": ["protection-n"],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The mountain hut offers good ___ against the wind. (noun, safety from harm; starts with pro)",
+      "acceptedAnswers": ["protection"]
+    },
+    {
+      "id": "ch-b03-protection-n-2",
+      "version": 1,
+      "familyId": "protection-n-f2",
+      "senseIds": ["protection-n"],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Complete: \"She wore a thick hat for ___ against the cold.\"",
+      "options": ["protection", "projection", "production", "prediction"],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-b03-protection-n-3",
+      "version": 1,
+      "familyId": "protection-n-f3",
+      "senseIds": ["protection-n"],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Snow fell hard on the pass, and the travellers looked for shelter. A stone wall at the side of the road gave them some protection from the wind, though not from the cold. They ate their bread standing close together.",
+      "prompt": "What did the wall give the travellers?",
+      "options": [
+        "Complete warmth from the cold",
+        "Some shelter from the wind",
+        "A clear path to the next village",
+        "Food and drink for the night"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 67,
+        "end": 170
+      }
+    },
+    {
+      "id": "ch-b03-largely-adv-1",
+      "version": 1,
+      "familyId": "largely-adv-f1",
+      "senseIds": ["largely-adv"],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The old town was ___ destroyed by the fire, and only a few houses remain. (adverb, to a great extent; starts with lar)",
+      "acceptedAnswers": ["largely"]
+    },
+    {
+      "id": "ch-b03-largely-adv-2",
+      "version": 1,
+      "familyId": "largely-adv-f2",
+      "senseIds": ["largely-adv"],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In \"The lake is largely frozen\", how much of the lake is frozen?",
+      "options": [
+        "None of it",
+        "A very small part",
+        "Exactly half",
+        "Most of it"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "ch-b03-largely-adv-3",
+      "version": 1,
+      "familyId": "largely-adv-f3",
+      "senseIds": ["largely-adv"],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The guidebook describes the island in the lake. It is largely empty, with only a chapel and a few fishing huts. In summer, a small boat takes visitors there twice a day.",
+      "prompt": "What is the island like?",
+      "options": [
+        "Mostly empty, with a chapel and huts",
+        "Crowded with hotels, shops and visitors",
+        "Covered by a big market and many cafés",
+        "Full of museums and old libraries"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 48,
+        "end": 111
+      }
+    },
+    {
+      "id": "ch-b03-wed-v-1",
+      "version": 1,
+      "familyId": "wed-v-f1",
+      "senseIds": ["wed-v"],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "They plan to ___ in the village church in June. (verb, to get married, in a short formal word; starts with we)",
+      "acceptedAnswers": ["wed"]
+    },
+    {
+      "id": "ch-b03-wed-v-2",
+      "version": 1,
+      "familyId": "wed-v-f2",
+      "senseIds": ["wed-v"],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The old journal says, \"The baker wed the miller's daughter.\" What happened?",
+      "options": [
+        "The baker worked for the miller for years.",
+        "The baker met the miller's daughter.",
+        "The baker married the miller's daughter.",
+        "The baker bought the mill."
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-b03-wed-v-3",
+      "version": 1,
+      "familyId": "wed-v-f3",
+      "senseIds": ["wed-v"],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "A small stone chapel stands above the lake. Every summer, a few couples wed there, because the view of the mountains is famous. After the ceremony, the guests walk down to the village for a long lunch.",
+      "prompt": "Why do couples choose the chapel?",
+      "options": [
+        "It is the cheapest place.",
+        "It is next to the station.",
+        "It is the only church in the village.",
+        "The view of the mountains is famous."
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 44,
+        "end": 127
+      }
+    },
+    {
+      "id": "ch-b03-rent-v-1",
+      "version": 1,
+      "familyId": "rent-v-f1",
+      "senseIds": ["rent-v"],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "In summer you can ___ a bicycle at the station. (verb, pay to use for a while; starts with re)",
+      "acceptedAnswers": ["rent"]
+    },
+    {
+      "id": "ch-b03-rent-v-2",
+      "version": 1,
+      "familyId": "rent-v-f2",
+      "senseIds": ["rent-v"],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence means that the traveller paid to use a boat for a day?",
+      "options": [
+        "She sold a boat for the day.",
+        "She rented a boat for the day.",
+        "She built a boat for the day.",
+        "She lost a boat for the day."
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-b03-rent-v-3",
+      "version": 1,
+      "familyId": "rent-v-f3",
+      "senseIds": ["rent-v"],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Marco had no skis of his own. At the small shop by the lift, he rented a pair for twenty francs and a helmet for five. The owner promised to take them back at four o'clock.",
+      "prompt": "How did Marco get skis?",
+      "options": [
+        "He bought them at the shop.",
+        "A friend gave them to him as a gift.",
+        "He paid to use them for a time.",
+        "He made them himself from old wood."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 30,
+        "end": 118
+      }
+    },
+    {
+      "id": "ch-b03-shot-n-1",
+      "version": 1,
+      "familyId": "shot-n-f1",
+      "senseIds": ["shot-n"],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "He took a beautiful ___ of the lake at sunrise. (noun, a picture taken with a camera; starts with sh)",
+      "acceptedAnswers": ["shot"]
+    },
+    {
+      "id": "ch-b03-shot-n-2",
+      "version": 1,
+      "familyId": "shot-n-f2",
+      "senseIds": ["shot-n"],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The photographer waited all morning for the perfect shot of the glacier. What was she trying to get?",
+      "options": [
+        "A good photograph",
+        "A loud noise from a gun",
+        "A quick injection from a doctor",
+        "A small glass of strong drink"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-b03-shot-n-3",
+      "version": 1,
+      "familyId": "shot-n-f3",
+      "senseIds": ["shot-n"],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Nina climbed the hill before sunrise with her camera. The best shot of the day came at six, when the first light touched the snow on the peak. She sent it to her grandmother that evening.",
+      "prompt": "What happened at six?",
+      "options": [
+        "Nina went home.",
+        "Nina took her best photograph.",
+        "Nina reached her grandmother's house.",
+        "Nina bought a camera."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 54,
+        "end": 142
+      }
+    },
+    {
+      "id": "ch-b03-shot-n-2-1",
+      "version": 1,
+      "familyId": "shot-n-2-f1",
+      "senseIds": ["shot-n-2"],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Our first ___ at crossing the pass failed because of the snow. (noun, one try at doing something; starts with sh, rhymes with hot)",
+      "acceptedAnswers": ["shot"]
+    },
+    {
+      "id": "ch-b03-shot-n-2-2",
+      "version": 1,
+      "familyId": "shot-n-2-f2",
+      "senseIds": ["shot-n-2"],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "\"I missed the train, but I will have another shot tomorrow.\" What will she do tomorrow?",
+      "options": [
+        "Take a photograph of the train",
+        "Get an injection from a doctor",
+        "Ask for her money back",
+        "Try again"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "ch-b03-shot-n-2-3",
+      "version": 1,
+      "familyId": "shot-n-2-f3",
+      "senseIds": ["shot-n-2"],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The ferry was too full for the first crossing, so Ana and Leo waited on the pier. Their second shot at getting aboard came an hour later, and this time they found two seats at the back. The lake was calm and gold in the evening light.",
+      "prompt": "What happened on their second attempt?",
+      "options": [
+        "They found two seats on the ferry.",
+        "The ferry was cancelled again that day.",
+        "They were refused again by the crew.",
+        "They gave up and went home by train."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 82,
+        "end": 185
+      }
+    },
+    {
+      "id": "ch-b03-appearance-n-1",
+      "version": 1,
+      "familyId": "appearance-n-f1",
+      "senseIds": ["appearance-n"],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "You cannot judge a person only by their ___. (noun, how someone looks; starts with app)",
+      "acceptedAnswers": ["appearance"]
+    },
+    {
+      "id": "ch-b03-appearance-n-2",
+      "version": 1,
+      "familyId": "appearance-n-f2",
+      "senseIds": ["appearance-n"],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence is about someone's appearance?",
+      "options": [
+        "He is kind and always helps other people.",
+        "He lives in a small house near the river.",
+        "He is tall and has grey hair.",
+        "He arrived in the village by the early train."
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-b03-appearance-n-3",
+      "version": 1,
+      "familyId": "appearance-n-f3",
+      "senseIds": ["appearance-n"],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The old inn looked tired from the outside. Its appearance was poor, with peeling paint and a crooked door, but inside the rooms were warm and clean. We slept better there than in any hotel on our trip.",
+      "prompt": "What is said about the inn's appearance?",
+      "options": [
+        "It was modern, bright and very clean.",
+        "It was grand, with a new wooden door.",
+        "It was clean outside and very quiet.",
+        "It was poor, with peeling paint."
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 43,
+        "end": 148
+      }
+    },
+    {
+      "id": "ch-b03-reasonable-adj-1",
+      "version": 1,
+      "familyId": "reasonable-adj-f1",
+      "senseIds": ["reasonable-adj"],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The hotel's prices were low and ___ for such a beautiful place. (adjective, fair and sensible; starts with rea)",
+      "acceptedAnswers": ["reasonable"]
+    },
+    {
+      "id": "ch-b03-reasonable-adj-2",
+      "version": 1,
+      "familyId": "reasonable-adj-f2",
+      "senseIds": ["reasonable-adj"],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which would be a reasonable price for a cup of tea in a village café?",
+      "options": [
+        "Four hundred francs",
+        "Four francs",
+        "Forty thousand francs",
+        "Four million francs"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-b03-reasonable-adj-3",
+      "version": 1,
+      "familyId": "reasonable-adj-f3",
+      "senseIds": ["reasonable-adj"],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The mountain guide asked for two hundred francs for a full day. At first the travellers thought it was too much, but then they heard what the job involved. It was, they agreed, a reasonable price for a long, risky climb.",
+      "prompt": "What did the travellers finally decide about the guide's price?",
+      "options": [
+        "It was too high.",
+        "It was too low.",
+        "It was fair.",
+        "It was free."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 156,
+        "end": 220
+      }
+    },
+    {
+      "id": "ch-b03-consist-v-4",
+      "version": 1,
+      "familyId": "consist-v-f4",
+      "senseIds": ["consist-v", "graduate-v", "brand-n", "moral-adj"],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "be made up of",
+          "senseId": "consist-v"
+        },
+        {
+          "english": "finish university and get a degree",
+          "senseId": "graduate-v"
+        },
+        {
+          "english": "the trade name of a product",
+          "senseId": "brand-n"
+        },
+        {
+          "english": "about right and wrong",
+          "senseId": "moral-adj"
+        }
+      ]
+    },
+    {
+      "id": "ch-b03-insist-v-4",
+      "version": 1,
+      "familyId": "insist-v-f4",
+      "senseIds": ["insist-v", "combination-n", "abuse-n", "ice-n"],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "refuse to take no for an answer",
+          "senseId": "insist-v"
+        },
+        {
+          "english": "a mix of different things",
+          "senseId": "combination-n"
+        },
+        {
+          "english": "wrong or harmful use",
+          "senseId": "abuse-n"
+        },
+        {
+          "english": "frozen water",
+          "senseId": "ice-n"
+        }
+      ]
+    },
+    {
+      "id": "ch-b03-principal-adj-4",
+      "version": 1,
+      "familyId": "principal-adj-f4",
+      "senseIds": ["principal-adj", "master-n", "definitely-adv", "session-n"],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "most important",
+          "senseId": "principal-adj"
+        },
+        {
+          "english": "an expert craftsman",
+          "senseId": "master-n"
+        },
+        {
+          "english": "without any doubt",
+          "senseId": "definitely-adv"
+        },
+        {
+          "english": "a period set aside for an activity",
+          "senseId": "session-n"
+        }
+      ]
+    },
+    {
+      "id": "ch-b03-grade-n-4",
+      "version": 1,
+      "familyId": "grade-n-f4",
+      "senseIds": [
+        "grade-n",
+        "nevertheless-adv",
+        "predict-v",
+        "previously-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "a mark on a test",
+          "senseId": "grade-n"
+        },
+        {
+          "english": "in spite of that",
+          "senseId": "nevertheless-adv"
+        },
+        {
+          "english": "say what will happen",
+          "senseId": "predict-v"
+        },
+        {
+          "english": "at an earlier time",
+          "senseId": "previously-adv"
+        }
+      ]
+    },
+    {
+      "id": "ch-b03-protection-n-4",
+      "version": 1,
+      "familyId": "protection-n-f4",
+      "senseIds": ["protection-n", "largely-adv", "wed-v", "rent-v"],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "keeping safe from harm",
+          "senseId": "protection-n"
+        },
+        {
+          "english": "for the most part",
+          "senseId": "largely-adv"
+        },
+        {
+          "english": "get married",
+          "senseId": "wed-v"
+        },
+        {
+          "english": "pay to use for a while",
+          "senseId": "rent-v"
+        }
+      ]
+    },
+    {
+      "id": "ch-b03-shot-n-4",
+      "version": 1,
+      "familyId": "shot-n-f4",
+      "senseIds": ["shot-n", "shot-n-2", "appearance-n", "reasonable-adj"],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "a picture taken with a camera",
+          "senseId": "shot-n"
+        },
+        {
+          "english": "a try at doing something",
+          "senseId": "shot-n-2"
+        },
+        {
+          "english": "how a person looks",
+          "senseId": "appearance-n"
+        },
+        {
+          "english": "fair and sensible",
+          "senseId": "reasonable-adj"
+        }
+      ]
+    }
+  ]
+}
