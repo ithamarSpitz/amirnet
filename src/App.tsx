@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import { parseHash, routeToHash, type Route } from "./app/router.ts";
 import { signOut, type AuthPort } from "./auth/auth.ts";
 import type { SignUpPort } from "./auth/signUp.ts";
+import { loadCountryPack } from "./content/countryPack.ts";
 import { loadSamplePack } from "./content/samplePack.ts";
 import { createMemoryStore } from "./data/memoryStore.ts";
 import { StoreError, type LearningStore, type Settings } from "./data/learningStore.ts";
@@ -66,7 +67,13 @@ function SignedIn({
   fatigue: string | null;
   onFatigue(id: string): void;
 }) {
-  const pack = useMemo(() => loadSamplePack(), []);
+  const pack = useMemo(
+    () =>
+      loadCountryPack("switzerland", {
+        includePending: import.meta.env.VITE_SHOW_PENDING_CONTENT === "true",
+      }) ?? loadSamplePack(),
+    [],
+  );
   const packs = useMemo(() => ({ [pack.countryId]: pack }), [pack]);
   const senseIds = useMemo(() => pack.senses.map((s) => s.id), [pack]);
   const route = useRoute();
