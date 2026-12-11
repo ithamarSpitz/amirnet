@@ -3,6 +3,7 @@ import { createRoot } from "react-dom/client";
 import "./styles/app.css";
 import App from "./App.tsx";
 import { getSupabase } from "./auth/client.ts";
+import { createSupabaseDraftStore } from "./drafts/supabaseDraftStore.ts";
 import { createSupabaseStore } from "./data/supabaseStore.ts";
 
 const rootEl = document.getElementById("root");
@@ -25,7 +26,13 @@ async function start() {
   }
   root.render(
     <StrictMode>
-      {client && auth ? <App auth={auth} store={createSupabaseStore(client)} /> : <App />}
+      {client && auth ? (
+        <App
+          auth={auth}
+          store={createSupabaseStore(client)}
+          drafts={createSupabaseDraftStore(client)}
+        />
+      ) : <App />}
     </StrictMode>,
   );
 }

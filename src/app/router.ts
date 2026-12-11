@@ -5,6 +5,7 @@ export type Route =
   | { name: "notebook" }
   | { name: "settings" }
   | { name: "diagnosis" }
+  | { name: "writing" }
   | { name: "play"; taskId: string }
   | { name: "signup" };
 
@@ -20,6 +21,7 @@ function parse(hash: string): Route {
     case "notebook":
     case "settings":
     case "diagnosis":
+    case "writing":
     case "signup":
       return { name: path };
     case "dictionary": {

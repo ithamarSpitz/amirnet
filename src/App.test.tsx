@@ -1,13 +1,17 @@
 // @vitest-environment jsdom
 import { act, cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
-import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import { IDBFactory } from "fake-indexeddb";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import App from "./App.tsx";
 import { t } from "./i18n/index.ts";
 
 beforeEach(() => {
   window.location.hash = "";
 });
-afterEach(cleanup);
+afterEach(() => {
+  cleanup();
+  vi.unstubAllGlobals();
+});
 
 async function setHash(h: string) {
   await act(async () => {
@@ -46,7 +50,7 @@ describe("App", () => {
   it("shows each screen by hash and links every route", async () => {
     render(<App />);
     await finishSetup();
-    expect(screen.getByRole("navigation").querySelectorAll("a")).toHaveLength(6);
+    expect(screen.getByRole("navigation").querySelectorAll("a")).toHaveLength(7);
     for (const [hash, key] of [
       ["#dictionary", "dictionary.title"],
       ["#notebook", "notebook.title"],
@@ -114,5 +118,24 @@ describe("App", () => {
     expect(screen.getByRole("button", { name: t("signup.submit") })).toBeTruthy();
     await setHash("#");
     expect(screen.getByRole("link", { name: t("nav.signUp") })).toBeTruthy();
+  });
+
+  it("opens the Writing screen from the nav with IndexedDB available", async () => {
+    vi.stubGlobal("indexedDB", new IDBFactory());
+    render(<App />);
+    await finishSetup();
+    fireEvent.click(screen.getByRole("link", { name: t("nav.writing") }));
+    await setHash(window.location.hash);
+    expect(await screen.findByLabelText(t("writing.editor.label"))).toBeTruthy();
+  });
+
+  it("shows the Writing error state without IndexedDB and keeps the app working", async () => {
+    vi.stubGlobal("indexedDB", undefined);
+    render(<App />);
+    await finishSetup();
+    await setHash("#writing");
+    await screen.findByText(t("writing.status.error"));
+    await setHash("#journal");
+    await waitFor(() => expect(screen.getAllByText(t("journal.title")).length).toBeGreaterThan(0));
   });
 });

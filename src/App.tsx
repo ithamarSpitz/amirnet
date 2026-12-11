@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { parseHash, routeToHash, type Route } from "./app/router.ts";
 import { signOut, type AuthPort } from "./auth/auth.ts";
 import type { SignUpPort } from "./auth/signUp.ts";
@@ -6,6 +6,10 @@ import { loadCountryPack } from "./content/countryPack.ts";
 import { loadSamplePack } from "./content/samplePack.ts";
 import { createMemoryStore } from "./data/memoryStore.ts";
 import { StoreError, type LearningStore, type Settings } from "./data/learningStore.ts";
+import { localDay } from "./core/time.ts";
+import type { DraftStore } from "./drafts/draftStore.ts";
+import { openLocalDrafts, type LocalDrafts } from "./drafts/localDrafts.ts";
+import { createMemoryDraftStore } from "./drafts/memoryDraftStore.ts";
 import { t } from "./i18n/index.ts";
 import { Dictionary } from "./screens/Dictionary.tsx";
 import { Diagnosis } from "./screens/Diagnosis.tsx";
@@ -16,6 +20,7 @@ import { Setup } from "./screens/Setup.tsx";
 import { SignIn } from "./screens/SignIn.tsx";
 import { SignUp } from "./screens/SignUp.tsx";
 import { Today } from "./screens/Today.tsx";
+import { Writing } from "./screens/Writing.tsx";
 
 export type AuthProps = {
   port: AuthPort;
@@ -30,6 +35,7 @@ const NAV: { name: Exclude<Route["name"], "play" | "signup">; key: string }[] = 
   { name: "dictionary", key: "nav.dictionary" },
   { name: "notebook", key: "nav.notebook" },
   { name: "diagnosis", key: "nav.diagnosis" },
+  { name: "writing", key: "nav.writing" },
   { name: "settings", key: "nav.settings" },
 ];
 
@@ -47,6 +53,50 @@ function useRoute(): Route {
   return route;
 }
 
+type WritingGate =
+  | { status: "loading" }
+  | { status: "error" }
+  | { status: "ready"; day: string; local: LocalDrafts | null };
+
+function WritingRoute({
+  store,
+  drafts,
+  getLocal,
+  onDone,
+}: {
+  store: LearningStore;
+  drafts: DraftStore;
+  getLocal(): Promise<LocalDrafts | null>;
+  onDone(): void;
+}) {
+  const [gate, setGate] = useState<WritingGate>({ status: "loading" });
+  useEffect(() => {
+    let cancelled = false;
+    Promise.all([store.serverNow(), getLocal()]).then(
+      ([now, local]) => {
+        if (!cancelled) setGate({ status: "ready", day: localDay(now), local });
+      },
+      () => {
+        if (!cancelled) setGate({ status: "error" });
+      },
+    );
+    return () => {
+      cancelled = true;
+    };
+  }, [store, getLocal]);
+  if (gate.status === "loading") return <p role="status">{t("app.loading")}</p>;
+  if (gate.status === "error") {
+    return (
+      <div role="alert">
+        <p>{t("app.error")}</p>
+      </div>
+    );
+  }
+  return (
+    <Writing store={drafts} local={gate.local} taskSlotId={`writing|${gate.day}`} onDone={onDone} />
+  );
+}
+
 type SettingsState =
   | { status: "loading" }
   | { status: "error"; offline: boolean }
@@ -54,6 +104,8 @@ type SettingsState =
 
 function SignedIn({
   store,
+  drafts,
+  getLocal,
   demo,
   auth,
   onSignedOut,
@@ -61,6 +113,8 @@ function SignedIn({
   onFatigue,
 }: {
   store: LearningStore;
+  drafts: DraftStore;
+  getLocal(): Promise<LocalDrafts | null>;
   demo: boolean;
   auth?: AuthProps;
   onSignedOut(): void;
@@ -139,6 +193,11 @@ function SignedIn({
       case "diagnosis":
         body = <Diagnosis store={store} pack={pack} onDone={goToday} />;
         break;
+      case "writing":
+        body = (
+          <WritingRoute store={store} drafts={drafts} getLocal={getLocal} onDone={goToday} />
+        );
+        break;
       case "play":
         body = (
           <Play key={route.taskId} store={store} pack={pack} taskId={route.taskId} onDone={goToday} />
@@ -184,7 +243,11 @@ function SignedIn({
   );
 }
 
-export function App({ auth, store }: { auth?: AuthProps; store?: LearningStore } = {}) {
+export function App({
+  auth,
+  store,
+  drafts,
+}: { auth?: AuthProps; store?: LearningStore; drafts?: DraftStore } = {}) {
   const [signedIn, setSignedIn] = useState(auth?.initialSignedIn ?? true);
   const [fatigue, setFatigue] = useState<string | null>(null);
   const route = useRoute();
@@ -192,6 +255,13 @@ export function App({ auth, store }: { auth?: AuthProps; store?: LearningStore }
     () => (store ? null : createMemoryStore({ now: () => new Date() })),
     [store],
   );
+
+  const demoDrafts = useMemo(() => (drafts ? null : createMemoryDraftStore()), [drafts]);
+  const localRef = useRef<Promise<LocalDrafts | null> | null>(null);
+  const getLocal = useCallback(() => {
+    localRef.current ??= openLocalDrafts().catch(() => null);
+    return localRef.current;
+  }, []);
 
   if (auth && !signedIn) {
     const showSignUp = route.name === "signup" && auth.signUp !== undefined;
@@ -220,10 +290,13 @@ export function App({ auth, store }: { auth?: AuthProps; store?: LearningStore }
   }
 
   const active = store ?? demoStore;
-  if (!active) return null;
+  const activeDrafts = drafts ?? demoDrafts;
+  if (!active || !activeDrafts) return null;
   return (
     <SignedIn
       store={active}
+      drafts={activeDrafts}
+      getLocal={getLocal}
       demo={!store}
       auth={auth}
       fatigue={fatigue}

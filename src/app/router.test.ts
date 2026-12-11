@@ -8,6 +8,7 @@ describe("parseHash", () => {
     expect(parseHash("#play/abc%2F1")).toEqual({ name: "play", taskId: "abc/1" });
     expect(parseHash("#dictionary?q=rail%20way")).toEqual({ name: "dictionary", query: "rail way" });
     expect(parseHash("#signup")).toEqual({ name: "signup" });
+    expect(parseHash("#writing")).toEqual({ name: "writing" });
     expect(parseHash("#nope")).toEqual({ name: "today" });
   });
   it("falls back to today on malformed input", () => {
@@ -26,6 +27,7 @@ describe("routeToHash", () => {
     { name: "notebook" },
     { name: "settings" },
     { name: "diagnosis" },
+    { name: "writing" },
     { name: "play", taskId: "a/b c" },
     { name: "signup" },
   ];
