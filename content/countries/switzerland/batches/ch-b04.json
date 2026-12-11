@@ -1,0 +1,2239 @@
+{
+  "batchId": "ch-b04",
+  "countryId": "switzerland",
+  "version": 1,
+  "review_status": "pending_cross_provider",
+  "source": {
+    "list": "NGSL 1.2",
+    "ranks": [
+      1570,
+      1591
+    ]
+  },
+  "coverage": [
+    {
+      "rank": 1570,
+      "lemma": "guarantee",
+      "status": "included",
+      "senseIds": [
+        "guarantee-v"
+      ]
+    },
+    {
+      "rank": 1571,
+      "lemma": "till",
+      "status": "included",
+      "senseIds": [
+        "till-prep"
+      ]
+    },
+    {
+      "rank": 1572,
+      "lemma": "theme",
+      "status": "included",
+      "senseIds": [
+        "theme-n"
+      ]
+    },
+    {
+      "rank": 1573,
+      "lemma": "judgment",
+      "status": "included",
+      "senseIds": [
+        "judgment-n"
+      ]
+    },
+    {
+      "rank": 1574,
+      "lemma": "odd",
+      "status": "included",
+      "senseIds": [
+        "odd-adj"
+      ]
+    },
+    {
+      "rank": 1575,
+      "lemma": "approve",
+      "status": "included",
+      "senseIds": [
+        "approve-v"
+      ]
+    },
+    {
+      "rank": 1576,
+      "lemma": "loan",
+      "status": "included",
+      "senseIds": [
+        "loan-n"
+      ]
+    },
+    {
+      "rank": 1577,
+      "lemma": "definition",
+      "status": "included",
+      "senseIds": [
+        "definition-n"
+      ]
+    },
+    {
+      "rank": 1578,
+      "lemma": "elect",
+      "status": "included",
+      "senseIds": [
+        "elect-v"
+      ]
+    },
+    {
+      "rank": 1579,
+      "lemma": "atmosphere",
+      "status": "included",
+      "senseIds": [
+        "atmosphere-n",
+        "atmosphere-n-2"
+      ]
+    },
+    {
+      "rank": 1580,
+      "lemma": "farmer",
+      "status": "included",
+      "senseIds": [
+        "farmer-n"
+      ]
+    },
+    {
+      "rank": 1581,
+      "lemma": "comparison",
+      "status": "included",
+      "senseIds": [
+        "comparison-n"
+      ]
+    },
+    {
+      "rank": 1582,
+      "lemma": "characteristic",
+      "status": "included",
+      "senseIds": [
+        "characteristic-n"
+      ]
+    },
+    {
+      "rank": 1583,
+      "lemma": "license",
+      "status": "included",
+      "senseIds": [
+        "license-n"
+      ]
+    },
+    {
+      "rank": 1584,
+      "lemma": "rely",
+      "status": "included",
+      "senseIds": [
+        "rely-v"
+      ]
+    },
+    {
+      "rank": 1585,
+      "lemma": "narrow",
+      "status": "included",
+      "senseIds": [
+        "narrow-adj"
+      ]
+    },
+    {
+      "rank": 1586,
+      "lemma": "succeed",
+      "status": "included",
+      "senseIds": [
+        "succeed-v",
+        "succeed-v-2"
+      ]
+    },
+    {
+      "rank": 1587,
+      "lemma": "identity",
+      "status": "included",
+      "senseIds": [
+        "identity-n"
+      ]
+    },
+    {
+      "rank": 1588,
+      "lemma": "desk",
+      "status": "included",
+      "senseIds": [
+        "desk-n"
+      ]
+    },
+    {
+      "rank": 1589,
+      "lemma": "permit",
+      "status": "included",
+      "senseIds": [
+        "permit-v"
+      ]
+    },
+    {
+      "rank": 1590,
+      "lemma": "seriously",
+      "status": "included",
+      "senseIds": [
+        "seriously-adv"
+      ]
+    },
+    {
+      "rank": 1591,
+      "lemma": "wild",
+      "status": "included",
+      "senseIds": [
+        "wild-adj"
+      ]
+    }
+  ],
+  "senses": [
+    {
+      "id": "guarantee-v",
+      "lemma": "guarantee",
+      "pos": "verb",
+      "example": "The watchmaker guarantees that every clock will keep perfect time."
+    },
+    {
+      "id": "till-prep",
+      "lemma": "till",
+      "pos": "preposition",
+      "example": "We waited in the station café till noon."
+    },
+    {
+      "id": "theme-n",
+      "lemma": "theme",
+      "pos": "noun",
+      "example": "The main theme of the museum is the history of clocks."
+    },
+    {
+      "id": "judgment-n",
+      "lemma": "judgment",
+      "pos": "noun",
+      "example": "The guide's judgment about the weather was correct."
+    },
+    {
+      "id": "odd-adj",
+      "lemma": "odd",
+      "pos": "adjective",
+      "example": "It is odd that the village has no clock."
+    },
+    {
+      "id": "approve-v",
+      "lemma": "approve",
+      "pos": "verb",
+      "example": "The village council approved the plan for a new bridge."
+    },
+    {
+      "id": "loan-n",
+      "lemma": "loan",
+      "pos": "noun",
+      "example": "He took a small loan to buy a train ticket."
+    },
+    {
+      "id": "definition-n",
+      "lemma": "definition",
+      "pos": "noun",
+      "example": "The museum card gives a definition of the word \"glacier\"."
+    },
+    {
+      "id": "elect-v",
+      "lemma": "elect",
+      "pos": "verb",
+      "example": "The village will elect a new mayor in spring."
+    },
+    {
+      "id": "atmosphere-n",
+      "lemma": "atmosphere",
+      "pos": "noun",
+      "example": "The café had a warm and friendly atmosphere."
+    },
+    {
+      "id": "atmosphere-n-2",
+      "lemma": "atmosphere",
+      "pos": "noun",
+      "example": "The air high in the atmosphere is very thin."
+    },
+    {
+      "id": "farmer-n",
+      "lemma": "farmer",
+      "pos": "noun",
+      "example": "The farmer sold us fresh cheese from his mountain farm."
+    },
+    {
+      "id": "comparison-n",
+      "lemma": "comparison",
+      "pos": "noun",
+      "example": "In comparison with the lake, the river was cold."
+    },
+    {
+      "id": "characteristic-n",
+      "lemma": "characteristic",
+      "pos": "noun",
+      "example": "A red roof is a characteristic of the houses in this valley."
+    },
+    {
+      "id": "license-n",
+      "lemma": "license",
+      "pos": "noun",
+      "example": "You need a license to guide tourists on the glacier."
+    },
+    {
+      "id": "rely-v",
+      "lemma": "rely",
+      "pos": "verb",
+      "example": "You can rely on the mountain train to arrive on time."
+    },
+    {
+      "id": "narrow-adj",
+      "lemma": "narrow",
+      "pos": "adjective",
+      "example": "The path to the village is narrow and steep."
+    },
+    {
+      "id": "succeed-v",
+      "lemma": "succeed",
+      "pos": "verb",
+      "example": "After three tries, she succeeded in reaching the top."
+    },
+    {
+      "id": "succeed-v-2",
+      "lemma": "succeed",
+      "pos": "verb",
+      "example": "The young guide will succeed the old guide next year."
+    },
+    {
+      "id": "identity-n",
+      "lemma": "identity",
+      "pos": "noun",
+      "example": "The guard asked to see proof of my identity."
+    },
+    {
+      "id": "desk-n",
+      "lemma": "desk",
+      "pos": "noun",
+      "example": "The clerk sat behind a wooden desk at the hotel."
+    },
+    {
+      "id": "permit-v",
+      "lemma": "permit",
+      "pos": "verb",
+      "example": "The museum does not permit visitors to touch the clocks."
+    },
+    {
+      "id": "seriously-adv",
+      "lemma": "seriously",
+      "pos": "adverb",
+      "example": "The guide took the weather warning seriously."
+    },
+    {
+      "id": "wild-adj",
+      "lemma": "wild",
+      "pos": "adjective",
+      "example": "We saw wild goats on the high rocks."
+    }
+  ],
+  "rules": [],
+  "exercises": [
+    {
+      "id": "ch-b04-guarantee-v-1",
+      "version": 1,
+      "familyId": "guarantee-v-f1",
+      "senseIds": [
+        "guarantee-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The shop will ___ that the watch works for two years. (starts with g)",
+      "acceptedAnswers": [
+        "guarantee"
+      ]
+    },
+    {
+      "id": "ch-b04-guarantee-v-2",
+      "version": 1,
+      "familyId": "guarantee-v-f2",
+      "senseIds": [
+        "guarantee-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Buying a ticket early does not ___ you a seat on the evening train. (starts with g, to promise that something will surely happen)",
+      "acceptedAnswers": [
+        "guarantee"
+      ]
+    },
+    {
+      "id": "ch-b04-guarantee-v-3",
+      "version": 1,
+      "familyId": "guarantee-v-f3",
+      "senseIds": [
+        "guarantee-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The watchmaker handed me a small card. \"I guarantee this watch for ten years,\" he said. \"If it stops, bring it back and I will repair it free.\" I put the card carefully in my journal.",
+      "prompt": "What does the watchmaker do when he says, \"I guarantee this watch for ten years\"?",
+      "options": [
+        "He asks the buyer to pay for ten years.",
+        "He promises it will work, or he will fix it.",
+        "He warns that the watch is very old.",
+        "He refuses to sell the watch."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 89,
+        "end": 142
+      }
+    },
+    {
+      "id": "ch-b04-till-prep-1",
+      "version": 1,
+      "familyId": "till-prep-f1",
+      "senseIds": [
+        "till-prep"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The mountain shop stays open ___ nine o'clock in the evening. (starts with ti, a short form of until)",
+      "acceptedAnswers": [
+        "till"
+      ]
+    },
+    {
+      "id": "ch-b04-till-prep-2",
+      "version": 1,
+      "familyId": "till-prep-f2",
+      "senseIds": [
+        "till-prep"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "We can sit by the lake ___ sunset. (starts with ti, a short form of until)",
+      "acceptedAnswers": [
+        "till"
+      ]
+    },
+    {
+      "id": "ch-b04-till-prep-3",
+      "version": 1,
+      "familyId": "till-prep-f3",
+      "senseIds": [
+        "till-prep"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The ferry runs till six. Which sentence means the same?",
+      "options": [
+        "The ferry starts at six o'clock.",
+        "The ferry runs after six o'clock.",
+        "The ferry runs until six o'clock.",
+        "The ferry runs six times a day."
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-b04-theme-n-1",
+      "version": 1,
+      "familyId": "theme-n-f1",
+      "senseIds": [
+        "theme-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The ___ of the exhibition is life in the mountains. (starts with th, the central idea)",
+      "acceptedAnswers": [
+        "theme"
+      ]
+    },
+    {
+      "id": "ch-b04-theme-n-2",
+      "version": 1,
+      "familyId": "theme-n-f2",
+      "senseIds": [
+        "theme-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Friendship is the central ___ of the old traveller's book. (starts with th, the main subject or idea, 5 letters)",
+      "acceptedAnswers": [
+        "theme"
+      ]
+    },
+    {
+      "id": "ch-b04-theme-n-3",
+      "version": 1,
+      "familyId": "theme-n-f3",
+      "senseIds": [
+        "theme-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Today I visited the small museum by the lake. Every room had a different theme: one was about boats, another about fishing, and the last about winter ice. The guide said that the theme of the final room is the most popular with children.",
+      "prompt": "What is the theme of the last room?",
+      "options": [
+        "Boats",
+        "Fishing",
+        "Children's games",
+        "Winter ice"
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 46,
+        "end": 154
+      }
+    },
+    {
+      "id": "ch-b04-judgment-n-1",
+      "version": 1,
+      "familyId": "judgment-n-f1",
+      "senseIds": [
+        "judgment-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Good ___ told the guide to turn back before the storm. (starts with j)",
+      "acceptedAnswers": [
+        "judgment",
+        "judgement"
+      ]
+    },
+    {
+      "id": "ch-b04-judgment-n-2",
+      "version": 1,
+      "familyId": "judgment-n-f2",
+      "senseIds": [
+        "judgment-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "I trust her ___ because she knows these mountains well. (starts with j)",
+      "acceptedAnswers": [
+        "judgment",
+        "judgement"
+      ]
+    },
+    {
+      "id": "ch-b04-judgment-n-3",
+      "version": 1,
+      "familyId": "judgment-n-f3",
+      "senseIds": [
+        "judgment-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The guide used good ___ and stopped the group before the narrow path.",
+      "options": [
+        "judgment",
+        "luggage",
+        "platform",
+        "souvenir"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-b04-odd-adj-1",
+      "version": 1,
+      "familyId": "odd-adj-f1",
+      "senseIds": [
+        "odd-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "It is ___ that the shop is closed in the middle of the day. (starts with o, strange or unusual)",
+      "acceptedAnswers": [
+        "odd"
+      ]
+    },
+    {
+      "id": "ch-b04-odd-adj-2",
+      "version": 1,
+      "familyId": "odd-adj-f2",
+      "senseIds": [
+        "odd-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The traveller heard an ___ sound coming from the old tower. (starts with o, strange or unusual)",
+      "acceptedAnswers": [
+        "odd"
+      ]
+    },
+    {
+      "id": "ch-b04-odd-adj-3",
+      "version": 1,
+      "familyId": "odd-adj-f3",
+      "senseIds": [
+        "odd-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The journal says: \"The soup had an odd taste.\" What does odd mean here?",
+      "options": [
+        "very hot",
+        "strange and unexpected",
+        "pleasantly sweet",
+        "too salty"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-b04-approve-v-1",
+      "version": 1,
+      "familyId": "approve-v-f1",
+      "senseIds": [
+        "approve-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The mayor must ___ the plan before work on the new station can start. (starts with ap, to officially agree to)",
+      "acceptedAnswers": [
+        "approve"
+      ]
+    },
+    {
+      "id": "ch-b04-approve-v-2",
+      "version": 1,
+      "familyId": "approve-v-f2",
+      "senseIds": [
+        "approve-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The committee ___ the new timetable yesterday, so it starts next month. (starts with ap, past tense, officially agreed to)",
+      "acceptedAnswers": [
+        "approved"
+      ]
+    },
+    {
+      "id": "ch-b04-approve-v-3",
+      "version": 1,
+      "familyId": "approve-v-f3",
+      "senseIds": [
+        "approve-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The council approved the plan. What happened?",
+      "options": [
+        "The council lost the plan.",
+        "The council changed the plan completely.",
+        "The council officially accepted the plan.",
+        "The council forgot about the plan."
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-b04-loan-n-1",
+      "version": 1,
+      "familyId": "loan-n-f1",
+      "senseIds": [
+        "loan-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The bank gave the farmer a ___ to buy a new barn. (starts with l)",
+      "acceptedAnswers": [
+        "loan"
+      ]
+    },
+    {
+      "id": "ch-b04-loan-n-2",
+      "version": 1,
+      "familyId": "loan-n-f2",
+      "senseIds": [
+        "loan-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "She must pay back the ___ within two years. (starts with l)",
+      "acceptedAnswers": [
+        "loan"
+      ]
+    },
+    {
+      "id": "ch-b04-loan-n-3",
+      "version": 1,
+      "familyId": "loan-n-f3",
+      "senseIds": [
+        "loan-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The old hotelkeeper needed money to repair the roof. He asked the bank for a loan of two thousand francs. The bank agreed, but he must pay back the money in monthly parts.",
+      "prompt": "What must the hotelkeeper do with the money?",
+      "options": [
+        "Keep it as a gift",
+        "Give it to the bank's guests",
+        "Spend it on a new hotel",
+        "Pay it back in monthly parts"
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 106,
+        "end": 171
+      }
+    },
+    {
+      "id": "ch-b04-definition-n-1",
+      "version": 1,
+      "familyId": "definition-n-f1",
+      "senseIds": [
+        "definition-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The guide asked us to write a short ___ of the word \"glacier\". (starts with def, a statement of what a word means)",
+      "acceptedAnswers": [
+        "definition"
+      ]
+    },
+    {
+      "id": "ch-b04-definition-n-2",
+      "version": 1,
+      "familyId": "definition-n-f2",
+      "senseIds": [
+        "definition-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "If you do not know a word, look for its ___ in the dictionary. (starts with def)",
+      "acceptedAnswers": [
+        "definition"
+      ]
+    },
+    {
+      "id": "ch-b04-definition-n-3",
+      "version": 1,
+      "familyId": "definition-n-f3",
+      "senseIds": [
+        "definition-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The teacher asked for the definition of \"valley\". What should the student do?",
+      "options": [
+        "Explain what the word means",
+        "Draw a map of the valley",
+        "Walk to the nearest valley",
+        "Spell the word backwards"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-b04-elect-v-1",
+      "version": 1,
+      "familyId": "elect-v-f1",
+      "senseIds": [
+        "elect-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The people of the valley will ___ a new mayor in May. (starts with e, to choose by voting)",
+      "acceptedAnswers": [
+        "elect"
+      ]
+    },
+    {
+      "id": "ch-b04-elect-v-2",
+      "version": 1,
+      "familyId": "elect-v-f2",
+      "senseIds": [
+        "elect-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Every four years the citizens ___ their leaders. (starts with e, to choose by voting)",
+      "acceptedAnswers": [
+        "elect"
+      ]
+    },
+    {
+      "id": "ch-b04-elect-v-3",
+      "version": 1,
+      "familyId": "elect-v-f3",
+      "senseIds": [
+        "elect-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The villagers elected Anna as their mayor. How did Anna become mayor?",
+      "options": [
+        "She bought the town hall.",
+        "People voted for her.",
+        "The old mayor gave her his coat.",
+        "She was born in the village."
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-b04-atmosphere-n-1",
+      "version": 1,
+      "familyId": "atmosphere-n-f1",
+      "senseIds": [
+        "atmosphere-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The little restaurant has a warm, friendly ___. (starts with at, the feeling or mood of a place)",
+      "acceptedAnswers": [
+        "atmosphere"
+      ]
+    },
+    {
+      "id": "ch-b04-atmosphere-n-2",
+      "version": 1,
+      "familyId": "atmosphere-n-f2",
+      "senseIds": [
+        "atmosphere-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Candles gave the old hall a quiet ___. (starts with at, the feeling or mood of a place)",
+      "acceptedAnswers": [
+        "atmosphere"
+      ]
+    },
+    {
+      "id": "ch-b04-atmosphere-n-3",
+      "version": 1,
+      "familyId": "atmosphere-n-f3",
+      "senseIds": [
+        "atmosphere-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "We arrived at the mountain hut after dark. Inside, a fire was burning and people were singing quietly. The atmosphere was so warm that I forgot how tired I was.",
+      "prompt": "What does the writer mean by \"the atmosphere was so warm\"?",
+      "options": [
+        "The hut had a broken heater.",
+        "The weather outside was hot.",
+        "The hut felt friendly and comfortable.",
+        "The hut was too crowded to enter."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 43,
+        "end": 102
+      }
+    },
+    {
+      "id": "ch-b04-atmosphere-n-2-1",
+      "version": 1,
+      "familyId": "atmosphere-n-2-f1",
+      "senseIds": [
+        "atmosphere-n-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Clouds form in the ___ above the mountains. (starts with at, the layer of air around the Earth)",
+      "acceptedAnswers": [
+        "atmosphere"
+      ]
+    },
+    {
+      "id": "ch-b04-atmosphere-n-2-2",
+      "version": 1,
+      "familyId": "atmosphere-n-2-f2",
+      "senseIds": [
+        "atmosphere-n-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Scientists measure the gases in the Earth's ___. (starts with at, the layer of air around the Earth)",
+      "acceptedAnswers": [
+        "atmosphere"
+      ]
+    },
+    {
+      "id": "ch-b04-atmosphere-n-2-3",
+      "version": 1,
+      "familyId": "atmosphere-n-2-f3",
+      "senseIds": [
+        "atmosphere-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The museum shows how the atmosphere protects the Earth. What is the atmosphere here?",
+      "options": [
+        "A very large mountain",
+        "A kind of weather map",
+        "The ground under the glacier",
+        "The layer of air around the Earth"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "ch-b04-farmer-n-1",
+      "version": 1,
+      "familyId": "farmer-n-f1",
+      "senseIds": [
+        "farmer-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "A ___ in the valley keeps cows and makes cheese. (starts with far, a person)",
+      "acceptedAnswers": [
+        "farmer"
+      ]
+    },
+    {
+      "id": "ch-b04-farmer-n-2",
+      "version": 1,
+      "familyId": "farmer-n-f2",
+      "senseIds": [
+        "farmer-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The ___ gets up early to feed the animals. (starts with far, a person)",
+      "acceptedAnswers": [
+        "farmer"
+      ]
+    },
+    {
+      "id": "ch-b04-farmer-n-3",
+      "version": 1,
+      "familyId": "farmer-n-f3",
+      "senseIds": [
+        "farmer-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Early in the morning I met a farmer on the road above the village. He was carrying milk to the dairy and spoke kindly about his cows. \"The summer grass in the high fields is the best,\" he told me.",
+      "prompt": "What was the farmer doing when the traveller met him?",
+      "options": [
+        "Carrying milk to the dairy",
+        "Walking his dog to the lake",
+        "Selling watches to tourists",
+        "Repairing the village road"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 67,
+        "end": 133
+      }
+    },
+    {
+      "id": "ch-b04-comparison-n-1",
+      "version": 1,
+      "familyId": "comparison-n-f1",
+      "senseIds": [
+        "comparison-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "In ___ with the old train, the new one is much faster. (starts with c)",
+      "acceptedAnswers": [
+        "comparison"
+      ]
+    },
+    {
+      "id": "ch-b04-comparison-n-2",
+      "version": 1,
+      "familyId": "comparison-n-f2",
+      "senseIds": [
+        "comparison-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The guide made a ___ between the two villages, showing what is similar and what is different. (starts with com)",
+      "acceptedAnswers": [
+        "comparison"
+      ]
+    },
+    {
+      "id": "ch-b04-comparison-n-3",
+      "version": 1,
+      "familyId": "comparison-n-f3",
+      "senseIds": [
+        "comparison-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In ___ with last year, fewer tourists came to the lake this summer.",
+      "options": [
+        "addition",
+        "comparison",
+        "exception",
+        "direction"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-b04-characteristic-n-1",
+      "version": 1,
+      "familyId": "characteristic-n-f1",
+      "senseIds": [
+        "characteristic-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Long, cold winters are a ___ of the mountain climate. (starts with ch, a typical quality or feature)",
+      "acceptedAnswers": [
+        "characteristic"
+      ]
+    },
+    {
+      "id": "ch-b04-characteristic-n-2",
+      "version": 1,
+      "familyId": "characteristic-n-f2",
+      "senseIds": [
+        "characteristic-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "A steep wooden roof is the main ___ of a Swiss chalet. (starts with ch, a typical quality or feature)",
+      "acceptedAnswers": [
+        "characteristic"
+      ]
+    },
+    {
+      "id": "ch-b04-characteristic-n-3",
+      "version": 1,
+      "familyId": "characteristic-n-f3",
+      "senseIds": [
+        "characteristic-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "One characteristic of this lake is its clear green water. What is a characteristic?",
+      "options": [
+        "A very old building",
+        "A place for swimming",
+        "A typical quality of something",
+        "A small boat"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-b04-license-n-1",
+      "version": 1,
+      "familyId": "license-n-f1",
+      "senseIds": [
+        "license-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The guide showed us his official ___ to lead groups. (starts with li, a document that allows you to do something)",
+      "acceptedAnswers": [
+        "license",
+        "licence"
+      ]
+    },
+    {
+      "id": "ch-b04-license-n-2",
+      "version": 1,
+      "familyId": "license-n-f2",
+      "senseIds": [
+        "license-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "You need a driving ___ to rent a car in the mountains. (starts with l)",
+      "acceptedAnswers": [
+        "license",
+        "licence"
+      ]
+    },
+    {
+      "id": "ch-b04-license-n-3",
+      "version": 1,
+      "familyId": "license-n-f3",
+      "senseIds": [
+        "license-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "A boat driver on the lake must have a license. What does the license show?",
+      "options": [
+        "He is the oldest driver.",
+        "He owns the lake.",
+        "He has never had an accident.",
+        "He has official permission to work."
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "ch-b04-rely-v-1",
+      "version": 1,
+      "familyId": "rely-v-f1",
+      "senseIds": [
+        "rely-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "You can ___ on this old map; it is very accurate. (starts with r)",
+      "acceptedAnswers": [
+        "rely"
+      ]
+    },
+    {
+      "id": "ch-b04-rely-v-2",
+      "version": 1,
+      "familyId": "rely-v-f2",
+      "senseIds": [
+        "rely-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The village ___ on tourists for most of its income. (starts with r, present tense, one s)",
+      "acceptedAnswers": [
+        "relies"
+      ]
+    },
+    {
+      "id": "ch-b04-rely-v-3",
+      "version": 1,
+      "familyId": "rely-v-f3",
+      "senseIds": [
+        "rely-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "We rely on the guide to find the path.",
+        "We rely the guide to find the path.",
+        "We rely of the guide to find the path.",
+        "We rely in the guide to find the path."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-b04-narrow-adj-1",
+      "version": 1,
+      "familyId": "narrow-adj-f1",
+      "senseIds": [
+        "narrow-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The street between the old houses is very ___. (starts with n, not wide)",
+      "acceptedAnswers": [
+        "narrow"
+      ]
+    },
+    {
+      "id": "ch-b04-narrow-adj-2",
+      "version": 1,
+      "familyId": "narrow-adj-f2",
+      "senseIds": [
+        "narrow-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Only one car can cross the ___ bridge at a time. (starts with n, not wide)",
+      "acceptedAnswers": [
+        "narrow"
+      ]
+    },
+    {
+      "id": "ch-b04-narrow-adj-3",
+      "version": 1,
+      "familyId": "narrow-adj-f3",
+      "senseIds": [
+        "narrow-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The road to the high village is narrow. Two buses cannot pass each other, so a driver must wait at the wider places. On our trip we waited ten minutes for a bus coming the other way.",
+      "prompt": "Why must a driver wait at wider places?",
+      "options": [
+        "The buses are always full.",
+        "The road is not wide enough for two buses.",
+        "The road is covered with snow.",
+        "The village has no bus stop."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 40,
+        "end": 116
+      }
+    },
+    {
+      "id": "ch-b04-succeed-v-1",
+      "version": 1,
+      "familyId": "succeed-v-f1",
+      "senseIds": [
+        "succeed-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "After many attempts, the climbers finally ___ in reaching the summit. (starts with s, past tense)",
+      "acceptedAnswers": [
+        "succeeded"
+      ]
+    },
+    {
+      "id": "ch-b04-succeed-v-2",
+      "version": 1,
+      "familyId": "succeed-v-f2",
+      "senseIds": [
+        "succeed-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "If you practise every day, you will ___ in learning the language. (starts with s)",
+      "acceptedAnswers": [
+        "succeed"
+      ]
+    },
+    {
+      "id": "ch-b04-succeed-v-3",
+      "version": 1,
+      "familyId": "succeed-v-f3",
+      "senseIds": [
+        "succeed-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The group succeeded in crossing the pass before dark. What happened?",
+      "options": [
+        "They decided not to cross it.",
+        "They lost their way.",
+        "They managed to cross it.",
+        "They crossed it too late."
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-b04-succeed-v-2-1",
+      "version": 1,
+      "familyId": "succeed-v-2-f1",
+      "senseIds": [
+        "succeed-v-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "In spring, the new mayor will ___ the old mayor. (starts with s, to take the place of someone in a job)",
+      "acceptedAnswers": [
+        "succeed"
+      ]
+    },
+    {
+      "id": "ch-b04-succeed-v-2-2",
+      "version": 1,
+      "familyId": "succeed-v-2-f2",
+      "senseIds": [
+        "succeed-v-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Ana will ___ her father as head of the watch workshop. (starts with s, to take the place of someone in a job)",
+      "acceptedAnswers": [
+        "succeed"
+      ]
+    },
+    {
+      "id": "ch-b04-succeed-v-2-3",
+      "version": 1,
+      "familyId": "succeed-v-2-f3",
+      "senseIds": [
+        "succeed-v-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The prince succeeded his father as king. What happened?",
+      "options": [
+        "He helped his father win a game.",
+        "He lived in the same house.",
+        "He travelled with his father.",
+        "He became king after his father."
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "ch-b04-identity-n-1",
+      "version": 1,
+      "familyId": "identity-n-f1",
+      "senseIds": [
+        "identity-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "At the border, you must show proof of your ___. (starts with i, who you are)",
+      "acceptedAnswers": [
+        "identity"
+      ]
+    },
+    {
+      "id": "ch-b04-identity-n-2",
+      "version": 1,
+      "familyId": "identity-n-f2",
+      "senseIds": [
+        "identity-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The writer kept his real ___ secret. (starts with i, who a person is)",
+      "acceptedAnswers": [
+        "identity"
+      ]
+    },
+    {
+      "id": "ch-b04-identity-n-3",
+      "version": 1,
+      "familyId": "identity-n-f3",
+      "senseIds": [
+        "identity-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "At the border the officer looked at my passport for a long time. \"I need to check your identity,\" she said. \"Please wait here.\" A few minutes later she smiled and gave the passport back.",
+      "prompt": "What did the officer want to check?",
+      "options": [
+        "Who the traveller was",
+        "How old the passport was",
+        "Where the train was going",
+        "How much money he had"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 65,
+        "end": 107
+      }
+    },
+    {
+      "id": "ch-b04-desk-n-1",
+      "version": 1,
+      "familyId": "desk-n-f1",
+      "senseIds": [
+        "desk-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The hotel clerk sat behind the ___ and gave me a key. (starts with d)",
+      "acceptedAnswers": [
+        "desk"
+      ]
+    },
+    {
+      "id": "ch-b04-desk-n-2",
+      "version": 1,
+      "familyId": "desk-n-f2",
+      "senseIds": [
+        "desk-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "There was a pen and a map on the ___. (starts with d, a table for writing or work)",
+      "acceptedAnswers": [
+        "desk"
+      ]
+    },
+    {
+      "id": "ch-b04-desk-n-3",
+      "version": 1,
+      "familyId": "desk-n-f3",
+      "senseIds": [
+        "desk-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The old hotel was quiet that evening. Behind the tall wooden desk in the hall sat a clerk with a pen and a large book. He wrote my name in the book and gave me a heavy iron key.",
+      "prompt": "Where did the clerk sit?",
+      "options": [
+        "In the dining room",
+        "Behind a wooden desk",
+        "By the lake",
+        "On the train platform"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 38,
+        "end": 118
+      }
+    },
+    {
+      "id": "ch-b04-permit-v-1",
+      "version": 1,
+      "familyId": "permit-v-f1",
+      "senseIds": [
+        "permit-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The guard will not ___ us to enter the cellar without a ticket. (starts with p)",
+      "acceptedAnswers": [
+        "permit"
+      ]
+    },
+    {
+      "id": "ch-b04-permit-v-2",
+      "version": 1,
+      "familyId": "permit-v-f2",
+      "senseIds": [
+        "permit-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Smoking is not ___ in the train carriage. (starts with pe, passive: after \"is not\")",
+      "acceptedAnswers": [
+        "permitted"
+      ]
+    },
+    {
+      "id": "ch-b04-permit-v-3",
+      "version": 1,
+      "familyId": "permit-v-f3",
+      "senseIds": [
+        "permit-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The sign says: \"Cameras are not permitted.\" What does it mean?",
+      "options": [
+        "Cameras must be used.",
+        "Cameras cost extra money.",
+        "You are not allowed to use cameras.",
+        "Cameras are sold here."
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-b04-seriously-adv-1",
+      "version": 1,
+      "familyId": "seriously-adv-f1",
+      "senseIds": [
+        "seriously-adv"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "You must take the storm warning ___. (starts with s)",
+      "acceptedAnswers": [
+        "seriously"
+      ]
+    },
+    {
+      "id": "ch-b04-seriously-adv-2",
+      "version": 1,
+      "familyId": "seriously-adv-f2",
+      "senseIds": [
+        "seriously-adv"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "\"Are you ___ going to climb in this snow, or are you joking?\" asked the guide. (starts with se, really and not as a joke)",
+      "acceptedAnswers": [
+        "seriously"
+      ]
+    },
+    {
+      "id": "ch-b04-seriously-adv-3",
+      "version": 1,
+      "familyId": "seriously-adv-f3",
+      "senseIds": [
+        "seriously-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The guide spoke seriously about the danger. How did he speak?",
+      "options": [
+        "In a loud and funny way",
+        "In a very quiet way",
+        "In a way that nobody heard",
+        "In a careful way, not joking"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "ch-b04-wild-adj-1",
+      "version": 1,
+      "familyId": "wild-adj-f1",
+      "senseIds": [
+        "wild-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "In the high meadows, ___ flowers grow without any help from people. (starts with w)",
+      "acceptedAnswers": [
+        "wild"
+      ]
+    },
+    {
+      "id": "ch-b04-wild-adj-2",
+      "version": 1,
+      "familyId": "wild-adj-f2",
+      "senseIds": [
+        "wild-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Nobody planted them: the meadow was full of ___ flowers. (starts with w, growing naturally)",
+      "acceptedAnswers": [
+        "wild"
+      ]
+    },
+    {
+      "id": "ch-b04-wild-adj-3",
+      "version": 1,
+      "familyId": "wild-adj-f3",
+      "senseIds": [
+        "wild-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "In the early morning, we climbed above the village and saw a group of goats on the rocks. They were not the farmer's goats; they were wild and moved away quickly when we came near. Our guide said they live there all year.",
+      "prompt": "Why does the writer say the goats were wild?",
+      "options": [
+        "They lived free and ran away from people.",
+        "They belonged to the farmer.",
+        "They ate the guide's food.",
+        "They were very small."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 90,
+        "end": 180
+      }
+    },
+    {
+      "id": "ch-b04-guarantee-v-4",
+      "version": 1,
+      "familyId": "guarantee-v-f4",
+      "senseIds": [
+        "guarantee-v",
+        "rely-v",
+        "elect-v",
+        "succeed-v",
+        "succeed-v-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "to promise that something will happen",
+          "senseId": "guarantee-v"
+        },
+        {
+          "english": "to trust and depend on someone",
+          "senseId": "rely-v"
+        },
+        {
+          "english": "to choose someone by voting",
+          "senseId": "elect-v"
+        },
+        {
+          "english": "to achieve what you tried to do",
+          "senseId": "succeed-v"
+        },
+        {
+          "english": "to take over a job from someone",
+          "senseId": "succeed-v-2"
+        }
+      ]
+    },
+    {
+      "id": "ch-b04-theme-n-4",
+      "version": 1,
+      "familyId": "theme-n-f4",
+      "senseIds": [
+        "theme-n",
+        "definition-n",
+        "comparison-n",
+        "characteristic-n",
+        "approve-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "the main idea of a book or exhibition",
+          "senseId": "theme-n"
+        },
+        {
+          "english": "a statement of what a word means",
+          "senseId": "definition-n"
+        },
+        {
+          "english": "looking at two things to see how they differ",
+          "senseId": "comparison-n"
+        },
+        {
+          "english": "a typical quality of a thing",
+          "senseId": "characteristic-n"
+        },
+        {
+          "english": "to agree officially to a plan",
+          "senseId": "approve-v"
+        }
+      ]
+    },
+    {
+      "id": "ch-b04-till-prep-4",
+      "version": 1,
+      "familyId": "till-prep-f4",
+      "senseIds": [
+        "till-prep",
+        "loan-n",
+        "desk-n",
+        "license-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "until a certain time",
+          "senseId": "till-prep"
+        },
+        {
+          "english": "money lent that must be paid back",
+          "senseId": "loan-n"
+        },
+        {
+          "english": "a table where someone works",
+          "senseId": "desk-n"
+        },
+        {
+          "english": "an official paper that gives you permission",
+          "senseId": "license-n"
+        }
+      ]
+    },
+    {
+      "id": "ch-b04-odd-adj-4",
+      "version": 1,
+      "familyId": "odd-adj-f4",
+      "senseIds": [
+        "odd-adj",
+        "narrow-adj",
+        "wild-adj",
+        "seriously-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "strange or unusual",
+          "senseId": "odd-adj"
+        },
+        {
+          "english": "small in width",
+          "senseId": "narrow-adj"
+        },
+        {
+          "english": "living in nature, not kept by people",
+          "senseId": "wild-adj"
+        },
+        {
+          "english": "in a way that is not joking",
+          "senseId": "seriously-adv"
+        }
+      ]
+    },
+    {
+      "id": "ch-b04-judgment-n-4",
+      "version": 1,
+      "familyId": "judgment-n-f4",
+      "senseIds": [
+        "judgment-n",
+        "identity-n",
+        "farmer-n",
+        "atmosphere-n-2",
+        "atmosphere-n",
+        "permit-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "an opinion formed after careful thought",
+          "senseId": "judgment-n"
+        },
+        {
+          "english": "who a person is",
+          "senseId": "identity-n"
+        },
+        {
+          "english": "a person who grows crops or keeps animals",
+          "senseId": "farmer-n"
+        },
+        {
+          "english": "the layer of air around the Earth",
+          "senseId": "atmosphere-n-2"
+        },
+        {
+          "english": "the general feeling of a place",
+          "senseId": "atmosphere-n"
+        },
+        {
+          "english": "to let something happen",
+          "senseId": "permit-v"
+        }
+      ]
+    }
+  ]
+}
