@@ -2,7 +2,902 @@
   "countryId": "switzerland",
   "version": 1,
   "review_status": "pending_cross_provider",
-  "opening": "",
-  "chapters": [],
-  "summary": ""
+  "opening": "This journal is old, and its pages smell of dust and pine. I found it in a shop, tied with a faded chain of string. The first writer, a traveller whose name has long faded, promised to explore every country one step at a time. I read slowly, the way a friendly guide would, and I treat the journal as a bright signal in the dark. Switzerland comes first: a train, a village, a workshop, a museum. I will follow the route, learn the words the writer used, and keep my commitment to finish each page. Perhaps the book will amaze me, or perhaps it will simply teach me to wake each morning with curiosity.",
+  "chapters": [
+    {
+      "id": "ch-c1",
+      "batchIds": ["ch-b01", "ch-b02"],
+      "passage": "The night train slowly crossed the border, and I woke to a bright signal lamp on the platform. The first page of the journal told me to explore the old town on foot. A friendly resident pointed west across a bridge, where plenty of narrow streets climbed toward a forest. I held the secure frame of my bag and followed the road. Everything amazed me, and I entirely forgot the long ride.",
+      "stations": [
+        {
+          "id": "ch-c1-s1",
+          "exerciseIds": [
+            "ch-b01-asset-n-1",
+            "ch-b01-necessarily-adv-2",
+            "ch-b01-internal-adj-3",
+            "ch-b02-amaze-v-1",
+            "ch-b02-channel-n-2"
+          ]
+        },
+        {
+          "id": "ch-c1-s2",
+          "exerciseIds": [
+            "ch-b01-asset-n-2",
+            "ch-b01-necessarily-adv-3",
+            "ch-b01-chain-n-1",
+            "ch-b02-amaze-v-2",
+            "ch-b02-channel-n-3",
+            "ch-b02-resident-n-1"
+          ]
+        },
+        {
+          "id": "ch-c1-s3",
+          "exerciseIds": [
+            "ch-b01-asset-n-3",
+            "ch-b01-bright-adj-1",
+            "ch-b01-chain-n-2",
+            "ch-b02-amaze-v-3",
+            "ch-b02-channel-n-2-1",
+            "ch-b02-resident-n-2",
+            "ch-b02-entirely-adv-2"
+          ]
+        },
+        {
+          "id": "ch-c1-s4",
+          "exerciseIds": [
+            "ch-b01-signal-n-1",
+            "ch-b01-bright-adj-2",
+            "ch-b01-chain-n-3",
+            "ch-b02-device-n-1",
+            "ch-b02-channel-n-2-2",
+            "ch-b02-resident-n-3",
+            "ch-b02-entirely-adv-3",
+            "ch-b02-channel-n-4"
+          ]
+        },
+        {
+          "id": "ch-c1-s5",
+          "exerciseIds": [
+            "ch-b01-signal-n-2",
+            "ch-b01-bright-adj-3",
+            "ch-b01-literature-n-1",
+            "ch-b02-device-n-2",
+            "ch-b02-channel-n-2-3",
+            "ch-b02-provision-n-1"
+          ]
+        },
+        {
+          "id": "ch-c1-s6",
+          "exerciseIds": [
+            "ch-b01-signal-n-3",
+            "ch-b01-frame-n-1",
+            "ch-b01-literature-n-2",
+            "ch-b02-device-n-3",
+            "ch-b02-investigate-v-1"
+          ]
+        },
+        {
+          "id": "ch-c1-s7",
+          "exerciseIds": [
+            "ch-b01-finger-n-1",
+            "ch-b01-frame-n-2",
+            "ch-b01-literature-n-3",
+            "ch-b02-birth-n-1",
+            "ch-b02-investigate-v-2",
+            "ch-b02-provision-n-2",
+            "ch-b02-strongly-adv-1"
+          ]
+        },
+        {
+          "id": "ch-c1-s8",
+          "exerciseIds": [
+            "ch-b01-finger-n-2",
+            "ch-b01-frame-n-3",
+            "ch-b01-victim-n-1",
+            "ch-b02-birth-n-2"
+          ]
+        },
+        {
+          "id": "ch-c1-s9",
+          "exerciseIds": [
+            "ch-b01-finger-n-3",
+            "ch-b01-slowly-adv-1",
+            "ch-b01-victim-n-2",
+            "ch-b02-birth-n-3",
+            "ch-b02-investigate-v-3",
+            "ch-b02-provision-n-3"
+          ]
+        },
+        {
+          "id": "ch-c1-s10",
+          "exerciseIds": [
+            "ch-b01-relevant-adj-1",
+            "ch-b01-slowly-adv-2",
+            "ch-b01-victim-n-3",
+            "ch-b02-forest-n-1",
+            "ch-b02-recommendation-n-1",
+            "ch-b02-concentrate-v-1",
+            "ch-b02-strongly-adv-2",
+            "ch-b02-rank-n-4"
+          ]
+        },
+        {
+          "id": "ch-c1-s11",
+          "exerciseIds": [
+            "ch-b01-relevant-adj-2",
+            "ch-b01-slowly-adv-3",
+            "ch-b01-threaten-v-1",
+            "ch-b02-forest-n-2",
+            "ch-b02-recommendation-n-2"
+          ]
+        },
+        {
+          "id": "ch-c1-s12",
+          "exerciseIds": [
+            "ch-b01-relevant-adj-3",
+            "ch-b01-bond-n-1",
+            "ch-b01-threaten-v-2",
+            "ch-b02-forest-n-3",
+            "ch-b02-recommendation-n-3",
+            "ch-b02-concentrate-v-2",
+            "ch-b02-strongly-adv-3"
+          ]
+        },
+        {
+          "id": "ch-c1-s13",
+          "exerciseIds": [
+            "ch-b01-explore-v-1",
+            "ch-b01-bond-n-2",
+            "ch-b01-threaten-v-3",
+            "ch-b02-label-n-1",
+            "ch-b02-rank-n-1"
+          ]
+        },
+        {
+          "id": "ch-c1-s14",
+          "exerciseIds": [
+            "ch-b01-explore-v-2",
+            "ch-b01-bond-n-3",
+            "ch-b01-division-n-1",
+            "ch-b02-label-n-2",
+            "ch-b02-rank-n-2",
+            "ch-b02-concentrate-v-3"
+          ]
+        },
+        {
+          "id": "ch-c1-s15",
+          "exerciseIds": [
+            "ch-b01-explore-v-3",
+            "ch-b01-hire-v-1",
+            "ch-b01-division-n-2",
+            "ch-b02-label-n-3",
+            "ch-b02-rank-n-3",
+            "ch-b02-plenty-n-1",
+            "ch-b02-bridge-n-1"
+          ]
+        },
+        {
+          "id": "ch-c1-s16",
+          "exerciseIds": [
+            "ch-b01-leadership-n-1",
+            "ch-b01-hire-v-2",
+            "ch-b01-division-n-3",
+            "ch-b02-root-n-1",
+            "ch-b02-typical-adj-1",
+            "ch-b02-plenty-n-2",
+            "ch-b02-bridge-n-2",
+            "ch-b02-resident-n-4"
+          ]
+        },
+        {
+          "id": "ch-c1-s17",
+          "exerciseIds": [
+            "ch-b01-leadership-n-2",
+            "ch-b01-hire-v-3",
+            "ch-b01-secure-adj-1",
+            "ch-b02-root-n-2",
+            "ch-b02-typical-adj-2",
+            "ch-b02-plenty-n-3"
+          ]
+        },
+        {
+          "id": "ch-c1-s18",
+          "exerciseIds": [
+            "ch-b01-leadership-n-3",
+            "ch-b01-hole-n-1",
+            "ch-b01-secure-adj-2",
+            "ch-b02-root-n-3",
+            "ch-b02-typical-adj-3"
+          ]
+        },
+        {
+          "id": "ch-c1-s19",
+          "exerciseIds": [
+            "ch-b01-commitment-n-1",
+            "ch-b01-hole-n-2",
+            "ch-b01-secure-adj-3",
+            "ch-b02-factory-n-1",
+            "ch-b02-west-n-1",
+            "ch-b02-export-v-1",
+            "ch-b02-bridge-n-3"
+          ]
+        },
+        {
+          "id": "ch-c1-s20",
+          "exerciseIds": [
+            "ch-b01-commitment-n-2",
+            "ch-b01-hole-n-3",
+            "ch-b01-secure-v-2-1",
+            "ch-b02-factory-n-2"
+          ]
+        },
+        {
+          "id": "ch-c1-s21",
+          "exerciseIds": [
+            "ch-b01-commitment-n-3",
+            "ch-b01-tie-v-1",
+            "ch-b01-secure-v-2-2",
+            "ch-b02-factory-n-3",
+            "ch-b02-west-n-2",
+            "ch-b02-export-v-2"
+          ]
+        },
+        {
+          "id": "ch-c1-s22",
+          "exerciseIds": [
+            "ch-b01-wake-v-1",
+            "ch-b01-tie-v-2",
+            "ch-b01-secure-v-2-3",
+            "ch-b02-expense-n-1",
+            "ch-b02-west-n-3",
+            "ch-b02-export-v-3",
+            "ch-b02-amaze-v-4",
+            "ch-b02-export-v-4"
+          ]
+        },
+        {
+          "id": "ch-c1-s23",
+          "exerciseIds": [
+            "ch-b01-wake-v-2",
+            "ch-b01-tie-v-3",
+            "ch-b01-asset-n-4",
+            "ch-b02-expense-n-2",
+            "ch-b02-friendly-adj-1"
+          ]
+        },
+        {
+          "id": "ch-c1-s24",
+          "exerciseIds": [
+            "ch-b01-wake-v-3",
+            "ch-b01-internal-adj-1",
+            "ch-b01-explore-v-4",
+            "ch-b02-expense-n-3",
+            "ch-b02-friendly-adj-2",
+            "ch-b02-entirely-adv-1",
+            "ch-b02-label-n-4"
+          ]
+        },
+        {
+          "id": "ch-c1-s25",
+          "exerciseIds": [
+            "ch-b01-necessarily-adv-1",
+            "ch-b01-internal-adj-2",
+            "ch-b01-hire-v-4",
+            "ch-b02-channel-n-1",
+            "ch-b02-friendly-adj-3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch-c2",
+      "batchIds": ["ch-b03"],
+      "passage": "The mountain village consisted of one street, a wooden church and a small school. Ice hung from every roof. I had previously read that the weather would change quickly, and the innkeeper insisted that I rent warm boots for a reasonable price. Nevertheless, I was largely unprepared. The cold was definitely a good teacher, and the protection of a thick coat gave me a calm appearance in the market.",
+      "stations": [
+        {
+          "id": "ch-c2-s1",
+          "exerciseIds": [
+            "ch-b03-consist-v-1",
+            "ch-b03-insist-v-2",
+            "ch-b03-principal-adj-3",
+            "ch-b03-nevertheless-adv-1"
+          ]
+        },
+        {
+          "id": "ch-c2-s2",
+          "exerciseIds": [
+            "ch-b03-consist-v-2",
+            "ch-b03-insist-v-3",
+            "ch-b03-master-n-1",
+            "ch-b03-nevertheless-adv-2",
+            "ch-b03-largely-adv-2",
+            "ch-b03-shot-n-2-1"
+          ]
+        },
+        {
+          "id": "ch-c2-s3",
+          "exerciseIds": [
+            "ch-b03-consist-v-3",
+            "ch-b03-combination-n-1",
+            "ch-b03-master-n-2",
+            "ch-b03-nevertheless-adv-3",
+            "ch-b03-largely-adv-3",
+            "ch-b03-shot-n-2-2",
+            "ch-b03-reasonable-adj-3"
+          ]
+        },
+        {
+          "id": "ch-c2-s4",
+          "exerciseIds": [
+            "ch-b03-graduate-v-1",
+            "ch-b03-combination-n-2",
+            "ch-b03-master-n-3",
+            "ch-b03-predict-v-1",
+            "ch-b03-wed-v-1",
+            "ch-b03-shot-n-2-3",
+            "ch-b03-consist-v-4",
+            "ch-b03-protection-n-4"
+          ]
+        },
+        {
+          "id": "ch-c2-s5",
+          "exerciseIds": [
+            "ch-b03-graduate-v-2",
+            "ch-b03-combination-n-3",
+            "ch-b03-definitely-adv-1",
+            "ch-b03-predict-v-2",
+            "ch-b03-wed-v-2",
+            "ch-b03-appearance-n-1"
+          ]
+        },
+        {
+          "id": "ch-c2-s6",
+          "exerciseIds": [
+            "ch-b03-graduate-v-3",
+            "ch-b03-abuse-n-1",
+            "ch-b03-definitely-adv-2",
+            "ch-b03-predict-v-3",
+            "ch-b03-wed-v-3"
+          ]
+        },
+        {
+          "id": "ch-c2-s7",
+          "exerciseIds": [
+            "ch-b03-brand-n-1",
+            "ch-b03-abuse-n-2",
+            "ch-b03-definitely-adv-3",
+            "ch-b03-previously-adv-1",
+            "ch-b03-rent-v-1",
+            "ch-b03-appearance-n-2",
+            "ch-b03-insist-v-4"
+          ]
+        },
+        {
+          "id": "ch-c2-s8",
+          "exerciseIds": [
+            "ch-b03-brand-n-2",
+            "ch-b03-abuse-n-3",
+            "ch-b03-session-n-1",
+            "ch-b03-previously-adv-2"
+          ]
+        },
+        {
+          "id": "ch-c2-s9",
+          "exerciseIds": [
+            "ch-b03-brand-n-3",
+            "ch-b03-ice-n-1",
+            "ch-b03-session-n-2",
+            "ch-b03-previously-adv-3",
+            "ch-b03-rent-v-2",
+            "ch-b03-appearance-n-3"
+          ]
+        },
+        {
+          "id": "ch-c2-s10",
+          "exerciseIds": [
+            "ch-b03-moral-adj-1",
+            "ch-b03-ice-n-2",
+            "ch-b03-session-n-3",
+            "ch-b03-protection-n-1",
+            "ch-b03-rent-v-3",
+            "ch-b03-reasonable-adj-1",
+            "ch-b03-principal-adj-4",
+            "ch-b03-shot-n-4"
+          ]
+        },
+        {
+          "id": "ch-c2-s11",
+          "exerciseIds": [
+            "ch-b03-moral-adj-2",
+            "ch-b03-ice-n-3",
+            "ch-b03-grade-n-1",
+            "ch-b03-protection-n-2",
+            "ch-b03-shot-n-1"
+          ]
+        },
+        {
+          "id": "ch-c2-s12",
+          "exerciseIds": [
+            "ch-b03-moral-adj-3",
+            "ch-b03-principal-adj-1",
+            "ch-b03-grade-n-2",
+            "ch-b03-protection-n-3",
+            "ch-b03-shot-n-2",
+            "ch-b03-reasonable-adj-2",
+            "ch-b03-grade-n-4"
+          ]
+        },
+        {
+          "id": "ch-c2-s13",
+          "exerciseIds": [
+            "ch-b03-insist-v-1",
+            "ch-b03-principal-adj-2",
+            "ch-b03-grade-n-3",
+            "ch-b03-largely-adv-1",
+            "ch-b03-shot-n-3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch-c3",
+      "batchIds": ["ch-b04", "ch-b05"],
+      "passage": "In the lake town a watchmaker led me into his workshop. At a narrow desk he worked seriously with a tiny instrument, and he guaranteed that every watch was unique. The room had a quiet atmosphere and smelled of soft oil. He served hot tea, and I took a deep breath. A lovely clock on the shelf, he said, was his proudest work, and he relied on patience to succeed.",
+      "stations": [
+        {
+          "id": "ch-c3-s1",
+          "exerciseIds": [
+            "ch-b04-guarantee-v-1",
+            "ch-b04-definition-n-2",
+            "ch-b04-license-n-3",
+            "ch-b04-seriously-adv-1"
+          ]
+        },
+        {
+          "id": "ch-c3-s2",
+          "exerciseIds": [
+            "ch-b04-guarantee-v-2",
+            "ch-b04-definition-n-3",
+            "ch-b04-rely-v-1",
+            "ch-b04-seriously-adv-2",
+            "ch-b05-instrument-n-2"
+          ]
+        },
+        {
+          "id": "ch-c3-s3",
+          "exerciseIds": [
+            "ch-b04-guarantee-v-3",
+            "ch-b04-elect-v-1",
+            "ch-b04-rely-v-2",
+            "ch-b04-seriously-adv-3",
+            "ch-b05-instrument-n-2-1",
+            "ch-b05-youth-n-2",
+            "ch-b05-shoulder-n-2"
+          ]
+        },
+        {
+          "id": "ch-c3-s4",
+          "exerciseIds": [
+            "ch-b04-till-prep-1",
+            "ch-b04-elect-v-2",
+            "ch-b04-rely-v-3",
+            "ch-b04-wild-adj-1",
+            "ch-b05-instrument-n-2-2",
+            "ch-b05-breath-n-1",
+            "ch-b05-lock-n-1",
+            "ch-b05-row-v-3"
+          ]
+        },
+        {
+          "id": "ch-c3-s5",
+          "exerciseIds": [
+            "ch-b04-till-prep-2",
+            "ch-b04-elect-v-3",
+            "ch-b04-narrow-adj-1",
+            "ch-b04-wild-adj-2",
+            "ch-b05-instrument-n-2-3",
+            "ch-b05-lock-n-2"
+          ]
+        },
+        {
+          "id": "ch-c3-s6",
+          "exerciseIds": [
+            "ch-b04-till-prep-3",
+            "ch-b04-atmosphere-n-1",
+            "ch-b04-narrow-adj-2",
+            "ch-b04-wild-adj-3",
+            "ch-b05-investor-n-1"
+          ]
+        },
+        {
+          "id": "ch-c3-s7",
+          "exerciseIds": [
+            "ch-b04-theme-n-1",
+            "ch-b04-atmosphere-n-2",
+            "ch-b04-narrow-adj-3",
+            "ch-b04-guarantee-v-4",
+            "ch-b05-investor-n-2",
+            "ch-b05-lock-v-1",
+            "ch-b05-breath-n-2"
+          ]
+        },
+        {
+          "id": "ch-c3-s8",
+          "exerciseIds": [
+            "ch-b04-theme-n-2",
+            "ch-b04-atmosphere-n-3",
+            "ch-b04-theme-n-4",
+            "ch-b04-succeed-v-1"
+          ]
+        },
+        {
+          "id": "ch-c3-s9",
+          "exerciseIds": [
+            "ch-b04-theme-n-3",
+            "ch-b04-atmosphere-n-2-1",
+            "ch-b04-succeed-v-2",
+            "ch-b04-till-prep-4",
+            "ch-b05-practical-adj-1",
+            "ch-b05-lock-v-2"
+          ]
+        },
+        {
+          "id": "ch-c3-s10",
+          "exerciseIds": [
+            "ch-b04-judgment-n-1",
+            "ch-b04-atmosphere-n-2-2",
+            "ch-b04-succeed-v-3",
+            "ch-b04-odd-adj-4",
+            "ch-b05-practical-adj-2",
+            "ch-b05-fuel-n-1",
+            "ch-b05-increasingly-adv-1",
+            "ch-b05-sexual-adj-1"
+          ]
+        },
+        {
+          "id": "ch-c3-s11",
+          "exerciseIds": [
+            "ch-b04-judgment-n-2",
+            "ch-b04-atmosphere-n-2-3",
+            "ch-b04-succeed-v-2-1",
+            "ch-b04-judgment-n-4",
+            "ch-b05-tea-n-1"
+          ]
+        },
+        {
+          "id": "ch-c3-s12",
+          "exerciseIds": [
+            "ch-b04-judgment-n-3",
+            "ch-b04-farmer-n-1",
+            "ch-b04-succeed-v-2-2",
+            "ch-b05-empty-adj-1",
+            "ch-b05-tea-n-2",
+            "ch-b05-fuel-n-2",
+            "ch-b05-increasingly-adv-2"
+          ]
+        },
+        {
+          "id": "ch-c3-s13",
+          "exerciseIds": [
+            "ch-b04-odd-adj-1",
+            "ch-b04-farmer-n-2",
+            "ch-b04-succeed-v-2-3",
+            "ch-b05-empty-adj-2",
+            "ch-b05-lovely-adj-1"
+          ]
+        },
+        {
+          "id": "ch-c3-s14",
+          "exerciseIds": [
+            "ch-b04-odd-adj-2",
+            "ch-b04-farmer-n-3",
+            "ch-b04-identity-n-1",
+            "ch-b05-commission-n-1",
+            "ch-b05-lovely-adj-2",
+            "ch-b05-expectation-n-1"
+          ]
+        },
+        {
+          "id": "ch-c3-s15",
+          "exerciseIds": [
+            "ch-b04-odd-adj-3",
+            "ch-b04-comparison-n-1",
+            "ch-b04-identity-n-2",
+            "ch-b05-commission-n-2",
+            "ch-b05-soft-adj-1",
+            "ch-b05-expectation-n-2",
+            "ch-b05-empty-adj-3"
+          ]
+        },
+        {
+          "id": "ch-c3-s16",
+          "exerciseIds": [
+            "ch-b04-approve-v-1",
+            "ch-b04-comparison-n-2",
+            "ch-b04-identity-n-3",
+            "ch-b05-commission-n-2-1",
+            "ch-b05-soft-adj-2",
+            "ch-b05-employment-n-1",
+            "ch-b05-commission-n-3",
+            "ch-b05-sexual-adj-2"
+          ]
+        },
+        {
+          "id": "ch-c3-s17",
+          "exerciseIds": [
+            "ch-b04-approve-v-2",
+            "ch-b04-comparison-n-3",
+            "ch-b04-desk-n-1",
+            "ch-b05-commission-n-2-2",
+            "ch-b05-row-n-1",
+            "ch-b05-employment-n-2"
+          ]
+        },
+        {
+          "id": "ch-c3-s18",
+          "exerciseIds": [
+            "ch-b04-approve-v-3",
+            "ch-b04-characteristic-n-1",
+            "ch-b04-desk-n-2",
+            "ch-b05-unique-adj-1",
+            "ch-b05-row-n-2"
+          ]
+        },
+        {
+          "id": "ch-c3-s19",
+          "exerciseIds": [
+            "ch-b04-loan-n-1",
+            "ch-b04-characteristic-n-2",
+            "ch-b04-desk-n-3",
+            "ch-b05-unique-adj-2",
+            "ch-b05-row-v-1",
+            "ch-b05-celebrate-v-1",
+            "ch-b05-commission-n-2-3"
+          ]
+        },
+        {
+          "id": "ch-c3-s20",
+          "exerciseIds": [
+            "ch-b04-loan-n-2",
+            "ch-b04-characteristic-n-3",
+            "ch-b04-permit-v-1",
+            "ch-b05-association-n-1"
+          ]
+        },
+        {
+          "id": "ch-c3-s21",
+          "exerciseIds": [
+            "ch-b04-loan-n-3",
+            "ch-b04-license-n-1",
+            "ch-b04-permit-v-2",
+            "ch-b05-association-n-2",
+            "ch-b05-row-v-2",
+            "ch-b05-celebrate-v-2"
+          ]
+        },
+        {
+          "id": "ch-c3-s22",
+          "exerciseIds": [
+            "ch-b04-definition-n-1",
+            "ch-b04-license-n-2",
+            "ch-b04-permit-v-3",
+            "ch-b05-instrument-n-1",
+            "ch-b05-youth-n-1",
+            "ch-b05-shoulder-n-1",
+            "ch-b05-tea-n-3",
+            "ch-b05-sexual-adj-3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch-c4",
+      "batchIds": ["ch-b06"],
+      "passage": "The university museum stood beside the lake. A curator showed me a graph that denoted the impact of the glacier on the valley over many years. Each aspect of the display was published in a small book, and I obtained a copy. A robot guided visitors through a simulation of the ice, and the correlation between warm summers and melting was clear. The authority of the exhibit impressed me.",
+      "stations": [
+        {
+          "id": "ch-c4-s1",
+          "exerciseIds": [
+            "ch-b06-repertoire-n-1",
+            "ch-b06-impact-n-1",
+            "ch-b06-correlation-n-1",
+            "ch-b06-fluid-n-1",
+            "ch-b06-regime-n-1"
+          ]
+        },
+        {
+          "id": "ch-c4-s2",
+          "exerciseIds": [
+            "ch-b06-repertoire-n-2",
+            "ch-b06-impact-n-2",
+            "ch-b06-correlation-n-2",
+            "ch-b06-fluid-n-2",
+            "ch-b06-regime-n-2",
+            "ch-b06-intensity-n-3"
+          ]
+        },
+        {
+          "id": "ch-c4-s3",
+          "exerciseIds": [
+            "ch-b06-repertoire-n-3",
+            "ch-b06-impact-n-3",
+            "ch-b06-correlation-n-3",
+            "ch-b06-fluid-n-3",
+            "ch-b06-regime-n-3",
+            "ch-b06-diagnosis-n-1",
+            "ch-b06-correlate-v-3"
+          ]
+        },
+        {
+          "id": "ch-c4-s4",
+          "exerciseIds": [
+            "ch-b06-obtain-v-1",
+            "ch-b06-domain-n-1",
+            "ch-b06-induce-v-1",
+            "ch-b06-bound-adj-1",
+            "ch-b06-marker-n-1",
+            "ch-b06-diagnosis-n-2",
+            "ch-b06-m1-1",
+            "ch-b06-developmental-adj-1"
+          ]
+        },
+        {
+          "id": "ch-c4-s5",
+          "exerciseIds": [
+            "ch-b06-obtain-v-2",
+            "ch-b06-domain-n-2",
+            "ch-b06-induce-v-2",
+            "ch-b06-bound-adj-2",
+            "ch-b06-marker-n-2",
+            "ch-b06-diagnosis-n-3"
+          ]
+        },
+        {
+          "id": "ch-c4-s6",
+          "exerciseIds": [
+            "ch-b06-obtain-v-3",
+            "ch-b06-domain-n-3",
+            "ch-b06-induce-v-3",
+            "ch-b06-bound-adj-3",
+            "ch-b06-marker-n-3"
+          ]
+        },
+        {
+          "id": "ch-c4-s7",
+          "exerciseIds": [
+            "ch-b06-distribution-n-1",
+            "ch-b06-publish-v-1",
+            "ch-b06-interval-n-1",
+            "ch-b06-transformation-n-1",
+            "ch-b06-empirical-adj-1",
+            "ch-b06-identification-n-1",
+            "ch-b06-developmental-adj-2"
+          ]
+        },
+        {
+          "id": "ch-c4-s8",
+          "exerciseIds": [
+            "ch-b06-distribution-n-2",
+            "ch-b06-publish-v-2",
+            "ch-b06-interval-n-2",
+            "ch-b06-transformation-n-2"
+          ]
+        },
+        {
+          "id": "ch-c4-s9",
+          "exerciseIds": [
+            "ch-b06-distribution-n-3",
+            "ch-b06-publish-v-3",
+            "ch-b06-interval-n-3",
+            "ch-b06-transformation-n-3",
+            "ch-b06-empirical-adj-2",
+            "ch-b06-identification-n-2"
+          ]
+        },
+        {
+          "id": "ch-c4-s10",
+          "exerciseIds": [
+            "ch-b06-parameter-n-1",
+            "ch-b06-denote-v-1",
+            "ch-b06-discourse-n-1",
+            "ch-b06-spatial-adj-1",
+            "ch-b06-empirical-adj-3",
+            "ch-b06-identification-n-3",
+            "ch-b06-developmental-adj-3",
+            "ch-b06-m2-1"
+          ]
+        },
+        {
+          "id": "ch-c4-s11",
+          "exerciseIds": [
+            "ch-b06-parameter-n-2",
+            "ch-b06-denote-v-2",
+            "ch-b06-discourse-n-2",
+            "ch-b06-spatial-adj-2",
+            "ch-b06-robot-n-1"
+          ]
+        },
+        {
+          "id": "ch-c4-s12",
+          "exerciseIds": [
+            "ch-b06-parameter-n-3",
+            "ch-b06-denote-v-3",
+            "ch-b06-discourse-n-3",
+            "ch-b06-spatial-adj-3",
+            "ch-b06-robot-n-2",
+            "ch-b06-partial-adj-1",
+            "ch-b06-statistical-adj-1"
+          ]
+        },
+        {
+          "id": "ch-c4-s13",
+          "exerciseIds": [
+            "ch-b06-aspect-n-1",
+            "ch-b06-authority-n-1",
+            "ch-b06-stimulus-n-1",
+            "ch-b06-translation-n-1",
+            "ch-b06-robot-n-3"
+          ]
+        },
+        {
+          "id": "ch-c4-s14",
+          "exerciseIds": [
+            "ch-b06-aspect-n-2",
+            "ch-b06-authority-n-2",
+            "ch-b06-stimulus-n-2",
+            "ch-b06-translation-n-2",
+            "ch-b06-equilibrium-n-1",
+            "ch-b06-partial-adj-2"
+          ]
+        },
+        {
+          "id": "ch-c4-s15",
+          "exerciseIds": [
+            "ch-b06-aspect-n-3",
+            "ch-b06-authority-n-3",
+            "ch-b06-stimulus-n-3",
+            "ch-b06-translation-n-3",
+            "ch-b06-equilibrium-n-2",
+            "ch-b06-partial-adj-3",
+            "ch-b06-statistical-adj-2"
+          ]
+        },
+        {
+          "id": "ch-c4-s16",
+          "exerciseIds": [
+            "ch-b06-dynamic-adj-1",
+            "ch-b06-graph-n-1",
+            "ch-b06-algorithm-n-1",
+            "ch-b06-simulation-n-1",
+            "ch-b06-equilibrium-n-3",
+            "ch-b06-correlate-v-1",
+            "ch-b06-statistical-adj-3",
+            "ch-b06-m3-1"
+          ]
+        },
+        {
+          "id": "ch-c4-s17",
+          "exerciseIds": [
+            "ch-b06-dynamic-adj-2",
+            "ch-b06-graph-n-2",
+            "ch-b06-algorithm-n-2",
+            "ch-b06-simulation-n-2",
+            "ch-b06-intensity-n-1",
+            "ch-b06-correlate-v-2"
+          ]
+        },
+        {
+          "id": "ch-c4-s18",
+          "exerciseIds": [
+            "ch-b06-dynamic-adj-3",
+            "ch-b06-graph-n-3",
+            "ch-b06-algorithm-n-3",
+            "ch-b06-simulation-n-3",
+            "ch-b06-intensity-n-2"
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": "I have reached the last page about Switzerland. The train carried me west across a bridge, the village taught me to rely on warm boots, the watchmaker showed me that a unique instrument needs patience, and the museum opened a new domain of graphs and ideas. Many words were new, but I met them one scene at a time, and nothing here depended on a perfect score. Now this country is written into my saved journal page, where I can return to it whenever I wish. Another country waits for me tomorrow, with its own forest, its own bridge and plenty of friendly residents."
 }
