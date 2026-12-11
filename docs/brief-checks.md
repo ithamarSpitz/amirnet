@@ -79,7 +79,9 @@ unit, each answering only with a compact verdict to save the fresh weekly quota:
 Units: the merged sprint 4 diff (one call); sprint 5 batches `ch-b01`..`ch-b06` (one
 call each, batch file plus its Hebrew partner and the brief); the Switzerland story
 (one call); the S05-T1/T2 code diff (one call); the merged sprint 6 drafts diff, `7fe762c..81c8577`
-less brief commits (one call for S06-T1 SQL and its tests, one for S06-T2..T7 code). A batch or story moves to
+less brief commits (one call for S06-T1 SQL and its tests, one for S06-T2..T7 code). the merged sprint 7 simulations diff `4d1ab4d..9c0847f` (one call for S07-T3 SQL
+and tests, one for the other code); `bank-v1` (one call: both bank files and the
+S07-T2 brief), which moves to `passed` only on PASS. A batch or story moves to
 `review_status: "passed"` only on PASS; FAIL findings are fixed and re-checked.
 
 ## Sprint 6 (2026-12-11)
@@ -138,3 +140,18 @@ cross-task shapes (summary input, store rows, session API) were fixed in the bri
 
 | Task | Implementer | Reviewer | Codex re-review |
 |---|---|---|---|
+| S07-T1 | claude | claude | pending (Sunday 2026-12-13) |
+| S07-T2 | claude | claude | pending (Sunday 2026-12-13) |
+| S07-T3 | claude | claude | pending (Sunday 2026-12-13) |
+| S07-T4 | claude | claude | pending (Sunday 2026-12-13) |
+| S07-T5 | claude | claude | pending (Sunday 2026-12-13) |
+| S07-T6 | claude | claude | pending (Sunday 2026-12-13) |
+| S07-T7 | claude | claude | pending (Sunday 2026-12-13) |
+| S07-T8 | claude | claude | pending (Sunday 2026-12-13) |
+| S07-T9 | claude | claude | pending (Sunday 2026-12-13) |
+
+Notes: all nine passed Claude review. T2 (`bank-v1`), T6 and T7 took 3, 3 and 2 attempts
+within budget. S07-T6 waited on Claude's 5-hour window (real quota, 18:10–22:09); the
+run continued by itself after the reset. `bank-v1` (18 sections, 69 questions) is
+`pending_cross_provider`, so the app shows "no simulation available yet" until it
+passes. Main after merge (9c0847f): 477/477 tests, all checks green.
