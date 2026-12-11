@@ -22,7 +22,9 @@ code_map:
 
 # Cursor CLI routing; disable when using Codex only.
 cursor:
-  enabled: true
+  # 2026-12-11 operator: named models (composer-2.5, cursor-grok-4.6-high) are out of usage;
+  # the user is holding the switch to "auto", so Cursor is off until then.
+  enabled: false
   command: agent
   output_format: stream-json
   trust_harness_worktrees: true
