@@ -180,3 +180,17 @@ None.
 All sprint 5 content is written and reviewed by Claude (operator approval, 2026-12-11) and
 stays hidden until the Codex cross-provider review passes. That review covers the
 sprint 4 diffs and every sprint 5 batch, with a compact verdict per batch.
+
+## Sprint 6 task map (drafts)
+
+| Task | Stage | Output |
+|---|---|---|
+| S06-T1 | 1 | drafts vault migration: drafts, keys, versions; functions deny from `expires_at`; purge function; GO-LIVE pg_cron step |
+| S06-T3 | 1 | AES-GCM encrypt/decrypt, non-extractable key, AAD draft id and version |
+| S06-T4 | 1 | IndexedDB ciphertext copy (`fake-indexeddb` in tests), persistence request |
+| S06-T2 | 2 | `DraftStore` port: memory and Supabase implementations, shared contract tests |
+| S06-T5 | 3 | draft session: device-first save, debounced cloud save, offline lock, conflict choice, expiry |
+| S06-T6 | 4 | Writing screen with honest save states |
+| S06-T7 | 5 | `#writing` route, nav link, demo and Supabase wiring |
+
+Written and reviewed by Claude (operator, 2026-12-11); the diffs join the Sunday Codex review.

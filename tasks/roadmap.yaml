@@ -195,3 +195,34 @@ sprints:
         file: tasks/sprint-05-content-switzerland/09-story-switzerland.md
         stage: 4
         depends_on: [S05-T3, S05-T4, S05-T5, S05-T6, S05-T7, S05-T8]
+  sprint-06-drafts:
+    name: Drafts - encrypted draft vault, draft store port, AES-GCM, IndexedDB copy, draft session with reconcile and expiry, Writing screen
+    tasks:
+      S06-T1:
+        file: tasks/sprint-06-drafts/01-drafts-vault.md
+        stage: 1
+        depends_on: []
+      S06-T3:
+        file: tasks/sprint-06-drafts/03-draft-crypto.md
+        stage: 1
+        depends_on: []
+      S06-T4:
+        file: tasks/sprint-06-drafts/04-local-drafts.md
+        stage: 1
+        depends_on: []
+      S06-T2:
+        file: tasks/sprint-06-drafts/02-draft-store.md
+        stage: 2
+        depends_on: [S06-T1]
+      S06-T5:
+        file: tasks/sprint-06-drafts/05-draft-session.md
+        stage: 3
+        depends_on: [S06-T2, S06-T3, S06-T4]
+      S06-T6:
+        file: tasks/sprint-06-drafts/06-writing-screen.md
+        stage: 4
+        depends_on: [S06-T5]
+      S06-T7:
+        file: tasks/sprint-06-drafts/07-writing-wiring.md
+        stage: 5
+        depends_on: [S06-T6]
