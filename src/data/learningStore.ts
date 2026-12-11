@@ -57,6 +57,11 @@ export type StoreErrorCode =
   | "invalid_input"
   | "expired"
   | "version_conflict"
+  | "active_exists"
+  | "out_of_order"
+  | "exposed"
+  | "section_closed"
+  | "not_active"
   | "offline"
   | "unknown";
 
