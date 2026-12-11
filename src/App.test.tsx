@@ -58,6 +58,50 @@ describe("App", () => {
     }
   });
 
+  it("keeps the fatigue answer after visiting Play and returning to Today", async () => {
+    render(<App />);
+    await finishSetup();
+    fireEvent.click(
+      screen.getByRole("button", { name: t("today.fatigue.normal") }),
+    );
+    await screen.findByText(t("today.plan.explain"));
+
+    fireEvent.click(screen.getByRole("link", { name: t("today.start") }));
+    await setHash(window.location.hash);
+    await screen.findByRole("button", { name: t("games.start") });
+
+    await setHash("#today");
+    await screen.findByText(t("today.plan.explain"));
+    expect(screen.queryByText(t("today.fatigue.question"))).toBeNull();
+  });
+
+  it("asks fatigue again after signing out and back in", async () => {
+    const port = {
+      signInWithPassword: async () => ({ error: null }),
+      resetPasswordForEmail: async () => ({ error: null }),
+      signOut: async () => ({ error: null }),
+    };
+    render(<App auth={{ port, initialSignedIn: true, redirectTo: "http://x/" }} />);
+    await finishSetup();
+    fireEvent.click(
+      screen.getByRole("button", { name: t("today.fatigue.normal") }),
+    );
+    await screen.findByText(t("today.plan.explain"));
+
+    fireEvent.click(screen.getByRole("button", { name: t("auth.signOut") }));
+    await screen.findByRole("heading", { name: t("auth.title") });
+    fireEvent.change(screen.getByLabelText(t("auth.email")), {
+      target: { value: "learner@example.com" },
+    });
+    fireEvent.change(screen.getByLabelText(t("auth.password")), {
+      target: { value: "password123" },
+    });
+    fireEvent.click(screen.getByRole("button", { name: t("auth.signIn") }));
+
+    await screen.findByText(t("today.fatigue.question"));
+    expect(screen.queryByText(t("today.plan.explain"))).toBeNull();
+  });
+
   it("shows the sign-up form signed out at #signup", async () => {
     const port = {
       signInWithPassword: async () => ({ error: null }),

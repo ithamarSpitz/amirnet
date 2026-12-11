@@ -20,13 +20,6 @@ const NOW = new Date("2026-12-11T08:00:00Z");
 const SENSES = ["s1", "s2"];
 const mk = () => createMemoryStore({ now: () => NOW });
 
-async function answer() {
-  fireEvent.click(
-    screen.getByRole("button", { name: t("today.fatigue.normal") }),
-  );
-  await screen.findByText(t("today.plan.explain"));
-}
-
 describe("Setup", () => {
   it("disables save until weekday and time are chosen, then stores them", async () => {
     const store = mk();
@@ -78,12 +71,37 @@ describe("task kind labels", () => {
 });
 
 describe("Today", () => {
-  it("asks fatigue first, then lists tasks in order with remaining minutes", async () => {
+  it("asks fatigue when it is null and reports the chosen option", () => {
     const store = mk();
-    render(<Today store={store} senseIds={SENSES} />);
+    const onFatigue = vi.fn();
+    render(
+      <Today
+        store={store}
+        senseIds={SENSES}
+        fatigue={null}
+        onFatigue={onFatigue}
+      />,
+    );
     expect(screen.getByText(t("today.fatigue.question"))).toBeTruthy();
     expect(screen.queryByText(t("today.loading"))).toBeNull();
-    await answer();
+    fireEvent.click(
+      screen.getByRole("button", { name: t("today.fatigue.normal") }),
+    );
+    expect(onFatigue).toHaveBeenCalledWith("normal");
+  });
+
+  it("loads the plan at once when fatigue is already set", async () => {
+    const store = mk();
+    render(
+      <Today
+        store={store}
+        senseIds={SENSES}
+        fatigue="normal"
+        onFatigue={vi.fn()}
+      />,
+    );
+    expect(screen.queryByText(t("today.fatigue.question"))).toBeNull();
+    await screen.findByText(t("today.plan.explain"));
     const plan = (await store.getPlan("2026-12-11"))!;
     expect(plan.tasks.length).toBeGreaterThan(0);
     const total = plan.tasks.reduce((s, x) => s + x.minutes, 0);
@@ -106,8 +124,10 @@ describe("Today", () => {
         return p ? { ...p, tasks: [...p.tasks].reverse() } : p;
       },
     };
-    render(<Today store={store} senseIds={SENSES} />);
-    await answer();
+    render(
+      <Today store={store} senseIds={SENSES} fatigue="normal" onFatigue={vi.fn()} />,
+    );
+    await screen.findByText(t("today.plan.explain"));
     const expected = [...plan.tasks]
       .sort((a, b) => a.position - b.position)
       .map(
@@ -128,8 +148,10 @@ describe("Today", () => {
       (a, b) => a.position - b.position,
     );
     await store.completeTask(plan.id, first!.taskId);
-    render(<Today store={store} senseIds={SENSES} />);
-    await answer();
+    render(
+      <Today store={store} senseIds={SENSES} fatigue="normal" onFatigue={vi.fn()} />,
+    );
+    await screen.findByText(t("today.plan.explain"));
     expect(screen.getAllByText(new RegExp(t("today.done")))).toHaveLength(1);
     const total =
       plan.tasks.reduce((s, x) => s + x.minutes, 0) - first!.minutes;
@@ -150,8 +172,9 @@ describe("Today", () => {
         return base.serverNow();
       },
     };
-    render(<Today store={store} senseIds={SENSES} />);
-    await answer0();
+    render(
+      <Today store={store} senseIds={SENSES} fatigue="normal" onFatigue={vi.fn()} />,
+    );
     expect((await screen.findByRole("alert")).textContent).toBe(
       t("today.offline"),
     );
@@ -165,16 +188,11 @@ describe("Today", () => {
     const { planToday } = await import("../learning/planToday.ts");
     const plan = await planToday(store, SENSES);
     for (const x of plan.tasks) await store.completeTask(plan.id, x.taskId);
-    render(<Today store={store} senseIds={SENSES} />);
-    await answer();
+    render(
+      <Today store={store} senseIds={SENSES} fatigue="normal" onFatigue={vi.fn()} />,
+    );
+    await screen.findByText(t("today.plan.explain"));
     expect(screen.getByText(t("today.complete"))).toBeTruthy();
     expect(screen.queryByRole("link")).toBeNull();
   });
 });
-
-function answer0() {
-  fireEvent.click(
-    screen.getByRole("button", { name: t("today.fatigue.normal") }),
-  );
-  return Promise.resolve();
-}

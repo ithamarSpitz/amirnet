@@ -56,11 +56,15 @@ function SignedIn({
   demo,
   auth,
   onSignedOut,
+  fatigue,
+  onFatigue,
 }: {
   store: LearningStore;
   demo: boolean;
   auth?: AuthProps;
   onSignedOut(): void;
+  fatigue: string | null;
+  onFatigue(id: string): void;
 }) {
   const pack = useMemo(() => loadSamplePack(), []);
   const packs = useMemo(() => ({ [pack.countryId]: pack }), [pack]);
@@ -134,7 +138,14 @@ function SignedIn({
         );
         break;
       default:
-        body = <Today store={store} senseIds={senseIds} />;
+        body = (
+          <Today
+            store={store}
+            senseIds={senseIds}
+            fatigue={fatigue}
+            onFatigue={onFatigue}
+          />
+        );
     }
   }
 
@@ -168,6 +179,7 @@ function SignedIn({
 
 export function App({ auth, store }: { auth?: AuthProps; store?: LearningStore } = {}) {
   const [signedIn, setSignedIn] = useState(auth?.initialSignedIn ?? true);
+  const [fatigue, setFatigue] = useState<string | null>(null);
   const route = useRoute();
   const demoStore = useMemo(
     () => (store ? null : createMemoryStore({ now: () => new Date() })),
@@ -207,7 +219,12 @@ export function App({ auth, store }: { auth?: AuthProps; store?: LearningStore }
       store={active}
       demo={!store}
       auth={auth}
-      onSignedOut={() => setSignedIn(false)}
+      fatigue={fatigue}
+      onFatigue={setFatigue}
+      onSignedOut={() => {
+        setFatigue(null);
+        setSignedIn(false);
+      }}
     />
   );
 }
