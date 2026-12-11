@@ -50,7 +50,7 @@ describe("App", () => {
   it("shows each screen by hash and links every route", async () => {
     render(<App />);
     await finishSetup();
-    expect(screen.getByRole("navigation").querySelectorAll("a")).toHaveLength(7);
+    expect(screen.getByRole("navigation").querySelectorAll("a")).toHaveLength(9);
     for (const [hash, key] of [
       ["#dictionary", "dictionary.title"],
       ["#notebook", "notebook.title"],
@@ -137,5 +137,16 @@ describe("App", () => {
     await screen.findByText(t("writing.status.error"));
     await setHash("#journal");
     await waitFor(() => expect(screen.getAllByText(t("journal.title")).length).toBeGreaterThan(0));
+  });
+
+  it("opens Simulation and Readiness from the nav in demo mode", async () => {
+    render(<App simBank={null} />);
+    await finishSetup();
+    fireEvent.click(screen.getByRole("link", { name: t("nav.simulation") }));
+    await setHash(window.location.hash);
+    expect(await screen.findByText(t("simulation.unavailable"))).toBeTruthy();
+    fireEvent.click(screen.getByRole("link", { name: t("nav.readiness") }));
+    await setHash(window.location.hash);
+    expect(await screen.findByRole("heading", { name: t("readiness.title") })).toBeTruthy();
   });
 });

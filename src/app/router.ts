@@ -7,6 +7,8 @@ export type Route =
   | { name: "diagnosis" }
   | { name: "writing" }
   | { name: "play"; taskId: string }
+  | { name: "simulation" }
+  | { name: "readiness" }
   | { name: "signup" };
 
 const TODAY: Route = { name: "today" };
@@ -22,6 +24,8 @@ function parse(hash: string): Route {
     case "settings":
     case "diagnosis":
     case "writing":
+    case "simulation":
+    case "readiness":
     case "signup":
       return { name: path };
     case "dictionary": {

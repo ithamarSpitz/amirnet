@@ -10,12 +10,17 @@ import { localDay } from "./core/time.ts";
 import type { DraftStore } from "./drafts/draftStore.ts";
 import { openLocalDrafts, type LocalDrafts } from "./drafts/localDrafts.ts";
 import { createMemoryDraftStore } from "./drafts/memoryDraftStore.ts";
+import { loadSimBank, type SimBank } from "./sim/bank.ts";
+import { createMemorySimStore } from "./sim/memorySimStore.ts";
+import type { SimStore } from "./sim/simStore.ts";
 import { t } from "./i18n/index.ts";
 import { Dictionary } from "./screens/Dictionary.tsx";
 import { Diagnosis } from "./screens/Diagnosis.tsx";
 import { Journal } from "./screens/Journal.tsx";
 import { Notebook } from "./screens/Notebook.tsx";
 import { Play } from "./screens/Play.tsx";
+import { Readiness } from "./screens/Readiness.tsx";
+import { Simulation } from "./screens/Simulation.tsx";
 import { Setup } from "./screens/Setup.tsx";
 import { SignIn } from "./screens/SignIn.tsx";
 import { SignUp } from "./screens/SignUp.tsx";
@@ -36,6 +41,8 @@ const NAV: { name: Exclude<Route["name"], "play" | "signup">; key: string }[] = 
   { name: "notebook", key: "nav.notebook" },
   { name: "diagnosis", key: "nav.diagnosis" },
   { name: "writing", key: "nav.writing" },
+  { name: "simulation", key: "nav.simulation" },
+  { name: "readiness", key: "nav.readiness" },
   { name: "settings", key: "nav.settings" },
 ];
 
@@ -105,6 +112,8 @@ type SettingsState =
 function SignedIn({
   store,
   drafts,
+  sims,
+  simBank,
   getLocal,
   demo,
   auth,
@@ -114,6 +123,8 @@ function SignedIn({
 }: {
   store: LearningStore;
   drafts: DraftStore;
+  sims: SimStore;
+  simBank: SimBank | null;
   getLocal(): Promise<LocalDrafts | null>;
   demo: boolean;
   auth?: AuthProps;
@@ -198,6 +209,12 @@ function SignedIn({
           <WritingRoute store={store} drafts={drafts} getLocal={getLocal} onDone={goToday} />
         );
         break;
+      case "simulation":
+        body = <Simulation store={sims} bank={simBank} onDone={goToday} />;
+        break;
+      case "readiness":
+        body = <Readiness store={sims} bank={simBank} />;
+        break;
       case "play":
         body = (
           <Play key={route.taskId} store={store} pack={pack} taskId={route.taskId} onDone={goToday} />
@@ -247,7 +264,15 @@ export function App({
   auth,
   store,
   drafts,
-}: { auth?: AuthProps; store?: LearningStore; drafts?: DraftStore } = {}) {
+  sims,
+  simBank,
+}: {
+  auth?: AuthProps;
+  store?: LearningStore;
+  drafts?: DraftStore;
+  sims?: SimStore;
+  simBank?: SimBank | null;
+} = {}) {
   const [signedIn, setSignedIn] = useState(auth?.initialSignedIn ?? true);
   const [fatigue, setFatigue] = useState<string | null>(null);
   const route = useRoute();
@@ -256,6 +281,8 @@ export function App({
     [store],
   );
 
+  const demoSims = useMemo(() => (sims ? null : createMemorySimStore({ now: () => new Date() })), [sims]);
+  const loadedBank = useMemo(() => (simBank === undefined ? loadSimBank() : simBank), [simBank]);
   const demoDrafts = useMemo(() => (drafts ? null : createMemoryDraftStore()), [drafts]);
   const localRef = useRef<Promise<LocalDrafts | null> | null>(null);
   const getLocal = useCallback(() => {
@@ -291,11 +318,14 @@ export function App({
 
   const active = store ?? demoStore;
   const activeDrafts = drafts ?? demoDrafts;
-  if (!active || !activeDrafts) return null;
+  const activeSims = sims ?? demoSims;
+  if (!active || !activeDrafts || !activeSims) return null;
   return (
     <SignedIn
       store={active}
       drafts={activeDrafts}
+      sims={activeSims}
+      simBank={loadedBank}
       getLocal={getLocal}
       demo={!store}
       auth={auth}
