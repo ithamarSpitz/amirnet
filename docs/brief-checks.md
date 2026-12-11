@@ -53,3 +53,30 @@ in the briefs.
 
 | Task | Implementer | Reviewer | Codex re-review |
 |---|---|---|---|
+| S05-T1 | claude | claude | pending (Sunday 2026-12-13) |
+| S05-T2 | claude | claude | pending (Sunday 2026-12-13) |
+| S05-T3 | claude | claude | pending (Sunday 2026-12-13) |
+| S05-T4 | claude | claude | pending (Sunday 2026-12-13) |
+| S05-T5 | claude | claude | pending (Sunday 2026-12-13) |
+| S05-T6 | claude | claude | pending (Sunday 2026-12-13) |
+| S05-T7 | claude | claude | pending (Sunday 2026-12-13) |
+| S05-T8 | claude | claude | pending (Sunday 2026-12-13) |
+| S05-T9 | claude | claude | pending (Sunday 2026-12-13) |
+
+Notes: Cursor was disabled on 2026-12-11 (named models out of usage). S05-T7 (`ch-b05`)
+failed Claude review three times (ambiguous typed prompts, inaccurate explanations,
+`sexual` excluded as `offensive`); its brief gained Decisions 8–9 and it passed after
+`harness retry`.
+
+## Codex cross-provider review plan (Sunday 2026-12-13)
+
+Required before any go-live step (operator, 2026-12-11). One read-only Codex call per
+unit, each answering only with a compact verdict to save the fresh weekly quota:
+
+    VERDICT: PASS | FAIL
+    FINDINGS: at most 5 lines, `<id>: <problem>` (blocking issues only)
+
+Units: the merged sprint 4 diff (one call); sprint 5 batches `ch-b01`..`ch-b06` (one
+call each, batch file plus its Hebrew partner and the brief); the Switzerland story
+(one call); the S05-T1/T2 code diff (one call). A batch or story moves to
+`review_status: "passed"` only on PASS; FAIL findings are fixed and re-checked.
