@@ -8,6 +8,7 @@ let a: string;
 let b: string;
 let tables: string[] = [];
 let views: string[] = [];
+let closedTables: string[] = [];
 let functions: { name: string; oid: number; sig: string }[] = [];
 
 const PLAN = JSON.stringify([
@@ -57,6 +58,15 @@ beforeAll(async () => {
       )
     ).map((r) => r.n);
   tables = await rel("r");
+  closedTables = [];
+  for (const n of tables) {
+    const [r] = await t.asAdmin<{ ok: boolean }>(
+      "select has_table_privilege('authenticated', $1, 'select') as ok",
+      [`public."${n}"`],
+    );
+    if (!r!.ok) closedTables.push(n);
+  }
+  closedTables.sort();
   views = await rel("v");
   functions = await t.asAdmin<{ name: string; oid: number; sig: string }>(
     `select p.proname as name, p.oid::int as oid, p.oid::regprocedure::text as sig
@@ -158,8 +168,13 @@ describe("functions", () => {
 });
 
 describe("isolation", () => {
+  it("closes exactly the draft tables to direct select", () => {
+    expect(closedTables).toEqual(["draft_keys", "draft_versions", "drafts"]);
+  });
+
   it("splits every table and view between the two learners", async () => {
-    for (const n of [...tables, ...views]) {
+    const open = (n: string) => !closedTables.includes(n);
+    for (const n of [...tables.filter(open), ...views]) {
       const sql = `select count(*)::int as c from ${q(n)}`;
       const [total] = await t.asAdmin<{ c: number }>(sql);
       const [ca] = await t.asUser<{ c: number }>(a, sql);
