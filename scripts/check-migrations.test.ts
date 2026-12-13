@@ -158,6 +158,20 @@ describe("checkMigrations", () => {
     expect(checkMigrations(make({ [A]: exec }))).toHaveLength(1);
   });
 
+  it("rejects search_path to default and comment-split statements in EXECUTE strings", () => {
+    const toDefault =
+      "create function public.f() returns int language sql security definer set search_path to default as $$ select 1 $$;";
+    expect(checkMigrations(make({ [A]: toDefault }))).toHaveLength(1);
+    const eqDefault =
+      "create function public.f() returns int language sql security definer set search_path = DEFAULT as $$ select 1 $$;";
+    expect(checkMigrations(make({ [A]: eqDefault }))).toHaveLength(1);
+    const nestedExec = "do $$ begin execute 'drop /* a /* b */ c */ table public.t'; end $$;";
+    expect(checkMigrations(make({ [A]: nestedExec }))).toHaveLength(1);
+    const splitRls =
+      "do $$ begin execute 'alter table public.x disable /* x */ row level security'; end $$;";
+    expect(checkMigrations(make({ [A]: splitRls }))).toHaveLength(1);
+  });
+
   it("ends a SQL-standard body at its semicolon", () => {
     const sql =
       "create function public.f() returns int language sql security definer return 1;\n" +

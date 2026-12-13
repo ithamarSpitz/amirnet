@@ -144,6 +144,40 @@ export function executedSql(sql: string): string {
   return out.join("");
 }
 
+/**
+ * Remove every comment, also inside strings (SQL built for EXECUTE), nested block comments
+ * included. Fails closed: text that only looks like a comment inside a string goes too.
+ */
+function stripCommentsEverywhere(text: string): string {
+  let out = "";
+  let i = 0;
+  while (i < text.length) {
+    if (text[i] === "/" && text[i + 1] === "*") {
+      let depth = 1;
+      i += 2;
+      while (i < text.length && depth > 0) {
+        if (text[i] === "/" && text[i + 1] === "*") {
+          depth++;
+          i += 2;
+        } else if (text[i] === "*" && text[i + 1] === "/") {
+          depth--;
+          i += 2;
+        } else {
+          i++;
+        }
+      }
+      out += " ";
+    } else if (text[i] === "-" && text[i + 1] === "-") {
+      while (i < text.length && text[i] !== "\n" && text[i] !== "'") i++;
+      out += " ";
+    } else {
+      out += text[i];
+      i++;
+    }
+  }
+  return out;
+}
+
 // Quoted identifiers keep their case; unquoted ones fold to lower case, as in Postgres.
 function identKey(m: RegExpMatchArray): string {
   return m[1]?.replace(/""/g, '"') ?? (m[2] ?? "").toLowerCase();
@@ -176,7 +210,7 @@ function functionProblems(sql: string, file: string): string[] {
     // A fixed path only: `set search_path from current` would take the migration session's.
     if (
       /\bsecurity\s+definer\b/i.test(decl) &&
-      !/\bset\s+search_path\s*(?:=|\bto\b)/i.test(decl)
+      !/\bset\s+search_path\s*(?:=|\bto\b)\s*(?!default\b)\S/i.test(decl)
     ) {
       const name = /function\s+([\w."]+)/i.exec(decl)?.[1] ?? "?";
       problems.push(`${file}: security definer function ${name} lacks set search_path`);
@@ -227,14 +261,14 @@ export function checkMigrations(dir: string): string[] {
     problems.push(...functionProblems(sql, file));
     // Also with comments removed inside strings (SQL built for EXECUTE). This fails closed:
     // a string that merely mentions a destructive statement (a notice) fails too.
-    const runBare = run.replace(/\/\*[\s\S]*?\*\//g, " ").replace(/--[^\n']*/g, " ");
+    const runBare = stripCommentsEverywhere(run);
     const forbidden = new Set(
       [...run.matchAll(FORBIDDEN), ...runBare.matchAll(FORBIDDEN)].map((m) =>
         (m[1] ?? "").toLowerCase().replace(/\s+/g, " "),
       ),
     );
     // Disabling RLS is never allowed, in any migration or block.
-    if (DISABLE_RLS_ANY.test(run)) problems.push(`${file}: disables row level security`);
+    if (DISABLE_RLS_ANY.test(run) || DISABLE_RLS_ANY.test(runBare)) problems.push(`${file}: disables row level security`);
     for (const f of forbidden) problems.push(`${file}: forbidden statement "${f}"`);
   }
   return problems;
