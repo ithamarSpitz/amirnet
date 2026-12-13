@@ -146,7 +146,7 @@ On `https://ithamarspitz.github.io/amirnet/`:
 4. Reload the page. Check: the answer and the setup are kept.
 5. Sign out, then sign in again with the same account. Check: the data is still there.
 
-Afterwards the operator deletes the test user: Dashboard → Authentication → Users →
+Afterwards, **Operator OK required** (deletes a live account), the operator deletes the test user: Dashboard → Authentication → Users →
 select the test user → Delete. Check: the user no longer appears in the list.
 
 ## 9. Rollback

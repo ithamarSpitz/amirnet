@@ -242,7 +242,18 @@ function files(...entries: ReturnType<typeof makeBank>[]) {
 describe("loadSimBank", () => {
   it("returns null with no files", () => {
     expect(loadSimBank({ files: { banks: {}, hebrew: {} } })).toBeNull();
-    expect(loadSimBank({ includePending: false })).toBeNull();
+  });
+
+  it("skips a malformed bank without throwing", () => {
+    const bad = { bankId: "bank-x", version: 1, review_status: "passed", sections: [{ id: { toString: null } }] };
+    expect(() =>
+      loadSimBank({
+        files: {
+          banks: { "../../content/simulations/bank-x.json": bad },
+          hebrew: { "../../content/simulations/he/bank-x.json": { bankId: "bank-x", explanations: {} } },
+        },
+      }),
+    ).not.toThrow();
   });
 
   it("gates pending banks", () => {

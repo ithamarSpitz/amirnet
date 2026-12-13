@@ -47,6 +47,21 @@ describe("checkDist", () => {
     expect(checkDist(dir, BASE)).not.toEqual([]);
   });
 
+  it("checks unquoted attributes", () => {
+    expect(checkDist(makeDist(`<script src=/assets/x.js></script>`), BASE)).not.toEqual([]);
+    expect(checkDist(makeDist(`<script src=/amirnet/assets/y.js></script>`), BASE)).not.toEqual(
+      [],
+    );
+    expect(checkDist(makeDist(`<script src=/amirnet/assets/x.js></script>`), BASE)).toEqual([]);
+  });
+
+  it("rejects directories and paths outside dist", () => {
+    expect(checkDist(makeDist(`<link href="/amirnet/assets">`), BASE)).not.toEqual([]);
+    expect(
+      checkDist(makeDist(`<script src="/amirnet/../package.json"></script>`), BASE),
+    ).not.toEqual([]);
+  });
+
   it("allows absolute urls", () => {
     const dir = makeDist(`<link href="https://example.com/a.css"><script src="/amirnet/assets/x.js"></script>`);
     expect(checkDist(dir, BASE)).toEqual([]);

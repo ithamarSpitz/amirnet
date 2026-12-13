@@ -7,13 +7,26 @@ import type { SignUpPort } from "./auth/signUp.ts";
 import { t } from "./i18n/index.ts";
 
 let errorSpy: MockInstance<(...args: unknown[]) => void>;
+// Every text that ever showed a missing-translation marker, on any screen of the flow.
+let missingSeen: string[] = [];
+let observer: MutationObserver | null = null;
+
+function recordMissing() {
+  const text = document.body.textContent ?? "";
+  if (text.includes("[[")) missingSeen.push(text.slice(text.indexOf("[["), text.indexOf("[[") + 60));
+}
 
 beforeEach(() => {
   window.location.hash = "";
   errorSpy = vi.spyOn(console, "error").mockImplementation(() => {});
+  missingSeen = [];
+  observer = new MutationObserver(recordMissing);
+  observer.observe(document.body, { childList: true, subtree: true, characterData: true });
 });
 
 afterEach(() => {
+  observer?.disconnect();
+  observer = null;
   cleanup();
   vi.restoreAllMocks();
 });
@@ -26,7 +39,8 @@ function unexpectedErrors() {
 
 function expectClean() {
   expect(unexpectedErrors()).toEqual([]);
-  expect(document.body.textContent ?? "").not.toContain("[[");
+  recordMissing();
+  expect(missingSeen).toEqual([]);
 }
 
 async function setHash(h: string) {

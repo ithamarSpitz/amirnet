@@ -123,7 +123,7 @@ export function createMemorySimStore(
 
     async openSection(i) {
       const s = load(i.sessionId);
-      if (s.status !== "active") throw new StoreError("not_active");
+      if (s.status !== "active" || s.pausedAt) throw new StoreError("not_active");
       if (
         !between(i.position, 1, 6) ||
         !nonEmpty(i.sectionId) ||
@@ -133,7 +133,6 @@ export function createMemorySimStore(
       ) {
         throw new StoreError("invalid_input");
       }
-      if (s.pausedAt) throw new StoreError("not_active");
       const t = now();
       const list = secs(s.id);
       if (list.some((x) => x.position === i.position))
@@ -274,21 +273,17 @@ export function createMemorySimStore(
       const t = now();
       let expire: SimSectionRow | null = null;
       if (!abandon) {
-        if (!s.pausedAt) {
-          const last = secs(id).find((x) => x.position === 6);
-          if (
-            last &&
-            !last.closedAt &&
-            t.getTime() >= last.deadlineAt.getTime()
-          )
-            expire = last;
-        }
+        // Position 6 past its deadline closes as expired, also when it ran out before a pause.
+        const cutoff = s.pausedAt ?? t;
+        const last = secs(id).find((x) => x.position === 6);
+        if (last && !last.closedAt && cutoff.getTime() >= last.deadlineAt.getTime())
+          expire = last;
         const closed =
           secs(id).filter((x) => x.closedAt).length + (expire ? 1 : 0);
         if (closed < 6) throw new StoreError("out_of_order");
       }
       if (expire) {
-        expire.closedAt = new Date(t);
+        expire.closedAt = new Date(Math.min(t.getTime(), (s.pausedAt ?? t).getTime()));
         expire.closeReason = "expired";
       }
       s.finishedAt = new Date(t);

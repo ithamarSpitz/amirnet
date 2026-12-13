@@ -33,13 +33,15 @@ revoke all on public.drafts from public, anon, authenticated, service_role;
 revoke all on public.draft_keys from public, anon, authenticated, service_role;
 revoke all on public.draft_versions from public, anon, authenticated, service_role;
 
--- The only clock the draft functions use; tests replace it to move time.
+-- The only clock the draft functions use; tests replace it to move time. It reads the
+-- wall clock (not the transaction start), so a save that waited on a lock is checked
+-- against the time it actually writes.
 create function public.draft_now() returns timestamptz
 language sql
-stable
+volatile
 security definer
 set search_path = public, pg_temp
-as $$ select now() $$;
+as $$ select clock_timestamp() $$;
 
 revoke all on function public.draft_now() from public, anon, service_role;
 grant execute on function public.draft_now() to authenticated;
@@ -93,7 +95,7 @@ begin
 
   v_now := public.draft_now();
   insert into public.drafts as d (user_id, task_slot_id, created_at, expires_at)
-    values (v_user, p_task_slot_id, v_now, v_now + interval '30 days')
+    values (v_user, p_task_slot_id, v_now, v_now + interval '720 hours')
     on conflict (user_id, task_slot_id) do nothing;
 
   select d.id, d.created_at, d.expires_at into v_id, v_created, v_expires
@@ -163,8 +165,11 @@ begin
     raise exception 'invalid_input' using errcode = '22023';
   end if;
 
-  -- Serialise concurrent saves for this draft.
+  -- Serialise concurrent saves for this draft, then re-check expiry after the lock wait.
   perform 1 from public.drafts d where d.id = p_draft_id for update;
+  if public.draft_now() >= (select d.expires_at from public.drafts d where d.id = p_draft_id) then
+    raise exception 'expired' using errcode = 'P0001';
+  end if;
   select coalesce(max(v.version), 0) into v_latest
     from public.draft_versions v where v.draft_id = p_draft_id;
   if p_version <> v_latest + 1 then
@@ -228,7 +233,14 @@ as $$
 declare
   v_count int;
 begin
-  delete from public.drafts d where d.expires_at <= public.draft_now();
+  -- Hard-delete the key and every ciphertext version, but keep the draft row as a
+  -- tombstone: its slot identity stays, so the same slot can never start a fresh 30 days.
+  with expired as (
+    select d.id from public.drafts d where d.expires_at <= public.draft_now()
+  ), gone_versions as (
+    delete from public.draft_versions v using expired e where v.draft_id = e.id
+  )
+  delete from public.draft_keys k using expired e where k.draft_id = e.id;
   get diagnostics v_count = row_count;
   return v_count;
 end;

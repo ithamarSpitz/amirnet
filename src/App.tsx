@@ -140,6 +140,11 @@ function SignedIn({
     [],
   );
   const packs = useMemo(() => ({ [pack.countryId]: pack }), [pack]);
+  // Tasks planned on the sample pack stay playable after reviewed country content replaces it.
+  const fallbackPacks = useMemo(() => {
+    const sample = loadSamplePack();
+    return sample.packId === pack.packId ? [] : [sample];
+  }, [pack]);
   const senseIds = useMemo(() => pack.senses.map((s) => s.id), [pack]);
   const route = useRoute();
   const [state, setState] = useState<SettingsState>({ status: "loading" });
@@ -217,7 +222,14 @@ function SignedIn({
         break;
       case "play":
         body = (
-          <Play key={route.taskId} store={store} pack={pack} taskId={route.taskId} onDone={goToday} />
+          <Play
+            key={route.taskId}
+            store={store}
+            pack={pack}
+            fallbackPacks={fallbackPacks}
+            taskId={route.taskId}
+            onDone={goToday}
+          />
         );
         break;
       default:

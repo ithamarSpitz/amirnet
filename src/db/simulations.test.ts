@@ -202,6 +202,13 @@ describe("deadline", () => {
     );
     expect(rows).toHaveLength(1);
     expect(rows[0]!.choice).toBe(2);
+    await t.asUser(a, "select public.save_sim_answer($1,1,'u-q1',2,'correct',true)", [sid]);
+    const flagged = await t.asUser<{ flagged: boolean }>(
+      a,
+      "select flagged from public.simulation_answers where session_id=$1 and question_id='u-q1'",
+      [sid],
+    );
+    expect(flagged[0]!.flagged).toBe(true);
     await close(a, sid, 1);
     await open(a, sid, 2, sec());
     await expect(answer(a, sid, 2, "u-q1")).rejects.toThrow("invalid_input");
@@ -228,6 +235,7 @@ describe("order and exposure", () => {
     const s2 = await start(a);
     await expect(open(a, s2, 1, used)).rejects.toThrow("exposed");
     await finish(a, s2, true);
+    expect((await session(a, s2)).status).toBe("abandoned");
   });
 
   it("closes a previous expired section when opening the next", async () => {
@@ -343,6 +351,34 @@ describe("finish", () => {
     await resetNow();
     const s2 = await start(a);
     await finish(a, s2, true);
-    expect((await session(a, s2)).status).toBe("abandoned");
+  });
+
+  it("finishes when position 6 ran out before a pause", async () => {
+    const sid = await start(a);
+    await setNow(T0);
+    for (let p = 1; p <= 5; p++) {
+      await open(a, sid, p, sec(), 10);
+      await close(a, sid, p);
+    }
+    await open(a, sid, 6, sec(), 10);
+    await setNow(at(11));
+    await pause(a, sid);
+    await setNow(at(30));
+    await finish(a, sid);
+    expect((await session(a, sid)).status).toBe("finished");
+    await resetNow();
+  });
+
+  it("refuses a paused open as not_active before checking its input", async () => {
+    const sid = await start(a);
+    await setNow(T0);
+    await open(a, sid, 1, sec(), 10);
+    await pause(a, sid);
+    await expect(
+      t.asUser(a, "select * from public.open_section($1, 99, '', 'sc', 9, 0)", [sid]),
+    ).rejects.toThrow("not_active");
+    await resetNow();
+    await finish(a, sid, true);
+    expect((await session(a, sid)).status).toBe("abandoned");
   });
 });

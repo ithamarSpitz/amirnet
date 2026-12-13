@@ -114,7 +114,29 @@ describe("country pack loading", () => {
   });
 });
 
+describe("story gating", () => {
+  it("uses a pending story's stations only when pending content is requested", () => {
+    const files = fixture("passed");
+    const hidden = loadCountryPackFromFiles(files, "switzerland", { includePending: false });
+    expect(hidden?.stations.map((s) => s.id)).toEqual(["b1"]);
+    const shown = loadCountryPackFromFiles(files, "switzerland", { includePending: true });
+    expect(shown?.stations.map((s) => s.id)).toEqual(loadSamplePack().stations.map((s) => s.id));
+  });
+});
+
 describe("country pack validation", () => {
+  it("reports included rows without senses and excluded rows without a reason", () => {
+    const files = fixture();
+    batch(files).coverage = [{ rank: 1, lemma: "alpha", status: "included", senseIds: [] }];
+    expect(
+      countryPackProblemsFromFiles(files, "switzerland").some((p) => p.includes("no sense ids")),
+    ).toBe(true);
+    batch(files).coverage = [{ rank: 1, lemma: "alpha", status: "excluded", reason: "" }];
+    expect(
+      countryPackProblemsFromFiles(files, "switzerland").some((p) => p.includes("no reason")),
+    ).toBe(true);
+  });
+
   it("reports a coverage gap and a duplicate rank", () => {
     const gap = fixture();
     batch(gap).coverage = [];
