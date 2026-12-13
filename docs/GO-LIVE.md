@@ -155,10 +155,13 @@ select the test user → Delete. Check: the user no longer appears in the list.
 
 Site:
 
-1. On `main`, revert the bad commit:
+1. On `main`, revert the bad commit. For a merge commit (the harness merges every
+   stage; `git cat-file -p <bad-commit>` shows two `parent` lines), keep the first
+   parent:
    ```
-   git revert <bad-commit>
+   git revert -m 1 <bad-commit>
    ```
+   For an ordinary commit, `git revert <bad-commit>`.
 2. Push it:
    ```
    git push origin main

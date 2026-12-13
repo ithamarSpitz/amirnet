@@ -172,6 +172,12 @@ describe("checkMigrations", () => {
     expect(checkMigrations(make({ [A]: splitRls }))).toHaveLength(1);
   });
 
+  it("fails when a later search_path clause resets a fixed one", () => {
+    const twice =
+      "create function public.f() returns int language sql security definer set search_path = public set search_path to default as $$ select 1 $$;";
+    expect(checkMigrations(make({ [A]: twice }))).toHaveLength(1);
+  });
+
   it("ends a SQL-standard body at its semicolon", () => {
     const sql =
       "create function public.f() returns int language sql security definer return 1;\n" +

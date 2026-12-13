@@ -208,9 +208,14 @@ function functionProblems(sql: string, file: string): string[] {
     const semi = rest.indexOf(";");
     const decl = semi >= 0 ? rest.slice(0, semi) : rest;
     // A fixed path only: `set search_path from current` would take the migration session's.
+    // Every search_path clause must set a fixed path; one that resets it (to default,
+    // from current) undoes an earlier fixed clause.
+    const clauses = [...decl.matchAll(/\bset\s+search_path\b\s*(=|\bto\b|\bfrom\b)?\s*(\S*)/gi)];
+    const fixed = (c: RegExpMatchArray) =>
+      (c[1] === "=" || c[1]?.toLowerCase() === "to") && !/^default\b/i.test(c[2] ?? "") && c[2] !== "";
     if (
       /\bsecurity\s+definer\b/i.test(decl) &&
-      !/\bset\s+search_path\s*(?:=|\bto\b)\s*(?!default\b)\S/i.test(decl)
+      (clauses.length === 0 || !clauses.every(fixed))
     ) {
       const name = /function\s+([\w."]+)/i.exec(decl)?.[1] ?? "?";
       problems.push(`${file}: security definer function ${name} lacks set search_path`);
