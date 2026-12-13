@@ -160,6 +160,7 @@ const DISABLE_RLS = new RegExp(
   String.raw`\balter\s+table\s+(?:if\s+exists\s+)?(?:only\s+)?${IDENT}\s+disable\s+row\s+level\s+security\b`,
   "gi",
 );
+const DISABLE_RLS_ANY = /\bdisable\s+row\s+level\s+security\b/i;
 const CREATE_FUNCTION = /\bcreate\s+(?:or\s+replace\s+)?function\b/gi;
 const FORBIDDEN = /\b(drop\s+table|truncate|drop\s+schema)\b/gi;
 
@@ -172,7 +173,11 @@ function functionProblems(sql: string, file: string): string[] {
     const rest = sql.slice(start, starts[i + 1] ?? sql.length);
     const semi = rest.indexOf(";");
     const decl = semi >= 0 ? rest.slice(0, semi) : rest;
-    if (/\bsecurity\s+definer\b/i.test(decl) && !/\bset\s+search_path\b/i.test(decl)) {
+    // A fixed path only: `set search_path from current` would take the migration session's.
+    if (
+      /\bsecurity\s+definer\b/i.test(decl) &&
+      !/\bset\s+search_path\s*(?:=|\bto\b)/i.test(decl)
+    ) {
       const name = /function\s+([\w."]+)/i.exec(decl)?.[1] ?? "?";
       problems.push(`${file}: security definer function ${name} lacks set search_path`);
     }
@@ -220,9 +225,16 @@ export function checkMigrations(dir: string): string[] {
       }
     }
     problems.push(...functionProblems(sql, file));
+    // Also with comments removed inside strings (SQL built for EXECUTE). This fails closed:
+    // a string that merely mentions a destructive statement (a notice) fails too.
+    const runBare = run.replace(/\/\*[\s\S]*?\*\//g, " ").replace(/--[^\n']*/g, " ");
     const forbidden = new Set(
-      [...run.matchAll(FORBIDDEN)].map((m) => (m[1] ?? "").toLowerCase().replace(/\s+/g, " ")),
+      [...run.matchAll(FORBIDDEN), ...runBare.matchAll(FORBIDDEN)].map((m) =>
+        (m[1] ?? "").toLowerCase().replace(/\s+/g, " "),
+      ),
     );
+    // Disabling RLS is never allowed, in any migration or block.
+    if (DISABLE_RLS_ANY.test(run)) problems.push(`${file}: disables row level security`);
     for (const f of forbidden) problems.push(`${file}: forbidden statement "${f}"`);
   }
   return problems;

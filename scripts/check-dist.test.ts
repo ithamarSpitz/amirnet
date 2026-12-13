@@ -103,6 +103,13 @@ describe("checkDist", () => {
     expect(checkDist(ok, BASE)).toEqual([]);
   });
 
+  it("decodes percent-encoded asset paths", () => {
+    const dir = makeDist(`<script src="/amirnet/assets/my%20file.js"></script>`, {
+      "assets/my file.js": "console.log(1)",
+    });
+    expect(checkDist(dir, BASE)).toEqual([]);
+  });
+
   it("fails an env file", () => {
     const dir = makeDist(undefined, { "assets/x.js": "1", ".env.local": "A=1" });
     expect(checkDist(dir, BASE)).not.toEqual([]);

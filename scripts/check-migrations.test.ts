@@ -145,7 +145,17 @@ describe("checkMigrations", () => {
     const toggled =
       "create table public.t (id int);\nalter table public.t enable row level security;\n" +
       "alter table public.t disable row level security;\n";
-    expect(checkMigrations(make({ [A]: toggled }))).toHaveLength(1);
+    expect(checkMigrations(make({ [A]: toggled }))).toHaveLength(2);
+  });
+
+  it("forbids disabling RLS anywhere, a non-fixed search_path, and split EXECUTE drops", () => {
+    const inDo = "do $$ begin alter table public.x disable row level security; end $$;";
+    expect(checkMigrations(make({ [A]: inDo }))).toHaveLength(1);
+    const fromCurrent =
+      "create function public.f() returns int language sql security definer set search_path from current as $$ select 1 $$;";
+    expect(checkMigrations(make({ [A]: fromCurrent }))).toHaveLength(1);
+    const exec = "do $$ begin execute 'drop /* x */ table public.t'; end $$;";
+    expect(checkMigrations(make({ [A]: exec }))).toHaveLength(1);
   });
 
   it("ends a SQL-standard body at its semicolon", () => {

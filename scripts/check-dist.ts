@@ -48,8 +48,15 @@ export function checkDist(distDir: string, base: string): string[] {
         problems.push(`index.html: "${url}" does not start with ${base}`);
         continue;
       }
-      const local = url.slice(base.length).split(/[?#]/)[0] ?? "";
-      if (local === "") continue;
+      const encoded = url.slice(base.length).split(/[?#]/)[0] ?? "";
+      if (encoded === "") continue;
+      let local: string;
+      try {
+        local = decodeURIComponent(encoded);
+      } catch {
+        problems.push(`index.html: "${url}" is not a valid URL path`);
+        continue;
+      }
       const root = realpathSync(resolve(distDir));
       const lexical = resolve(root, local);
       if (!existsSync(lexical)) {
