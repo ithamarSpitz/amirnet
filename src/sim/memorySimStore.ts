@@ -51,6 +51,10 @@ const copyAnswer = (a: SimAnswerRow): SimAnswerRow => ({
   savedAt: new Date(a.savedAt),
 });
 
+/** Matches PostgreSQL `int`, so demo mode accepts exactly what Supabase accepts. */
+const isInt32 = (n: unknown) =>
+  Number.isInteger(n) && (n as number) >= -2_147_483_648 && (n as number) <= 2_147_483_647;
+
 export function createMemorySimStore(
   opts: { now?: () => Date; state?: MemorySimState } = {},
 ): SimStore {
@@ -96,8 +100,8 @@ export function createMemorySimStore(
       if (
         (input.mode !== "practice" && input.mode !== "readiness") ||
         !nonEmpty(input.profileId) ||
-        !Number.isInteger(input.profileVersion) ||
-        !Number.isInteger(input.bankVersion) ||
+        !isInt32(input.profileVersion) ||
+        !isInt32(input.bankVersion) ||
         !nonEmpty(input.algorithm)
       ) {
         throw new StoreError("invalid_input");
@@ -172,6 +176,7 @@ export function createMemorySimStore(
     async saveAnswer(i) {
       const s = load(i.sessionId);
       if (s.status !== "active") throw new StoreError("not_active");
+      if (s.pausedAt) throw new StoreError("section_closed");
       if (
         !between(i.position, 1, 6) ||
         !nonEmpty(i.questionId) ||
@@ -201,8 +206,9 @@ export function createMemorySimStore(
       const row: SimAnswerRow = {
         position: i.position,
         questionId: i.questionId,
-        choice: i.choice,
-        outcome: i.outcome,
+        // A flag-only save (null choice) keeps the answer already saved, as in SQL.
+        choice: i.choice ?? existing?.choice ?? null,
+        outcome: i.outcome ?? existing?.outcome ?? null,
         flagged: i.flagged,
         savedAt: new Date(t),
       };

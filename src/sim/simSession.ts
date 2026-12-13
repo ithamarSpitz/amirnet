@@ -97,6 +97,26 @@ const defaultOnline: OnlineSource = {
 const codeOf = (e: unknown): string =>
   e instanceof StoreError ? e.code : e instanceof Error ? e.message : "unknown";
 
+const PENDING_LOSS_KEY = "amirnet-sim-pending-loss";
+
+/** The pending loss survives a refresh, so a readiness run cannot shed it offline. */
+function readPendingLoss(): string | null {
+  try {
+    return globalThis.localStorage?.getItem(PENDING_LOSS_KEY) ?? null;
+  } catch {
+    return null;
+  }
+}
+
+function writePendingLoss(id: string | null) {
+  try {
+    if (id) globalThis.localStorage?.setItem(PENDING_LOSS_KEY, id);
+    else globalThis.localStorage?.removeItem(PENDING_LOSS_KEY);
+  } catch {
+    // Storage unavailable: the in-memory copy still retries.
+  }
+}
+
 export function createSimSession(opts: {
   store: SimStore;
   bank: SimBank;
@@ -338,6 +358,7 @@ export function createSimSession(opts: {
   function markLoss(id: string) {
     if (state.disqualified.includes("network_loss")) return;
     pendingLoss = id;
+    writePendingLoss(id);
     set({ disqualified: [...state.disqualified, "network_loss"] });
     void retryLoss();
   }
@@ -352,7 +373,10 @@ export function createSimSession(opts: {
       // A session that is no longer active cannot take it and needs no retry.
       if (!(e instanceof StoreError && e.code === "not_active")) throw e;
     }
-    if (pendingLoss === id) pendingLoss = null;
+    if (pendingLoss === id) {
+      pendingLoss = null;
+      writePendingLoss(null);
+    }
   }
 
   /** Best-effort flush in the command queue; a failure keeps it pending. */
@@ -452,6 +476,17 @@ export function createSimSession(opts: {
   async function expire(position: number) {
     if (state.phase !== "in_section" || state.position !== position) return;
     if (state.paused) return;
+    // The device clock may have jumped: trust the server's time before closing early.
+    try {
+      await measureOffset();
+    } catch {
+      // Offline: keep the local estimate.
+    }
+    updateRemaining();
+    if (state.remainingMs > 0) {
+      startTicker();
+      return;
+    }
     await closeOpen(position);
     await advance();
   }
@@ -480,14 +515,21 @@ export function createSimSession(opts: {
     pausedRemainingMs = null;
     saved = {};
     activeId = null;
-    pendingLoss = null;
+    pendingLoss = readPendingLoss();
     state = { ...blank(defaultMode) };
     const active = await store.getActive();
     if (active) {
+      if (pendingLoss !== active.id) {
+        pendingLoss = null;
+        writePendingLoss(null);
+      }
       loadFull(active);
       await advance();
+      void retryLoss();
       return;
     }
+    pendingLoss = null;
+    writePendingLoss(null);
     const exposed = await store.exposedSectionIds();
     set({
       phase: hasFreshInventory(bank.sections, exposed)

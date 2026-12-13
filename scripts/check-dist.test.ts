@@ -1,4 +1,4 @@
-import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { mkdirSync, mkdtempSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
@@ -60,6 +60,15 @@ describe("checkDist", () => {
     expect(
       checkDist(makeDist(`<script src="/amirnet/../package.json"></script>`), BASE),
     ).not.toEqual([]);
+  });
+
+  it("follows symlinks before the containment check", () => {
+    const outside = mkdtempSync(join(tmpdir(), "out-"));
+    dirs.push(outside);
+    writeFileSync(join(outside, "secret.js"), "x");
+    const dir = makeDist(`<script src="/amirnet/assets/link.js"></script>`);
+    symlinkSync(join(outside, "secret.js"), join(dir, "assets", "link.js"));
+    expect(checkDist(dir, BASE)).not.toEqual([]);
   });
 
   it("allows absolute urls", () => {

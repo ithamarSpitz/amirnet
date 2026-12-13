@@ -45,7 +45,7 @@ Stop here if anything fails. Do not continue to the remote steps.
    ```
    Check: review the listed files. They must be exactly the files in
    `supabase/migrations/` that are not yet applied, and nothing else.
-3. Apply them:
+3. Apply them. **Operator OK required** again, after reviewing the dry-run list (writes the live database):
    ```
    supabase db push
    ```

@@ -3,11 +3,11 @@ import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const NAME = /^\d{14}_[a-z0-9_]+\.sql$/;
-const IDENT = String.raw`(?:public\.)?(?:"([^"]+)"|([a-z_][a-z0-9_]*))`;
+const IDENT = String.raw`(?:public\.)?(?:"((?:[^"]|"")+)"|([a-z_][a-z0-9_$]*))`;
 
 // Quoted identifiers keep their case; unquoted ones fold to lower case, as in Postgres.
 function identKey(m: RegExpMatchArray): string {
-  return m[1] ?? (m[2] ?? "").toLowerCase();
+  return m[1]?.replace(/""/g, '"') ?? (m[2] ?? "").toLowerCase();
 }
 const CREATE_TABLE = new RegExp(
   String.raw`\bcreate\s+(?:unlogged\s+)?table\s+(?:if\s+not\s+exists\s+)?${IDENT}`,
@@ -31,7 +31,10 @@ function functionProblems(sql: string, file: string): string[] {
   for (const [i, start] of starts.entries()) {
     // Never read past the next function, so one function cannot borrow another's settings.
     const rest = sql.slice(start, starts[i + 1] ?? sql.length);
-    const open = DOLLAR_TAG.exec(rest);
+    // A body without dollar quotes (SQL-standard) ends at its first semicolon.
+    const firstSemi = rest.indexOf(";");
+    const tag = DOLLAR_TAG.exec(rest);
+    const open = tag && (firstSemi < 0 || tag.index < firstSemi) ? tag : null;
     let header: string;
     let trailer = "";
     if (open) {

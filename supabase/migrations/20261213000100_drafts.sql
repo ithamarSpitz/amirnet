@@ -59,8 +59,11 @@ begin
   if v_user is null then
     raise exception 'not_authenticated' using errcode = '28000';
   end if;
+  -- Lock the row (purge takes it for update), then read the clock: nothing released after
+  -- this check can outlive the draft's expiry by more than the rest of this transaction.
   select d.expires_at into v_expires
-    from public.drafts d where d.id = p_draft_id and d.user_id = v_user;
+    from public.drafts d where d.id = p_draft_id and d.user_id = v_user
+    for share;
   if not found then
     raise exception 'not_found' using errcode = 'P0002';
   end if;
@@ -99,9 +102,11 @@ begin
     on conflict (user_id, task_slot_id) do nothing;
 
   select d.id, d.created_at, d.expires_at into v_id, v_created, v_expires
-    from public.drafts d where d.user_id = v_user and d.task_slot_id = p_task_slot_id;
+    from public.drafts d where d.user_id = v_user and d.task_slot_id = p_task_slot_id
+    for update;
 
-  if v_now >= v_expires then
+  -- Re-read the clock after the lock: a call that waited past expiry must not get a key.
+  if public.draft_now() >= v_expires then
     raise exception 'expired' using errcode = 'P0001';
   end if;
 
@@ -177,6 +182,9 @@ begin
   end if;
 
   v_saved := public.draft_now();
+  if v_saved >= (select d.expires_at from public.drafts d where d.id = p_draft_id) then
+    raise exception 'expired' using errcode = 'P0001';
+  end if;
   insert into public.draft_versions (draft_id, version, iv, ciphertext, saved_at)
     values (p_draft_id, p_version, v_iv, v_ct, v_saved);
   return v_saved;
@@ -232,15 +240,19 @@ set search_path = public, pg_temp
 as $$
 declare
   v_count int;
+  v_cut timestamptz;
 begin
   -- Hard-delete the key and every ciphertext version, but keep the draft row as a
   -- tombstone: its slot identity stays, so the same slot can never start a fresh 30 days.
-  with expired as (
-    select d.id from public.drafts d where d.expires_at <= public.draft_now()
-  ), gone_versions as (
-    delete from public.draft_versions v using expired e where v.draft_id = e.id
-  )
-  delete from public.draft_keys k using expired e where k.draft_id = e.id;
+  -- Every draft function locks the draft row first, so locking the expired rows here
+  -- waits for any save in flight; once locked, no new version or key can appear.
+  -- Returns the number of drafts whose key and text were deleted.
+  v_cut := public.draft_now();
+  perform 1 from public.drafts d where d.expires_at <= v_cut for update;
+  delete from public.draft_versions v
+    using public.drafts d where v.draft_id = d.id and d.expires_at <= v_cut;
+  delete from public.draft_keys k
+    using public.drafts d where k.draft_id = d.id and d.expires_at <= v_cut;
   get diagnostics v_count = row_count;
   return v_count;
 end;

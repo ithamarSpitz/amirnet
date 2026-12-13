@@ -98,6 +98,18 @@ function Run({
     };
   }, [store, bank]);
 
+  // Readiness is desktop only (spec §8): a run resumed without a fine pointer, for example
+  // on a phone, is recorded as a device disqualification and stays practice.
+  const needsDeviceMark =
+    !!session &&
+    state?.phase === "in_section" &&
+    state.mode === "readiness" &&
+    !finePointer &&
+    !state.disqualified.includes("device");
+  useEffect(() => {
+    if (needsDeviceMark && session) session.disqualify("device").catch(() => {});
+  }, [needsDeviceMark, session]);
+
   if (!session || !state) {
     return (
       <section>

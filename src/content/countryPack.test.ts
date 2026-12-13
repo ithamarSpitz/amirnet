@@ -102,8 +102,11 @@ describe("country pack loading", () => {
   it("drops empty story stations and adds a fallback station for an unassigned batch", () => {
     const files = fixture("passed");
     const story = files.stories["/content/countries/switzerland/story.json"] as {
+      review_status: string;
       chapters: { stations: { exerciseIds: string[] }[] }[];
     };
+    // A passed story, so the empty-station filter itself is exercised.
+    story.review_status = "passed";
     story.chapters[0]!.stations.forEach((station) => {
       station.exerciseIds = ["not-visible"];
     });

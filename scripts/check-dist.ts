@@ -1,4 +1,4 @@
-import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, realpathSync, statSync } from "node:fs";
 import { extname, join, relative, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -50,11 +50,17 @@ export function checkDist(distDir: string, base: string): string[] {
       }
       const local = url.slice(base.length).split(/[?#]/)[0] ?? "";
       if (local === "") continue;
-      const root = resolve(distDir);
-      const target = resolve(root, local);
+      const root = realpathSync(resolve(distDir));
+      const lexical = resolve(root, local);
+      if (!existsSync(lexical)) {
+        problems.push(`index.html: referenced file "${local}" does not exist`);
+        continue;
+      }
+      // Follow symlinks before the containment check.
+      const target = realpathSync(lexical);
       if (!target.startsWith(root + sep)) {
         problems.push(`index.html: "${url}" points outside dist`);
-      } else if (!existsSync(target) || !statSync(target).isFile()) {
+      } else if (!statSync(target).isFile()) {
         problems.push(`index.html: referenced file "${local}" does not exist`);
       }
     }

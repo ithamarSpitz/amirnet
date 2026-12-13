@@ -74,6 +74,20 @@ describe("checkMigrations", () => {
     expect(checkMigrations(make({ [A]: ok }))).toEqual([]);
   });
 
+  it("reads names with dollar signs and escaped quotes whole", () => {
+    const sql = 'create table public.a$b (id int);\nalter table public.a enable row level security;\n';
+    expect(checkMigrations(make({ [A]: sql }))).toHaveLength(1);
+    const q = 'create table public."x""y" (id int);\nalter table public."x""y" enable row level security;\n';
+    expect(checkMigrations(make({ [A]: q }))).toEqual([]);
+  });
+
+  it("ends a SQL-standard body at its semicolon", () => {
+    const sql =
+      "create function public.f() returns int language sql security definer return 1;\n" +
+      "set search_path = public;\ndo $$ begin end $$;";
+    expect(checkMigrations(make({ [A]: sql }))).toHaveLength(1);
+  });
+
   it("does not credit one function with a later function's search_path", () => {
     const sql =
       "create function public.f() returns int language sql security definer return 1;\n" +

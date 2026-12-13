@@ -209,6 +209,13 @@ describe("deadline", () => {
       [sid],
     );
     expect(flagged[0]!.flagged).toBe(true);
+    await t.asUser(a, "select public.save_sim_answer($1,1,'u-q1',null,null,false)", [sid]);
+    const kept = await t.asUser<{ choice: number; flagged: boolean }>(
+      a,
+      "select choice, flagged from public.simulation_answers where session_id=$1 and question_id='u-q1'",
+      [sid],
+    );
+    expect(kept[0]).toMatchObject({ choice: 2, flagged: false });
     await close(a, sid, 1);
     await open(a, sid, 2, sec());
     await expect(answer(a, sid, 2, "u-q1")).rejects.toThrow("invalid_input");

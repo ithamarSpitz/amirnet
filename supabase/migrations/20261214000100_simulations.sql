@@ -257,6 +257,9 @@ begin
   if v_s.status <> 'active' then
     raise exception 'not_active' using errcode = 'P0001';
   end if;
+  if v_s.paused_at is not null then
+    raise exception 'section_closed' using errcode = 'P0001';
+  end if;
   if p_position is null or p_position not between 1 and 6
      or p_question_id is null or length(p_question_id) = 0
      or p_flagged is null
@@ -285,7 +288,9 @@ begin
     values (p_session_id, v_s.user_id, p_position, p_question_id, p_choice, p_outcome,
             p_flagged, v_now)
     on conflict (session_id, question_id) do update
-      set choice = excluded.choice, outcome = excluded.outcome,
+      -- A flag-only save (null choice) keeps the answer already saved.
+      set choice = coalesce(excluded.choice, simulation_answers.choice),
+          outcome = coalesce(excluded.outcome, simulation_answers.outcome),
           flagged = excluded.flagged, saved_at = excluded.saved_at;
   return v_now;
 end;

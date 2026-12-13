@@ -232,13 +232,18 @@ export function countryPackProblemsFromFiles(files: CountryPackFiles, countryId:
           `Batch "${batch.batchId}" rank ${item.rank} lemma "${item.lemma}" does not match the source CSV.`,
         );
       }
+      const status: unknown = (item as { status?: unknown }).status;
+      if (status !== "included" && status !== "excluded") {
+        problems.push(`Batch "${batch.batchId}" rank ${item.rank} has an unknown status.`);
+        continue;
+      }
       if (item.status === "included" && (!Array.isArray(item.senseIds) || item.senseIds.length === 0)) {
         problems.push(`Batch "${batch.batchId}" rank ${item.rank} is included with no sense ids.`);
       }
       if (item.status === "excluded" && !(typeof item.reason === "string" && item.reason.trim() !== "")) {
         problems.push(`Batch "${batch.batchId}" rank ${item.rank} is excluded with no reason.`);
       }
-      if (item.status === "included") {
+      if (item.status === "included" && Array.isArray(item.senseIds)) {
         const senseIds = new Set(batch.senses.map((sense) => sense.id));
         for (const senseId of item.senseIds) {
           if (!senseIds.has(senseId)) {
