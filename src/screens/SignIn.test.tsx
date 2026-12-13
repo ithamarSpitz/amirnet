@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
 import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
-import { afterEach, describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import App from "../App.tsx";
 import type { AuthError, AuthPort } from "../auth/auth.ts";
 import { t } from "../i18n/index.ts";
@@ -49,33 +49,16 @@ describe("SignIn", () => {
     expect(b).toBe(a);
   });
 
-  async function reset(port: AuthPort, email: string) {
+  it("forgot password shows the ask-the-owner note and sends no email", async () => {
+    const resetPasswordForEmail = vi.fn(async () => ({ error: null }));
+    const port = fakePort({ resetPasswordForEmail });
     render(<SignIn port={port} redirectTo="http://x/" onSignedIn={() => {}} />);
     fireEvent.click(screen.getByRole("button", { name: t("auth.forgot") }));
-    fill(email);
-    fireEvent.click(screen.getByRole("button", { name: t("auth.reset.button") }));
-    return (await screen.findByRole("alert")).textContent;
-  }
-
-  it("reset shows the generic sent message for known and unknown emails", async () => {
-    expect(await reset(fakePort(), "known@example.com")).toBe(t("auth.reset.sent"));
-    cleanup();
-    const unknown = fakePort({
-      resetPasswordForEmail: async () => ({ error: { status: 400, message: "x" } }),
-    });
-    expect(await reset(unknown, "nobody@example.com")).toBe(t("auth.reset.sent"));
+    expect((await screen.findByRole("note")).textContent).toBe(t("auth.forgot.note"));
+    expect(resetPasswordForEmail).not.toHaveBeenCalled();
   });
 
-  it("reset shows offline when the port throws a TypeError", async () => {
-    const port = fakePort({
-      resetPasswordForEmail: async () => {
-        throw new TypeError("fetch failed");
-      },
-    });
-    expect(await reset(port, "a@example.com")).toBe(t("auth.error.offline"));
-  });
-
-  it("cannot switch modes while a request is pending", async () => {
+  it("disables forgot password while a sign-in is pending", async () => {
     let finish: (r: Res) => void = () => {};
     const port = fakePort({
       signInWithPassword: () => new Promise<Res>((resolve) => (finish = resolve)),
