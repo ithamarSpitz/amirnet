@@ -23,6 +23,278 @@
     {
       "id": "ch-b06-identification-n-1",
       "finding": "codex-2026-12-13-ch-b06-5: The batch omits the common sense “the process of recognizing or determining what something is,” as in “identification of risk factors”"
+    },
+    {
+      "id": "ch-b06-repertoire-n-2",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-repertoire-n-2: “Ticket” is implausible as the name for the pieces an accordionist can play."
+    },
+    {
+      "id": "ch-b06-repertoire-n-3",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-repertoire-n-3: The Hebrew renders “rowdy” as “cheerful,” losing the sense of noisy, unruly singing."
+    },
+    {
+      "id": "ch-b06-obtain-v-2",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-obtain-v-2: “Praise a hiking permit” is an implausible reason to fill out the form."
+    },
+    {
+      "id": "ch-b06-distribution-n-2",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-distribution-n-2: “Decision of snow” is nonsensical in a sentence about snow cover."
+    },
+    {
+      "id": "ch-b06-distribution-n-3",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-distribution-n-3: The key assumes the map covers the whole country, but the passage only describes an east–west difference."
+    },
+    {
+      "id": "ch-b06-parameter-n-2",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-parameter-n-2: “Passengers” and “pastures” are both implausible as attributes of a watch."
+    },
+    {
+      "id": "ch-b06-parameter-n-3",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-parameter-n-3: The prompt assumes Anna chose a path, but the passage ends with her checking the map and identifying no choice she made."
+    },
+    {
+      "id": "ch-b06-aspect-n-2",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-aspect-n-2: “Argument of travel” is an implausible completion for a sentence describing the role of weather."
+    },
+    {
+      "id": "ch-b06-dynamic-adj-3",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-dynamic-adj-3: The Hebrew calls the cafés new, while the passage describes them as busy and only calls the galleries new."
+    },
+    {
+      "id": "ch-b06-impact-n-2",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-impact-n-2: “Island” and “instrument” are implausible in “had a huge ___ on the village.”"
+    },
+    {
+      "id": "ch-b06-impact-n-3",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-impact-n-3: The evidence shows that farmers could sell cheese in the city within hours, but leaves the keyed claim that trade grew unestablished."
+    },
+    {
+      "id": "ch-b06-domain-n-2",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-domain-n-2: “Dealer” makes the activity of repairing watches the person who sells something."
+    },
+    {
+      "id": "ch-b06-domain-n-3",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-domain-n-3: Owning the whole village is an implausible interpretation of “Time is my domain.”"
+    },
+    {
+      "id": "ch-b06-publish-v-2",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-publish-v-2: “Pretend the traveller’s letters as a book” is ungrammatical, and the Hebrew gloss of “polish” omits its relevant meaning of refining a text."
+    },
+    {
+      "id": "ch-b06-denote-v-1",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-denote-v-1: “Designate” also fits the map context, the definition and the starting-letter clue."
+    },
+    {
+      "id": "ch-b06-denote-v-2",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-denote-v-2: A triangle on a trail map cannot plausibly “defeat” or “deserve” a mountain peak."
+    },
+    {
+      "id": "ch-b06-authority-n-2",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-authority-n-2: “Average” cannot plausibly name a park body that grants camping permission."
+    },
+    {
+      "id": "ch-b06-authority-n-3",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-authority-n-3: The evidence identifies who signed the closure notice and leaves who ordered the closure unestablished."
+    },
+    {
+      "id": "ch-b06-graph-n-1",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-graph-n-1: “Graphic” also fits a visual display of temperatures by month and meets the starting-letter clue."
+    },
+    {
+      "id": "ch-b06-graph-n-2",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-graph-n-2: “Glacier” and “garden” are implausible places for the line that plots monthly rainfall."
+    },
+    {
+      "id": "ch-b06-graph-n-3",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-graph-n-3: The Hebrew claims July is absent from the graph, although the passage only leaves July unmentioned."
+    },
+    {
+      "id": "ch-b06-correlation-n-1",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-correlation-n-1: “Connection” also expresses the stated link between elevation and snowfall and meets the starting-letter clue."
+    },
+    {
+      "id": "ch-b06-correlation-n-2",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-correlation-n-2: A “collision” between warm evenings and crowded cafés is implausible."
+    },
+    {
+      "id": "ch-b06-induce-v-1",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-induce-v-1: “Initiate” also means to cause something to start and fits the sentence and starting-letter clue."
+    },
+    {
+      "id": "ch-b06-induce-v-3",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-induce-v-3: “Cold and snow” are implausible effects of a climber’s ascent, and the Hebrew turns a possible effect into an unqualified claim."
+    },
+    {
+      "id": "ch-b06-interval-n-2",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-interval-n-2: “At regular insects of thirty minutes” is nonsensical as a departure schedule."
+    },
+    {
+      "id": "ch-b06-interval-n-3",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-interval-n-3: The Hebrew specifies six in the evening, but the passage gives no AM or PM."
+    },
+    {
+      "id": "ch-b06-discourse-n-2",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-discourse-n-2: A “discount about the new road” cannot plausibly be described as calm and respectful."
+    },
+    {
+      "id": "ch-b06-discourse-n-3",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-discourse-n-3: The Hebrew says everyone spoke, but the passage only says everyone was allowed to speak."
+    },
+    {
+      "id": "ch-b06-stimulus-n-2",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-stimulus-n-2: A church bell acting as a “souvenir” does not plausibly explain why the pigeons flew up."
+    },
+    {
+      "id": "ch-b06-algorithm-n-2",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-algorithm-n-2: An “ambulance” is an implausible mechanism for a booking app to calculate the cheapest route."
+    },
+    {
+      "id": "ch-b06-fluid-n-2",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-fluid-n-2: Adding a “fence” or “feather” to train brakes is implausible, and the Hebrew fabric feedback contains a malformed verb phrase."
+    },
+    {
+      "id": "ch-b06-fluid-n-3",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-fluid-n-3: Passengers drinking the brake fluid is implausible as a reason for the mechanic to check it."
+    },
+    {
+      "id": "ch-b06-bound-adj-2",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-bound-adj-2: “Eager,” “pleased” and “ashamed” all attribute emotions to a path, and the Hebrew gloss of “ashamed” gives “embarrassed.”"
+    },
+    {
+      "id": "ch-b06-bound-adj-3",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-bound-adj-3: The Hebrew says there is no hope of the road opening, which goes beyond what the driver says."
+    },
+    {
+      "id": "ch-b06-bound-adj-2-2",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-bound-adj-2-2: A ferry being “grateful” or “sorry” for a town is implausible in a sentence announcing its destination."
+    },
+    {
+      "id": "ch-b06-transformation-n-1",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-transformation-n-1: “Transfiguration” also means a change in form or appearance and fits both the sentence and the prefix."
+    },
+    {
+      "id": "ch-b06-transformation-n-2",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-transformation-n-2: “Transaction of the town into a festival site” is an implausible completion."
+    },
+    {
+      "id": "ch-b06-transformation-n-3",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-transformation-n-3: The passage says the traveller found the same mill building and then claims that only its chimney remained."
+    },
+    {
+      "id": "ch-b06-spatial-adj-1",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-spatial-adj-1: The accepted answers omit “spacial,” a valid spelling variant that also meets the clue."
+    },
+    {
+      "id": "ch-b06-spatial-adj-2",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-spatial-adj-2: “Seasonal awareness” is implausible as the skill used to visualize terrain, and the Hebrew gloss gives the noun sense of “spiral” in an adjective slot."
+    },
+    {
+      "id": "ch-b06-spatial-adj-3",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-spatial-adj-3: The evidence names Marta’s map-reading experience but omits the spatial nature of the puzzle needed to support the key’s more specific inference."
+    },
+    {
+      "id": "ch-b06-translation-n-2",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-translation-n-2: An English “transaction” beneath each German dish name is an implausible menu feature."
+    },
+    {
+      "id": "ch-b06-simulation-n-1",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-simulation-n-1: “Sim” is a valid short form of “simulation” and fits “ran a computer ___ of the flood.”"
+    },
+    {
+      "id": "ch-b06-simulation-n-2",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-simulation-n-2: A computer “sensation” showing the motion of an avalanche is an implausible completion."
+    },
+    {
+      "id": "ch-b06-regime-n-2",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-regime-n-2: “Strict recipe” and “strict recess” are implausible names for a government’s border controls."
+    },
+    {
+      "id": "ch-b06-regime-n-3",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-regime-n-3: A modern café being closed is an implausible explanation for repeated document checks at the historical border."
+    },
+    {
+      "id": "ch-b06-marker-n-2",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-marker-n-2: A yellow “market” painted on rocks is an implausible trail sign."
+    },
+    {
+      "id": "ch-b06-empirical-adj-2",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-empirical-adj-2: “Enormous evidence” is an unidiomatic way to describe a large amount of evidence, and the Hebrew incorrectly claims that evidence cannot be described as elegant."
+    },
+    {
+      "id": "ch-b06-robot-n-2",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-robot-n-2: A rooster handing out maps is implausible, and the stem gives no automation clue to distinguish a robot from a human greeter."
+    },
+    {
+      "id": "ch-b06-equilibrium-n-1",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-equilibrium-n-1: “Equipoise” also means a state of balance and fits the sentence and starting-letter clue."
+    },
+    {
+      "id": "ch-b06-equilibrium-n-2",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-equilibrium-n-2: A boat “regaining its expedition” is an implausible description of it floating level again."
+    },
+    {
+      "id": "ch-b06-equilibrium-n-3",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-equilibrium-n-3: The Hebrew asserts that the captain stayed at the wheel and that the wind did not strengthen, neither of which the passage establishes."
+    },
+    {
+      "id": "ch-b06-intensity-n-1",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-intensity-n-1: “The intensity is much stronger” is unidiomatic. Intensity is higher or greater, while sunlight can be stronger."
+    },
+    {
+      "id": "ch-b06-intensity-n-2",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-intensity-n-2: “The interview of the storm” and “the invention of the storm” are implausible descriptions of a storm strengthening."
+    },
+    {
+      "id": "ch-b06-diagnosis-n-1",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-diagnosis-n-1: “Decision” also fits the clue and yields a grammatical sentence when “her” refers to the doctor."
+    },
+    {
+      "id": "ch-b06-diagnosis-n-2",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-diagnosis-n-2: “Made a quick discussion” is unidiomatic English."
+    },
+    {
+      "id": "ch-b06-diagnosis-n-3",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-diagnosis-n-3: The Hebrew feedback uses the feminine demonstrative “[Hebrew word]” with the masculine nouns for “fracture” and “sprain,” producing malformed standalone explanations."
+    },
+    {
+      "id": "ch-b06-identification-n-2",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-identification-n-2: “Imagination” is implausible as the document requested by the hotel clerk."
+    },
+    {
+      "id": "ch-b06-partial-adj-2",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-partial-adj-2: “The fog gave us only a popular view” is an implausible description of limited visibility."
+    },
+    {
+      "id": "ch-b06-partial-adj-3",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-partial-adj-3: The Hebrew feedback limits the surviving image to half the tower and leaves out the roofs shown in the keyed answer."
+    },
+    {
+      "id": "ch-b06-correlate-v-1",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-correlate-v-1: “Covary” also means to vary together and fits the sentence and starting-letter clue."
+    },
+    {
+      "id": "ch-b06-correlate-v-3",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-correlate-v-3: The passage says sunny weather “rises” in July, where it needs a measurable quantity such as hours of sunshine."
+    },
+    {
+      "id": "ch-b06-developmental-adj-1",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-developmental-adj-1: “Development” also fits in the standard phrase “development stage” and meets the starting-letter clue."
+    },
+    {
+      "id": "ch-b06-developmental-adj-2",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-developmental-adj-2: “Departmental stages of children” is implausible, and “decisive” can reasonably describe the formative stages in the stem."
+    },
+    {
+      "id": "ch-b06-developmental-adj-3",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-developmental-adj-3: “Only girls pass through them” is implausible for ordinary milestones such as sitting, crawling and walking."
+    },
+    {
+      "id": "ch-b06-statistical-adj-1",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-statistical-adj-1: “Summary” also fits because averages and percentages are summary data and the word meets the starting-letter clue."
+    },
+    {
+      "id": "ch-b06-statistical-adj-2",
+      "finding": "sweep-2026-12-13-ch-b06-ch-b06-statistical-adj-2: “Spiritual records” is an implausible description of visitor counts and percentages."
     }
   ],
   "source": {

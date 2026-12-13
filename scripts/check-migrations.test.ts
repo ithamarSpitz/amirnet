@@ -101,6 +101,19 @@ describe("checkMigrations", () => {
     expect(checkMigrations(make({ [A]: ok }))).toEqual([]);
   });
 
+  it("is not fooled by comment markers or dollar tags inside quoted bodies", () => {
+    const comment =
+      "create function public.f() returns text language sql as 'select ''--''' security definer;";
+    expect(checkMigrations(make({ [A]: comment }))).toHaveLength(1);
+    const dollar =
+      "create function public.g() returns text language sql as 'select ''$$''' security definer;";
+    expect(checkMigrations(make({ [A]: dollar }))).toHaveLength(1);
+    const body =
+      "create function public.h() returns void language plpgsql security definer as $fn$\n" +
+      "begin perform 'set search_path = public'; end; $fn$;";
+    expect(checkMigrations(make({ [A]: body }))).toHaveLength(1);
+  });
+
   it("ends a SQL-standard body at its semicolon", () => {
     const sql =
       "create function public.f() returns int language sql security definer return 1;\n" +

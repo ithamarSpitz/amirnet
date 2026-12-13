@@ -44,21 +44,41 @@ export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, onDone 
       const task = plan?.tasks.find((x) => x.taskId === taskId);
       if (!plan || !task) return { status: "missing" } as const;
       const events = await store.listEvidenceEvents();
-      for (const source of [pack, ...fallbackPacks]) {
-        const items = exercisesForTask(taskId, source.exercises, events);
-        if (items.length > 0) return { status: "ready", planId: plan.id, items, source } as const;
-      }
-      // A delayed check answered today, then reloaded before Continue: its family is used,
-      // so nothing is left to pick. The answer stands; only the task needs completing.
+      const now = await store.serverNow();
+      const none: TaskExercise[] = [];
+      // A delayed check is playable only while it is due. Answered already (after a reload,
+      // or carried to a later day) or not yet due: the answer stands and the task completes,
+      // without spending the family meant for the next check.
       if (taskId.startsWith("check:")) {
         const senseId = taskId.slice("check:".length);
-        const answeredToday = events.some(
-          (e) => e.senseId === senseId && e.phase === "delayed" && localDay(e.submittedAt) === day,
+        const ev = evaluateSense(
+          events.filter((e) => e.senseId === senseId),
+          now,
         );
-        if (answeredToday) {
-          const none: TaskExercise[] = [];
-          return { status: "ready", planId: plan.id, items: none, source: pack } as const;
+        const due =
+          ev.state === "delayed_due" &&
+          ev.nextCheckEarliest !== null &&
+          now.getTime() >= ev.nextCheckEarliest.getTime();
+        if (!due) return { status: "ready", planId: plan.id, items: none, source: pack } as const;
+      }
+      for (const source of [pack, ...fallbackPacks]) {
+        let items = exercisesForTask(taskId, source.exercises, events);
+        if (items.length === 0) continue;
+        // After a reload, exercises of a learning task answered today are not offered again:
+        // their first answer stands.
+        if (taskId.startsWith("learn:")) {
+          items = items.filter(
+            (it) =>
+              !events.some(
+                (e) =>
+                  e.phase === "initial" &&
+                  e.itemFamilyId === it.exercise.familyId &&
+                  it.exercise.senseIds.includes(e.senseId) &&
+                  localDay(e.submittedAt) === day,
+              ),
+          );
         }
+        return { status: "ready", planId: plan.id, items, source } as const;
       }
       return { status: "missing" } as const;
     })().then(

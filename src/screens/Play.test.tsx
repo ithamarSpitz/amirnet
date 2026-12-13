@@ -126,3 +126,20 @@ describe("Play after a reload", () => {
     expect(screen.queryByText(t("play.missing"))).toBeNull();
   });
 });
+
+describe("Play after a reload of a learning task", () => {
+  it("does not offer an exercise answered today again, and finishes with the rest", async () => {
+    const store = await makeStore();
+    const submit = vi.spyOn(store, "submitAttempt");
+    render(<Play store={store} pack={pack} taskId={TASK} onDone={() => {}} />);
+    await answerChoice();
+    await waitFor(() => expect(submit).toHaveBeenCalledTimes(1));
+    cleanup(); // reload before Continue
+    render(<Play store={store} pack={pack} taskId={TASK} onDone={() => {}} />);
+    await answerTyped();
+    fireEvent.click(await screen.findByText(t("games.continue")));
+    await screen.findByText(t("play.complete"));
+    expect(submit).toHaveBeenCalledTimes(2);
+    expect(await taskStatus(store)).toBe("done");
+  });
+});

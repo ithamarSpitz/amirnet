@@ -174,8 +174,20 @@ branch `review-fixes`, merged at 53f7d14) and two on content (fixes by the harne
 | S7 SQL | FAIL (4) | FAIL: 1 blocker (client flag resend) | follow-up; simulation unreachable while the bank lacks inventory |
 | S7 code | FAIL (5) | FAIL: 5 major | follow-up; same reason |
 
-Shown after DEC-32: 149 senses, 443 exercises, 78 stations; the simulation reports no
-fresh inventory (13 sections left).
+Uncapped sweep (DEC-32 closure, 17:05–17:13): every unit fully checked.
+
+| Unit | Items | Excluded (round + sweep) |
+|---|---|---|
+| ch-b01 | 84 | 37 |
+| ch-b02 | 81 | 21 |
+| ch-b03 | 87 | 39 |
+| ch-b04 | 83 | 48 |
+| ch-b05 | 57 | 29 |
+| ch-b06 | 114 | 73 |
+| bank-v1 | 69 questions / 18 sections | 18 sections |
+
+Shown after the sweep: 33 senses, 88 exercises, 39 stations; bank-v1 shows no section,
+so the simulation reports none available. Gate re-checks: S6 drafts SQL PASS (17:16).
 
 ### Follow-up list
 

@@ -138,6 +138,10 @@ Format: decision — one-line rationale. Spec references in brackets.
   until the drafts client passes. — Caveat: Codex lists at most five findings per unit,
   so "no finding" means not flagged in that round, not that every item was checked; each
   round so far found new item-level problems. Gets reviewed content to the user tonight.
+  Closed the same day (operator): one uncapped Codex sweep per batch and per bank-v1
+  listed every faulty item (each reported CHECKED equal to its item count); every flagged
+  item is excluded (`sweep-2026-12-13-*` finding ids), so "no finding" now means checked
+  clean. A unit the sweep did not finish would return to `pending_cross_provider`.
 
 ## Technology
 

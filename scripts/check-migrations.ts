@@ -6,37 +6,68 @@ const NAME = /^\d{14}_[a-z0-9_]+\.sql$/;
 const IDENT = String.raw`(?:(?:public|"public")\s*\.\s*)?(?:"((?:[^"]|"")+)"|([a-z_][a-z0-9_$]*))`;
 
 /**
- * Blank the contents of single-quoted strings (keeping every index), so neither a semicolon
- * nor a `set search_path` inside a string body counts. `''` stays inside a string; in an
- * escape string (E'...') a backslash also escapes the next character.
+ * Blank comments and the contents of string literals (single-quoted, E'' escape strings and
+ * dollar-quoted bodies), keeping every index and every delimiter. What is left is SQL code
+ * only, so nothing written inside a body or a comment can satisfy or hide a check.
  */
-function maskStrings(text: string): string {
-  const out = text.split("");
+export function maskSql(sql: string): string {
+  const out = sql.split("");
+  const blank = (from: number, to: number) => {
+    for (let k = from; k < to; k++) if (out[k] !== "\n") out[k] = " ";
+  };
   let i = 0;
-  while (i < text.length) {
-    if (text[i] !== "'") {
-      i++;
-      continue;
-    }
-    const escapes = i > 0 && /[eE]/.test(text[i - 1] ?? "") && !/[\w$]/.test(text[i - 2] ?? "");
-    let j = i + 1;
-    for (; j < text.length; j++) {
-      const c = text[j];
-      if (escapes && c === "\\") {
-        out[j] = " ";
-        if (j + 1 < text.length) out[j + 1] = " ";
-        j++;
-      } else if (c === "'" && text[j + 1] === "'") {
-        out[j] = " ";
-        out[j + 1] = " ";
-        j++;
-      } else if (c === "'") {
-        break;
-      } else {
-        out[j] = " ";
+  while (i < sql.length) {
+    const c = sql[i];
+    if (c === "-" && sql[i + 1] === "-") {
+      const end = sql.indexOf("\n", i);
+      const stop = end < 0 ? sql.length : end;
+      blank(i, stop);
+      i = stop;
+    } else if (c === "/" && sql[i + 1] === "*") {
+      let depth = 1;
+      let j = i + 2;
+      while (j < sql.length && depth > 0) {
+        if (sql[j] === "/" && sql[j + 1] === "*") {
+          depth++;
+          j += 2;
+        } else if (sql[j] === "*" && sql[j + 1] === "/") {
+          depth--;
+          j += 2;
+        } else {
+          j++;
+        }
       }
+      blank(i, j);
+      i = j;
+    } else if (c === '"') {
+      // Quoted identifier: kept as written ("" is an escaped quote).
+      let j = i + 1;
+      while (j < sql.length && !(sql[j] === '"' && sql[j + 1] !== '"')) j += sql[j] === '"' ? 2 : 1;
+      i = j + 1;
+    } else if (c === "'") {
+      const escapes = /[eE]/.test(sql[i - 1] ?? "") && !/[\w$]/.test(sql[i - 2] ?? "");
+      let j = i + 1;
+      while (j < sql.length) {
+        if (escapes && sql[j] === "\\") j += 2;
+        else if (sql[j] === "'" && sql[j + 1] === "'") j += 2;
+        else if (sql[j] === "'") break;
+        else j++;
+      }
+      blank(i + 1, Math.min(j, sql.length));
+      i = j + 1;
+    } else if (c === "$" && !/[\w$]/.test(sql[i - 1] ?? "")) {
+      const tag = /^\$[A-Za-z_][A-Za-z0-9_]*\$|^\$\$/.exec(sql.slice(i));
+      if (!tag) {
+        i++;
+        continue;
+      }
+      const close = sql.indexOf(tag[0], i + tag[0].length);
+      const stop = close < 0 ? sql.length : close;
+      blank(i + tag[0].length, stop);
+      i = close < 0 ? sql.length : close + tag[0].length;
+    } else {
+      i++;
     }
-    i = j + 1;
   }
   return out.join("");
 }
@@ -54,42 +85,19 @@ const ENABLE_RLS = new RegExp(
   "gi",
 );
 const CREATE_FUNCTION = /\bcreate\s+(?:or\s+replace\s+)?function\b/gi;
-const DOLLAR_TAG = /\$[A-Za-z0-9_]*\$/;
 const FORBIDDEN = /\b(drop\s+table|truncate|drop\s+schema)\b/gi;
 
-function stripComments(sql: string): string {
-  return sql.replace(/\/\*[\s\S]*?\*\//g, " ").replace(/--[^\n]*/g, " ");
-}
-
 function functionProblems(sql: string, file: string): string[] {
+  // `sql` is masked: bodies, strings and comments are blank, so a declaration runs from
+  // `create function` to the first semicolon, the clauses after the body included.
   const problems: string[] = [];
   const starts = [...sql.matchAll(CREATE_FUNCTION)].map((m) => m.index);
   for (const [i, start] of starts.entries()) {
-    // Never read past the next function, so one function cannot borrow another's settings.
     const rest = sql.slice(start, starts[i + 1] ?? sql.length);
-    // A body without dollar quotes (SQL-standard) ends at its first semicolon outside strings.
-    const tag = DOLLAR_TAG.exec(rest);
-    const beforeTag = maskStrings(tag ? rest.slice(0, tag.index) : rest);
-    const open = tag && !beforeTag.includes(";") ? tag : null;
-    let header: string;
-    let trailer = "";
-    if (open) {
-      header = beforeTag;
-      const afterOpen = rest.slice(open.index + open[0].length);
-      const close = afterOpen.indexOf(open[0]);
-      if (close >= 0) {
-        const after = maskStrings(afterOpen.slice(close + open[0].length));
-        const semi = after.indexOf(";");
-        trailer = semi >= 0 ? after.slice(0, semi) : after;
-      }
-    } else {
-      const masked = maskStrings(rest);
-      const semi = masked.indexOf(";");
-      header = semi >= 0 ? masked.slice(0, semi) : masked;
-    }
-    const decl = `${header} ${trailer}`;
+    const semi = rest.indexOf(";");
+    const decl = semi >= 0 ? rest.slice(0, semi) : rest;
     if (/\bsecurity\s+definer\b/i.test(decl) && !/\bset\s+search_path\b/i.test(decl)) {
-      const name = /function\s+([\w."]+)/i.exec(rest)?.[1] ?? "?";
+      const name = /function\s+([\w."]+)/i.exec(decl)?.[1] ?? "?";
       problems.push(`${file}: security definer function ${name} lacks set search_path`);
     }
   }
@@ -118,7 +126,7 @@ export function checkMigrations(dir: string): string[] {
       versions.set(version, file);
     }
 
-    const sql = stripComments(readFileSync(join(dir, file), "utf8"));
+    const sql = maskSql(readFileSync(join(dir, file), "utf8"));
     const rls = new Set<string>();
     for (const m of sql.matchAll(ENABLE_RLS)) rls.add(identKey(m));
     for (const m of sql.matchAll(CREATE_TABLE)) {

@@ -19,6 +19,138 @@
     {
       "id": "ch-b01-internal-adj-3",
       "finding": "codex-2026-12-13-ch-b01-5: The Hebrew explanation renders the clock’s “hands” as [Hebrew word] instead of [Hebrew word]"
+    },
+    {
+      "id": "ch-b01-asset-n-2",
+      "finding": "sweep-2026-12-13-ch-b01-ch-b01-asset-n-2: The Hebrew feedback incorrectly presents “payment” as another meaning of “asset.”"
+    },
+    {
+      "id": "ch-b01-signal-n-2",
+      "finding": "sweep-2026-12-13-ch-b01-ch-b01-signal-n-2: “A very steep path” is implausible as a signal the guide gave the group to stop."
+    },
+    {
+      "id": "ch-b01-signal-n-3",
+      "finding": "sweep-2026-12-13-ch-b01-ch-b01-signal-n-3: The Hebrew feedback identifies the railway guard as a security guard without support from the passage."
+    },
+    {
+      "id": "ch-b01-finger-n-3",
+      "finding": "sweep-2026-12-13-ch-b01-ch-b01-finger-n-3: “One finger too hard” is missing the action that conveys applying too much pressure."
+    },
+    {
+      "id": "ch-b01-explore-v-2",
+      "finding": "sweep-2026-12-13-ch-b01-ch-b01-explore-v-2: The Hebrew feedback for sleeping in a hotel uses an ungrammatical subject construction."
+    },
+    {
+      "id": "ch-b01-explore-v-3",
+      "finding": "sweep-2026-12-13-ch-b01-ch-b01-explore-v-3: The evidence span shows Tom deciding to explore and omits the outcome that supports the claim that he learned about the village."
+    },
+    {
+      "id": "ch-b01-leadership-n-3",
+      "finding": "sweep-2026-12-13-ch-b01-ch-b01-leadership-n-3: The Hebrew feedback says everyone held the rope, while the passage only says Elena told them to hold it."
+    },
+    {
+      "id": "ch-b01-commitment-n-2",
+      "finding": "sweep-2026-12-13-ch-b01-ch-b01-commitment-n-2: Being afraid of clocks is an implausible interpretation of a watchmaker showing commitment to his work."
+    },
+    {
+      "id": "ch-b01-wake-v-1",
+      "finding": "sweep-2026-12-13-ch-b01-ch-b01-wake-v-1: “Call” is also a four-letter verb that can mean waking someone at a requested time."
+    },
+    {
+      "id": "ch-b01-wake-v-2",
+      "finding": "sweep-2026-12-13-ch-b01-ch-b01-wake-v-2: “He started to sing” is an implausible interpretation of cold air waking Daniel."
+    },
+    {
+      "id": "ch-b01-necessarily-adv-2",
+      "finding": "sweep-2026-12-13-ch-b01-ch-b01-necessarily-adv-2: The Hebrew feedback turns “may not be the best” into the stronger claim that it is sometimes inferior."
+    },
+    {
+      "id": "ch-b01-bright-adj-1",
+      "finding": "sweep-2026-12-13-ch-b01-ch-b01-bright-adj-1: “Almost white as paper” is missing the first “as” in the comparison."
+    },
+    {
+      "id": "ch-b01-bright-adj-3",
+      "finding": "sweep-2026-12-13-ch-b01-ch-b01-bright-adj-3: The door distractor is implausible for an object identified as a window, and the Hebrew feedback wrongly assumes a dirty window cannot transmit intense light."
+    },
+    {
+      "id": "ch-b01-frame-n-2",
+      "finding": "sweep-2026-12-13-ch-b01-ch-b01-frame-n-2: With no stated motive, both protecting the map and preparing it for sale are defensible reasons to frame it."
+    },
+    {
+      "id": "ch-b01-slowly-adv-3",
+      "finding": "sweep-2026-12-13-ch-b01-ch-b01-slowly-adv-3: The Hebrew feedback infers that the trip takes place outside darkness solely from the tourists enjoying the view."
+    },
+    {
+      "id": "ch-b01-bond-n-2",
+      "finding": "sweep-2026-12-13-ch-b01-ch-b01-bond-n-2: A heavy bag is an implausible thing for strangers to create between themselves by sharing a journey."
+    },
+    {
+      "id": "ch-b01-bond-n-3",
+      "finding": "sweep-2026-12-13-ch-b01-ch-b01-bond-n-3: Becoming rich is an implausible outcome of the mountain walk described."
+    },
+    {
+      "id": "ch-b01-hole-n-2",
+      "finding": "sweep-2026-12-13-ch-b01-ch-b01-hole-n-2: “The bag was new” is implausible as an answer to what was wrong with it."
+    },
+    {
+      "id": "ch-b01-tie-v-1",
+      "finding": "sweep-2026-12-13-ch-b01-ch-b01-tie-v-1: “Fix” also fits the three-letter blank and can mean fastening the boat to the post."
+    },
+    {
+      "id": "ch-b01-tie-v-2",
+      "finding": "sweep-2026-12-13-ch-b01-ch-b01-tie-v-2: “Counted it” is implausible for a single rope, and the Hebrew feedback incorrectly calls cutting the opposite of tying."
+    },
+    {
+      "id": "ch-b01-chain-n-3",
+      "finding": "sweep-2026-12-13-ch-b01-ch-b01-chain-n-3: The Hebrew feedback invents the claim that the guard did not close the gate by hand, although a chain can secure a gate after someone closes it."
+    },
+    {
+      "id": "ch-b01-literature-n-2",
+      "finding": "sweep-2026-12-13-ch-b01-ch-b01-literature-n-2: Road signs are an implausible answer to what someone reads as part of studying literature at university."
+    },
+    {
+      "id": "ch-b01-victim-n-1",
+      "finding": "sweep-2026-12-13-ch-b01-ch-b01-victim-n-1: Both “victim” and “victims” are accepted and fit the sentence because the number of recipients is unspecified."
+    },
+    {
+      "id": "ch-b01-victim-n-2",
+      "finding": "sweep-2026-12-13-ch-b01-ch-b01-victim-n-2: The Hebrew feedback rules out guards and tourists as victims, although the prompt gives no information about who was harmed."
+    },
+    {
+      "id": "ch-b01-victim-n-3",
+      "finding": "sweep-2026-12-13-ch-b01-ch-b01-victim-n-3: The evidence span mentions victims but omits the preceding sentence that identifies the flood."
+    },
+    {
+      "id": "ch-b01-threaten-v-3",
+      "finding": "sweep-2026-12-13-ch-b01-ch-b01-threaten-v-3: “Move the boats” is also defensible because rising water could carry them away, and the mayor’s instruction does not rule that out."
+    },
+    {
+      "id": "ch-b01-bright-adj-2-3",
+      "finding": "sweep-2026-12-13-ch-b01-ch-b01-bright-adj-2-3: The evidence span omits the wording that establishes the map’s complexity and how little time Mara spent studying it."
+    },
+    {
+      "id": "ch-b01-bond-n-2-2",
+      "finding": "sweep-2026-12-13-ch-b01-ch-b01-bond-n-2-2: Personal friendships with officials are an implausible thing for investors to buy through a municipal bond issue."
+    },
+    {
+      "id": "ch-b01-bond-n-2-3",
+      "finding": "sweep-2026-12-13-ch-b01-ch-b01-bond-n-2-3: A closer friendship with the mayor is an implausible return on the museum’s purchase of a government bond."
+    },
+    {
+      "id": "ch-b01-chain-n-2-1",
+      "finding": "sweep-2026-12-13-ch-b01-ch-b01-chain-n-2-1: The definition lists only shops and hotels despite using a café as its example, and it misleadingly makes common ownership a requirement."
+    },
+    {
+      "id": "ch-b01-chain-n-2-2",
+      "finding": "sweep-2026-12-13-ch-b01-ch-b01-chain-n-2-2: The Hebrew feedback presents common ownership as a requirement, although a hotel chain can include independently owned franchises."
+    },
+    {
+      "id": "ch-b01-chain-n-2-3",
+      "finding": "sweep-2026-12-13-ch-b01-ch-b01-chain-n-2-3: A physical metal chain linking the cafés is an implausible explanation for their shared business logo."
+    },
+    {
+      "id": "ch-b01-explore-v-4",
+      "finding": "sweep-2026-12-13-ch-b01-ch-b01-explore-v-4: “Serious effort and promise to a task” uses the unidiomatic construction “promise to a task” and conflates commitment with effort already expended."
     }
   ],
   "source": {

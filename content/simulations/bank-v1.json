@@ -22,6 +22,58 @@
     {
       "id": "sim-rs-l3-2",
       "finding": "codex-2026-12-13-bank-v1-5: sim-rs-l3-2-q2: The keyed option adds comparisons between cities and rural areas that the stem does not establish."
+    },
+    {
+      "id": "sim-sc-l1-1",
+      "finding": "sweep-2026-12-13-bank-v1-sim-sc-l1-1-q1: sim-sc-l1-1-q1: “Made a taxi home” is an implausible distractor for describing how the speakers got home."
+    },
+    {
+      "id": "sim-sc-l1-2",
+      "finding": "sweep-2026-12-13-bank-v1-sim-sc-l1-2-q1: sim-sc-l1-2-q1: “Sand” and “metal” are implausible distractors because neither can result from a lake freezing."
+    },
+    {
+      "id": "sim-sc-l1-3",
+      "finding": "sweep-2026-12-13-bank-v1-sim-sc-l1-3-q1: sim-sc-l1-3-q1: “Look me the way” is ungrammatical because “look” cannot take those two objects."
+    },
+    {
+      "id": "sim-rd-l1-1",
+      "finding": "sweep-2026-12-13-bank-v1-sim-rd-l1-1-q1: sim-rd-l1-1-q1: The passage falsely describes every bee other than the queen as a worker, omitting male drones."
+    },
+    {
+      "id": "sim-rs-l1-2",
+      "finding": "sweep-2026-12-13-bank-v1-sim-rs-l1-2-q1: sim-rs-l1-2-q1: “She” can refer to Anna or her aunt, while the key specifies that Anna finishes work."
+    },
+    {
+      "id": "sim-sc-l2-1",
+      "finding": "sweep-2026-12-13-bank-v1-sim-sc-l2-1-q1: sim-sc-l2-1-q1: “Borrow our visit” is an implausible verb–object combination in this context."
+    },
+    {
+      "id": "sim-sc-l2-2",
+      "finding": "sweep-2026-12-13-bank-v1-sim-sc-l2-2-q1: sim-sc-l2-2-q1: “Ingredient” cannot introduce the scientist’s finding in the construction “The scientist’s ingredient was that…”"
+    },
+    {
+      "id": "sim-rd-l2-1",
+      "finding": "sweep-2026-12-13-bank-v1-sim-rd-l2-1-q1: sim-rd-l2-1-q1: The passage says keepers trimmed the flame by hand, confusing the flame with the wick that needed trimming."
+    },
+    {
+      "id": "sim-rs-l2-1",
+      "finding": "sweep-2026-12-13-bank-v1-sim-rs-l2-1-q1: sim-rs-l2-1-q1: The key says the council is actively deciding, while the stem establishes only that it has yet to decide."
+    },
+    {
+      "id": "sim-sc-l3-2",
+      "finding": "sweep-2026-12-13-bank-v1-sim-sc-l3-2-q1: sim-sc-l3-2-q1: “Intense evidence” is an implausible description of the evidentiary finding that prompted further investigation."
+    },
+    {
+      "id": "sim-sc-l3-3",
+      "finding": "sweep-2026-12-13-bank-v1-sim-sc-l3-3-q1: sim-sc-l3-3-q1: The stem and Hebrew feedback imply that the new data proved the theory, although the sentence says only that the data supported it."
+    },
+    {
+      "id": "sim-rd-l3-1",
+      "finding": "sweep-2026-12-13-bank-v1-sim-rd-l3-1-q1: sim-rd-l3-1-q1: The distractor claiming white roofs were invented to protect elderly residents from illness gives an implausible origin for a measure the passage presents as a way to reflect sunlight."
+    },
+    {
+      "id": "sim-rs-l3-1",
+      "finding": "sweep-2026-12-13-bank-v1-sim-rs-l3-1-q1: sim-rs-l3-1-q1: The Hebrew explanation says the proposal lacked objectives entirely, while the stem says it lacked clear objectives."
     }
   ],
   "sections": [

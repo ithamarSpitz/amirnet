@@ -19,6 +19,106 @@
     {
       "id": "ch-b05-tea-n-2",
       "finding": "codex-2026-12-13-ch-b05-5: Shoes, a map, and a ticket are implausible distractors for something to which a person adds milk and sugar"
+    },
+    {
+      "id": "ch-b05-empty-adj-1",
+      "finding": "sweep-2026-12-13-ch-b05-ch-b05-empty-adj-1: The clue gives the occupancy of one carriage and draws a conclusion about the entire train."
+    },
+    {
+      "id": "ch-b05-empty-adj-2",
+      "finding": "sweep-2026-12-13-ch-b05-ch-b05-empty-adj-2: Table size and waiter friendliness are implausible clues to café occupancy."
+    },
+    {
+      "id": "ch-b05-commission-n-2-1",
+      "finding": "sweep-2026-12-13-ch-b05-ch-b05-commission-n-2-1: The clue defines commission as extra pay, although commission can be the seller’s entire compensation."
+    },
+    {
+      "id": "ch-b05-commission-n-2-2",
+      "finding": "sweep-2026-12-13-ch-b05-ch-b05-commission-n-2-2: The key assumes a constant commission per ticket, and walking faster is an implausible distractor."
+    },
+    {
+      "id": "ch-b05-unique-adj-2",
+      "finding": "sweep-2026-12-13-ch-b05-ch-b05-unique-adj-2: The keyed sentence establishes uniqueness within one country, while the Hebrew feedback claims unrestricted uniqueness."
+    },
+    {
+      "id": "ch-b05-association-n-1",
+      "finding": "sweep-2026-12-13-ch-b05-ch-b05-association-n-1: “Alliance” also fits the sentence and the clue for an organized group with a shared interest."
+    },
+    {
+      "id": "ch-b05-instrument-n-2",
+      "finding": "sweep-2026-12-13-ch-b05-ch-b05-instrument-n-2: A mountain path and a person who gives advice are implausible options for something mounted on a wall that displays a height."
+    },
+    {
+      "id": "ch-b05-instrument-n-2-3",
+      "finding": "sweep-2026-12-13-ch-b05-ch-b05-instrument-n-2-3: A foreign language and a winter sport are implausible categories for a piano or flute."
+    },
+    {
+      "id": "ch-b05-practical-adj-1",
+      "finding": "sweep-2026-12-13-ch-b05-ch-b05-practical-adj-1: “Practicable” also fits the sentence and can describe advice that can be put into practice."
+    },
+    {
+      "id": "ch-b05-practical-adj-2",
+      "finding": "sweep-2026-12-13-ch-b05-ch-b05-practical-adj-2: Remembering that mountains are beautiful and reading a long poem are implausible distractors for practical hiking advice."
+    },
+    {
+      "id": "ch-b05-tea-n-1",
+      "finding": "sweep-2026-12-13-ch-b05-ch-b05-tea-n-1: “Tisane” also fits the initial-letter clue and can be a hot drink made from dried leaves."
+    },
+    {
+      "id": "ch-b05-soft-adj-1",
+      "finding": "sweep-2026-12-13-ch-b05-ch-b05-soft-adj-1: “Squishy” also fits the initial-letter clue and naturally describes a soft pillow."
+    },
+    {
+      "id": "ch-b05-lock-n-2",
+      "finding": "sweep-2026-12-13-ch-b05-ch-b05-lock-n-2: An umbrella and a map are implausible options for opening a lock."
+    },
+    {
+      "id": "ch-b05-lock-v-1",
+      "finding": "sweep-2026-12-13-ch-b05-ch-b05-lock-v-1: The clue defines locking as closing, although a door can already be closed when it is locked."
+    },
+    {
+      "id": "ch-b05-lock-v-2",
+      "finding": "sweep-2026-12-13-ch-b05-ch-b05-lock-v-2: The key and Hebrew feedback assume the guide closed the door and that reopening it requires a key, neither of which follows from “locked.”"
+    },
+    {
+      "id": "ch-b05-fuel-n-1",
+      "finding": "sweep-2026-12-13-ch-b05-ch-b05-fuel-n-1: The English clue says fuel makes a fire “work,” and the Hebrew gloss likewise describes fuel as operating a fire."
+    },
+    {
+      "id": "ch-b05-fuel-n-2",
+      "finding": "sweep-2026-12-13-ch-b05-ch-b05-fuel-n-2: The Hebrew gloss misleadingly describes fuel as operating a fire."
+    },
+    {
+      "id": "ch-b05-employment-n-2",
+      "finding": "sweep-2026-12-13-ch-b05-ch-b05-employment-n-2: The hotel’s paint, view, and distance from the station are implausible distractors for a question about employment."
+    },
+    {
+      "id": "ch-b05-breath-n-1",
+      "finding": "sweep-2026-12-13-ch-b05-ch-b05-breath-n-1: The Hebrew gloss uses the plural verb form “[Hebrew word]” with the singular noun “[Hebrew word].”"
+    },
+    {
+      "id": "ch-b05-breath-n-2",
+      "finding": "sweep-2026-12-13-ch-b05-ch-b05-breath-n-2: The evidence span omits the sentence establishing that the path was steep, and the Hebrew gloss has a singular–plural agreement error."
+    },
+    {
+      "id": "ch-b05-increasingly-adv-1",
+      "finding": "sweep-2026-12-13-ch-b05-ch-b05-increasingly-adv-1: “Incrementally” also fits the initial-letter clue and can describe popularity growing in stages each summer."
+    },
+    {
+      "id": "ch-b05-commission-n-2-3",
+      "finding": "sweep-2026-12-13-ch-b05-ch-b05-commission-n-2-3: The Hebrew gloss for fuel misleadingly describes it as operating a fire."
+    },
+    {
+      "id": "ch-b05-row-v-3",
+      "finding": "sweep-2026-12-13-ch-b05-ch-b05-row-v-3: The English clue for “lock” confuses closing a door with securing it, and the Hebrew gloss for “breath” has a singular–plural agreement error."
+    },
+    {
+      "id": "ch-b05-sexual-adj-1",
+      "finding": "sweep-2026-12-13-ch-b05-ch-b05-sexual-adj-1: The clue “made when” describes a product of cell fusion and misdefines the adjective as used in “sexual reproduction.”"
+    },
+    {
+      "id": "ch-b05-sexual-adj-3",
+      "finding": "sweep-2026-12-13-ch-b05-ch-b05-sexual-adj-3: The stem conflates fertilization with sexual reproduction and skips the development from fertilized ovule to seed. All three distractors are implausible."
     }
   ],
   "source": {
