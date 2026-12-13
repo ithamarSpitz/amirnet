@@ -222,7 +222,7 @@ describe("versions", () => {
 });
 
 describe("purge_expired_drafts", () => {
-  it("deletes only expired drafts with keys and versions", async () => {
+  it("deletes only expired drafts' keys and versions and keeps their slots", async () => {
     const old = await start(a, "purge-old");
     await save(a, old.draft_id, 1);
     try {
@@ -246,7 +246,11 @@ describe("purge_expired_drafts", () => {
         "select id from public.drafts",
       );
       const ids = left.map((r) => r.id);
-      expect(ids).not.toContain(gone.draft_id);
+      // The row stays as a tombstone so the slot can never restart its 30 days.
+      expect(ids).toContain(gone.draft_id);
+      await expect(start(b, "purge-gone")).rejects.toThrow(/expired/);
+      const again = await t.asAdmin<{ n: number }>("select public.purge_expired_drafts() as n");
+      expect(again[0]!.n).toBe(0);
       expect(ids).toContain(old.draft_id);
       expect(ids).toContain(keep.draft_id);
       expect(ids).toContain(keepLater.draft_id);

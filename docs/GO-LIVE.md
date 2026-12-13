@@ -45,7 +45,7 @@ Stop here if anything fails. Do not continue to the remote steps.
    ```
    Check: review the listed files. They must be exactly the files in
    `supabase/migrations/` that are not yet applied, and nothing else.
-3. Apply them:
+3. Apply them. **Operator OK required** again, after reviewing the dry-run list (writes the live database):
    ```
    supabase db push
    ```
@@ -146,7 +146,7 @@ On `https://ithamarspitz.github.io/amirnet/`:
 4. Reload the page. Check: the answer and the setup are kept.
 5. Sign out, then sign in again with the same account. Check: the data is still there.
 
-Afterwards the operator deletes the test user: Dashboard → Authentication → Users →
+Afterwards, **Operator OK required** (deletes a live account), the operator deletes the test user: Dashboard → Authentication → Users →
 select the test user → Delete. Check: the user no longer appears in the list.
 
 ## 9. Rollback

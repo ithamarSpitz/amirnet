@@ -153,6 +153,11 @@ Format: decision — one-line rationale. Spec references in brackets.
   memory during an online session only; a draft reopens after the network returns
   (DRAFT-REOPEN). — Avoids KV's 60-second expiry limit (B01); server-side denial enforces
   expiry even if the cron lags or the project is paused. [§10.1, Q07, Q09]
+  Addendum (2026-12-13, Codex review fix): `expires_at` is created_at + 720 hours. The
+  purge deletes the key and every ciphertext version but keeps the `drafts` row as a
+  contentless tombstone, so a retry of the same slot can never start a fresh 30 days
+  (spec §10: TTL is never extended by retry); it returns the number of drafts whose
+  content it deleted. This supersedes S06-T1 Decision 3's "deletes drafts (cascade)".
 - **DEC-19 Email (revised again 2026-12-10).** No custom SMTP. Sign-up needs no email
   (confirmation is off, DEC-28). Supabase's built-in sender reaches only the project's
   team members, so for everyone else the operator resets a forgotten password on

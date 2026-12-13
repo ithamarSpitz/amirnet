@@ -149,11 +149,16 @@ begin
     raise exception 'invalid_input' using errcode = '22023';
   end if;
   v_now := public.sim_now();
-  insert into public.simulation_sessions
-    (user_id, mode, profile_id, profile_version, bank_version, algorithm, started_at, status)
-    values (v_user, p_mode, p_profile_id, p_profile_version, p_bank_version, p_algorithm,
-            v_now, 'active')
-    returning id into v_id;
+  begin
+    insert into public.simulation_sessions
+      (user_id, mode, profile_id, profile_version, bank_version, algorithm, started_at, status)
+      values (v_user, p_mode, p_profile_id, p_profile_version, p_bank_version, p_algorithm,
+              v_now, 'active')
+      returning id into v_id;
+  exception when unique_violation then
+    -- A concurrent start won the one-active-session index.
+    raise exception 'active_exists' using errcode = 'P0001';
+  end;
   return query select v_id, v_now;
 end;
 $$;
@@ -178,7 +183,7 @@ declare
   v_deadline timestamptz;
 begin
   v_s := public.sim_load(p_session_id);
-  if v_s.status <> 'active' then
+  if v_s.status <> 'active' or v_s.paused_at is not null then
     raise exception 'not_active' using errcode = 'P0001';
   end if;
   if p_position is null or p_position not between 1 and 6
@@ -252,6 +257,9 @@ begin
   if v_s.status <> 'active' then
     raise exception 'not_active' using errcode = 'P0001';
   end if;
+  if v_s.paused_at is not null then
+    raise exception 'section_closed' using errcode = 'P0001';
+  end if;
   if p_position is null or p_position not between 1 and 6
      or p_question_id is null or length(p_question_id) = 0
      or p_flagged is null
@@ -280,7 +288,9 @@ begin
     values (p_session_id, v_s.user_id, p_position, p_question_id, p_choice, p_outcome,
             p_flagged, v_now)
     on conflict (session_id, question_id) do update
-      set choice = excluded.choice, outcome = excluded.outcome,
+      -- A flag-only save (null choice) keeps the answer already saved.
+      set choice = coalesce(excluded.choice, simulation_answers.choice),
+          outcome = coalesce(excluded.outcome, simulation_answers.outcome),
           flagged = excluded.flagged, saved_at = excluded.saved_at;
   return v_now;
 end;
@@ -433,12 +443,12 @@ begin
   end if;
   v_now := public.sim_now();
   if not p_abandon then
-    if v_s.paused_at is null then
-      update public.simulation_sections x
-         set closed_at = v_now, close_reason = 'expired'
-       where x.session_id = p_session_id and x.position = 6
-         and x.closed_at is null and v_now >= x.deadline_at;
-    end if;
+    -- Position 6 past its deadline closes as expired, also when it ran out before a pause.
+    update public.simulation_sections x
+       set closed_at = coalesce(least(v_s.paused_at, v_now), v_now), close_reason = 'expired'
+     where x.session_id = p_session_id and x.position = 6
+       and x.closed_at is null
+       and x.deadline_at <= coalesce(v_s.paused_at, v_now);
     select count(*) into v_closed from public.simulation_sections x
       where x.session_id = p_session_id and x.closed_at is not null;
     if v_closed < 6 then

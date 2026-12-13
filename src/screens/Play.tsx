@@ -12,6 +12,8 @@ import { exercisesForTask, type TaskExercise } from "../learning/taskExercises.t
 type Props = {
   store: LearningStore;
   pack: SamplePack;
+  /** Older packs (the sample pack) for tasks planned before the current pack existed. */
+  fallbackPacks?: SamplePack[];
   taskId: string;
   onDone(): void;
 };
@@ -20,9 +22,11 @@ type Load =
   | { status: "loading" }
   | { status: "missing" }
   | { status: "error" }
-  | { status: "ready"; planId: string; items: TaskExercise[] };
+  | { status: "ready"; planId: string; items: TaskExercise[]; source: SamplePack };
 
-export function Play({ store, pack, taskId, onDone }: Props) {
+const NO_FALLBACK: SamplePack[] = [];
+
+export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, onDone }: Props) {
   const [load, setLoad] = useState<Load>({ status: "loading" });
   const [attempt, setAttempt] = useState(0);
   const [index, setIndex] = useState(0);
@@ -40,9 +44,11 @@ export function Play({ store, pack, taskId, onDone }: Props) {
       const task = plan?.tasks.find((x) => x.taskId === taskId);
       if (!plan || !task) return { status: "missing" } as const;
       const events = await store.listEvidenceEvents();
-      const items = exercisesForTask(taskId, pack.exercises, events);
-      if (items.length === 0) return { status: "missing" } as const;
-      return { status: "ready", planId: plan.id, items } as const;
+      for (const source of [pack, ...fallbackPacks]) {
+        const items = exercisesForTask(taskId, source.exercises, events);
+        if (items.length > 0) return { status: "ready", planId: plan.id, items, source } as const;
+      }
+      return { status: "missing" } as const;
     })().then(
       (l) => {
         if (!cancelled) setLoad(l);
@@ -54,7 +60,7 @@ export function Play({ store, pack, taskId, onDone }: Props) {
     return () => {
       cancelled = true;
     };
-  }, [store, pack, taskId, attempt]);
+  }, [store, pack, fallbackPacks, taskId, attempt]);
 
   async function complete(planId: string) {
     setFinishing("busy");
@@ -140,7 +146,8 @@ export function Play({ store, pack, taskId, onDone }: Props) {
     return <p role="status">{t("play.finishing")}</p>;
   }
 
-  const glosses = new Map(pack.senses.map((s) => [s.id, s.gloss]));
+  const source = load.source;
+  const glosses = new Map(source.senses.map((s) => [s.id, s.gloss]));
 
   async function onResult(r: GameResult) {
     if (current === undefined) return;
@@ -167,7 +174,7 @@ export function Play({ store, pack, taskId, onDone }: Props) {
       exercise={current.exercise}
       askConfidence
       glossFor={(id) => glosses.get(id) ?? ""}
-      explanations={pack.explanations[current.exercise.id] ?? null}
+      explanations={source.explanations[current.exercise.id] ?? null}
       onResult={onResult}
       onFinish={() => setIndex((i) => i + 1)}
       onExit={onDone}

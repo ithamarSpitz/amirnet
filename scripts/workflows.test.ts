@@ -30,6 +30,21 @@ export function badDeployTriggers(text: string): string[] {
     .filter((l) => /^(push|schedule|pull_request\w*)\s*:/.test(l));
 }
 
+/** Returns the trigger names under a top-level `on:` block, or `["<inline>"]` for `on: x`. */
+export function triggerNames(text: string): string[] {
+  const lines = text.split("\n");
+  const start = lines.findIndex((l) => /^on\s*:/.test(l));
+  if (start < 0) return [];
+  if (lines[start]!.replace(/^on\s*:/, "").trim() !== "") return ["<inline>"];
+  const names: string[] = [];
+  for (const l of lines.slice(start + 1)) {
+    if (/^\S/.test(l)) break;
+    const m = /^ {2}["']?([A-Za-z_]+)["']?\s*:/.exec(l);
+    if (m) names.push(m[1]!);
+  }
+  return names;
+}
+
 export function usesLines(text: string): string[] {
   return text
     .split("\n")
@@ -50,6 +65,18 @@ describe("deploy.yml", () => {
   it("is manual only", () => {
     expect(deploy).toMatch(/^on:\n {2}workflow_dispatch:\n/m);
     expect(badDeployTriggers(deploy)).toEqual([]);
+    expect(triggerNames(deploy)).toEqual(["workflow_dispatch"]);
+  });
+
+  it("lists every trigger, not only known bad ones", () => {
+    expect(
+      triggerNames("on:\n  workflow_dispatch:\n  workflow_run:\n    workflows: [CI]\njobs:\n"),
+    ).toEqual(["workflow_dispatch", "workflow_run"]);
+    expect(triggerNames("on: [push]\njobs:\n")).toEqual(["<inline>"]);
+    expect(triggerNames('on:\n  workflow_dispatch:\n  "workflow_run":\njobs:\n')).toEqual([
+      "workflow_dispatch",
+      "workflow_run",
+    ]);
   });
 
   it("detects forbidden triggers", () => {

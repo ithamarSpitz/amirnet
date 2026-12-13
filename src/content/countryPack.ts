@@ -107,7 +107,12 @@ export function loadCountryPackFromFiles(
   if (batches.length === 0) return null;
 
   const visibleExerciseIds = new Set(batches.flatMap(([, batch]) => batch.exercises.map((e) => e.id)));
-  const story = storyFile(files, countryId);
+  // A story shows only once it passed review too (DEC-30); otherwise each batch gets a station.
+  const storyCandidate = storyFile(files, countryId);
+  const story =
+    storyCandidate && (includePending || storyCandidate.review_status === "passed")
+      ? storyCandidate
+      : undefined;
   const storyHebrew = hebrewFile<HebrewStoryFile>(files, countryId, "story");
   const stations: SamplePack["stations"] = [];
 
@@ -227,7 +232,18 @@ export function countryPackProblemsFromFiles(files: CountryPackFiles, countryId:
           `Batch "${batch.batchId}" rank ${item.rank} lemma "${item.lemma}" does not match the source CSV.`,
         );
       }
-      if (item.status === "included") {
+      const status: unknown = (item as { status?: unknown }).status;
+      if (status !== "included" && status !== "excluded") {
+        problems.push(`Batch "${batch.batchId}" rank ${item.rank} has an unknown status.`);
+        continue;
+      }
+      if (item.status === "included" && (!Array.isArray(item.senseIds) || item.senseIds.length === 0)) {
+        problems.push(`Batch "${batch.batchId}" rank ${item.rank} is included with no sense ids.`);
+      }
+      if (item.status === "excluded" && !(typeof item.reason === "string" && item.reason.trim() !== "")) {
+        problems.push(`Batch "${batch.batchId}" rank ${item.rank} is excluded with no reason.`);
+      }
+      if (item.status === "included" && Array.isArray(item.senseIds)) {
         const senseIds = new Set(batch.senses.map((sense) => sense.id));
         for (const senseId of item.senseIds) {
           if (!senseIds.has(senseId)) {
@@ -274,6 +290,9 @@ export function countryPackProblemsFromFiles(files: CountryPackFiles, countryId:
 
   const pack = loadCountryPackFromFiles(files, countryId, { includePending: true });
   if (pack) problems.push(...packProblems(pack));
+  // The pack the app really shows (reviewed content only) must stand on its own too.
+  const shown = loadCountryPackFromFiles(files, countryId, { includePending: false });
+  if (shown) problems.push(...packProblems(shown).map((p) => `Reviewed-only pack: ${p}`));
   return problems;
 }
 

@@ -33,13 +33,15 @@ revoke all on public.drafts from public, anon, authenticated, service_role;
 revoke all on public.draft_keys from public, anon, authenticated, service_role;
 revoke all on public.draft_versions from public, anon, authenticated, service_role;
 
--- The only clock the draft functions use; tests replace it to move time.
+-- The only clock the draft functions use; tests replace it to move time. It reads the
+-- wall clock (not the transaction start), so a save that waited on a lock is checked
+-- against the time it actually writes.
 create function public.draft_now() returns timestamptz
 language sql
-stable
+volatile
 security definer
 set search_path = public, pg_temp
-as $$ select now() $$;
+as $$ select clock_timestamp() $$;
 
 revoke all on function public.draft_now() from public, anon, service_role;
 grant execute on function public.draft_now() to authenticated;
@@ -57,8 +59,11 @@ begin
   if v_user is null then
     raise exception 'not_authenticated' using errcode = '28000';
   end if;
+  -- Lock the row (purge takes it for update), then read the clock: nothing released after
+  -- this check can outlive the draft's expiry by more than the rest of this transaction.
   select d.expires_at into v_expires
-    from public.drafts d where d.id = p_draft_id and d.user_id = v_user;
+    from public.drafts d where d.id = p_draft_id and d.user_id = v_user
+    for share;
   if not found then
     raise exception 'not_found' using errcode = 'P0002';
   end if;
@@ -93,13 +98,15 @@ begin
 
   v_now := public.draft_now();
   insert into public.drafts as d (user_id, task_slot_id, created_at, expires_at)
-    values (v_user, p_task_slot_id, v_now, v_now + interval '30 days')
+    values (v_user, p_task_slot_id, v_now, v_now + interval '720 hours')
     on conflict (user_id, task_slot_id) do nothing;
 
   select d.id, d.created_at, d.expires_at into v_id, v_created, v_expires
-    from public.drafts d where d.user_id = v_user and d.task_slot_id = p_task_slot_id;
+    from public.drafts d where d.user_id = v_user and d.task_slot_id = p_task_slot_id
+    for update;
 
-  if v_now >= v_expires then
+  -- Re-read the clock after the lock: a call that waited past expiry must not get a key.
+  if public.draft_now() >= v_expires then
     raise exception 'expired' using errcode = 'P0001';
   end if;
 
@@ -163,8 +170,11 @@ begin
     raise exception 'invalid_input' using errcode = '22023';
   end if;
 
-  -- Serialise concurrent saves for this draft.
+  -- Serialise concurrent saves for this draft, then re-check expiry after the lock wait.
   perform 1 from public.drafts d where d.id = p_draft_id for update;
+  if public.draft_now() >= (select d.expires_at from public.drafts d where d.id = p_draft_id) then
+    raise exception 'expired' using errcode = 'P0001';
+  end if;
   select coalesce(max(v.version), 0) into v_latest
     from public.draft_versions v where v.draft_id = p_draft_id;
   if p_version <> v_latest + 1 then
@@ -172,6 +182,9 @@ begin
   end if;
 
   v_saved := public.draft_now();
+  if v_saved >= (select d.expires_at from public.drafts d where d.id = p_draft_id) then
+    raise exception 'expired' using errcode = 'P0001';
+  end if;
   insert into public.draft_versions (draft_id, version, iv, ciphertext, saved_at)
     values (p_draft_id, p_version, v_iv, v_ct, v_saved);
   return v_saved;
@@ -227,8 +240,19 @@ set search_path = public, pg_temp
 as $$
 declare
   v_count int;
+  v_cut timestamptz;
 begin
-  delete from public.drafts d where d.expires_at <= public.draft_now();
+  -- Hard-delete the key and every ciphertext version, but keep the draft row as a
+  -- tombstone: its slot identity stays, so the same slot can never start a fresh 30 days.
+  -- Every draft function locks the draft row first, so locking the expired rows here
+  -- waits for any save in flight; once locked, no new version or key can appear.
+  -- Returns the number of drafts whose key and text were deleted.
+  v_cut := public.draft_now();
+  perform 1 from public.drafts d where d.expires_at <= v_cut for update;
+  delete from public.draft_versions v
+    using public.drafts d where v.draft_id = d.id and d.expires_at <= v_cut;
+  delete from public.draft_keys k
+    using public.drafts d where k.draft_id = d.id and d.expires_at <= v_cut;
   get diagnostics v_count = row_count;
   return v_count;
 end;

@@ -67,6 +67,37 @@ describe("checkMigrations", () => {
     ).toEqual([]);
   });
 
+  it("keeps the case of quoted table names", () => {
+    const sql = 'create table public."Foo" (id int);\nalter table public.foo enable row level security;\n';
+    expect(checkMigrations(make({ [A]: sql }))).toHaveLength(1);
+    const ok = 'create table public."Foo" (id int);\nalter table public."Foo" enable row level security;\n';
+    expect(checkMigrations(make({ [A]: ok }))).toEqual([]);
+  });
+
+  it("reads names with dollar signs and escaped quotes whole", () => {
+    const sql = 'create table public.a$b (id int);\nalter table public.a enable row level security;\n';
+    expect(checkMigrations(make({ [A]: sql }))).toHaveLength(1);
+    const q = 'create table public."x""y" (id int);\nalter table public."x""y" enable row level security;\n';
+    expect(checkMigrations(make({ [A]: q }))).toEqual([]);
+  });
+
+  it("ends a SQL-standard body at its semicolon", () => {
+    const sql =
+      "create function public.f() returns int language sql security definer return 1;\n" +
+      "set search_path = public;\ndo $$ begin end $$;";
+    expect(checkMigrations(make({ [A]: sql }))).toHaveLength(1);
+  });
+
+  it("does not credit one function with a later function's search_path", () => {
+    const sql =
+      "create function public.f() returns int language sql security definer return 1;\n" +
+      "create function public.g() returns int language sql security definer " +
+      "set search_path = public, pg_temp as $$ select 1 $$;";
+    const bad = checkMigrations(make({ [A]: sql }));
+    expect(bad).toHaveLength(1);
+    expect(bad[0]).toContain("public.f");
+  });
+
   it("ignores commented drop table but flags a real one", () => {
     expect(checkMigrations(make({ [A]: "-- drop table x;\n/* truncate y; */\nselect 1;" }))).toEqual([]);
     expect(checkMigrations(make({ [A]: "DROP TABLE x;" }))).toHaveLength(1);

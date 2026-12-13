@@ -1,5 +1,5 @@
-import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
-import { extname, join, relative } from "node:path";
+import { existsSync, readdirSync, readFileSync, realpathSync, statSync } from "node:fs";
+import { extname, join, relative, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const TEXT_EXT = new Set([".html", ".js", ".css", ".json", ".map", ".webmanifest"]);
@@ -39,15 +39,28 @@ export function checkDist(distDir: string, base: string): string[] {
     problems.push("index.html missing");
   } else {
     const html = readFileSync(indexPath, "utf8");
-    for (const m of html.matchAll(/\b(?:src|href)\s*=\s*["']([^"']*)["']/gi)) {
-      const url = m[1] ?? "";
+    for (const m of html.matchAll(
+      /\b(?:src|href)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'=<>`]+))/gi,
+    )) {
+      const url = m[1] ?? m[2] ?? m[3] ?? "";
       if (/^(https?:|data:)/i.test(url)) continue;
       if (!url.startsWith(base)) {
         problems.push(`index.html: "${url}" does not start with ${base}`);
         continue;
       }
       const local = url.slice(base.length).split(/[?#]/)[0] ?? "";
-      if (local !== "" && !existsSync(join(distDir, local))) {
+      if (local === "") continue;
+      const root = realpathSync(resolve(distDir));
+      const lexical = resolve(root, local);
+      if (!existsSync(lexical)) {
+        problems.push(`index.html: referenced file "${local}" does not exist`);
+        continue;
+      }
+      // Follow symlinks before the containment check.
+      const target = realpathSync(lexical);
+      if (!target.startsWith(root + sep)) {
+        problems.push(`index.html: "${url}" points outside dist`);
+      } else if (!statSync(target).isFile()) {
         problems.push(`index.html: referenced file "${local}" does not exist`);
       }
     }

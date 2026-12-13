@@ -95,7 +95,7 @@ export function bankProblems(
     !REVIEW_STATUSES.includes(raw.review_status)
   ) {
     problems.push(
-      `${label} has invalid review_status "${String(raw.review_status)}".`,
+      `${label} has invalid review_status "${str(raw.review_status)}".`,
     );
   }
   const hebrew: unknown = he;
@@ -103,7 +103,7 @@ export function bankProblems(
     problems.push(`${label} has no Hebrew partner file.`);
   } else if (hebrew.bankId !== bankId) {
     problems.push(
-      `${label} Hebrew partner bankId "${String(hebrew.bankId)}" does not match.`,
+      `${label} Hebrew partner bankId "${str(hebrew.bankId)}" does not match.`,
     );
   }
   const explanations: Record<string, unknown> =
@@ -139,10 +139,10 @@ export function bankProblems(
       continue;
     }
     checkId(sectionRaw.id, "section");
-    const sid = String(sectionRaw.id);
+    const sid = str(sectionRaw.id);
     const type = sectionRaw.type;
     if (typeof type !== "string" || !TYPES.includes(type as SimSectionType)) {
-      problems.push(`Section "${sid}" has invalid type "${String(type)}".`);
+      problems.push(`Section "${sid}" has invalid type "${str(type)}".`);
     }
     if (
       sectionRaw.level !== 1 &&
@@ -195,7 +195,7 @@ export function bankProblems(
         continue;
       }
       checkId(q.id, "question");
-      const qid = String(q.id);
+      const qid = str(q.id);
       questionIds.add(qid);
       const options = q.options;
       if (!Array.isArray(options) || options.length !== 4) {
@@ -314,4 +314,14 @@ export function loadSimBank(
     }
   }
   return best;
+}
+
+/** Text for any JSON value, never throwing (a malformed bank must not crash the app). */
+function str(v: unknown): string {
+  if (typeof v === "string") return v;
+  try {
+    return JSON.stringify(v) ?? "undefined";
+  } catch {
+    return "?";
+  }
 }

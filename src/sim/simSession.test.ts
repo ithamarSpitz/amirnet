@@ -1,4 +1,5 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
+import { StoreError } from "../data/learningStore";
 import type { SimBank, SimSection, SimSectionType } from "./bank";
 import { createMemorySimState, createMemorySimStore } from "./memorySimStore";
 import { createSimSession, type SimSession } from "./simSession";
@@ -95,8 +96,8 @@ function setup(
     await flush();
   }
   const bank = makeBank();
-  const make = () =>
-    createSimSession({ store, bank, mode: opts.mode, now, schedule, online });
+  const make = (deviceNow: () => Date = now) =>
+    createSimSession({ store, bank, mode: opts.mode, now: deviceNow, schedule, online });
   return {
     clock,
     store,
@@ -510,5 +511,53 @@ describe("simSession", () => {
     expect(["preflight", "no_inventory"]).toContain(s.getState().phase);
     expect(s.getState().error).toBeNull();
     s.close();
+  });
+});
+
+describe("review fixes (Codex, 2026-12-13)", () => {
+  it("does not close a section early when the device clock jumps forward", async () => {
+    const e = setup();
+    let skew = 0;
+    const s = e.make(() => new Date(e.clock.t + skew));
+    await s.ready();
+    await s.begin();
+    skew = 20 * 60_000;
+    await e.advance(1_000);
+    expect(s.getState().phase).toBe("in_section");
+    expect(s.getState().position).toBe(1);
+    expect(s.getState().remainingMs).toBeGreaterThan(0);
+  });
+
+  it("keeps an unsent network loss across a refresh", async () => {
+    const mem = new Map<string, string>();
+    vi.stubGlobal("localStorage", {
+      getItem: (k: string) => mem.get(k) ?? null,
+      setItem: (k: string, v: string) => void mem.set(k, v),
+      removeItem: (k: string) => void mem.delete(k),
+    });
+    try {
+      const e = setup({
+        mode: "readiness",
+        storeWrap: (base: SimStore): SimStore => ({
+          ...base,
+          disqualify: async () => {
+            throw new StoreError("offline");
+          },
+        }),
+      });
+      const s = e.make();
+      await s.ready();
+      await s.begin("readiness");
+      e.setOnline(false);
+      await e.advance(31_000);
+      expect(s.getState().disqualified).toContain("network_loss");
+      s.close();
+      const again = e.make();
+      await again.ready();
+      expect(again.getState().disqualified).toContain("network_loss");
+      again.close();
+    } finally {
+      vi.unstubAllGlobals();
+    }
   });
 });

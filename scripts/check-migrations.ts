@@ -3,7 +3,12 @@ import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const NAME = /^\d{14}_[a-z0-9_]+\.sql$/;
-const IDENT = String.raw`(?:public\.)?"?([a-z_][a-z0-9_]*)"?`;
+const IDENT = String.raw`(?:public\.)?(?:"((?:[^"]|"")+)"|([a-z_][a-z0-9_$]*))`;
+
+// Quoted identifiers keep their case; unquoted ones fold to lower case, as in Postgres.
+function identKey(m: RegExpMatchArray): string {
+  return m[1]?.replace(/""/g, '"') ?? (m[2] ?? "").toLowerCase();
+}
 const CREATE_TABLE = new RegExp(
   String.raw`\bcreate\s+(?:unlogged\s+)?table\s+(?:if\s+not\s+exists\s+)?${IDENT}`,
   "gi",
@@ -22,10 +27,14 @@ function stripComments(sql: string): string {
 
 function functionProblems(sql: string, file: string): string[] {
   const problems: string[] = [];
-  for (const m of sql.matchAll(CREATE_FUNCTION)) {
-    const start = m.index;
-    const rest = sql.slice(start);
-    const open = DOLLAR_TAG.exec(rest);
+  const starts = [...sql.matchAll(CREATE_FUNCTION)].map((m) => m.index);
+  for (const [i, start] of starts.entries()) {
+    // Never read past the next function, so one function cannot borrow another's settings.
+    const rest = sql.slice(start, starts[i + 1] ?? sql.length);
+    // A body without dollar quotes (SQL-standard) ends at its first semicolon.
+    const firstSemi = rest.indexOf(";");
+    const tag = DOLLAR_TAG.exec(rest);
+    const open = tag && (firstSemi < 0 || tag.index < firstSemi) ? tag : null;
     let header: string;
     let trailer = "";
     if (open) {
@@ -74,9 +83,9 @@ export function checkMigrations(dir: string): string[] {
 
     const sql = stripComments(readFileSync(join(dir, file), "utf8"));
     const rls = new Set<string>();
-    for (const m of sql.matchAll(ENABLE_RLS)) rls.add((m[1] ?? "").toLowerCase());
+    for (const m of sql.matchAll(ENABLE_RLS)) rls.add(identKey(m));
     for (const m of sql.matchAll(CREATE_TABLE)) {
-      const table = (m[1] ?? "").toLowerCase();
+      const table = identKey(m);
       if (!rls.has(table)) {
         problems.push(`${file}: table ${table} lacks enable row level security`);
       }

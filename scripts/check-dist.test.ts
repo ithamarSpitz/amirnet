@@ -1,4 +1,4 @@
-import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { mkdirSync, mkdtempSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
@@ -44,6 +44,30 @@ describe("checkDist", () => {
 
   it("fails a src that ignores the base", () => {
     const dir = makeDist(`<script src="/assets/x.js"></script>`);
+    expect(checkDist(dir, BASE)).not.toEqual([]);
+  });
+
+  it("checks unquoted attributes", () => {
+    expect(checkDist(makeDist(`<script src=/assets/x.js></script>`), BASE)).not.toEqual([]);
+    expect(checkDist(makeDist(`<script src=/amirnet/assets/y.js></script>`), BASE)).not.toEqual(
+      [],
+    );
+    expect(checkDist(makeDist(`<script src=/amirnet/assets/x.js></script>`), BASE)).toEqual([]);
+  });
+
+  it("rejects directories and paths outside dist", () => {
+    expect(checkDist(makeDist(`<link href="/amirnet/assets">`), BASE)).not.toEqual([]);
+    expect(
+      checkDist(makeDist(`<script src="/amirnet/../package.json"></script>`), BASE),
+    ).not.toEqual([]);
+  });
+
+  it("follows symlinks before the containment check", () => {
+    const outside = mkdtempSync(join(tmpdir(), "out-"));
+    dirs.push(outside);
+    writeFileSync(join(outside, "secret.js"), "x");
+    const dir = makeDist(`<script src="/amirnet/assets/link.js"></script>`);
+    symlinkSync(join(outside, "secret.js"), join(dir, "assets", "link.js"));
     expect(checkDist(dir, BASE)).not.toEqual([]);
   });
 

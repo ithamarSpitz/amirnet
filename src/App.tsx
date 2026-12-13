@@ -5,7 +5,11 @@ import type { SignUpPort } from "./auth/signUp.ts";
 import { loadCountryPack } from "./content/countryPack.ts";
 import { loadSamplePack } from "./content/samplePack.ts";
 import { createMemoryStore } from "./data/memoryStore.ts";
-import { StoreError, type LearningStore, type Settings } from "./data/learningStore.ts";
+import {
+  StoreError,
+  type LearningStore,
+  type Settings,
+} from "./data/learningStore.ts";
 import { localDay } from "./core/time.ts";
 import type { DraftStore } from "./drafts/draftStore.ts";
 import { openLocalDrafts, type LocalDrafts } from "./drafts/localDrafts.ts";
@@ -34,24 +38,29 @@ export type AuthProps = {
   signUp?: SignUpPort;
 };
 
-const NAV: { name: Exclude<Route["name"], "play" | "signup">; key: string }[] = [
-  { name: "today", key: "nav.today" },
-  { name: "journal", key: "nav.journal" },
-  { name: "dictionary", key: "nav.dictionary" },
-  { name: "notebook", key: "nav.notebook" },
-  { name: "diagnosis", key: "nav.diagnosis" },
-  { name: "writing", key: "nav.writing" },
-  { name: "simulation", key: "nav.simulation" },
-  { name: "readiness", key: "nav.readiness" },
-  { name: "settings", key: "nav.settings" },
-];
+const NAV: { name: Exclude<Route["name"], "play" | "signup">; key: string }[] =
+  [
+    { name: "today", key: "nav.today" },
+    { name: "journal", key: "nav.journal" },
+    { name: "dictionary", key: "nav.dictionary" },
+    { name: "notebook", key: "nav.notebook" },
+    { name: "diagnosis", key: "nav.diagnosis" },
+    { name: "writing", key: "nav.writing" },
+    { name: "simulation", key: "nav.simulation" },
+    { name: "readiness", key: "nav.readiness" },
+    { name: "settings", key: "nav.settings" },
+  ];
 
 function navHash(name: (typeof NAV)[number]["name"]): string {
-  return name === "today" ? "#today" : routeToHash({ name, query: "" } as Route);
+  return name === "today"
+    ? "#today"
+    : routeToHash({ name, query: "" } as Route);
 }
 
 function useRoute(): Route {
-  const [route, setRoute] = useState<Route>(() => parseHash(window.location.hash));
+  const [route, setRoute] = useState<Route>(() =>
+    parseHash(window.location.hash),
+  );
   useEffect(() => {
     const onChange = () => setRoute(parseHash(window.location.hash));
     window.addEventListener("hashchange", onChange);
@@ -63,7 +72,33 @@ function useRoute(): Route {
 type WritingGate =
   | { status: "loading" }
   | { status: "error" }
-  | { status: "ready"; day: string; local: LocalDrafts | null };
+  | { status: "ready"; slot: string; local: LocalDrafts | null };
+
+/** An earlier writing draft that exists only on this device reopens first, so it can sync. */
+async function writingSlot(
+  drafts: DraftStore,
+  local: LocalDrafts | null,
+  day: string,
+) {
+  const today = `writing|${day}`;
+  if (!local) return today;
+  try {
+    const unsynced = new Set(
+      (await local.list())
+        .filter((r) => r.sync === "local")
+        .map((r) => r.draftId),
+    );
+    if (unsynced.size === 0) return today;
+    const open = (await drafts.listDrafts())
+      .filter(
+        (d) => d.taskSlotId.startsWith("writing|") && unsynced.has(d.draftId),
+      )
+      .sort((a, b) => a.createdAt.getTime() - b.createdAt.getTime());
+    return open[0]?.taskSlotId ?? today;
+  } catch {
+    return today;
+  }
+}
 
 function WritingRoute({
   store,
@@ -79,18 +114,23 @@ function WritingRoute({
   const [gate, setGate] = useState<WritingGate>({ status: "loading" });
   useEffect(() => {
     let cancelled = false;
-    Promise.all([store.serverNow(), getLocal()]).then(
-      ([now, local]) => {
-        if (!cancelled) setGate({ status: "ready", day: localDay(now), local });
-      },
-      () => {
-        if (!cancelled) setGate({ status: "error" });
-      },
-    );
+    Promise.all([store.serverNow(), getLocal()])
+      .then(async ([now, local]) => ({
+        slot: await writingSlot(drafts, local, localDay(now)),
+        local,
+      }))
+      .then(
+        ({ slot, local }) => {
+          if (!cancelled) setGate({ status: "ready", slot, local });
+        },
+        () => {
+          if (!cancelled) setGate({ status: "error" });
+        },
+      );
     return () => {
       cancelled = true;
     };
-  }, [store, getLocal]);
+  }, [store, drafts, getLocal]);
   if (gate.status === "loading") return <p role="status">{t("app.loading")}</p>;
   if (gate.status === "error") {
     return (
@@ -100,7 +140,12 @@ function WritingRoute({
     );
   }
   return (
-    <Writing store={drafts} local={gate.local} taskSlotId={`writing|${gate.day}`} onDone={onDone} />
+    <Writing
+      store={drafts}
+      local={gate.local}
+      taskSlotId={gate.slot}
+      onDone={onDone}
+    />
   );
 }
 
@@ -140,6 +185,11 @@ function SignedIn({
     [],
   );
   const packs = useMemo(() => ({ [pack.countryId]: pack }), [pack]);
+  // Tasks planned on the sample pack stay playable after reviewed country content replaces it.
+  const fallbackPacks = useMemo(() => {
+    const sample = loadSamplePack();
+    return sample.packId === pack.packId ? [] : [sample];
+  }, [pack]);
   const senseIds = useMemo(() => pack.senses.map((s) => s.id), [pack]);
   const route = useRoute();
   const [state, setState] = useState<SettingsState>({ status: "loading" });
@@ -154,7 +204,10 @@ function SignedIn({
       },
       (e: unknown) => {
         if (!cancelled) {
-          setState({ status: "error", offline: e instanceof StoreError && e.code === "offline" });
+          setState({
+            status: "error",
+            offline: e instanceof StoreError && e.code === "offline",
+          });
         }
       },
     );
@@ -196,7 +249,9 @@ function SignedIn({
         body = <Journal store={store} packs={packs} />;
         break;
       case "dictionary":
-        body = <Dictionary pack={pack} store={store} initialQuery={route.query} />;
+        body = (
+          <Dictionary pack={pack} store={store} initialQuery={route.query} />
+        );
         break;
       case "notebook":
         body = <Notebook pack={pack} store={store} />;
@@ -206,7 +261,12 @@ function SignedIn({
         break;
       case "writing":
         body = (
-          <WritingRoute store={store} drafts={drafts} getLocal={getLocal} onDone={goToday} />
+          <WritingRoute
+            store={store}
+            drafts={drafts}
+            getLocal={getLocal}
+            onDone={goToday}
+          />
         );
         break;
       case "simulation":
@@ -217,7 +277,14 @@ function SignedIn({
         break;
       case "play":
         body = (
-          <Play key={route.taskId} store={store} pack={pack} taskId={route.taskId} onDone={goToday} />
+          <Play
+            key={route.taskId}
+            store={store}
+            pack={pack}
+            fallbackPacks={fallbackPacks}
+            taskId={route.taskId}
+            onDone={goToday}
+          />
         );
         break;
       default:
@@ -281,9 +348,18 @@ export function App({
     [store],
   );
 
-  const demoSims = useMemo(() => (sims ? null : createMemorySimStore({ now: () => new Date() })), [sims]);
-  const loadedBank = useMemo(() => (simBank === undefined ? loadSimBank() : simBank), [simBank]);
-  const demoDrafts = useMemo(() => (drafts ? null : createMemoryDraftStore()), [drafts]);
+  const demoSims = useMemo(
+    () => (sims ? null : createMemorySimStore({ now: () => new Date() })),
+    [sims],
+  );
+  const loadedBank = useMemo(
+    () => (simBank === undefined ? loadSimBank() : simBank),
+    [simBank],
+  );
+  const demoDrafts = useMemo(
+    () => (drafts ? null : createMemoryDraftStore()),
+    [drafts],
+  );
   const localRef = useRef<Promise<LocalDrafts | null> | null>(null);
   const getLocal = useCallback(() => {
     localRef.current ??= openLocalDrafts().catch(() => null);
@@ -309,7 +385,9 @@ export function App({
               redirectTo={auth.redirectTo}
               onSignedIn={() => setSignedIn(true)}
             />
-            {auth.signUp !== undefined && <a href="#signup">{t("nav.signUp")}</a>}
+            {auth.signUp !== undefined && (
+              <a href="#signup">{t("nav.signUp")}</a>
+            )}
           </>
         )}
       </main>
