@@ -260,7 +260,8 @@
       "lemma": "bound",
       "status": "included",
       "senseIds": [
-        "bound-adj"
+        "bound-adj",
+        "bound-adj-2"
       ]
     },
     {
@@ -564,6 +565,12 @@
       "lemma": "bound",
       "pos": "adjective",
       "example": "The weather is bound to change before noon."
+    },
+    {
+      "id": "bound-adj-2",
+      "lemma": "bound",
+      "pos": "adjective",
+      "example": "The red train on platform two is bound for Zurich."
     },
     {
       "id": "transformation-n",
@@ -895,7 +902,7 @@
       "correctIndex": 3,
       "evidence": {
         "start": 71,
-        "end": 126
+        "end": 176
       }
     },
     {
@@ -1148,7 +1155,7 @@
       "skill": "vocabulary",
       "template": "word_factory",
       "kind": "typed",
-      "prompt": "The closing of the bridge had a serious ___ on local shops. (a strong effect) Starts with \"i\".",
+      "prompt": "The closing of the bridge made a serious ___ on local shops: their sales fell by half. (a strong effect) Starts with \"impa\".",
       "acceptedAnswers": [
         "impact"
       ]
@@ -1406,7 +1413,7 @@
       "passage": null,
       "prompt": "On the trail map, a small triangle ___ a mountain peak.",
       "options": [
-        "depends",
+        "defeats",
         "denotes",
         "deserves",
         "divides"
@@ -1773,7 +1780,7 @@
       "skill": "vocabulary",
       "template": "word_factory",
       "kind": "typed",
-      "prompt": "The concert had a twenty-minute ___ in the middle, so everyone went for tea. (a gap in time between two parts of an event) Starts with \"i\".",
+      "prompt": "Trains to the lake leave at a regular ___ of twenty minutes. (the length of time between two events) Starts with \"interv\".",
       "acceptedAnswers": [
         "interval"
       ]
@@ -1851,7 +1858,7 @@
       "skill": "vocabulary",
       "template": "word_factory",
       "kind": "typed",
-      "prompt": "Public ___ about the new railway filled the newspapers for months. (serious written or spoken discussion of a subject) Starts with \"d\".",
+      "prompt": "Public ___ about the new railway filled the newspapers for months. (serious written or spoken discussion of a subject) Starts with \"disco\".",
       "acceptedAnswers": [
         "discourse"
       ]
@@ -1929,7 +1936,7 @@
       "skill": "vocabulary",
       "template": "word_factory",
       "kind": "typed",
-      "prompt": "The ringing bell was a ___ that made the cows walk to the barn. (something that causes a reaction) Starts with \"s\".",
+      "prompt": "In the experiment, the flash of light was the ___, and the fish's swimming was the response. (something that causes a reaction) Starts with \"sti\".",
       "acceptedAnswers": [
         "stimulus"
       ]
@@ -2007,7 +2014,7 @@
       "skill": "vocabulary",
       "template": "word_factory",
       "kind": "typed",
-      "prompt": "The app follows a clear step-by-step ___ to find the fastest connection. (a set of steps for solving a problem) Starts with \"a\".",
+      "prompt": "The app follows a clear ___, a list of exact steps for solving a problem, to find the fastest connection. (a set of steps for solving a problem) Starts with \"alg\".",
       "acceptedAnswers": [
         "algorithm"
       ]
@@ -2226,6 +2233,84 @@
       }
     },
     {
+      "id": "ch-b06-bound-adj-2-1",
+      "version": 1,
+      "senseIds": [
+        "bound-adj-2"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "bound-adj-2-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The express train on platform two is ___ for Zurich. (travelling toward a place) Starts with \"b\".",
+      "acceptedAnswers": [
+        "bound"
+      ]
+    },
+    {
+      "id": "ch-b06-bound-adj-2-2",
+      "version": 1,
+      "senseIds": [
+        "bound-adj-2"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "bound-adj-2-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The ferry that just left the pier is ___ for the town of Brunnen, where it will arrive at noon.",
+      "options": [
+        "famous",
+        "grateful",
+        "bound",
+        "sorry"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-b06-bound-adj-2-3",
+      "version": 1,
+      "senseIds": [
+        "bound-adj-2"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "bound-adj-2-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "At Chur station the traveller asked which train to take. A conductor pointed at a red train. \"That one is bound for Zurich,\" she said, \"and the next one goes to Geneva.\" The traveller needed Zurich, so she climbed aboard.",
+      "prompt": "Where is the red train going?",
+      "options": [
+        "To Geneva.",
+        "To Zurich.",
+        "To Chur.",
+        "To the mountains."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 93,
+        "end": 169
+      }
+    },
+    {
       "id": "ch-b06-transformation-n-1",
       "version": 1,
       "senseIds": [
@@ -2241,7 +2326,7 @@
       "skill": "vocabulary",
       "template": "word_factory",
       "kind": "typed",
-      "prompt": "The ___ of the old mill into a hotel took two years. (a complete change in form or appearance) Starts with \"t\".",
+      "prompt": "The ___ of the old mill into a hotel took two years. (a complete change in form or appearance) Starts with \"transf\".",
       "acceptedAnswers": [
         "transformation"
       ]
@@ -2475,7 +2560,7 @@
       "skill": "vocabulary",
       "template": "word_factory",
       "kind": "typed",
-      "prompt": "Pilots practise in a flight ___ that copies real flying without leaving the ground. (an imitation of a real situation) Starts with \"s\".",
+      "prompt": "Before the storm, engineers ran a computer ___ of the flood to test the dam. (an imitation of a real situation) Starts with \"sim\".",
       "acceptedAnswers": [
         "simulation"
       ]
@@ -2553,7 +2638,7 @@
       "skill": "vocabulary",
       "template": "word_factory",
       "kind": "typed",
-      "prompt": "The old ___ closed the borders, and travellers needed special papers. (a government or system in power) Starts with \"r\".",
+      "prompt": "The old ___ closed the borders, and travellers needed special papers. (a government or system in power) Starts with \"reg\".",
       "acceptedAnswers": [
         "regime"
       ]
@@ -2631,7 +2716,7 @@
       "skill": "vocabulary",
       "template": "word_factory",
       "kind": "typed",
-      "prompt": "Red-and-white paint on a rock is a trail ___ that shows hikers the way. (a sign that shows where something is) Starts with \"m\".",
+      "prompt": "Red-and-white paint on a rock is a trail ___ that shows hikers the way. (a sign that shows where something is) Starts with \"marke\".",
       "acceptedAnswers": [
         "marker"
       ]
@@ -2689,7 +2774,7 @@
       ],
       "correctIndex": 2,
       "evidence": {
-        "start": 117,
+        "start": 54,
         "end": 178
       }
     },
@@ -2709,7 +2794,7 @@
       "skill": "vocabulary",
       "template": "word_factory",
       "kind": "typed",
-      "prompt": "A claim based on observation and experiment, not just theory, is supported by ___ evidence. (based on observation) Starts with \"e\".",
+      "prompt": "A claim based on observation and experiment, not just theory, is supported by ___ evidence. (based on observation) Starts with \"emp\".",
       "acceptedAnswers": [
         "empirical"
       ]
@@ -3314,7 +3399,7 @@
       "correctIndex": 2,
       "evidence": {
         "start": 60,
-        "end": 145
+        "end": 192
       }
     },
     {
@@ -3391,7 +3476,7 @@
       ],
       "correctIndex": 3,
       "evidence": {
-        "start": 154,
+        "start": 51,
         "end": 192
       }
     },
