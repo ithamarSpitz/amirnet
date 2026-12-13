@@ -122,6 +122,13 @@ describe("checkMigrations", () => {
     expect(checkMigrations(make({ [A]: "-- truncate is not used here\nselect 1;" }))).toEqual([]);
   });
 
+  it("reads DO blocks verbatim for tables and destructive statements", () => {
+    const notice = "do $$ begin raise notice $n$ -- $n$; truncate public.t; end $$;";
+    expect(checkMigrations(make({ [A]: notice }))).toHaveLength(1);
+    const table = "do $$ begin create table public.t (id int); end $$;";
+    expect(checkMigrations(make({ [A]: table }))).toHaveLength(1);
+  });
+
   it("ends a SQL-standard body at its semicolon", () => {
     const sql =
       "create function public.f() returns int language sql security definer return 1;\n" +

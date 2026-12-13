@@ -25,10 +25,20 @@ export function exercisesForTask(
   }
   if (taskId.startsWith("check:")) {
     const senseId = taskId.slice("check:".length);
-    const used = new Set(events.filter((e) => e.senseId === senseId).map((e) => e.itemFamilyId));
-    const fresh = exercises.filter((e) => e.senseIds.includes(senseId) && !used.has(e.familyId));
-    const pick = fresh.find((e) => e.evidenceType === "recall") ?? fresh[0];
-    return pick ? [{ exercise: pick, phase: "delayed" }] : [];
+    const own = events.filter((e) => e.senseId === senseId);
+    const seen = new Set(own.map((e) => e.itemFamilyId));
+    // A family whose only answers mastery ignored (aided) can serve a later check: prefer
+    // families never seen, then those never answered unaided.
+    const counted = new Set(own.filter((e) => !e.aided).map((e) => e.itemFamilyId));
+    const forSense = exercises.filter((e) => e.senseIds.includes(senseId));
+    for (const pool of [
+      forSense.filter((e) => !seen.has(e.familyId)),
+      forSense.filter((e) => !counted.has(e.familyId)),
+    ]) {
+      const pick = pool.find((e) => e.evidenceType === "recall") ?? pool[0];
+      if (pick) return [{ exercise: pick, phase: "delayed" }];
+    }
+    return [];
   }
   return [];
 }

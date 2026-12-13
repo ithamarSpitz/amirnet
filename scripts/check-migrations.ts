@@ -61,12 +61,13 @@ export function maskSql(sql: string, keepBodies = false): string {
         i++;
         continue;
       }
+      const close = sql.indexOf(tag[0], i + tag[0].length);
       if (keepBodies) {
-        // Scan the body as code, so a statement inside a DO block or function still counts.
-        i += tag[0].length;
+        // Keep the body verbatim (comment markers inside it included), so a statement in a
+        // DO block, a function or a notice still counts.
+        i = close < 0 ? sql.length : close + tag[0].length;
         continue;
       }
-      const close = sql.indexOf(tag[0], i + tag[0].length);
       const stop = close < 0 ? sql.length : close;
       blank(i + tag[0].length, stop);
       i = close < 0 ? sql.length : close + tag[0].length;
@@ -133,17 +134,18 @@ export function checkMigrations(dir: string): string[] {
 
     const raw = readFileSync(join(dir, file), "utf8");
     const sql = maskSql(raw);
+    // Tables and destructive statements count anywhere outside top-level comments.
+    const full = maskSql(raw, true);
     const rls = new Set<string>();
-    for (const m of sql.matchAll(ENABLE_RLS)) rls.add(identKey(m));
-    for (const m of sql.matchAll(CREATE_TABLE)) {
+    for (const m of full.matchAll(ENABLE_RLS)) rls.add(identKey(m));
+    for (const m of full.matchAll(CREATE_TABLE)) {
       const table = identKey(m);
       if (!rls.has(table)) {
         problems.push(`${file}: table ${table} lacks enable row level security`);
       }
     }
     problems.push(...functionProblems(sql, file));
-    // Destructive statements count anywhere outside comments, DO blocks and strings included.
-    for (const m of maskSql(raw, true).matchAll(FORBIDDEN)) {
+    for (const m of full.matchAll(FORBIDDEN)) {
       problems.push(`${file}: forbidden statement "${m[1]?.toLowerCase().replace(/\s+/g, " ")}"`);
     }
   }
