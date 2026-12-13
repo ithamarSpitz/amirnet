@@ -10,7 +10,7 @@ const IDENT = String.raw`(?:(?:public|"public")\s*\.\s*)?(?:"((?:[^"]|"")+)"|([a
  * dollar-quoted bodies), keeping every index and every delimiter. What is left is SQL code
  * only, so nothing written inside a body or a comment can satisfy or hide a check.
  */
-export function maskSql(sql: string): string {
+export function maskSql(sql: string, keepBodies = false): string {
   const out = sql.split("");
   const blank = (from: number, to: number) => {
     for (let k = from; k < to; k++) if (out[k] !== "\n") out[k] = " ";
@@ -53,12 +53,17 @@ export function maskSql(sql: string): string {
         else if (sql[j] === "'") break;
         else j++;
       }
-      blank(i + 1, Math.min(j, sql.length));
+      if (!keepBodies) blank(i + 1, Math.min(j, sql.length));
       i = j + 1;
     } else if (c === "$" && !/[\w$]/.test(sql[i - 1] ?? "")) {
       const tag = /^\$[A-Za-z_][A-Za-z0-9_]*\$|^\$\$/.exec(sql.slice(i));
       if (!tag) {
         i++;
+        continue;
+      }
+      if (keepBodies) {
+        // Scan the body as code, so a statement inside a DO block or function still counts.
+        i += tag[0].length;
         continue;
       }
       const close = sql.indexOf(tag[0], i + tag[0].length);
@@ -126,7 +131,8 @@ export function checkMigrations(dir: string): string[] {
       versions.set(version, file);
     }
 
-    const sql = maskSql(readFileSync(join(dir, file), "utf8"));
+    const raw = readFileSync(join(dir, file), "utf8");
+    const sql = maskSql(raw);
     const rls = new Set<string>();
     for (const m of sql.matchAll(ENABLE_RLS)) rls.add(identKey(m));
     for (const m of sql.matchAll(CREATE_TABLE)) {
@@ -136,7 +142,8 @@ export function checkMigrations(dir: string): string[] {
       }
     }
     problems.push(...functionProblems(sql, file));
-    for (const m of sql.matchAll(FORBIDDEN)) {
+    // Destructive statements count anywhere outside comments, DO blocks and strings included.
+    for (const m of maskSql(raw, true).matchAll(FORBIDDEN)) {
       problems.push(`${file}: forbidden statement "${m[1]?.toLowerCase().replace(/\s+/g, " ")}"`);
     }
   }

@@ -55,10 +55,24 @@ export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, onDone 
           events.filter((e) => e.senseId === senseId),
           now,
         );
+        const dueAt = ev.nextCheckEarliest;
+        // One play per check per day: a delayed answer given today since the check fell due
+        // (an aided one included, which mastery does not count) used today's check. A later
+        // day's plan may offer it again; an unaided answer already moved the check forward.
+        const answered =
+          dueAt !== null &&
+          events.some(
+            (e) =>
+              e.senseId === senseId &&
+              e.phase === "delayed" &&
+              e.submittedAt.getTime() >= dueAt.getTime() &&
+              localDay(e.submittedAt) === day,
+          );
         const due =
           ev.state === "delayed_due" &&
-          ev.nextCheckEarliest !== null &&
-          now.getTime() >= ev.nextCheckEarliest.getTime();
+          dueAt !== null &&
+          now.getTime() >= dueAt.getTime() &&
+          !answered;
         if (!due) return { status: "ready", planId: plan.id, items: none, source: pack } as const;
       }
       for (const source of [pack, ...fallbackPacks]) {
@@ -200,9 +214,13 @@ export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, onDone 
         operationId,
       });
     } catch (e) {
-      // After a reload the task restarts at its first exercise. One already answered
-      // today keeps its first answer; the learner simply moves on.
-      if (e instanceof StoreError && e.code === "already_answered") return;
+      // Answered already (another tab, or before a reload): the first answer stands. Show no
+      // feedback for this one; reload the task, which no longer offers the answered exercise.
+      if (e instanceof StoreError && e.code === "already_answered") {
+        setIndex(0);
+        setAttempt((n) => n + 1);
+        return new Promise<void>(() => {});
+      }
       throw e;
     }
   }

@@ -114,6 +114,14 @@ describe("checkMigrations", () => {
     expect(checkMigrations(make({ [A]: body }))).toHaveLength(1);
   });
 
+  it("finds destructive statements inside DO blocks and dynamic SQL", () => {
+    const doBlock = "do $$ begin truncate public.t; end $$;";
+    expect(checkMigrations(make({ [A]: doBlock }))).toHaveLength(1);
+    const dynamic = "do $$ begin execute 'drop table public.t'; end $$;";
+    expect(checkMigrations(make({ [A]: dynamic }))).toHaveLength(1);
+    expect(checkMigrations(make({ [A]: "-- truncate is not used here\nselect 1;" }))).toEqual([]);
+  });
+
   it("ends a SQL-standard body at its semicolon", () => {
     const sql =
       "create function public.f() returns int language sql security definer return 1;\n" +

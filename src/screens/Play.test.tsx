@@ -1,4 +1,6 @@
 // @vitest-environment jsdom
+import { recordAnswer } from "../learning/attempt.ts";
+import { exercisesForTask } from "../learning/taskExercises.ts";
 import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { loadSamplePack } from "../content/samplePack.ts";
@@ -141,5 +143,30 @@ describe("Play after a reload of a learning task", () => {
     await screen.findByText(t("play.complete"));
     expect(submit).toHaveBeenCalledTimes(2);
     expect(await taskStatus(store)).toBe("done");
+  });
+});
+
+describe("Play when another tab answered first", () => {
+  it("shows no feedback for the rejected answer and moves to the next exercise", async () => {
+    const store = await makeStore();
+    render(<Play store={store} pack={pack} taskId={TASK} onDone={() => {}} />);
+    await screen.findByText(t("games.start"));
+    const first = exercisesForTask(TASK, pack.exercises, [])[0]!;
+    await recordAnswer(store, {
+      taskId: TASK,
+      attemptOrdinal: 1,
+      exercise: first.exercise,
+      phase: "initial",
+      response: { kind: "choice", index: 0 },
+      confidence: "knew",
+      aided: false,
+      operationId: crypto.randomUUID(),
+    });
+    await answerChoice();
+    await screen.findByLabelText(t("games.typed.label")).catch(async () => {
+      fireEvent.click(await screen.findByText(t("games.start")));
+      await screen.findByLabelText(t("games.typed.label"));
+    });
+    expect(screen.queryByText(t("games.continue"))).toBeNull();
   });
 });
