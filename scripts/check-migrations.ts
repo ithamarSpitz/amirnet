@@ -5,15 +5,40 @@ import { fileURLToPath } from "node:url";
 const NAME = /^\d{14}_[a-z0-9_]+\.sql$/;
 const IDENT = String.raw`(?:(?:public|"public")\s*\.\s*)?(?:"((?:[^"]|"")+)"|([a-z_][a-z0-9_$]*))`;
 
-/** Index of the first semicolon outside single-quoted strings ('' escapes a quote), or -1. */
-function semiOutsideQuotes(text: string): number {
-  let quoted = false;
-  for (let i = 0; i < text.length; i++) {
-    const c = text[i];
-    if (c === "'") quoted = !quoted;
-    else if (c === ";" && !quoted) return i;
+/**
+ * Blank the contents of single-quoted strings (keeping every index), so neither a semicolon
+ * nor a `set search_path` inside a string body counts. `''` stays inside a string; in an
+ * escape string (E'...') a backslash also escapes the next character.
+ */
+function maskStrings(text: string): string {
+  const out = text.split("");
+  let i = 0;
+  while (i < text.length) {
+    if (text[i] !== "'") {
+      i++;
+      continue;
+    }
+    const escapes = i > 0 && /[eE]/.test(text[i - 1] ?? "") && !/[\w$]/.test(text[i - 2] ?? "");
+    let j = i + 1;
+    for (; j < text.length; j++) {
+      const c = text[j];
+      if (escapes && c === "\\") {
+        out[j] = " ";
+        if (j + 1 < text.length) out[j + 1] = " ";
+        j++;
+      } else if (c === "'" && text[j + 1] === "'") {
+        out[j] = " ";
+        out[j + 1] = " ";
+        j++;
+      } else if (c === "'") {
+        break;
+      } else {
+        out[j] = " ";
+      }
+    }
+    i = j + 1;
   }
-  return -1;
+  return out.join("");
 }
 
 // Quoted identifiers keep their case; unquoted ones fold to lower case, as in Postgres.
@@ -42,28 +67,29 @@ function functionProblems(sql: string, file: string): string[] {
   for (const [i, start] of starts.entries()) {
     // Never read past the next function, so one function cannot borrow another's settings.
     const rest = sql.slice(start, starts[i + 1] ?? sql.length);
-    // A body without dollar quotes (SQL-standard) ends at its first semicolon.
-    const firstSemi = semiOutsideQuotes(rest);
+    // A body without dollar quotes (SQL-standard) ends at its first semicolon outside strings.
     const tag = DOLLAR_TAG.exec(rest);
-    const open = tag && (firstSemi < 0 || tag.index < firstSemi) ? tag : null;
+    const beforeTag = maskStrings(tag ? rest.slice(0, tag.index) : rest);
+    const open = tag && !beforeTag.includes(";") ? tag : null;
     let header: string;
     let trailer = "";
     if (open) {
-      header = rest.slice(0, open.index);
+      header = beforeTag;
       const afterOpen = rest.slice(open.index + open[0].length);
       const close = afterOpen.indexOf(open[0]);
       if (close >= 0) {
-        const after = afterOpen.slice(close + open[0].length);
-        const semi = semiOutsideQuotes(after);
+        const after = maskStrings(afterOpen.slice(close + open[0].length));
+        const semi = after.indexOf(";");
         trailer = semi >= 0 ? after.slice(0, semi) : after;
       }
     } else {
-      const semi = semiOutsideQuotes(rest);
-      header = semi >= 0 ? rest.slice(0, semi) : rest;
+      const masked = maskStrings(rest);
+      const semi = masked.indexOf(";");
+      header = semi >= 0 ? masked.slice(0, semi) : masked;
     }
     const decl = `${header} ${trailer}`;
     if (/\bsecurity\s+definer\b/i.test(decl) && !/\bset\s+search_path\b/i.test(decl)) {
-      const name = /function\s+([\w."]+)/i.exec(header)?.[1] ?? "?";
+      const name = /function\s+([\w."]+)/i.exec(rest)?.[1] ?? "?";
       problems.push(`${file}: security definer function ${name} lacks set search_path`);
     }
   }

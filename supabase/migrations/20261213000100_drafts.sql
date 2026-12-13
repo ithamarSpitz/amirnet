@@ -195,6 +195,11 @@ begin
   end if;
   insert into public.draft_versions (draft_id, version, iv, ciphertext, saved_at)
     values (p_draft_id, p_version, v_iv, v_ct, v_saved);
+  -- The insert may have waited on a table lock; a save that finishes after expiry is
+  -- undone (raising rolls the insert back), so success is never reported past expiry.
+  if public.draft_now() >= (select d.expires_at from public.drafts d where d.id = p_draft_id) then
+    raise exception 'expired' using errcode = 'P0001';
+  end if;
   return v_saved;
 end;
 $$;

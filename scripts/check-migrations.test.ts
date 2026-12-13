@@ -89,6 +89,18 @@ describe("checkMigrations", () => {
     expect(checkMigrations(make({ [A]: t }))).toEqual([]);
   });
 
+  it("ignores semicolons and search_path inside escape strings and quoted bodies", () => {
+    const esc =
+      "create function public.f() returns text language sql as E'select \\'; x' security definer;";
+    expect(checkMigrations(make({ [A]: esc }))).toHaveLength(1);
+    const inBody =
+      "create function public.g() returns void language sql security definer as 'set search_path = public';";
+    expect(checkMigrations(make({ [A]: inBody }))).toHaveLength(1);
+    const ok =
+      "create function public.h() returns void language sql security definer set search_path = public as 'select 1; select 2';";
+    expect(checkMigrations(make({ [A]: ok }))).toEqual([]);
+  });
+
   it("ends a SQL-standard body at its semicolon", () => {
     const sql =
       "create function public.f() returns int language sql security definer return 1;\n" +

@@ -145,8 +145,13 @@ describe("expiry", () => {
   it("denies everything from expires_at exactly and works one second earlier", async () => {
     const d = await start(a, "exp");
     await save(a, d.draft_id, 1);
-    const exp = d.expires_at.toISOString();
-    const before = new Date(d.expires_at.getTime() - 1000).toISOString();
+    // Take expires_at from PostgreSQL as text: a JavaScript Date drops the microseconds.
+    const [row] = await t.asAdmin<{ exp: string; before: string }>(
+      `select expires_at::text as exp, (expires_at - interval '1 second')::text as before
+         from public.drafts where id = '${d.draft_id}'`,
+    );
+    const exp = row!.exp;
+    const before = row!.before;
     try {
       await setNow(before);
       await getKey(a, d.draft_id);

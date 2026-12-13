@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-import { cleanup, fireEvent, render, screen } from "@testing-library/react";
+import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { loadSamplePack } from "../content/samplePack.ts";
 import { createMemoryStore } from "../data/memoryStore.ts";
@@ -90,5 +90,39 @@ describe("Play", () => {
     fireEvent.click(await screen.findByText(t("games.continue")));
     await screen.findByText(t("play.complete"));
     expect(await taskStatus(store)).toBe("done");
+  });
+});
+
+describe("Play after a reload", () => {
+  it("completes a delayed check already answered today when no fresh family is left", async () => {
+    const sense = pack.exercises.find((e) => e.id.length > 0)!.senseIds[0]!;
+    const task = `check:${sense}`;
+    const store = await makeStore([task]);
+    const own = pack.exercises.filter((e) => e.senseIds.includes(sense));
+    for (const ex of own) {
+      const opportunityId = await store.allocateOpportunity({
+        taskSlotId: `${task}|${ex.id}`,
+        attemptOrdinal: 1,
+        itemId: ex.id,
+        itemVersion: ex.version,
+        evidenceType: ex.evidenceType,
+        phase: "delayed",
+        familyId: ex.familyId,
+        senseIds: ex.senseIds,
+      });
+      await store.submitAttempt({
+        opportunityId,
+        operationId: crypto.randomUUID(),
+        outcome: "correct",
+        confidence: null,
+        aided: false,
+      });
+    }
+    render(<Play store={store} pack={pack} taskId={task} onDone={() => {}} />);
+    await waitFor(async () => {
+      const plan = await store.getPlan("2027-01-10");
+      expect(plan?.tasks.find((x) => x.taskId === task)?.status).toBe("done");
+    });
+    expect(screen.queryByText(t("play.missing"))).toBeNull();
   });
 });

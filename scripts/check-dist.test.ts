@@ -93,6 +93,16 @@ describe("checkDist", () => {
     expect(checkDist(dir, BASE)).not.toEqual([]);
   });
 
+  it("fails a Supabase secret key and passes a publishable one", () => {
+    const bad = makeDist(undefined, { "assets/x.js": `var k="sb_secret_abcdefgh123"` });
+    expect(checkDist(bad, BASE).some((p) => p.includes("sb_secret_"))).toBe(true);
+    const ok = makeDist(undefined, { "assets/x.js": `var k="sb_publishable_abc123"` });
+    // supabase-js itself names the prefix; that literal alone is not a key.
+    const lib = makeDist(undefined, { "assets/x.js": "e.startsWith(`sb_secret_`)" });
+    expect(checkDist(lib, BASE)).toEqual([]);
+    expect(checkDist(ok, BASE)).toEqual([]);
+  });
+
   it("fails an env file", () => {
     const dir = makeDist(undefined, { "assets/x.js": "1", ".env.local": "A=1" });
     expect(checkDist(dir, BASE)).not.toEqual([]);

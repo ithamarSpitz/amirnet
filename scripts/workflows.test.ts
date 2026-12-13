@@ -91,8 +91,11 @@ describe("deploy.yml", () => {
   });
 
   it("uses public repository variables for the build", () => {
-    expect(deploy).toContain("${{ vars.VITE_SUPABASE_URL }}");
-    expect(deploy).toContain("${{ vars.VITE_SUPABASE_ANON_KEY }}");
+    // The build step itself, not only the preflight check, must receive both variables.
+    const build = /- run: npm run build\n\s+env:\n((?:\s{10,}.*\n)+)/.exec(deploy)?.[1] ?? "";
+    expect(build).toContain("VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}");
+    expect(build).toContain("VITE_SUPABASE_ANON_KEY: ${{ vars.VITE_SUPABASE_ANON_KEY }}");
+    expect(deploy).toContain('test -n "$VITE_SUPABASE_URL" && test -n "$VITE_SUPABASE_ANON_KEY"');
   });
 
   it("has the pages permissions, concurrency and jobs", () => {

@@ -48,6 +48,18 @@ export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, onDone 
         const items = exercisesForTask(taskId, source.exercises, events);
         if (items.length > 0) return { status: "ready", planId: plan.id, items, source } as const;
       }
+      // A delayed check answered today, then reloaded before Continue: its family is used,
+      // so nothing is left to pick. The answer stands; only the task needs completing.
+      if (taskId.startsWith("check:")) {
+        const senseId = taskId.slice("check:".length);
+        const answeredToday = events.some(
+          (e) => e.senseId === senseId && e.phase === "delayed" && localDay(e.submittedAt) === day,
+        );
+        if (answeredToday) {
+          const none: TaskExercise[] = [];
+          return { status: "ready", planId: plan.id, items: none, source: pack } as const;
+        }
+      }
       return { status: "missing" } as const;
     })().then(
       (l) => {

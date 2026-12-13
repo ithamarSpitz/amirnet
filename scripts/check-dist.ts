@@ -77,6 +77,10 @@ export function checkDist(distDir: string, base: string): string[] {
     if (content.includes("service_role")) {
       problems.push(`${rel}: contains service_role`);
     }
+    // Supabase's newer secret API keys must never ship; publishable keys (sb_publishable_) may.
+    if (/sb_secret_[A-Za-z0-9_-]{8,}/.test(content)) {
+      problems.push(`${rel}: contains a Supabase secret key (sb_secret_)`);
+    }
     for (const token of content.match(JWT) ?? []) {
       if (isServiceRoleJwt(token)) {
         problems.push(`${rel}: contains a service_role JWT`);
