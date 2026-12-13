@@ -61,6 +61,11 @@ ids of this batch.
    add new ids. Keep `review_status` `"pending_cross_provider"`; the operator flips it
    after the re-review.
 
+5. The first Codex finding (suitcase ids `ch-b06-m1-1`, `ch-b06-m2-1` and `ch-b06-m3-1` omit a
+   sense id) is waived: the story file refers to these ids and Decision 4 forbids renaming
+   them. Ids are opaque keys; leave the three exercises and their ids unchanged, and say so
+   in the report. The waiver is recorded in `docs/brief-checks.md` for the re-review.
+
 ## Acceptance criteria
 
 1. Every finding in Decision 1 is fixed or, for a second sense, explained in the report.
