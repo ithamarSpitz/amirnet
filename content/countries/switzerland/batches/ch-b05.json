@@ -379,7 +379,7 @@
       "prompt": "Which sentence shows that the café was empty?",
       "options": [
         "Every table was taken by tourists.",
-        "Nobody was sitting at any of the tables.",
+        "There was not a single person inside the café.",
         "The tables were very small.",
         "The waiter was friendly."
       ],
@@ -1366,10 +1366,9 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "On 1 August the Swiss ___ their national day with fireworks. (verb, starts with c: to do something enjoyable on a special day)",
+      "prompt": "Every year on 1 August the Swiss ___ their national day with fireworks. (verb, starts with c: to do something enjoyable on a special day)",
       "acceptedAnswers": [
-        "celebrate",
-        "celebrated"
+        "celebrate"
       ]
     },
     {
@@ -1489,7 +1488,7 @@
       "options": [
         "He had lost his map.",
         "He saw a rare animal.",
-        "He was tired and breathing hard after the climb.",
+        "He was tired and breathing hard on the steep path.",
         "His sister was angry."
       ],
       "correctIndex": 2,
@@ -1767,7 +1766,7 @@
       "skill": "vocabulary",
       "template": "word_factory",
       "kind": "typed",
-      "prompt": "At the museum, a poster explained ___ reproduction in flowering plants. (adjective, starts with s: involving two parents)",
+      "prompt": "At the museum, a poster explained ___ reproduction in flowering plants. (adjective, starts with s: made when a male cell and a female cell join)",
       "acceptedAnswers": [
         "sexual"
       ]
@@ -1788,10 +1787,10 @@
       "skill": "reading",
       "template": "archive",
       "kind": "choice",
-      "passage": "The museum's garden room had a display about sexual reproduction in plants. It showed how pollen from one flower reaches another flower, so that seeds can grow. A guide said that many plants use bees for this.",
+      "passage": "The museum's garden room had a display about sexual reproduction in plants. It showed how pollen, which holds male cells, reaches the female part of a flower, so that seeds can grow. A guide said that many plants use bees for this.",
       "prompt": "What does sexual reproduction mean in this display?",
       "options": [
-        "making new plants with the help of two parents",
+        "making new plants when a male cell and a female cell join",
         "cleaning old flowers after the rain",
         "keeping plants warm in winter",
         "measuring how tall a plant is"
@@ -1799,7 +1798,7 @@
       "correctIndex": 0,
       "evidence": {
         "start": 0,
-        "end": 160
+        "end": 182
       }
     },
     {
@@ -1819,7 +1818,7 @@
       "template": "cafe",
       "kind": "choice",
       "passage": null,
-      "prompt": "Which word completes the biology sentence: \"The chapter compares reproduction with one parent and ___ reproduction with two parents\"?",
+      "prompt": "Which word completes the biology sentence: \"When a male cell and a female cell join to make a seed, this is called ___ reproduction\"?",
       "options": [
         "sexual",
         "empty",
