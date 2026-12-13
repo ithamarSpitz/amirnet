@@ -265,3 +265,34 @@ sprints:
         file: tasks/sprint-07-simulations/09-sim-wiring.md
         stage: 5
         depends_on: [S07-T2, S07-T7, S07-T8]
+  sprint-07b-review-fixes:
+    name: Review fixes - Codex cross-provider findings on the Switzerland batches and bank-v1
+    tasks:
+      S07B-T1:
+        file: tasks/sprint-07b-review-fixes/01-fix-ch-b01.md
+        stage: 1
+        depends_on: []
+      S07B-T2:
+        file: tasks/sprint-07b-review-fixes/02-fix-ch-b02.md
+        stage: 1
+        depends_on: []
+      S07B-T3:
+        file: tasks/sprint-07b-review-fixes/03-fix-ch-b03.md
+        stage: 1
+        depends_on: []
+      S07B-T4:
+        file: tasks/sprint-07b-review-fixes/04-fix-ch-b04.md
+        stage: 1
+        depends_on: []
+      S07B-T5:
+        file: tasks/sprint-07b-review-fixes/05-fix-ch-b05.md
+        stage: 1
+        depends_on: []
+      S07B-T6:
+        file: tasks/sprint-07b-review-fixes/06-fix-ch-b06.md
+        stage: 1
+        depends_on: []
+      S07B-T7:
+        file: tasks/sprint-07b-review-fixes/07-fix-bank-v1.md
+        stage: 1
+        depends_on: []
