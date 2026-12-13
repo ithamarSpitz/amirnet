@@ -145,7 +145,8 @@
       "lemma": "provision",
       "status": "included",
       "senseIds": [
-        "provision-n"
+        "provision-n",
+        "provision-n-2"
       ]
     },
     {
@@ -307,6 +308,12 @@
       "example": "The hut's provision of hot meals helps tired walkers."
     },
     {
+      "id": "provision-n-2",
+      "lemma": "provision",
+      "pos": "noun",
+      "example": "The rental agreement includes a provision that protects the old house from damage."
+    },
+    {
       "id": "concentrate-v",
       "lemma": "concentrate",
       "pos": "verb",
@@ -409,7 +416,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The tiny, perfect watches in the workshop ___ every visitor. (a verb starting with am, present tense)",
+      "prompt": "The tiny, perfect watches in the workshop ___ every visitor by causing great surprise. (a verb starting with ama, present tense)",
       "acceptedAnswers": [
         "amaze"
       ]
@@ -460,7 +467,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (starts with d): a small machine or tool made for one job, such as a phone, is a ___.",
+      "prompt": "Type the word (starts with dev): a small machine or tool made for one job, such as a phone, is a ___.",
       "acceptedAnswers": [
         "device"
       ]
@@ -481,7 +488,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "She put the electronic ___ in her bag before the train left. (starts with d, singular)",
+      "prompt": "She put the electronic measuring ___ in her bag before the train left. (starts with dev; singular; a machine or tool made for a particular job)",
       "acceptedAnswers": [
         "device"
       ]
@@ -529,7 +536,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (starts with b): the moment when a baby comes into the world is its ___.",
+      "prompt": "Type the word (starts with bir): the moment when a baby comes into the world is its ___.",
       "acceptedAnswers": [
         "birth"
       ]
@@ -550,7 +557,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The museum has a letter written on the day of his ___ in 1790. (starts with b)",
+      "prompt": "The museum has a letter written on the day of his ___ in 1790. (starts with bir; the event of being born)",
       "acceptedAnswers": [
         "birth"
       ]
@@ -601,7 +608,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (starts with f): a large area covered with trees is a ___.",
+      "prompt": "Type the word (starts with fore): a large area covered with trees is a ___.",
       "acceptedAnswers": [
         "forest"
       ]
@@ -622,7 +629,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Deer and foxes live in the ___ above the village. (starts with f)",
+      "prompt": "Deer and foxes live in the ___ above the village. (starts with fore; a large area of trees)",
       "acceptedAnswers": [
         "forest",
         "forests"
@@ -671,7 +678,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (starts with l): a small piece of paper on a product that gives information about it is a ___.",
+      "prompt": "Type the word (starts with lab): a small piece of paper on a product that gives information about it is a ___.",
       "acceptedAnswers": [
         "label"
       ]
@@ -692,7 +699,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Check the ___ on the jam jar: it says the jam contains no sugar. (starts with l, singular)",
+      "prompt": "Check the ___ on the jam jar: it says the jam contains no sugar. (starts with lab; singular; a piece of paper giving product information)",
       "acceptedAnswers": [
         "label"
       ]
@@ -740,7 +747,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (starts with r): the part of a plant that grows under the ground and takes in water is the ___.",
+      "prompt": "Type the word (starts with roo): the part of a plant that grows under the ground and takes in water is the ___.",
       "acceptedAnswers": [
         "root"
       ]
@@ -761,7 +768,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Strong ___ held the old tree on the steep hill. (starts with r, plural)",
+      "prompt": "Strong ___ held the old tree on the steep hill. (starts with roo; plural; the parts of a plant that absorb water from the soil)",
       "acceptedAnswers": [
         "roots"
       ]
@@ -812,7 +819,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (starts with f): a building where workers and machines make goods is a ___.",
+      "prompt": "Type the word (starts with fact): a building where workers and machines make goods is a ___.",
       "acceptedAnswers": [
         "factory"
       ]
@@ -833,7 +840,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "He works in a watch ___ near Geneva. (starts with f)",
+      "prompt": "He works in a watch ___ near Geneva. (starts with fact; a building where goods are made)",
       "acceptedAnswers": [
         "factory"
       ]
@@ -881,7 +888,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (starts with e): money that you spend on something, such as food or travel, is an ___.",
+      "prompt": "Type the word (starts with expe and ends with nse): money that you spend on something, such as food or travel, is an ___.",
       "acceptedAnswers": [
         "expense"
       ]
@@ -902,7 +909,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The cost of the ticket was a big ___ for the students. (starts with e, singular)",
+      "prompt": "The cost of the ticket was a big ___ for the students. (starts with expe and ends with nse; singular)",
       "acceptedAnswers": [
         "expense"
       ]
@@ -950,7 +957,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (starts with ch): a television or radio station that you can switch to is a ___.",
+      "prompt": "Type the word (starts with chan): a television or radio station that you can switch to is a ___.",
       "acceptedAnswers": [
         "channel"
       ]
@@ -971,7 +978,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The remote control lets you change the ___ on the TV. (starts with ch)",
+      "prompt": "The remote control lets you change the ___ on the TV. (starts with chan; a television station)",
       "acceptedAnswers": [
         "channel",
         "channels"
@@ -1023,7 +1030,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (starts with ch): a long, narrow passage along which water flows is a ___.",
+      "prompt": "Type the word (starts with chan): a long, narrow passage along which water flows is a ___.",
       "acceptedAnswers": [
         "channel"
       ]
@@ -1044,7 +1051,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The farmers dug a ___ to carry water from the stream to their fields. (starts with ch)",
+      "prompt": "The farmers dug a ___ to carry water from the stream to their fields. (starts with chan; a narrow passage for water)",
       "acceptedAnswers": [
         "channel"
       ]
@@ -1116,7 +1123,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The police will ___ why the mountain train stopped. (a verb starting with inv)",
+      "prompt": "The police will ___ why the mountain train stopped. (a verb starting with inv; to examine something to discover the facts)",
       "acceptedAnswers": [
         "investigate"
       ]
@@ -1185,7 +1192,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "On the owner's ___, we ate at the small café by the lake. (starts with rec, singular)",
+      "prompt": "On the owner's ___, we ate at the small café by the lake. (starts with recom; singular; advice about what to choose)",
       "acceptedAnswers": [
         "recommendation"
       ]
@@ -1233,7 +1240,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (starts with r): a person's or thing's position in a list from best to worst is its ___.",
+      "prompt": "Type the four-letter word (starts with ran): a person's or thing's position in a list from best to worst is its ___.",
       "acceptedAnswers": [
         "rank"
       ]
@@ -1254,7 +1261,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Her ___ among the best skiers in the country is third. (four letters, starts with r, singular)",
+      "prompt": "Her ___ among the best skiers in the country is third. (four letters, starts with ran; singular; a position in a list from best to worst)",
       "acceptedAnswers": [
         "rank"
       ]
@@ -1302,7 +1309,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (starts with t): something that is normal and has the usual features of its kind is ___.",
+      "prompt": "Type the word (starts with typ): something that is normal and has the usual features of its kind is ___.",
       "acceptedAnswers": [
         "typical"
       ]
@@ -1323,7 +1330,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Cheese and bread are a ___ breakfast in the village. (adjective starting with t)",
+      "prompt": "Cold mornings are ___ of this valley in spring. (adjective starting with typ; followed by 'of', it means characteristic)",
       "acceptedAnswers": [
         "typical"
       ]
@@ -1392,7 +1399,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The sun rises in the east and sets in the ___. (starts with w)",
+      "prompt": "The sun rises in the east and sets in the ___. (starts with w; the compass direction opposite east)",
       "acceptedAnswers": [
         "west"
       ]
@@ -1440,7 +1447,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (starts with fr): a person who is kind and pleasant to others is ___.",
+      "prompt": "Type the word (starts with frie): a person who is kind and pleasant to others is ___.",
       "acceptedAnswers": [
         "friendly"
       ]
@@ -1461,7 +1468,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The ___ guide smiled and helped us with our bags. (adjective starting with fr)",
+      "prompt": "The ___ guide smiled and helped us with our bags. (adjective starting with frie; kind and pleasant)",
       "acceptedAnswers": [
         "friendly"
       ]
@@ -1533,7 +1540,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Only ___ may park in front of the old houses. (starts with res, plural)",
+      "prompt": "Only ___ may park in front of the old houses. (starts with res; plural; people who live in this area)",
       "acceptedAnswers": [
         "residents"
       ]
@@ -1584,7 +1591,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (starts with pro): the act of supplying something that people need, such as water, is the ___ of it.",
+      "prompt": "Type the word (starts with prov and ends with ion): the act of supplying something that people need, such as water, is the ___ of it.",
       "acceptedAnswers": [
         "provision"
       ]
@@ -1605,7 +1612,76 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The council is responsible for the ___ of clean water to every house. (starts with pro, singular)",
+      "prompt": "The council is responsible for the ___ of clean water to every house. (starts with prov and ends with ion; singular; the act of supplying something needed)",
+      "acceptedAnswers": [
+        "provision"
+      ]
+    },
+    {
+      "id": "ch-b02-provision-n-2-1",
+      "version": 1,
+      "familyId": "provision-n-2-f1",
+      "senseIds": [
+        "provision-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The rental agreement contains a provision requiring guests to close the gate. What is a provision here?",
+      "options": [
+        "A clause that states a rule",
+        "A supply of food for the guests",
+        "A receipt showing that rent was paid",
+        "A friendly spoken greeting"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-b02-provision-n-2-2",
+      "version": 1,
+      "familyId": "provision-n-2-f2",
+      "senseIds": [
+        "provision-n-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with prov and ends with ion): a clause in a law or agreement that states a particular rule is a ___.",
+      "acceptedAnswers": [
+        "provision"
+      ]
+    },
+    {
+      "id": "ch-b02-provision-n-2-3",
+      "version": 1,
+      "familyId": "provision-n-2-f3",
+      "senseIds": [
+        "provision-n-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Under a ___ in the agreement, visitors must not damage the historic rooms. (starts with prov and ends with ion; a clause stating a rule)",
       "acceptedAnswers": [
         "provision"
       ]
@@ -1674,7 +1750,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Please be quiet so that I can ___ on my map. (a verb starting with con)",
+      "prompt": "Please be quiet so that I can ___ on my map. (a verb starting with conc; to focus all my attention)",
       "acceptedAnswers": [
         "concentrate"
       ]
@@ -1722,7 +1798,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (starts with p): when there is more than you need, you say there is ___ of it.",
+      "prompt": "Type the word (starts with plen): when there is more than you need, you say there is ___ of it.",
       "acceptedAnswers": [
         "plenty"
       ]
@@ -1743,7 +1819,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The market had ___ of fresh fruit, so nobody went hungry. (starts with p)",
+      "prompt": "The market had ___ of fresh fruit, so nobody went hungry. (starts with plen; more than enough)",
       "acceptedAnswers": [
         "plenty"
       ]
@@ -1812,7 +1888,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The company will ___ its watches to Japan next year. (a verb starting with ex)",
+      "prompt": "The company will ___ its watches to Japan next year. (a verb starting with exp; to sell goods to another country)",
       "acceptedAnswers": [
         "export"
       ]
@@ -1929,7 +2005,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (starts with str): if you believe something very much, you believe it ___.",
+      "prompt": "Type the word (starts with stron): if you believe something very much, you believe it ___.",
       "acceptedAnswers": [
         "strongly"
       ]
@@ -1950,7 +2026,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The wind blew ___ across the lake, and the boats rocked. (adverb starting with str)",
+      "prompt": "The guide ___ advised us not to cross the lake because she was firmly convinced it was unsafe. (adverb starting with stron, meaning firmly)",
       "acceptedAnswers": [
         "strongly"
       ]
@@ -2001,7 +2077,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (starts with b): a structure that lets people cross a river is a ___.",
+      "prompt": "Type the word (starts with bri): a structure that lets people cross a river is a ___.",
       "acceptedAnswers": [
         "bridge"
       ]
@@ -2022,7 +2098,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "We crossed the old stone ___ over the river on foot. (starts with b)",
+      "prompt": "We crossed the old stone ___ over the river on foot. (starts with bri; a structure built across a river so people can cross)",
       "acceptedAnswers": [
         "bridge"
       ]
