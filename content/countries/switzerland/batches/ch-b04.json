@@ -48,7 +48,8 @@
       "lemma": "odd",
       "status": "included",
       "senseIds": [
-        "odd-adj"
+        "odd-adj",
+        "odd-adj-2"
       ]
     },
     {
@@ -170,7 +171,8 @@
       "lemma": "permit",
       "status": "included",
       "senseIds": [
-        "permit-v"
+        "permit-v",
+        "permit-n-2"
       ]
     },
     {
@@ -220,6 +222,12 @@
       "lemma": "odd",
       "pos": "adjective",
       "example": "It is odd that the village has no clock."
+    },
+    {
+      "id": "odd-adj-2",
+      "lemma": "odd",
+      "pos": "adjective",
+      "example": "The journal's route uses odd page numbers such as three, five, and seven."
     },
     {
       "id": "approve-v",
@@ -322,6 +330,12 @@
       "lemma": "permit",
       "pos": "verb",
       "example": "The museum does not permit visitors to touch the clocks."
+    },
+    {
+      "id": "permit-n-2",
+      "lemma": "permit",
+      "pos": "noun",
+      "example": "The hikers obtained a permit from the park office before camping overnight."
     },
     {
       "id": "seriously-adv",
@@ -692,6 +706,78 @@
       "evidence": null
     },
     {
+      "id": "ch-b04-odd-adj-2-1",
+      "version": 1,
+      "familyId": "odd-adj-2-f1",
+      "senseIds": [
+        "odd-adj-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Seven is an ___ number because it cannot be divided evenly by two. (starts with o)",
+      "acceptedAnswers": [
+        "odd"
+      ]
+    },
+    {
+      "id": "ch-b04-odd-adj-2-2",
+      "version": 1,
+      "familyId": "odd-adj-2-f2",
+      "senseIds": [
+        "odd-adj-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The guide marked every ___ page number: 1, 3, 5, and 7. (starts with o, not divisible by two)",
+      "acceptedAnswers": [
+        "odd"
+      ]
+    },
+    {
+      "id": "ch-b04-odd-adj-2-3",
+      "version": 1,
+      "familyId": "odd-adj-2-f3",
+      "senseIds": [
+        "odd-adj-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The traveller wrote clues only on pages with odd numbers. She chose page 17 because it cannot be divided evenly by two.",
+      "prompt": "Why is 17 an odd number?",
+      "options": [
+        "It is greater than ten.",
+        "It cannot be divided evenly by two.",
+        "It appears beside a drawing.",
+        "It is the final page in the journal."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 58,
+        "end": 119
+      }
+    },
+    {
       "id": "ch-b04-approve-v-1",
       "version": 1,
       "familyId": "approve-v-f1",
@@ -797,7 +883,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "She must pay back the ___ within two years. (starts with l)",
+      "prompt": "She must repay this bank ___ within two years. (starts with lo, borrowed money)",
       "acceptedAnswers": [
         "loan"
       ]
@@ -1199,7 +1285,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "In ___ with the old train, the new one is much faster. (starts with c)",
+      "prompt": "In ___ with the old train, the new one is much faster. (starts with comp, an examination of similarities or differences)",
       "acceptedAnswers": [
         "comparison"
       ]
@@ -1885,6 +1971,78 @@
       "evidence": null
     },
     {
+      "id": "ch-b04-permit-n-2-1",
+      "version": 1,
+      "familyId": "permit-n-2-f1",
+      "senseIds": [
+        "permit-n-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The hikers obtained a ___ from the park office before camping overnight. (starts with pe, an official authorization document)",
+      "acceptedAnswers": [
+        "permit"
+      ]
+    },
+    {
+      "id": "ch-b04-permit-n-2-2",
+      "version": 1,
+      "familyId": "permit-n-2-f2",
+      "senseIds": [
+        "permit-n-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Please show your parking ___ at the village office. (starts with per, a document giving official permission)",
+      "acceptedAnswers": [
+        "permit"
+      ]
+    },
+    {
+      "id": "ch-b04-permit-n-2-3",
+      "version": 1,
+      "familyId": "permit-n-2-f3",
+      "senseIds": [
+        "permit-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Camping near the glacier is restricted. At the park office, the ranger issued us a permit that allowed us to camp there for one night.",
+      "prompt": "What did the permit allow the travellers to do?",
+      "options": [
+        "Camp near the glacier for one night.",
+        "Enter every mountain hut for free.",
+        "Drive a car across the glacier.",
+        "Stay in the park for one month."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 40,
+        "end": 134
+      }
+    },
+    {
       "id": "ch-b04-seriously-adv-1",
       "version": 1,
       "familyId": "seriously-adv-f1",
@@ -1969,7 +2127,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "In the high meadows, ___ flowers grow without any help from people. (starts with w)",
+      "prompt": "In the high meadows, ___ flowers grow naturally without being planted. (starts with wi, growing in nature rather than cultivated)",
       "acceptedAnswers": [
         "wild"
       ]
