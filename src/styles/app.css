@@ -71,3 +71,259 @@ textarea {
 [dir="ltr"] {
   text-align: left;
 }
+
+/* ---- Visual layer (2026-12-13): semantic elements only, RTL-aware ---- */
+:root {
+  --surface: #f5f7fa;
+  --card: #ffffff;
+  --line: #d4d9e1;
+  --accent-dark: #084a8c;
+  --accent-soft: #e8f1fb;
+  --danger: #a4161a;
+  --danger-soft: #fdecec;
+  --ok: #1d6b35;
+  --radius: 10px;
+  --shadow: 0 1px 2px rgb(16 24 40 / 6%), 0 1px 3px rgb(16 24 40 / 10%);
+}
+
+body {
+  background: var(--surface);
+}
+
+main {
+  max-width: 56rem;
+  margin-inline: auto;
+  padding: 1rem;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.25;
+  margin-block: 0 0.75rem;
+}
+
+h1 {
+  font-size: 1.6rem;
+}
+
+h2 {
+  font-size: 1.25rem;
+}
+
+p {
+  margin-block: 0 0.75rem;
+}
+
+/* App header and navigation */
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+  padding-block-end: 0.75rem;
+  margin-block-end: 1rem;
+  border-block-end: 1px solid var(--line);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.35rem;
+  color: var(--accent-dark);
+}
+
+header nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  flex: 1 1 auto;
+}
+
+header nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: 0.75rem;
+  border-radius: 999px;
+  color: var(--fg);
+  text-decoration: none;
+}
+
+header nav a:hover,
+header nav a[aria-current="page"] {
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+}
+
+/* Cards: forms and sections read as panels */
+form,
+section,
+fieldset {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.25rem;
+  margin-block: 0 1rem;
+}
+
+section section,
+form section,
+section form,
+fieldset fieldset {
+  box-shadow: none;
+  padding: 0.75rem;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-width: 32rem;
+}
+
+legend {
+  font-weight: 600;
+  padding-inline: 0.25rem;
+}
+
+label {
+  font-weight: 600;
+  margin-block-start: 0.25rem;
+}
+
+/* Fields */
+input:not([type="checkbox"], [type="radio"]),
+select,
+textarea {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  color: var(--fg);
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+textarea {
+  min-height: 8rem;
+  resize: vertical;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+  min-height: auto;
+  width: 1.15rem;
+  height: 1.15rem;
+  accent-color: var(--accent);
+}
+
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  border-color: var(--accent);
+}
+
+/* Buttons: submit is primary, the rest secondary */
+button {
+  cursor: pointer;
+  padding: 0.5rem 1.1rem;
+  border-radius: 8px;
+  border: 1px solid var(--accent);
+  background: var(--card);
+  color: var(--accent-dark);
+  font-weight: 600;
+}
+
+button:hover:not(:disabled) {
+  background: var(--accent-soft);
+}
+
+button[type="submit"],
+form > button:first-of-type {
+  background: var(--accent);
+  color: #ffffff;
+}
+
+button[type="submit"]:hover:not(:disabled),
+form > button:first-of-type:hover:not(:disabled) {
+  background: var(--accent-dark);
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+header > button {
+  margin-inline-start: auto;
+}
+
+/* Messages */
+[role="alert"] {
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  background: var(--danger-soft);
+  color: var(--danger);
+  border-inline-start: 4px solid var(--danger);
+}
+
+[role="status"],
+[role="note"] {
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  border-inline-start: 4px solid var(--accent);
+}
+
+/* Lists */
+ul,
+ol {
+  padding-inline-start: 1.25rem;
+  margin-block: 0 0.75rem;
+}
+
+li + li {
+  margin-block-start: 0.35rem;
+}
+
+/* Reading passages */
+blockquote {
+  margin: 0 0 1rem;
+  padding: 1rem 1.25rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-inline-start: 4px solid var(--accent);
+  border-radius: var(--radius);
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+mark {
+  background: #fff1a8;
+  color: inherit;
+  padding-inline: 0.1em;
+  border-radius: 3px;
+}
+
+@media (max-width: 480px) {
+  main {
+    padding: 0.75rem;
+  }
+
+  form,
+  section,
+  fieldset {
+    padding: 1rem;
+  }
+}
+
+/* A form that is the whole page (sign-in, sign-up, setup) sits centred. */
+main > form {
+  margin-inline: auto;
+}
+
+main > form + a {
+  display: block;
+  text-align: center;
+}
