@@ -2,7 +2,25 @@
   "batchId": "ch-b05",
   "countryId": "switzerland",
   "version": 1,
-  "review_status": "pending_cross_provider",
+  "review_status": "passed",
+  "excluded_by_review": [
+    {
+      "id": "ch-b05-celebrate-v-1",
+      "finding": "codex-2026-12-13-ch-b05-1: Both “celebrate” and “celebrated” fit because “every year” allows a present or past habit"
+    },
+    {
+      "id": "ch-b05-expectation-n-1",
+      "finding": "codex-2026-12-13-ch-b05-2: Both “expectation” and “expectations” fit and are accepted, violating the one-natural-answer rule"
+    },
+    {
+      "id": "ch-b05-sexual-adj-2",
+      "finding": "codex-2026-12-13-ch-b05-3: The evidence describes pollen reaching the female part of a flower but never explains the joining of cells asserted by the keyed answer"
+    },
+    {
+      "id": "ch-b05-tea-n-2",
+      "finding": "codex-2026-12-13-ch-b05-5: Shoes, a map, and a ticket are implausible distractors for something to which a person adds milk and sugar"
+    }
+  ],
   "source": {
     "list": "NGSL 1.2",
     "ranks": [

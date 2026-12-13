@@ -2,7 +2,25 @@
   "batchId": "ch-b01",
   "countryId": "switzerland",
   "version": 1,
-  "review_status": "pending_cross_provider",
+  "review_status": "passed",
+  "excluded_by_review": [
+    {
+      "id": "ch-b01-finger-n-2",
+      "finding": "codex-2026-12-13-ch-b01-2: The prompt asks which sentence uses “finger” correctly, and “The river has five fingers” also works as a figurative description of its branches"
+    },
+    {
+      "id": "ch-b01-asset-n-3",
+      "finding": "codex-2026-12-13-ch-b01-3: The evidence span identifies the journal as valuable but omits the sentence that establishes its value relative to the paintings"
+    },
+    {
+      "id": "ch-b01-necessarily-adv-3",
+      "finding": "codex-2026-12-13-ch-b01-4: The Hebrew explanation says Lena assumed cheap hotels are always bad, but the passage only says she expected this hotel to be bad"
+    },
+    {
+      "id": "ch-b01-internal-adj-3",
+      "finding": "codex-2026-12-13-ch-b01-5: The Hebrew explanation renders the clock’s “hands” as [Hebrew word] instead of [Hebrew word]"
+    }
+  ],
   "source": {
     "list": "NGSL 1.2",
     "ranks": [

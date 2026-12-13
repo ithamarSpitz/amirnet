@@ -20,7 +20,42 @@ type BatchFile = {
   senses: { id: string; lemma: string; pos: string; example: string }[];
   rules: { id: string; senseIds: string[]; exerciseIds: string[] }[];
   exercises: Exercise[];
+  /** DEC-32: items held back by the cross-provider review, with the finding that holds them. */
+  excluded_by_review?: { id: string; finding: string }[];
 };
+
+/**
+ * DEC-32: drop exercises with an open review finding, then hide every sense that no longer
+ * meets the minimum (three families, a recall and a comprehension exercise), together with
+ * exercises and rules that name a hidden sense. Repeats until nothing changes.
+ */
+export function applyReviewExclusions(batch: BatchFile): BatchFile {
+  const excluded = new Set((batch.excluded_by_review ?? []).map((e) => e.id));
+  let exercises = batch.exercises.filter((e) => !excluded.has(e.id));
+  let senses = batch.senses;
+  for (;;) {
+    const keep = senses.filter((sense) => {
+      const own = exercises.filter((e) => e.senseIds.includes(sense.id));
+      return (
+        new Set(own.map((e) => e.familyId)).size >= 3 &&
+        own.some((e) => e.evidenceType === "recall") &&
+        own.some((e) => e.evidenceType === "comprehension")
+      );
+    });
+    const visible = new Set(keep.map((sense) => sense.id));
+    const nextExercises = exercises.filter((e) => e.senseIds.every((id) => visible.has(id)));
+    if (keep.length === senses.length && nextExercises.length === exercises.length) break;
+    senses = keep;
+    exercises = nextExercises;
+  }
+  const senseIds = new Set(senses.map((sense) => sense.id));
+  const exerciseIds = new Set(exercises.map((e) => e.id));
+  const rules = batch.rules
+    .filter((r) => r.senseIds.every((id) => senseIds.has(id)))
+    .map((r) => ({ ...r, exerciseIds: r.exerciseIds.filter((id) => exerciseIds.has(id)) }))
+    .filter((r) => r.exerciseIds.length > 0);
+  return { ...batch, senses, exercises, rules };
+}
 
 type HebrewBatchFile = {
   title: string;
@@ -96,12 +131,20 @@ function batchesForCountry(files: CountryPackFiles, countryId: string): [string,
   return entriesForCountry<BatchFile>(files.batches, countryId);
 }
 
+/** Batches as the app shows them: review exclusions applied (DEC-32). */
+function shownBatches(files: CountryPackFiles, countryId: string): [string, BatchFile][] {
+  return batchesForCountry(files, countryId).map(([path, batch]) => [
+    path,
+    applyReviewExclusions(batch),
+  ]);
+}
+
 export function loadCountryPackFromFiles(
   files: CountryPackFiles,
   countryId: string,
   { includePending }: { includePending: boolean },
 ): SamplePack | null {
-  const batches = batchesForCountry(files, countryId).filter(
+  const batches = shownBatches(files, countryId).filter(
     ([, batch]) => includePending || batch.review_status === "passed",
   );
   if (batches.length === 0) return null;
@@ -214,6 +257,15 @@ export function countryPackProblemsFromFiles(files: CountryPackFiles, countryId:
       problems.push(`Batch "${batch.batchId}" is missing its Hebrew partner.`);
     }
 
+    const exerciseIdSet = new Set(batch.exercises.map((e) => e.id));
+    for (const ex of batch.excluded_by_review ?? []) {
+      if (!exerciseIdSet.has(ex.id)) {
+        problems.push(`Batch "${batch.batchId}" excludes unknown exercise "${ex.id}".`);
+      }
+      if (typeof ex.finding !== "string" || ex.finding.trim() === "") {
+        problems.push(`Batch "${batch.batchId}" excludes "${ex.id}" without a finding.`);
+      }
+    }
     const [first, last] = batch.source.ranks;
     const counts = new Map<number, number>();
     for (const item of batch.coverage) counts.set(item.rank, (counts.get(item.rank) ?? 0) + 1);

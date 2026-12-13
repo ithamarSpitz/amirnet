@@ -2,7 +2,29 @@
   "batchId": "ch-b02",
   "countryId": "switzerland",
   "version": 1,
-  "review_status": "pending_cross_provider",
+  "review_status": "passed",
+  "excluded_by_review": [
+    {
+      "id": "ch-b02-concentrate-v-1",
+      "finding": "codex-2026-12-13-ch-b02-1: The Hebrew feedback claims the writer is holding the book, which the prompt never establishes"
+    },
+    {
+      "id": "ch-b02-friendly-adj-1",
+      "finding": "codex-2026-12-13-ch-b02-2: The Hebrew feedback mistranslates “strange” as “foreign” or “unfamiliar” and wrongly calls “strange and silent” the opposite of “friendly”"
+    },
+    {
+      "id": "ch-b02-investigate-v-1",
+      "finding": "codex-2026-12-13-ch-b02-3: The keyed option says the guard wanted to find out what caused the bell, when he wanted to find out why it rang"
+    },
+    {
+      "id": "ch-b02-label-n-1",
+      "finding": "codex-2026-12-13-ch-b02-4: The distractors describe providing a view, shade, or power, none of which is a plausible function of a label as the brief requires"
+    },
+    {
+      "id": "ch-b02-root-n-1",
+      "finding": "codex-2026-12-13-ch-b02-5: The batch omits the common second sense of “root” as an underlying cause or origin"
+    }
+  ],
   "source": {
     "list": "NGSL 1.2",
     "ranks": [

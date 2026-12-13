@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import {
+  applyReviewExclusions,
   countryPackProblems,
   countryPackProblemsFromFiles,
   loadCountryPackFromFiles,
@@ -194,3 +195,43 @@ describe("country pack validation", () => {
     expect(countryPackProblems("switzerland")).toEqual([]);
   });
 });
+
+describe("review exclusions (DEC-32)", () => {
+  it("drops excluded exercises and hides a sense that falls below the minimum", () => {
+    const files = fixture("passed");
+    const b = batch(files) as {
+      exercises: { id: string; senseIds: string[] }[];
+      excluded_by_review?: { id: string; finding: string }[];
+    };
+    const sense = loadSamplePack().senses[0]!.id;
+    const own = b.exercises.filter((e) => e.senseIds.length === 1 && e.senseIds[0] === sense);
+    b.excluded_by_review = [{ id: own[0]!.id, finding: "f-1: test" }];
+    const pack = loadCountryPackFromFiles(files, "switzerland", { includePending: false })!;
+    expect(pack.exercises.some((e) => e.id === own[0]!.id)).toBe(false);
+    const left = pack.exercises.filter((e) => e.senseIds.includes(sense));
+    const families = new Set(left.map((e) => e.familyId)).size;
+    expect(pack.senses.some((s) => s.id === sense)).toBe(families >= 3);
+    expect(pack.exercises.every((e) => e.senseIds.every((id) => pack.senses.some((s) => s.id === id)))).toBe(true);
+  });
+
+  it("hides a sense whose last comprehension exercise is excluded", () => {
+    const files = fixture("passed");
+    const b = batch(files) as { exercises: { id: string; senseIds: string[]; evidenceType: string }[] };
+    const sense = loadSamplePack().senses[0]!.id;
+    const comp = b.exercises.filter((e) => e.senseIds.includes(sense) && e.evidenceType === "comprehension");
+    const shown = applyReviewExclusions({
+      ...(b as unknown as Parameters<typeof applyReviewExclusions>[0]),
+      excluded_by_review: comp.map((e) => ({ id: e.id, finding: "f" })),
+    });
+    expect(shown.senses.some((s) => s.id === sense)).toBe(false);
+  });
+
+  it("reports an exclusion of an unknown exercise or without a finding", () => {
+    const files = fixture();
+    batch(files).excluded_by_review = [{ id: "nope", finding: "" }];
+    const problems = countryPackProblemsFromFiles(files, "switzerland");
+    expect(problems.some((p) => p.includes("unknown exercise"))).toBe(true);
+    expect(problems.some((p) => p.includes("without a finding"))).toBe(true);
+  });
+});
+

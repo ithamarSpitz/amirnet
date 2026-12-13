@@ -305,10 +305,16 @@ export function loadSimBank(
       bank.version > best.version ||
       (bank.version === best.version && bank.bankId > best.bankId);
     if (better) {
+      // DEC-32: sections with an open review finding are held back.
+      const held = new Set(
+        (Array.isArray(value.excluded_by_review) ? value.excluded_by_review : [])
+          .filter(isRecord)
+          .map((e) => str(e.id)),
+      );
       best = {
         bankId: bank.bankId,
         version: bank.version,
-        sections: bank.sections,
+        sections: bank.sections.filter((sec) => !held.has(sec.id)),
         explanations: he.explanations,
       };
     }

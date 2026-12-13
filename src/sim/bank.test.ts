@@ -256,6 +256,18 @@ describe("loadSimBank", () => {
     ).not.toThrow();
   });
 
+  it("holds back sections excluded by review (DEC-32)", () => {
+    const made = makeBank("bank-x", 1, "passed");
+    const bank = made.bank as SimBankFile & {
+      excluded_by_review?: { id: string; finding: string }[];
+    };
+    const first = bank.sections[0]!.id;
+    bank.excluded_by_review = [{ id: first, finding: "f-1" }];
+    const loaded = loadSimBank({ files: files(made), includePending: false });
+    expect(loaded?.sections.some((s) => s.id === first)).toBe(false);
+    expect(loaded?.sections.length).toBe(bank.sections.length - 1);
+  });
+
   it("gates pending banks", () => {
     const f = files(makeBank("bank-p", 1, "pending_cross_provider"));
     expect(loadSimBank({ files: f, includePending: false })).toBeNull();

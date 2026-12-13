@@ -81,6 +81,14 @@ describe("checkMigrations", () => {
     expect(checkMigrations(make({ [A]: q }))).toEqual([]);
   });
 
+  it("reads past semicolons inside quoted bodies and quoted public", () => {
+    const fn =
+      "create function public.f() returns int language sql as 'select 1; select 2' security definer;";
+    expect(checkMigrations(make({ [A]: fn }))).toHaveLength(1);
+    const t = 'create table "public" . t (id int);\nalter table public.t enable row level security;\n';
+    expect(checkMigrations(make({ [A]: t }))).toEqual([]);
+  });
+
   it("ends a SQL-standard body at its semicolon", () => {
     const sql =
       "create function public.f() returns int language sql security definer return 1;\n" +

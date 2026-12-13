@@ -3,7 +3,18 @@ import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const NAME = /^\d{14}_[a-z0-9_]+\.sql$/;
-const IDENT = String.raw`(?:public\.)?(?:"((?:[^"]|"")+)"|([a-z_][a-z0-9_$]*))`;
+const IDENT = String.raw`(?:(?:public|"public")\s*\.\s*)?(?:"((?:[^"]|"")+)"|([a-z_][a-z0-9_$]*))`;
+
+/** Index of the first semicolon outside single-quoted strings ('' escapes a quote), or -1. */
+function semiOutsideQuotes(text: string): number {
+  let quoted = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (c === "'") quoted = !quoted;
+    else if (c === ";" && !quoted) return i;
+  }
+  return -1;
+}
 
 // Quoted identifiers keep their case; unquoted ones fold to lower case, as in Postgres.
 function identKey(m: RegExpMatchArray): string {
@@ -32,7 +43,7 @@ function functionProblems(sql: string, file: string): string[] {
     // Never read past the next function, so one function cannot borrow another's settings.
     const rest = sql.slice(start, starts[i + 1] ?? sql.length);
     // A body without dollar quotes (SQL-standard) ends at its first semicolon.
-    const firstSemi = rest.indexOf(";");
+    const firstSemi = semiOutsideQuotes(rest);
     const tag = DOLLAR_TAG.exec(rest);
     const open = tag && (firstSemi < 0 || tag.index < firstSemi) ? tag : null;
     let header: string;
@@ -43,11 +54,11 @@ function functionProblems(sql: string, file: string): string[] {
       const close = afterOpen.indexOf(open[0]);
       if (close >= 0) {
         const after = afterOpen.slice(close + open[0].length);
-        const semi = after.indexOf(";");
+        const semi = semiOutsideQuotes(after);
         trailer = semi >= 0 ? after.slice(0, semi) : after;
       }
     } else {
-      const semi = rest.indexOf(";");
+      const semi = semiOutsideQuotes(rest);
       header = semi >= 0 ? rest.slice(0, semi) : rest;
     }
     const decl = `${header} ${trailer}`;

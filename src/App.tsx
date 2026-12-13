@@ -51,6 +51,11 @@ const NAV: { name: Exclude<Route["name"], "play" | "signup">; key: string }[] =
     { name: "settings", key: "nav.settings" },
   ];
 
+// Writing stays hidden until the drafts client passes the cross-provider review
+// (operator, 2026-12-13); VITE_SHOW_WRITING=true shows it.
+const SHOW_WRITING = import.meta.env.VITE_SHOW_WRITING === "true";
+const VISIBLE_NAV = NAV.filter((n) => n.name !== "writing" || SHOW_WRITING);
+
 function navHash(name: (typeof NAV)[number]["name"]): string {
   return name === "today"
     ? "#today"
@@ -191,7 +196,9 @@ function SignedIn({
     return sample.packId === pack.packId ? [] : [sample];
   }, [pack]);
   const senseIds = useMemo(() => pack.senses.map((s) => s.id), [pack]);
-  const route = useRoute();
+  const rawRoute = useRoute();
+  const route: Route =
+    rawRoute.name === "writing" && !SHOW_WRITING ? { name: "today" } : rawRoute;
   const [state, setState] = useState<SettingsState>({ status: "loading" });
   const [attempt, setAttempt] = useState(0);
 
@@ -304,7 +311,7 @@ function SignedIn({
       <header>
         <h1>{t("app.title")}</h1>
         <nav aria-label={t("app.nav")}>
-          {NAV.map((n) => (
+          {VISIBLE_NAV.map((n) => (
             <a key={n.name} href={navHash(n.name)}>
               {t(n.key)}
             </a>

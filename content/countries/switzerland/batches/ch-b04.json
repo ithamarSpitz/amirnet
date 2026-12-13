@@ -2,7 +2,29 @@
   "batchId": "ch-b04",
   "countryId": "switzerland",
   "version": 1,
-  "review_status": "pending_cross_provider",
+  "review_status": "passed",
+  "excluded_by_review": [
+    {
+      "id": "ch-b04-permit-v-2",
+      "finding": "codex-2026-12-13-ch-b04-1: “Penalized” also fits the sentence and the passive-voice clue"
+    },
+    {
+      "id": "ch-b04-judgment-n-2",
+      "finding": "codex-2026-12-13-ch-b04-2: “Journal” also fits the sentence and the initial-letter clue"
+    },
+    {
+      "id": "ch-b04-desk-n-1",
+      "finding": "codex-2026-12-13-ch-b04-3: “Divider” also fits the sentence and the initial-letter clue"
+    },
+    {
+      "id": "ch-b04-license-n-3",
+      "finding": "codex-2026-12-13-ch-b04-4: The keyed answer says the license authorizes paid work, but the prompt only establishes a license to operate a boat"
+    },
+    {
+      "id": "ch-b04-guarantee-v-3",
+      "finding": "codex-2026-12-13-ch-b04-5: The batch omits the common noun sense of “guarantee” as a warranty, illustrated by the watchmaker’s card"
+    }
+  ],
   "source": {
     "list": "NGSL 1.2",
     "ranks": [

@@ -38,6 +38,7 @@ export function triggerNames(text: string): string[] {
   if (lines[start]!.replace(/^on\s*:/, "").trim() !== "") return ["<inline>"];
   const names: string[] = [];
   for (const l of lines.slice(start + 1)) {
+    if (/^\s*(#.*)?$/.test(l)) continue; // blank lines and comments do not end the block
     if (/^\S/.test(l)) break;
     const m = /^ {2}["']?([A-Za-z_]+)["']?\s*:/.exec(l);
     if (m) names.push(m[1]!);
@@ -73,6 +74,10 @@ describe("deploy.yml", () => {
       triggerNames("on:\n  workflow_dispatch:\n  workflow_run:\n    workflows: [CI]\njobs:\n"),
     ).toEqual(["workflow_dispatch", "workflow_run"]);
     expect(triggerNames("on: [push]\njobs:\n")).toEqual(["<inline>"]);
+    expect(triggerNames("on:\n  workflow_dispatch:\n# note\n  workflow_run:\njobs:\n")).toEqual([
+      "workflow_dispatch",
+      "workflow_run",
+    ]);
     expect(triggerNames('on:\n  workflow_dispatch:\n  "workflow_run":\njobs:\n')).toEqual([
       "workflow_dispatch",
       "workflow_run",

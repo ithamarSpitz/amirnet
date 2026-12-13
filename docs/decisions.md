@@ -127,6 +127,18 @@ Format: decision — one-line rationale. Spec references in brackets.
   simulations are reached from the navigation. — Keeps the sprint inside one week of
   work and away from audio.
 
+- **DEC-32 Per-item review gate (2026-12-13, operator for the user).** Replaces DEC-30's
+  per-batch flip for go-live. In the latest Codex round, every item it read with no
+  finding counts as reviewed. Each item with an open finding is listed in its batch under
+  `excluded_by_review` (`{ id, finding }`) and never shown; a sense that then lacks the
+  minimum (three families, one recall and one comprehension exercise) is hidden with its
+  exercises and rules. The batch then flips to `passed`. `bank-v1` works the same way by
+  section. Findings about missing senses (coverage) exclude nothing and stay open. Fixed
+  items return through a later re-review. Writing stays hidden (`VITE_SHOW_WRITING`)
+  until the drafts client passes. — Caveat: Codex lists at most five findings per unit,
+  so "no finding" means not flagged in that round, not that every item was checked; each
+  round so far found new item-level problems. Gets reviewed content to the user tonight.
+
 ## Technology
 
 - **DEC-15 Front end.** A static PWA: TypeScript, React, Vite. Unit tests with Vitest,

@@ -11,5 +11,7 @@ export default defineConfig(({ command }) => ({
     // PGlite databases take several seconds to start when agents run in parallel.
     testTimeout: 30000,
     hookTimeout: 30000,
+    // Tests cover the Writing screen; production hides it unless VITE_SHOW_WRITING=true.
+    env: { VITE_SHOW_WRITING: "true" },
   },
 }));

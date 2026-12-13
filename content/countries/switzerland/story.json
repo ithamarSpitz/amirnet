@@ -1,12 +1,15 @@
 {
   "countryId": "switzerland",
   "version": 1,
-  "review_status": "pending_cross_provider",
+  "review_status": "passed",
   "opening": "This journal is old, and its pages smell of dust and pine. I found it in a shop, tied with a faded chain of string. The first writer, a traveller whose name has long faded, promised to explore every country one step at a time. I read slowly, the way a friendly guide would, and I treat the journal as a bright signal in the dark. Switzerland comes first: a train, a village, a workshop, a museum. I will follow the route, learn the words the writer used, and keep my commitment to finish each page. Perhaps the book will amaze me, or perhaps it will simply teach me to wake each morning with curiosity.",
   "chapters": [
     {
       "id": "ch-c1",
-      "batchIds": ["ch-b01", "ch-b02"],
+      "batchIds": [
+        "ch-b01",
+        "ch-b02"
+      ],
       "passage": "The night train slowly crossed the border, and I woke to a bright signal lamp on the platform. The first page of the journal told me to explore the old town on foot. A friendly resident pointed west across a bridge, where plenty of narrow streets climbed toward a forest. I held the secure frame of my bag and followed the road. Everything amazed me, and I entirely forgot the long ride.",
       "stations": [
         {
@@ -291,7 +294,9 @@
     },
     {
       "id": "ch-c2",
-      "batchIds": ["ch-b03"],
+      "batchIds": [
+        "ch-b03"
+      ],
       "passage": "The mountain village consisted of one street, a wooden church and a small school. Ice hung from every roof. I had previously read that the weather would change quickly, and the innkeeper insisted that I rent warm boots for a reasonable price. Nevertheless, I was largely unprepared. The cold was definitely a good teacher, and the protection of a thick coat gave me a calm appearance in the market.",
       "stations": [
         {
@@ -441,7 +446,10 @@
     },
     {
       "id": "ch-c3",
-      "batchIds": ["ch-b04", "ch-b05"],
+      "batchIds": [
+        "ch-b04",
+        "ch-b05"
+      ],
       "passage": "In the lake town a watchmaker led me into his workshop. At a narrow desk he worked seriously with a tiny instrument, and he guaranteed that every watch was unique. The room had a quiet atmosphere and smelled of soft oil. He served hot tea, and I took a deep breath. A lovely clock on the shelf, he said, was his proudest work, and he relied on patience to succeed.",
       "stations": [
         {
@@ -692,7 +700,9 @@
     },
     {
       "id": "ch-c4",
-      "batchIds": ["ch-b06"],
+      "batchIds": [
+        "ch-b06"
+      ],
       "passage": "The university museum stood beside the lake. A curator showed me a graph that denoted the impact of the glacier on the valley over many years. Each aspect of the display was published in a small book, and I obtained a copy. A robot guided visitors through a simulation of the ice, and the correlation between warm summers and melting was clear. The authority of the exhibit impressed me.",
       "stations": [
         {

@@ -78,7 +78,8 @@ describe("bank-v1 content", () => {
   it("has the agreed identity and size", () => {
     expect(bank.bankId).toBe("bank-v1");
     expect(bank.version).toBe(1);
-    expect(bank.review_status).toBe("pending_cross_provider");
+    // DEC-32 (2026-12-13): passed with per-section exclusions after the Codex review.
+    expect(["pending_cross_provider", "passed"]).toContain(bank.review_status);
     expect(bank.sections).toHaveLength(18);
     const questions = bank.sections.flatMap((s) => s.questions);
     expect(questions).toHaveLength(69);

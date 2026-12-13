@@ -155,3 +155,42 @@ within budget. S07-T6 waited on Claude's 5-hour window (real quota, 18:10–22:0
 run continued by itself after the reset. `bank-v1` (18 sections, 69 questions) is
 `pending_cross_provider`, so the app shows "no simulation available yet" until it
 passes. Main after merge (9c0847f): 477/477 tests, all checks green.
+
+## Codex cross-provider review results (2026-12-13)
+
+Read-only `codex exec` per unit in a throwaway worktree; three rounds on code (fixes on
+branch `review-fixes`, merged at 53f7d14) and two on content (fixes by the harness in
+`sprint-07b-review-fixes`, Codex implementing and Claude reviewing).
+
+| Unit | Round 1 | Latest | Outcome |
+|---|---|---|---|
+| S4 deploy diff | FAIL (5) | FAIL: 1 blocker, 3 major, 1 minor | all five fixed after the latest round (re-check below) |
+| Switzerland story | PASS | — | `passed` |
+| ch-b01..b06 | FAIL (5 each) | FAIL (5 each) | `passed` under DEC-32 with `excluded_by_review` |
+| bank-v1 | FAIL (5) | FAIL (5) | `passed` under DEC-32; 5 of 18 sections held back |
+| S5 code | FAIL (4) | FAIL: 1 major | follow-up (preview-only path) |
+| S6 drafts SQL | FAIL (3) | FAIL: 3 major, 1 minor | majors fixed (one lock mode; re-check after reads) |
+| S6 drafts client | FAIL (5) | FAIL: 4 blocker, 1 major | Writing hidden (`VITE_SHOW_WRITING`); follow-up |
+| S7 SQL | FAIL (4) | FAIL: 1 blocker (client flag resend) | follow-up; simulation unreachable while the bank lacks inventory |
+| S7 code | FAIL (5) | FAIL: 5 major | follow-up; same reason |
+
+Shown after DEC-32: 149 senses, 443 exercises, 78 stations; the simulation reports no
+fresh inventory (13 sections left).
+
+### Follow-up list
+
+- s5-code: [major] src/screens/Play.tsx:47: Turning off preview on the same signed-in account strands saved tasks for still-pending batches. Play shows “missing” and Today keeps carrying the task forward as the next item, blocking later work.
+- s6-code: [blocker] src/drafts/draftSession.ts:121: Expiry waits behind pending uploads, and resuming the tab skips validity checks, so the key and plaintext can remain available past server expiry
+- s6-code: [blocker] src/drafts/draftSession.ts:376: A stalled upload blocks newer edits from reaching IndexedDB, so closing or refreshing the tab can lose those edits
+- s6-code: [blocker] src/drafts/draftSession.ts:231: The acknowledgement checks and replaces the local record in separate transactions, so it can erase a newer edit from another tab
+- s6-code: [major] src/drafts/draftSession.ts:258: Startup decryption already in flight can restore plaintext to session state after close
+- s6-code: [blocker] src/drafts/draftSession.ts:234: A session can upload another tab’s text from shared IndexedDB, then display its own different text as cloud-saved and enable Done
+- s7-sql: [blocker] src/sim/simSession.ts:617: The stores now preserve answers on flag-only saves, but the flag button still resends the tab’s cached choice when one exists. Flagging from a stale tab can silently overwrite a newer saved choice and outcome.
+- s7-code: [major] src/screens/Simulation.tsx:103: Resuming on a phone after the final section expires can count the run as valid because initialization finishes it before the device check runs
+- s7-code: [major] src/sim/simSession.ts:348: Refreshing before the offline timer fires loses the outage start time, so reconnecting after more than 30 seconds offline can leave the run eligible for readiness
+- s7-code: [major] src/sim/simSession.ts:480: If the server-time request fails after a forward clock jump, the client can close an unanswered section before its server deadline
+- s7-code: [major] src/screens/Simulation.tsx:97: Leaving the simulation screen stops automatic advancement, so a learner can take a long break across a section deadline and still have the run count as continuous
+- s7-code: [major] src/screens/Simulation.tsx:139: If a section expires while offline, reconnecting leaves the run on an error screen whose only recovery button abandons it
+- s6-sql: [minor] src/db/drafts.test.ts:148: exact-expiry test converts a microsecond timestamp through a JavaScript Date and can flake.
+- content coverage (DEC-32, no item excluded): ch-b01 second senses of hire, tie, division, literature; ch-b03 graduate (degree holder), moral (lesson), grade (school year); ch-b05 association (connection).
+- known limits: a sense with three families may lack a fresh family for a second delayed check; the country gate during a partial rollout; tasks of a withdrawn batch show "missing".

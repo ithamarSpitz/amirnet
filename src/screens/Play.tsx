@@ -3,7 +3,7 @@ import type { SamplePack } from "../content/samplePack.ts";
 import { evaluateGate } from "../core/gate.ts";
 import { evaluateSense } from "../core/mastery.ts";
 import { localDay } from "../core/time.ts";
-import type { LearningStore } from "../data/learningStore.ts";
+import { StoreError, type LearningStore } from "../data/learningStore.ts";
 import { GameShell, type GameResult } from "../games/GameShell.tsx";
 import { t } from "../i18n/index.ts";
 import { finishTask, recordAnswer } from "../learning/attempt.ts";
@@ -156,16 +156,23 @@ export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, onDone 
       operationId = crypto.randomUUID();
       operationIds.current.set(current.exercise.id, operationId);
     }
-    await recordAnswer(store, {
-      taskId,
-      attemptOrdinal: 1,
-      exercise: current.exercise,
-      phase: current.phase,
-      response: r.response,
-      confidence: r.confidence,
-      aided: r.aided,
-      operationId,
-    });
+    try {
+      await recordAnswer(store, {
+        taskId,
+        attemptOrdinal: 1,
+        exercise: current.exercise,
+        phase: current.phase,
+        response: r.response,
+        confidence: r.confidence,
+        aided: r.aided,
+        operationId,
+      });
+    } catch (e) {
+      // After a reload the task restarts at its first exercise. One already answered
+      // today keeps its first answer; the learner simply moves on.
+      if (e instanceof StoreError && e.code === "already_answered") return;
+      throw e;
+    }
   }
 
   return (

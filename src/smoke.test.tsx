@@ -129,7 +129,14 @@ describe("smoke: whole app", () => {
 
     const screens = [
       ["#dictionary", "dictionary.title", () => screen.getByLabelText(t("dictionary.search"))],
-      ["#notebook", "notebook.title", () => screen.getAllByText(new RegExp(t("notebook.words")))],
+      // The notebook lists rules, or says it has none (the reviewed country pack has none yet).
+      [
+        "#notebook",
+        "notebook.title",
+        () =>
+          screen.queryAllByText(new RegExp(t("notebook.words"))).length > 0 ||
+          screen.queryByText(t("notebook.empty")) !== null,
+      ],
       ["#journal", "journal.title", () => screen.getAllByRole("listitem")],
       ["#diagnosis", "diagnosis.title", () => screen.getByRole("button", { name: t("games.start") })],
     ] as const;

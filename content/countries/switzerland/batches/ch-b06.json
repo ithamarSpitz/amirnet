@@ -2,7 +2,29 @@
   "batchId": "ch-b06",
   "countryId": "switzerland",
   "version": 1,
-  "review_status": "pending_cross_provider",
+  "review_status": "passed",
+  "excluded_by_review": [
+    {
+      "id": "ch-b06-induce-v-2",
+      "finding": "codex-2026-12-13-ch-b06-1: “Insist headaches” is ungrammatical because “insist” requires “on” before a noun phrase"
+    },
+    {
+      "id": "ch-b06-correlate-v-2",
+      "finding": "codex-2026-12-13-ch-b06-2: “Contradicts with the depth of snow” is ungrammatical because “contradict” takes a direct object"
+    },
+    {
+      "id": "ch-b06-simulation-n-3",
+      "finding": "codex-2026-12-13-ch-b06-3: The evidence span omits the sentence that establishes the avalanche was simulated, which the keyed answer requires"
+    },
+    {
+      "id": "ch-b06-authority-n-1",
+      "finding": "codex-2026-12-13-ch-b06-4: The batch omits the common sense “power or right to act,” as in “authority to close the road”"
+    },
+    {
+      "id": "ch-b06-identification-n-1",
+      "finding": "codex-2026-12-13-ch-b06-5: The batch omits the common sense “the process of recognizing or determining what something is,” as in “identification of risk factors”"
+    }
+  ],
   "source": {
     "list": "NAWL 1.2",
     "ranks": [

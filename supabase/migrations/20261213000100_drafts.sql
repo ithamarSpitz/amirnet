@@ -63,7 +63,7 @@ begin
   -- this check can outlive the draft's expiry by more than the rest of this transaction.
   select d.expires_at into v_expires
     from public.drafts d where d.id = p_draft_id and d.user_id = v_user
-    for share;
+    for update; -- one lock mode everywhere: no shared-to-exclusive upgrade, no deadlock
   if not found then
     raise exception 'not_found' using errcode = 'P0002';
   end if;
@@ -123,6 +123,10 @@ begin
   return query
     select v_id, v_created, v_expires,
       (select encode(k.key, 'base64') from public.draft_keys k where k.draft_id = v_id);
+  -- Re-check after the read (raising here discards the rows already queued).
+  if public.draft_now() >= (select d.expires_at from public.drafts d where d.id = v_id) then
+    raise exception 'expired' using errcode = 'P0001';
+  end if;
 end;
 $$;
 
@@ -137,6 +141,10 @@ begin
   perform public.draft_check_access(p_draft_id);
   select encode(k.key, 'base64') into v_key
     from public.draft_keys k where k.draft_id = p_draft_id;
+  -- Re-check after the read: a fetch that stalled past expiry releases nothing.
+  if public.draft_now() >= (select d.expires_at from public.drafts d where d.id = p_draft_id) then
+    raise exception 'expired' using errcode = 'P0001';
+  end if;
   return v_key;
 end;
 $$;
@@ -208,6 +216,10 @@ begin
      where v.draft_id = p_draft_id
      order by v.version desc
      limit 1;
+  -- Re-check after the read (raising here discards the rows already queued).
+  if public.draft_now() >= (select d.expires_at from public.drafts d where d.id = p_draft_id) then
+    raise exception 'expired' using errcode = 'P0001';
+  end if;
 end;
 $$;
 

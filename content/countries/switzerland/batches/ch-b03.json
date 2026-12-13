@@ -2,149 +2,220 @@
   "batchId": "ch-b03",
   "countryId": "switzerland",
   "version": 1,
-  "review_status": "pending_cross_provider",
+  "review_status": "passed",
+  "excluded_by_review": [
+    {
+      "id": "ch-b03-appearance-n-2",
+      "finding": "codex-2026-12-13-ch-b03-1: The question leaves the sense of “appearance” unspecified, so the early-train arrival is also defensible"
+    },
+    {
+      "id": "ch-b03-consist-v-3",
+      "finding": "codex-2026-12-13-ch-b03-2: The Hebrew explanation reduces “more than two hundred parts” to exactly two hundred"
+    },
+    {
+      "id": "ch-b03-combination-n-3",
+      "finding": "codex-2026-12-13-ch-b03-3: The Hebrew explanation translates “three numbers” as “three digits,” although the lock could use multi-digit numbers"
+    },
+    {
+      "id": "ch-b03-brand-n-2",
+      "finding": "codex-2026-12-13-ch-b03-4: “Branch,” “bridge,” and “border” are all implausible in the chocolate-brand context"
+    }
+  ],
   "source": {
     "list": "NGSL 1.2",
-    "ranks": [1547, 1569]
+    "ranks": [
+      1547,
+      1569
+    ]
   },
   "coverage": [
     {
       "rank": 1547,
       "lemma": "consist",
       "status": "included",
-      "senseIds": ["consist-v"]
+      "senseIds": [
+        "consist-v"
+      ]
     },
     {
       "rank": 1548,
       "lemma": "graduate",
       "status": "included",
-      "senseIds": ["graduate-v"]
+      "senseIds": [
+        "graduate-v"
+      ]
     },
     {
       "rank": 1549,
       "lemma": "brand",
       "status": "included",
-      "senseIds": ["brand-n"]
+      "senseIds": [
+        "brand-n"
+      ]
     },
     {
       "rank": 1550,
       "lemma": "moral",
       "status": "included",
-      "senseIds": ["moral-adj"]
+      "senseIds": [
+        "moral-adj"
+      ]
     },
     {
       "rank": 1551,
       "lemma": "insist",
       "status": "included",
-      "senseIds": ["insist-v"]
+      "senseIds": [
+        "insist-v"
+      ]
     },
     {
       "rank": 1552,
       "lemma": "combination",
       "status": "included",
-      "senseIds": ["combination-n"]
+      "senseIds": [
+        "combination-n"
+      ]
     },
     {
       "rank": 1553,
       "lemma": "abuse",
       "status": "included",
-      "senseIds": ["abuse-n"]
+      "senseIds": [
+        "abuse-n"
+      ]
     },
     {
       "rank": 1554,
       "lemma": "ice",
       "status": "included",
-      "senseIds": ["ice-n"]
+      "senseIds": [
+        "ice-n"
+      ]
     },
     {
       "rank": 1555,
       "lemma": "principal",
       "status": "included",
-      "senseIds": ["principal-adj", "principal-n-2"]
+      "senseIds": [
+        "principal-adj",
+        "principal-n-2"
+      ]
     },
     {
       "rank": 1556,
       "lemma": "master",
       "status": "included",
-      "senseIds": ["master-n"]
+      "senseIds": [
+        "master-n"
+      ]
     },
     {
       "rank": 1557,
       "lemma": "definitely",
       "status": "included",
-      "senseIds": ["definitely-adv"]
+      "senseIds": [
+        "definitely-adv"
+      ]
     },
     {
       "rank": 1558,
       "lemma": "session",
       "status": "included",
-      "senseIds": ["session-n"]
+      "senseIds": [
+        "session-n"
+      ]
     },
     {
       "rank": 1559,
       "lemma": "grade",
       "status": "included",
-      "senseIds": ["grade-n"]
+      "senseIds": [
+        "grade-n"
+      ]
     },
     {
       "rank": 1560,
       "lemma": "nevertheless",
       "status": "included",
-      "senseIds": ["nevertheless-adv"]
+      "senseIds": [
+        "nevertheless-adv"
+      ]
     },
     {
       "rank": 1561,
       "lemma": "predict",
       "status": "included",
-      "senseIds": ["predict-v"]
+      "senseIds": [
+        "predict-v"
+      ]
     },
     {
       "rank": 1562,
       "lemma": "previously",
       "status": "included",
-      "senseIds": ["previously-adv"]
+      "senseIds": [
+        "previously-adv"
+      ]
     },
     {
       "rank": 1563,
       "lemma": "protection",
       "status": "included",
-      "senseIds": ["protection-n"]
+      "senseIds": [
+        "protection-n"
+      ]
     },
     {
       "rank": 1564,
       "lemma": "largely",
       "status": "included",
-      "senseIds": ["largely-adv"]
+      "senseIds": [
+        "largely-adv"
+      ]
     },
     {
       "rank": 1565,
       "lemma": "wed",
       "status": "included",
-      "senseIds": ["wed-v"]
+      "senseIds": [
+        "wed-v"
+      ]
     },
     {
       "rank": 1566,
       "lemma": "rent",
       "status": "included",
-      "senseIds": ["rent-v", "rent-n-2"]
+      "senseIds": [
+        "rent-v",
+        "rent-n-2"
+      ]
     },
     {
       "rank": 1567,
       "lemma": "shot",
       "status": "included",
-      "senseIds": ["shot-n", "shot-n-2"]
+      "senseIds": [
+        "shot-n",
+        "shot-n-2"
+      ]
     },
     {
       "rank": 1568,
       "lemma": "appearance",
       "status": "included",
-      "senseIds": ["appearance-n", "appearance-n-2"]
+      "senseIds": [
+        "appearance-n",
+        "appearance-n-2"
+      ]
     },
     {
       "rank": 1569,
       "lemma": "reasonable",
       "status": "included",
-      "senseIds": ["reasonable-adj"]
+      "senseIds": [
+        "reasonable-adj"
+      ]
     }
   ],
   "senses": [
@@ -317,7 +388,9 @@
       "id": "ch-b03-consist-v-1",
       "version": 1,
       "familyId": "consist-v-f1",
-      "senseIds": ["consist-v"],
+      "senseIds": [
+        "consist-v"
+      ],
       "evidenceType": "recall",
       "skill": "vocabulary",
       "template": "word_factory",
@@ -328,13 +401,17 @@
       },
       "kind": "typed",
       "prompt": "The traveller's lunch ___ of bread, cheese and an apple. (consist; present tense)",
-      "acceptedAnswers": ["consists"]
+      "acceptedAnswers": [
+        "consists"
+      ]
     },
     {
       "id": "ch-b03-consist-v-2",
       "version": 1,
       "familyId": "consist-v-f2",
-      "senseIds": ["consist-v"],
+      "senseIds": [
+        "consist-v"
+      ],
       "evidenceType": "comprehension",
       "skill": "vocabulary",
       "template": "cafe",
@@ -359,7 +436,9 @@
       "id": "ch-b03-consist-v-3",
       "version": 1,
       "familyId": "consist-v-f3",
-      "senseIds": ["consist-v"],
+      "senseIds": [
+        "consist-v"
+      ],
       "evidenceType": "comprehension",
       "skill": "reading",
       "template": "archive",
@@ -387,7 +466,9 @@
       "id": "ch-b03-graduate-v-1",
       "version": 1,
       "familyId": "graduate-v-f1",
-      "senseIds": ["graduate-v"],
+      "senseIds": [
+        "graduate-v"
+      ],
       "evidenceType": "recall",
       "skill": "vocabulary",
       "template": "word_factory",
@@ -398,13 +479,17 @@
       },
       "kind": "typed",
       "prompt": "She worked in the mountain hotel after she ___ from university. (graduate; past tense)",
-      "acceptedAnswers": ["graduated"]
+      "acceptedAnswers": [
+        "graduated"
+      ]
     },
     {
       "id": "ch-b03-graduate-v-2",
       "version": 1,
       "familyId": "graduate-v-f2",
-      "senseIds": ["graduate-v"],
+      "senseIds": [
+        "graduate-v"
+      ],
       "evidenceType": "comprehension",
       "skill": "vocabulary",
       "template": "cafe",
@@ -429,7 +514,9 @@
       "id": "ch-b03-graduate-v-3",
       "version": 1,
       "familyId": "graduate-v-f3",
-      "senseIds": ["graduate-v"],
+      "senseIds": [
+        "graduate-v"
+      ],
       "evidenceType": "comprehension",
       "skill": "reading",
       "template": "archive",
@@ -457,7 +544,9 @@
       "id": "ch-b03-brand-n-1",
       "version": 1,
       "familyId": "brand-n-f1",
-      "senseIds": ["brand-n"],
+      "senseIds": [
+        "brand-n"
+      ],
       "evidenceType": "recall",
       "skill": "vocabulary",
       "template": "word_factory",
@@ -468,13 +557,17 @@
       },
       "kind": "typed",
       "prompt": "That shop sells only one ___ of cheese, made in the next valley. (noun, a trade name; starts with br)",
-      "acceptedAnswers": ["brand"]
+      "acceptedAnswers": [
+        "brand"
+      ]
     },
     {
       "id": "ch-b03-brand-n-2",
       "version": 1,
       "familyId": "brand-n-f2",
-      "senseIds": ["brand-n"],
+      "senseIds": [
+        "brand-n"
+      ],
       "evidenceType": "comprehension",
       "skill": "vocabulary",
       "template": "cafe",
@@ -486,7 +579,12 @@
       "kind": "choice",
       "passage": null,
       "prompt": "Complete: \"Many tourists buy this ___ of Swiss chocolate because of its famous name.\"",
-      "options": ["branch", "bridge", "brand", "border"],
+      "options": [
+        "branch",
+        "bridge",
+        "brand",
+        "border"
+      ],
       "correctIndex": 2,
       "evidence": null
     },
@@ -494,7 +592,9 @@
       "id": "ch-b03-brand-n-3",
       "version": 1,
       "familyId": "brand-n-f3",
-      "senseIds": ["brand-n"],
+      "senseIds": [
+        "brand-n"
+      ],
       "evidenceType": "comprehension",
       "skill": "reading",
       "template": "archive",
@@ -522,7 +622,9 @@
       "id": "ch-b03-moral-adj-1",
       "version": 1,
       "familyId": "moral-adj-f1",
-      "senseIds": ["moral-adj"],
+      "senseIds": [
+        "moral-adj"
+      ],
       "evidenceType": "recall",
       "skill": "vocabulary",
       "template": "word_factory",
@@ -533,13 +635,17 @@
       },
       "kind": "typed",
       "prompt": "It is not only legal but also ___ to return a lost wallet. (adjective, about right and wrong; starts with mor)",
-      "acceptedAnswers": ["moral"]
+      "acceptedAnswers": [
+        "moral"
+      ]
     },
     {
       "id": "ch-b03-moral-adj-2",
       "version": 1,
       "familyId": "moral-adj-f2",
-      "senseIds": ["moral-adj"],
+      "senseIds": [
+        "moral-adj"
+      ],
       "evidenceType": "comprehension",
       "skill": "vocabulary",
       "template": "cafe",
@@ -564,7 +670,9 @@
       "id": "ch-b03-moral-adj-3",
       "version": 1,
       "familyId": "moral-adj-f3",
-      "senseIds": ["moral-adj"],
+      "senseIds": [
+        "moral-adj"
+      ],
       "evidenceType": "comprehension",
       "skill": "reading",
       "template": "archive",
@@ -592,7 +700,9 @@
       "id": "ch-b03-insist-v-1",
       "version": 1,
       "familyId": "insist-v-f1",
-      "senseIds": ["insist-v"],
+      "senseIds": [
+        "insist-v"
+      ],
       "evidenceType": "recall",
       "skill": "vocabulary",
       "template": "word_factory",
@@ -603,13 +713,17 @@
       },
       "kind": "typed",
       "prompt": "The old man ___ on paying for our tea. (insist; past tense)",
-      "acceptedAnswers": ["insisted"]
+      "acceptedAnswers": [
+        "insisted"
+      ]
     },
     {
       "id": "ch-b03-insist-v-2",
       "version": 1,
       "familyId": "insist-v-f2",
-      "senseIds": ["insist-v"],
+      "senseIds": [
+        "insist-v"
+      ],
       "evidenceType": "comprehension",
       "skill": "vocabulary",
       "template": "cafe",
@@ -634,7 +748,9 @@
       "id": "ch-b03-insist-v-3",
       "version": 1,
       "familyId": "insist-v-f3",
-      "senseIds": ["insist-v"],
+      "senseIds": [
+        "insist-v"
+      ],
       "evidenceType": "comprehension",
       "skill": "reading",
       "template": "archive",
@@ -662,7 +778,9 @@
       "id": "ch-b03-combination-n-1",
       "version": 1,
       "familyId": "combination-n-f1",
-      "senseIds": ["combination-n"],
+      "senseIds": [
+        "combination-n"
+      ],
       "evidenceType": "recall",
       "skill": "vocabulary",
       "template": "word_factory",
@@ -673,13 +791,17 @@
       },
       "kind": "typed",
       "prompt": "A ___ of snow and strong wind made the pass dangerous. (noun, a mix of two things; starts with comb)",
-      "acceptedAnswers": ["combination"]
+      "acceptedAnswers": [
+        "combination"
+      ]
     },
     {
       "id": "ch-b03-combination-n-2",
       "version": 1,
       "familyId": "combination-n-f2",
-      "senseIds": ["combination-n"],
+      "senseIds": [
+        "combination-n"
+      ],
       "evidenceType": "comprehension",
       "skill": "vocabulary",
       "template": "cafe",
@@ -704,7 +826,9 @@
       "id": "ch-b03-combination-n-3",
       "version": 1,
       "familyId": "combination-n-f3",
-      "senseIds": ["combination-n"],
+      "senseIds": [
+        "combination-n"
+      ],
       "evidenceType": "comprehension",
       "skill": "reading",
       "template": "archive",
@@ -732,7 +856,9 @@
       "id": "ch-b03-abuse-n-1",
       "version": 1,
       "familyId": "abuse-n-f1",
-      "senseIds": ["abuse-n"],
+      "senseIds": [
+        "abuse-n"
+      ],
       "evidenceType": "recall",
       "skill": "vocabulary",
       "template": "word_factory",
@@ -743,13 +869,18 @@
       },
       "kind": "typed",
       "prompt": "The newspaper wrote about the ___ of power by the village mayor. (noun, wrong or harmful use; starts with ab)",
-      "acceptedAnswers": ["abuse", "abuses"]
+      "acceptedAnswers": [
+        "abuse",
+        "abuses"
+      ]
     },
     {
       "id": "ch-b03-abuse-n-2",
       "version": 1,
       "familyId": "abuse-n-f2",
-      "senseIds": ["abuse-n"],
+      "senseIds": [
+        "abuse-n"
+      ],
       "evidenceType": "comprehension",
       "skill": "vocabulary",
       "template": "cafe",
@@ -774,7 +905,9 @@
       "id": "ch-b03-abuse-n-3",
       "version": 1,
       "familyId": "abuse-n-f3",
-      "senseIds": ["abuse-n"],
+      "senseIds": [
+        "abuse-n"
+      ],
       "evidenceType": "comprehension",
       "skill": "reading",
       "template": "archive",
@@ -802,7 +935,9 @@
       "id": "ch-b03-ice-n-1",
       "version": 1,
       "familyId": "ice-n-f1",
-      "senseIds": ["ice-n"],
+      "senseIds": [
+        "ice-n"
+      ],
       "evidenceType": "recall",
       "skill": "vocabulary",
       "template": "word_factory",
@@ -813,13 +948,17 @@
       },
       "kind": "typed",
       "prompt": "In January the lake was covered with thick ___, so people walked across it. (noun, frozen water)",
-      "acceptedAnswers": ["ice"]
+      "acceptedAnswers": [
+        "ice"
+      ]
     },
     {
       "id": "ch-b03-ice-n-2",
       "version": 1,
       "familyId": "ice-n-f2",
-      "senseIds": ["ice-n"],
+      "senseIds": [
+        "ice-n"
+      ],
       "evidenceType": "comprehension",
       "skill": "vocabulary",
       "template": "cafe",
@@ -831,7 +970,12 @@
       "kind": "choice",
       "passage": null,
       "prompt": "Complete: \"Be careful: the path is covered with ___ and is very slippery.\"",
-      "options": ["icy", "ice", "an ice", "ices"],
+      "options": [
+        "icy",
+        "ice",
+        "an ice",
+        "ices"
+      ],
       "correctIndex": 1,
       "evidence": null
     },
@@ -839,7 +983,9 @@
       "id": "ch-b03-ice-n-3",
       "version": 1,
       "familyId": "ice-n-f3",
-      "senseIds": ["ice-n"],
+      "senseIds": [
+        "ice-n"
+      ],
       "evidenceType": "comprehension",
       "skill": "reading",
       "template": "archive",
@@ -867,7 +1013,9 @@
       "id": "ch-b03-principal-adj-1",
       "version": 1,
       "familyId": "principal-adj-f1",
-      "senseIds": ["principal-adj"],
+      "senseIds": [
+        "principal-adj"
+      ],
       "evidenceType": "recall",
       "skill": "vocabulary",
       "template": "word_factory",
@@ -878,13 +1026,17 @@
       },
       "kind": "typed",
       "prompt": "The ___ reason for the delay was the snow. (adjective, first in importance; starts with prin)",
-      "acceptedAnswers": ["principal"]
+      "acceptedAnswers": [
+        "principal"
+      ]
     },
     {
       "id": "ch-b03-principal-adj-2",
       "version": 1,
       "familyId": "principal-adj-f2",
-      "senseIds": ["principal-adj"],
+      "senseIds": [
+        "principal-adj"
+      ],
       "evidenceType": "comprehension",
       "skill": "vocabulary",
       "template": "cafe",
@@ -896,7 +1048,12 @@
       "kind": "choice",
       "passage": null,
       "prompt": "Which word is closest in meaning to principal in \"the principal square of the town\"?",
-      "options": ["main", "smallest", "oldest", "quietest"],
+      "options": [
+        "main",
+        "smallest",
+        "oldest",
+        "quietest"
+      ],
       "correctIndex": 0,
       "evidence": null
     },
@@ -904,7 +1061,9 @@
       "id": "ch-b03-principal-adj-3",
       "version": 1,
       "familyId": "principal-adj-f3",
-      "senseIds": ["principal-adj"],
+      "senseIds": [
+        "principal-adj"
+      ],
       "evidenceType": "comprehension",
       "skill": "reading",
       "template": "archive",
@@ -932,7 +1091,9 @@
       "id": "ch-b03-master-n-1",
       "version": 1,
       "familyId": "master-n-f1",
-      "senseIds": ["master-n"],
+      "senseIds": [
+        "master-n"
+      ],
       "evidenceType": "recall",
       "skill": "vocabulary",
       "template": "word_factory",
@@ -943,13 +1104,17 @@
       },
       "kind": "typed",
       "prompt": "After forty years of work, she is a ___ of her craft: nobody makes better watches. (noun, a person with great skill; starts with mas)",
-      "acceptedAnswers": ["master"]
+      "acceptedAnswers": [
+        "master"
+      ]
     },
     {
       "id": "ch-b03-master-n-2",
       "version": 1,
       "familyId": "master-n-f2",
-      "senseIds": ["master-n"],
+      "senseIds": [
+        "master-n"
+      ],
       "evidenceType": "comprehension",
       "skill": "vocabulary",
       "template": "cafe",
@@ -974,7 +1139,9 @@
       "id": "ch-b03-master-n-3",
       "version": 1,
       "familyId": "master-n-f3",
-      "senseIds": ["master-n"],
+      "senseIds": [
+        "master-n"
+      ],
       "evidenceType": "comprehension",
       "skill": "reading",
       "template": "archive",
@@ -1002,7 +1169,9 @@
       "id": "ch-b03-definitely-adv-1",
       "version": 1,
       "familyId": "definitely-adv-f1",
-      "senseIds": ["definitely-adv"],
+      "senseIds": [
+        "definitely-adv"
+      ],
       "evidenceType": "recall",
       "skill": "vocabulary",
       "template": "word_factory",
@@ -1013,13 +1182,17 @@
       },
       "kind": "typed",
       "prompt": "I am ___ coming back to this village next summer. (adverb, without any doubt; starts with def)",
-      "acceptedAnswers": ["definitely"]
+      "acceptedAnswers": [
+        "definitely"
+      ]
     },
     {
       "id": "ch-b03-definitely-adv-2",
       "version": 1,
       "familyId": "definitely-adv-f2",
-      "senseIds": ["definitely-adv"],
+      "senseIds": [
+        "definitely-adv"
+      ],
       "evidenceType": "comprehension",
       "skill": "vocabulary",
       "template": "cafe",
@@ -1044,7 +1217,9 @@
       "id": "ch-b03-definitely-adv-3",
       "version": 1,
       "familyId": "definitely-adv-f3",
-      "senseIds": ["definitely-adv"],
+      "senseIds": [
+        "definitely-adv"
+      ],
       "evidenceType": "comprehension",
       "skill": "reading",
       "template": "archive",
@@ -1072,7 +1247,9 @@
       "id": "ch-b03-session-n-1",
       "version": 1,
       "familyId": "session-n-f1",
-      "senseIds": ["session-n"],
+      "senseIds": [
+        "session-n"
+      ],
       "evidenceType": "recall",
       "skill": "vocabulary",
       "template": "word_factory",
@@ -1083,13 +1260,17 @@
       },
       "kind": "typed",
       "prompt": "The guide gave a two-hour ___ about Swiss clocks. (noun, a period set aside for an activity; starts with ses)",
-      "acceptedAnswers": ["session"]
+      "acceptedAnswers": [
+        "session"
+      ]
     },
     {
       "id": "ch-b03-session-n-2",
       "version": 1,
       "familyId": "session-n-f2",
-      "senseIds": ["session-n"],
+      "senseIds": [
+        "session-n"
+      ],
       "evidenceType": "comprehension",
       "skill": "vocabulary",
       "template": "cafe",
@@ -1101,7 +1282,12 @@
       "kind": "choice",
       "passage": null,
       "prompt": "Complete: \"The museum offers a drawing ___ for children every Saturday.\"",
-      "options": ["season", "session", "position", "sensation"],
+      "options": [
+        "season",
+        "session",
+        "position",
+        "sensation"
+      ],
       "correctIndex": 1,
       "evidence": null
     },
@@ -1109,7 +1295,9 @@
       "id": "ch-b03-session-n-3",
       "version": 1,
       "familyId": "session-n-f3",
-      "senseIds": ["session-n"],
+      "senseIds": [
+        "session-n"
+      ],
       "evidenceType": "comprehension",
       "skill": "reading",
       "template": "archive",
@@ -1121,7 +1309,12 @@
       "kind": "choice",
       "passage": "The museum runs two sessions each day for visitors who want to try making a watch part. The morning session is for adults, and the afternoon one is for children. Both need a booking at the front desk.",
       "prompt": "Who can join the afternoon session?",
-      "options": ["Adults", "Only watchmakers", "Children", "Nobody"],
+      "options": [
+        "Adults",
+        "Only watchmakers",
+        "Children",
+        "Nobody"
+      ],
       "correctIndex": 2,
       "evidence": {
         "start": 88,
@@ -1132,7 +1325,9 @@
       "id": "ch-b03-grade-n-1",
       "version": 1,
       "familyId": "grade-n-f1",
-      "senseIds": ["grade-n"],
+      "senseIds": [
+        "grade-n"
+      ],
       "evidenceType": "recall",
       "skill": "vocabulary",
       "template": "word_factory",
@@ -1143,13 +1338,17 @@
       },
       "kind": "typed",
       "prompt": "She worked hard and received a high ___ on her geography test. (noun, a result given for schoolwork; starts with gra)",
-      "acceptedAnswers": ["grade"]
+      "acceptedAnswers": [
+        "grade"
+      ]
     },
     {
       "id": "ch-b03-grade-n-2",
       "version": 1,
       "familyId": "grade-n-f2",
-      "senseIds": ["grade-n"],
+      "senseIds": [
+        "grade-n"
+      ],
       "evidenceType": "comprehension",
       "skill": "vocabulary",
       "template": "cafe",
@@ -1161,7 +1360,12 @@
       "kind": "choice",
       "passage": null,
       "prompt": "Complete: \"Her ___ in the exam was ninety out of a hundred.\"",
-      "options": ["grade", "grave", "grain", "graph"],
+      "options": [
+        "grade",
+        "grave",
+        "grain",
+        "graph"
+      ],
       "correctIndex": 0,
       "evidence": null
     },
@@ -1169,7 +1373,9 @@
       "id": "ch-b03-grade-n-3",
       "version": 1,
       "familyId": "grade-n-f3",
-      "senseIds": ["grade-n"],
+      "senseIds": [
+        "grade-n"
+      ],
       "evidenceType": "comprehension",
       "skill": "reading",
       "template": "archive",
@@ -1197,7 +1403,9 @@
       "id": "ch-b03-nevertheless-adv-1",
       "version": 1,
       "familyId": "nevertheless-adv-f1",
-      "senseIds": ["nevertheless-adv"],
+      "senseIds": [
+        "nevertheless-adv"
+      ],
       "evidenceType": "recall",
       "skill": "vocabulary",
       "template": "word_factory",
@@ -1208,13 +1416,17 @@
       },
       "kind": "typed",
       "prompt": "The path was steep and icy. ___, we reached the top before noon. (adverb, in spite of that; starts with nev)",
-      "acceptedAnswers": ["nevertheless"]
+      "acceptedAnswers": [
+        "nevertheless"
+      ]
     },
     {
       "id": "ch-b03-nevertheless-adv-2",
       "version": 1,
       "familyId": "nevertheless-adv-f2",
-      "senseIds": ["nevertheless-adv"],
+      "senseIds": [
+        "nevertheless-adv"
+      ],
       "evidenceType": "comprehension",
       "skill": "vocabulary",
       "template": "cafe",
@@ -1226,7 +1438,12 @@
       "kind": "choice",
       "passage": null,
       "prompt": "Choose the best word: \"The ticket was expensive. ___, she bought it.\"",
-      "options": ["Therefore", "Because", "Similarly", "Nevertheless"],
+      "options": [
+        "Therefore",
+        "Because",
+        "Similarly",
+        "Nevertheless"
+      ],
       "correctIndex": 3,
       "evidence": null
     },
@@ -1234,7 +1451,9 @@
       "id": "ch-b03-nevertheless-adv-3",
       "version": 1,
       "familyId": "nevertheless-adv-f3",
-      "senseIds": ["nevertheless-adv"],
+      "senseIds": [
+        "nevertheless-adv"
+      ],
       "evidenceType": "comprehension",
       "skill": "reading",
       "template": "archive",
@@ -1262,7 +1481,9 @@
       "id": "ch-b03-predict-v-1",
       "version": 1,
       "familyId": "predict-v-f1",
-      "senseIds": ["predict-v"],
+      "senseIds": [
+        "predict-v"
+      ],
       "evidenceType": "recall",
       "skill": "vocabulary",
       "template": "word_factory",
@@ -1273,13 +1494,17 @@
       },
       "kind": "typed",
       "prompt": "Scientists cannot ___ exactly when the next storm will arrive. (verb, say what will happen; starts with pre)",
-      "acceptedAnswers": ["predict"]
+      "acceptedAnswers": [
+        "predict"
+      ]
     },
     {
       "id": "ch-b03-predict-v-2",
       "version": 1,
       "familyId": "predict-v-f2",
-      "senseIds": ["predict-v"],
+      "senseIds": [
+        "predict-v"
+      ],
       "evidenceType": "comprehension",
       "skill": "vocabulary",
       "template": "cafe",
@@ -1304,7 +1529,9 @@
       "id": "ch-b03-predict-v-3",
       "version": 1,
       "familyId": "predict-v-f3",
-      "senseIds": ["predict-v"],
+      "senseIds": [
+        "predict-v"
+      ],
       "evidenceType": "comprehension",
       "skill": "reading",
       "template": "archive",
@@ -1332,7 +1559,9 @@
       "id": "ch-b03-previously-adv-1",
       "version": 1,
       "familyId": "previously-adv-f1",
-      "senseIds": ["previously-adv"],
+      "senseIds": [
+        "previously-adv"
+      ],
       "evidenceType": "recall",
       "skill": "vocabulary",
       "template": "word_factory",
@@ -1343,13 +1572,17 @@
       },
       "kind": "typed",
       "prompt": "The hotel was ___ a farm; the new owners changed it two years ago. (adverb, before now; starts with pre)",
-      "acceptedAnswers": ["previously"]
+      "acceptedAnswers": [
+        "previously"
+      ]
     },
     {
       "id": "ch-b03-previously-adv-2",
       "version": 1,
       "familyId": "previously-adv-f2",
-      "senseIds": ["previously-adv"],
+      "senseIds": [
+        "previously-adv"
+      ],
       "evidenceType": "comprehension",
       "skill": "vocabulary",
       "template": "cafe",
@@ -1374,7 +1607,9 @@
       "id": "ch-b03-previously-adv-3",
       "version": 1,
       "familyId": "previously-adv-f3",
-      "senseIds": ["previously-adv"],
+      "senseIds": [
+        "previously-adv"
+      ],
       "evidenceType": "comprehension",
       "skill": "reading",
       "template": "archive",
@@ -1386,7 +1621,12 @@
       "kind": "choice",
       "passage": "The watchmaker's workshop looks new, but it has a long history. Previously, the building was a mill that ground flour for the whole valley. Only the old wheel by the door remains from that time.",
       "prompt": "What was the building before it became a workshop?",
-      "options": ["A school", "A farm", "A mill", "A church"],
+      "options": [
+        "A school",
+        "A farm",
+        "A mill",
+        "A church"
+      ],
       "correctIndex": 2,
       "evidence": {
         "start": 64,
@@ -1397,7 +1637,9 @@
       "id": "ch-b03-protection-n-1",
       "version": 1,
       "familyId": "protection-n-f1",
-      "senseIds": ["protection-n"],
+      "senseIds": [
+        "protection-n"
+      ],
       "evidenceType": "recall",
       "skill": "vocabulary",
       "template": "word_factory",
@@ -1408,13 +1650,17 @@
       },
       "kind": "typed",
       "prompt": "The mountain hut offers good ___ against the wind. (noun, safety from harm; starts with pro)",
-      "acceptedAnswers": ["protection"]
+      "acceptedAnswers": [
+        "protection"
+      ]
     },
     {
       "id": "ch-b03-protection-n-2",
       "version": 1,
       "familyId": "protection-n-f2",
-      "senseIds": ["protection-n"],
+      "senseIds": [
+        "protection-n"
+      ],
       "evidenceType": "comprehension",
       "skill": "vocabulary",
       "template": "cafe",
@@ -1426,7 +1672,12 @@
       "kind": "choice",
       "passage": null,
       "prompt": "Complete: \"She wore a thick hat for ___ against the cold.\"",
-      "options": ["protection", "projection", "production", "prediction"],
+      "options": [
+        "protection",
+        "projection",
+        "production",
+        "prediction"
+      ],
       "correctIndex": 0,
       "evidence": null
     },
@@ -1434,7 +1685,9 @@
       "id": "ch-b03-protection-n-3",
       "version": 1,
       "familyId": "protection-n-f3",
-      "senseIds": ["protection-n"],
+      "senseIds": [
+        "protection-n"
+      ],
       "evidenceType": "comprehension",
       "skill": "reading",
       "template": "archive",
@@ -1462,7 +1715,9 @@
       "id": "ch-b03-largely-adv-1",
       "version": 1,
       "familyId": "largely-adv-f1",
-      "senseIds": ["largely-adv"],
+      "senseIds": [
+        "largely-adv"
+      ],
       "evidenceType": "recall",
       "skill": "vocabulary",
       "template": "word_factory",
@@ -1473,13 +1728,17 @@
       },
       "kind": "typed",
       "prompt": "The old town was ___ destroyed by the fire, and only a few houses remain. (adverb, to a great extent; starts with lar)",
-      "acceptedAnswers": ["largely"]
+      "acceptedAnswers": [
+        "largely"
+      ]
     },
     {
       "id": "ch-b03-largely-adv-2",
       "version": 1,
       "familyId": "largely-adv-f2",
-      "senseIds": ["largely-adv"],
+      "senseIds": [
+        "largely-adv"
+      ],
       "evidenceType": "comprehension",
       "skill": "vocabulary",
       "template": "cafe",
@@ -1504,7 +1763,9 @@
       "id": "ch-b03-largely-adv-3",
       "version": 1,
       "familyId": "largely-adv-f3",
-      "senseIds": ["largely-adv"],
+      "senseIds": [
+        "largely-adv"
+      ],
       "evidenceType": "comprehension",
       "skill": "reading",
       "template": "archive",
@@ -1532,7 +1793,9 @@
       "id": "ch-b03-wed-v-1",
       "version": 1,
       "familyId": "wed-v-f1",
-      "senseIds": ["wed-v"],
+      "senseIds": [
+        "wed-v"
+      ],
       "evidenceType": "recall",
       "skill": "vocabulary",
       "template": "word_factory",
@@ -1543,13 +1806,17 @@
       },
       "kind": "typed",
       "prompt": "They plan to ___ in the village church in June. (verb, to get married, in a short formal word; starts with we)",
-      "acceptedAnswers": ["wed"]
+      "acceptedAnswers": [
+        "wed"
+      ]
     },
     {
       "id": "ch-b03-wed-v-2",
       "version": 1,
       "familyId": "wed-v-f2",
-      "senseIds": ["wed-v"],
+      "senseIds": [
+        "wed-v"
+      ],
       "evidenceType": "comprehension",
       "skill": "vocabulary",
       "template": "cafe",
@@ -1574,7 +1841,9 @@
       "id": "ch-b03-wed-v-3",
       "version": 1,
       "familyId": "wed-v-f3",
-      "senseIds": ["wed-v"],
+      "senseIds": [
+        "wed-v"
+      ],
       "evidenceType": "comprehension",
       "skill": "reading",
       "template": "archive",
@@ -1602,7 +1871,9 @@
       "id": "ch-b03-rent-v-1",
       "version": 1,
       "familyId": "rent-v-f1",
-      "senseIds": ["rent-v"],
+      "senseIds": [
+        "rent-v"
+      ],
       "evidenceType": "recall",
       "skill": "vocabulary",
       "template": "word_factory",
@@ -1613,13 +1884,17 @@
       },
       "kind": "typed",
       "prompt": "In summer you can ___ a bicycle at the station. (verb, pay to use for a while; starts with re)",
-      "acceptedAnswers": ["rent"]
+      "acceptedAnswers": [
+        "rent"
+      ]
     },
     {
       "id": "ch-b03-rent-v-2",
       "version": 1,
       "familyId": "rent-v-f2",
-      "senseIds": ["rent-v"],
+      "senseIds": [
+        "rent-v"
+      ],
       "evidenceType": "comprehension",
       "skill": "vocabulary",
       "template": "cafe",
@@ -1644,7 +1919,9 @@
       "id": "ch-b03-rent-v-3",
       "version": 1,
       "familyId": "rent-v-f3",
-      "senseIds": ["rent-v"],
+      "senseIds": [
+        "rent-v"
+      ],
       "evidenceType": "comprehension",
       "skill": "reading",
       "template": "archive",
@@ -1672,7 +1949,9 @@
       "id": "ch-b03-shot-n-1",
       "version": 1,
       "familyId": "shot-n-f1",
-      "senseIds": ["shot-n"],
+      "senseIds": [
+        "shot-n"
+      ],
       "evidenceType": "recall",
       "skill": "vocabulary",
       "template": "word_factory",
@@ -1683,13 +1962,17 @@
       },
       "kind": "typed",
       "prompt": "He took a beautiful ___ of the lake at sunrise. (noun, a picture taken with a camera; starts with sh)",
-      "acceptedAnswers": ["shot"]
+      "acceptedAnswers": [
+        "shot"
+      ]
     },
     {
       "id": "ch-b03-shot-n-2",
       "version": 1,
       "familyId": "shot-n-f2",
-      "senseIds": ["shot-n"],
+      "senseIds": [
+        "shot-n"
+      ],
       "evidenceType": "comprehension",
       "skill": "vocabulary",
       "template": "cafe",
@@ -1714,7 +1997,9 @@
       "id": "ch-b03-shot-n-3",
       "version": 1,
       "familyId": "shot-n-f3",
-      "senseIds": ["shot-n"],
+      "senseIds": [
+        "shot-n"
+      ],
       "evidenceType": "comprehension",
       "skill": "reading",
       "template": "archive",
@@ -1742,7 +2027,9 @@
       "id": "ch-b03-shot-n-2-1",
       "version": 1,
       "familyId": "shot-n-2-f1",
-      "senseIds": ["shot-n-2"],
+      "senseIds": [
+        "shot-n-2"
+      ],
       "evidenceType": "recall",
       "skill": "vocabulary",
       "template": "word_factory",
@@ -1753,13 +2040,17 @@
       },
       "kind": "typed",
       "prompt": "Our first ___ at crossing the pass failed because of the snow. (noun, one try at doing something; starts with sh, rhymes with hot)",
-      "acceptedAnswers": ["shot"]
+      "acceptedAnswers": [
+        "shot"
+      ]
     },
     {
       "id": "ch-b03-shot-n-2-2",
       "version": 1,
       "familyId": "shot-n-2-f2",
-      "senseIds": ["shot-n-2"],
+      "senseIds": [
+        "shot-n-2"
+      ],
       "evidenceType": "comprehension",
       "skill": "vocabulary",
       "template": "cafe",
@@ -1784,7 +2075,9 @@
       "id": "ch-b03-shot-n-2-3",
       "version": 1,
       "familyId": "shot-n-2-f3",
-      "senseIds": ["shot-n-2"],
+      "senseIds": [
+        "shot-n-2"
+      ],
       "evidenceType": "comprehension",
       "skill": "reading",
       "template": "archive",
@@ -1812,7 +2105,9 @@
       "id": "ch-b03-appearance-n-1",
       "version": 1,
       "familyId": "appearance-n-f1",
-      "senseIds": ["appearance-n"],
+      "senseIds": [
+        "appearance-n"
+      ],
       "evidenceType": "recall",
       "skill": "vocabulary",
       "template": "word_factory",
@@ -1823,13 +2118,17 @@
       },
       "kind": "typed",
       "prompt": "You cannot judge a person only by their ___. (noun, how someone looks; starts with app)",
-      "acceptedAnswers": ["appearance"]
+      "acceptedAnswers": [
+        "appearance"
+      ]
     },
     {
       "id": "ch-b03-appearance-n-2",
       "version": 1,
       "familyId": "appearance-n-f2",
-      "senseIds": ["appearance-n"],
+      "senseIds": [
+        "appearance-n"
+      ],
       "evidenceType": "comprehension",
       "skill": "vocabulary",
       "template": "cafe",
@@ -1854,7 +2153,9 @@
       "id": "ch-b03-appearance-n-3",
       "version": 1,
       "familyId": "appearance-n-f3",
-      "senseIds": ["appearance-n"],
+      "senseIds": [
+        "appearance-n"
+      ],
       "evidenceType": "comprehension",
       "skill": "reading",
       "template": "archive",
@@ -1882,7 +2183,9 @@
       "id": "ch-b03-reasonable-adj-1",
       "version": 1,
       "familyId": "reasonable-adj-f1",
-      "senseIds": ["reasonable-adj"],
+      "senseIds": [
+        "reasonable-adj"
+      ],
       "evidenceType": "recall",
       "skill": "vocabulary",
       "template": "word_factory",
@@ -1893,13 +2196,17 @@
       },
       "kind": "typed",
       "prompt": "The hotel's prices were low and ___ for such a beautiful place. (adjective, fair and sensible; starts with rea)",
-      "acceptedAnswers": ["reasonable"]
+      "acceptedAnswers": [
+        "reasonable"
+      ]
     },
     {
       "id": "ch-b03-reasonable-adj-2",
       "version": 1,
       "familyId": "reasonable-adj-f2",
-      "senseIds": ["reasonable-adj"],
+      "senseIds": [
+        "reasonable-adj"
+      ],
       "evidenceType": "comprehension",
       "skill": "vocabulary",
       "template": "cafe",
@@ -1924,7 +2231,9 @@
       "id": "ch-b03-reasonable-adj-3",
       "version": 1,
       "familyId": "reasonable-adj-f3",
-      "senseIds": ["reasonable-adj"],
+      "senseIds": [
+        "reasonable-adj"
+      ],
       "evidenceType": "comprehension",
       "skill": "reading",
       "template": "archive",
@@ -1952,7 +2261,9 @@
       "id": "ch-b03-principal-n-2-1",
       "version": 1,
       "familyId": "principal-n-2-f1",
-      "senseIds": ["principal-n-2"],
+      "senseIds": [
+        "principal-n-2"
+      ],
       "evidenceType": "recall",
       "skill": "vocabulary",
       "template": "word_factory",
@@ -1963,13 +2274,17 @@
       },
       "kind": "typed",
       "prompt": "The school ___ greeted the new pupils and their parents. (noun, the head of a school; starts with prin)",
-      "acceptedAnswers": ["principal"]
+      "acceptedAnswers": [
+        "principal"
+      ]
     },
     {
       "id": "ch-b03-principal-n-2-2",
       "version": 1,
       "familyId": "principal-n-2-f2",
-      "senseIds": ["principal-n-2"],
+      "senseIds": [
+        "principal-n-2"
+      ],
       "evidenceType": "comprehension",
       "skill": "vocabulary",
       "template": "cafe",
@@ -1994,7 +2309,9 @@
       "id": "ch-b03-principal-n-2-3",
       "version": 1,
       "familyId": "principal-n-2-f3",
-      "senseIds": ["principal-n-2"],
+      "senseIds": [
+        "principal-n-2"
+      ],
       "evidenceType": "comprehension",
       "skill": "reading",
       "template": "archive",
@@ -2022,7 +2339,9 @@
       "id": "ch-b03-rent-n-2-1",
       "version": 1,
       "familyId": "rent-n-2-f1",
-      "senseIds": ["rent-n-2"],
+      "senseIds": [
+        "rent-n-2"
+      ],
       "evidenceType": "recall",
       "skill": "vocabulary",
       "template": "word_factory",
@@ -2033,13 +2352,17 @@
       },
       "kind": "typed",
       "prompt": "The monthly ___ for our flat includes heating and water. (four-letter noun, payment for using a home; starts with re)",
-      "acceptedAnswers": ["rent"]
+      "acceptedAnswers": [
+        "rent"
+      ]
     },
     {
       "id": "ch-b03-rent-n-2-2",
       "version": 1,
       "familyId": "rent-n-2-f2",
-      "senseIds": ["rent-n-2"],
+      "senseIds": [
+        "rent-n-2"
+      ],
       "evidenceType": "comprehension",
       "skill": "vocabulary",
       "template": "cafe",
@@ -2064,7 +2387,9 @@
       "id": "ch-b03-rent-n-2-3",
       "version": 1,
       "familyId": "rent-n-2-f3",
-      "senseIds": ["rent-n-2"],
+      "senseIds": [
+        "rent-n-2"
+      ],
       "evidenceType": "comprehension",
       "skill": "reading",
       "template": "archive",
@@ -2092,7 +2417,9 @@
       "id": "ch-b03-appearance-n-2-1",
       "version": 1,
       "familyId": "appearance-n-2-f1",
-      "senseIds": ["appearance-n-2"],
+      "senseIds": [
+        "appearance-n-2"
+      ],
       "evidenceType": "recall",
       "skill": "vocabulary",
       "template": "word_factory",
@@ -2103,13 +2430,17 @@
       },
       "kind": "typed",
       "prompt": "The famous singer made a surprise ___ at the museum opening. (noun, the act of appearing in public; starts with app)",
-      "acceptedAnswers": ["appearance"]
+      "acceptedAnswers": [
+        "appearance"
+      ]
     },
     {
       "id": "ch-b03-appearance-n-2-2",
       "version": 1,
       "familyId": "appearance-n-2-f2",
-      "senseIds": ["appearance-n-2"],
+      "senseIds": [
+        "appearance-n-2"
+      ],
       "evidenceType": "comprehension",
       "skill": "vocabulary",
       "template": "cafe",
@@ -2134,7 +2465,9 @@
       "id": "ch-b03-appearance-n-2-3",
       "version": 1,
       "familyId": "appearance-n-2-f3",
-      "senseIds": ["appearance-n-2"],
+      "senseIds": [
+        "appearance-n-2"
+      ],
       "evidenceType": "comprehension",
       "skill": "reading",
       "template": "archive",
@@ -2162,7 +2495,12 @@
       "id": "ch-b03-consist-v-4",
       "version": 1,
       "familyId": "consist-v-f4",
-      "senseIds": ["consist-v", "graduate-v", "brand-n", "moral-adj"],
+      "senseIds": [
+        "consist-v",
+        "graduate-v",
+        "brand-n",
+        "moral-adj"
+      ],
       "evidenceType": "comprehension",
       "skill": "vocabulary",
       "template": "suitcase",
@@ -2195,7 +2533,12 @@
       "id": "ch-b03-insist-v-4",
       "version": 1,
       "familyId": "insist-v-f4",
-      "senseIds": ["insist-v", "combination-n", "abuse-n", "ice-n"],
+      "senseIds": [
+        "insist-v",
+        "combination-n",
+        "abuse-n",
+        "ice-n"
+      ],
       "evidenceType": "comprehension",
       "skill": "vocabulary",
       "template": "suitcase",
@@ -2228,7 +2571,12 @@
       "id": "ch-b03-principal-adj-4",
       "version": 1,
       "familyId": "principal-adj-f4",
-      "senseIds": ["principal-adj", "master-n", "definitely-adv", "session-n"],
+      "senseIds": [
+        "principal-adj",
+        "master-n",
+        "definitely-adv",
+        "session-n"
+      ],
       "evidenceType": "comprehension",
       "skill": "vocabulary",
       "template": "suitcase",
@@ -2299,7 +2647,12 @@
       "id": "ch-b03-protection-n-4",
       "version": 1,
       "familyId": "protection-n-f4",
-      "senseIds": ["protection-n", "largely-adv", "wed-v", "rent-v"],
+      "senseIds": [
+        "protection-n",
+        "largely-adv",
+        "wed-v",
+        "rent-v"
+      ],
       "evidenceType": "comprehension",
       "skill": "vocabulary",
       "template": "suitcase",
@@ -2332,7 +2685,12 @@
       "id": "ch-b03-shot-n-4",
       "version": 1,
       "familyId": "shot-n-f4",
-      "senseIds": ["shot-n", "shot-n-2", "appearance-n", "reasonable-adj"],
+      "senseIds": [
+        "shot-n",
+        "shot-n-2",
+        "appearance-n",
+        "reasonable-adj"
+      ],
       "evidenceType": "comprehension",
       "skill": "vocabulary",
       "template": "suitcase",
