@@ -71,7 +71,16 @@ export function createDraftSession(opts: {
   let conflictBase = 0;
   let active = false; // update() accepted
   let cancelTimer: (() => void) | null = null;
+  let cancelExpiry: (() => void) | null = null;
   let chain: Promise<unknown> = Promise.resolve();
+  // Bumped by start() and close(): an older start() must not revive a closed session.
+  let generation = 0;
+  // Edits accepted by update() whose device write has not finished yet.
+  let pendingEdits = 0;
+  // Server time minus device time, measured at start.
+  let clockOffsetMs = 0;
+  // One timer may not exceed setTimeout's limit, so long waits re-check hourly.
+  const EXPIRY_CHECK_MAX_MS = 3_600_000;
 
   function set(patch: Partial<DraftSessionState>) {
     state = { ...state, ...patch };
@@ -97,9 +106,31 @@ export function createDraftSession(opts: {
     cancelTimer = null;
   }
 
+  function clearExpiry() {
+    cancelExpiry?.();
+    cancelExpiry = null;
+  }
+
+  /** Shuts the draft at its server expiry even while the screen stays open. */
+  function armExpiry() {
+    clearExpiry();
+    const at = state.expiresAt;
+    if (!at) return;
+    const left = at.getTime() - (Date.now() + clockOffsetMs);
+    if (left <= 0) {
+      void enqueue(expire);
+      return;
+    }
+    cancelExpiry = schedule(armExpiry, Math.min(left, EXPIRY_CHECK_MAX_MS));
+  }
+
+  const sameBytes = (a: Uint8Array, b: Uint8Array) =>
+    a.length === b.length && a.every((x, i) => x === b[i]);
+
   async function expire() {
     const id = draftId;
     clearTimer();
+    clearExpiry();
     key = null;
     active = false;
     set({
@@ -122,8 +153,13 @@ export function createDraftSession(opts: {
     set({ status: "error" });
   }
 
-  async function writeLocal(version: number, base: number, text: string) {
-    const enc = await encryptDraft(key!, draftId!, version, text);
+  async function writeLocal(
+    version: number,
+    base: number,
+    text: string,
+    k: CryptoKey = key!,
+  ) {
+    const enc = await encryptDraft(k, draftId!, version, text);
     const rec: LocalDraft = {
       draftId: draftId!,
       version,
@@ -187,8 +223,18 @@ export function createDraftSession(opts: {
         throw e;
       }
       baseVersion = rec.version;
-      await local.put({ ...rec, baseVersion: rec.version, sync: "cloud" });
-      set({ status: "saved_cloud", deviceOnly: false });
+      // Mark the device copy synced only if it is still the copy that was uploaded: another
+      // tab or a newer edit may have replaced it during the upload.
+      const cur = await local.get(draftId);
+      const unchanged = !!cur && cur.version === rec.version && sameBytes(cur.iv, rec.iv);
+      if (unchanged) {
+        await local.put({ ...rec, baseVersion: rec.version, sync: "cloud" });
+      }
+      if (unchanged && pendingEdits === 0) {
+        set({ status: "saved_cloud", deviceOnly: false });
+      } else if (state.status === "saved_cloud") {
+        set({ status: "saved_device" });
+      }
     } catch (e) {
       if (is(e, "expired")) await expire();
       else if (is(e, "offline"))
@@ -252,7 +298,10 @@ export function createDraftSession(opts: {
   }
 
   async function start() {
+    const gen = ++generation;
+    const stale = () => gen !== generation;
     clearTimer();
+    clearExpiry();
     key = null;
     active = false;
     set({ status: "loading", text: "", conflict: null, deviceOnly: false });
@@ -264,7 +313,9 @@ export function createDraftSession(opts: {
       raw = r.key;
       info = r;
       now = await store.serverNow();
+      if (stale()) return;
     } catch (e) {
+      if (stale()) return;
       if (is(e, "offline")) {
         draftId = null;
         set({ status: "offline_locked", expiresAt: null });
@@ -282,17 +333,26 @@ export function createDraftSession(opts: {
       return;
     }
     draftId = info.draftId;
+    clockOffsetMs = now.getTime() - Date.now();
     set({ expiresAt: new Date(info.expiresAt) });
     if (now.getTime() >= info.expiresAt.getTime()) {
       await expire();
       return;
     }
     try {
-      key = await importDraftKey(raw);
+      const imported = await importDraftKey(raw);
+      if (stale()) return;
+      key = imported;
       await local.deleteExpired(now);
       const rec = await local.get(draftId);
-      await enqueue(() => reconcile(rec));
+      if (stale()) {
+        key = null;
+        return;
+      }
+      await enqueue(() => (stale() ? Promise.resolve() : reconcile(rec)));
+      if (!stale()) armExpiry();
     } catch (e) {
+      if (stale()) return;
       if (is(e, "expired")) await expire();
       else if (is(e, "offline")) {
         key = null;
@@ -308,18 +368,21 @@ export function createDraftSession(opts: {
 
   function update(text: string): Promise<void> {
     if (!active || !key) return Promise.resolve();
+    // The key at acceptance time: closing the session must not drop an accepted edit.
+    const k = key;
+    pendingEdits += 1;
     set({ status: "saving_device", text });
     clearTimer();
     return enqueue(async () => {
-      // `active` was checked when the text was accepted. A conflict found by a save
-      // that was already running must not drop this text, so only the key gates the write.
-      if (!key) return;
       try {
-        await writeLocal(baseVersion + 1, baseVersion, text);
+        await writeLocal(baseVersion + 1, baseVersion, text, k);
       } catch {
         fail();
         return;
+      } finally {
+        pendingEdits -= 1;
       }
+      if (!key) return; // closed: the device copy is kept and syncs on the next open
       if (state.status === "conflict" && state.conflict) {
         // The device side of the conflict holds the newest text.
         set({ text, conflict: { ...state.conflict, device: text } });
@@ -352,7 +415,9 @@ export function createDraftSession(opts: {
   }
 
   function close() {
+    generation += 1;
     clearTimer();
+    clearExpiry();
     key = null;
     active = false;
     set({ text: "", conflict: null });

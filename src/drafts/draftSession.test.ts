@@ -398,3 +398,64 @@ describe("draftSession", () => {
     expect(await l.get("stale")).toBeUndefined();
   });
 });
+
+describe("review fixes (Codex, 2026-12-13)", () => {
+  it("never shows saved_cloud while a newer edit is still being written", async () => {
+    const env = setup();
+    const { session } = await mk(env);
+    await session.start();
+    await session.update("first");
+    const held = env.hold();
+    const flushing = env.flush();
+    await held.entered;
+    const typing = session.update("second");
+    held.release();
+    await Promise.all([flushing, typing]);
+    expect(session.state.status).toBe("saved_device");
+    expect(session.state.text).toBe("second");
+  });
+
+  it("keeps an edit accepted just before close on the device", async () => {
+    const env = setup();
+    const { l, session } = await mk(env);
+    await session.start();
+    const id = (await env.mem.listDrafts())[0]!.draftId;
+    const typing = session.update("kept");
+    session.close();
+    await typing;
+    const rec = (await l.get(id))!;
+    const key = await importDraftKey(await env.mem.getKey(id));
+    expect(await decryptDraft(key, id, rec.version, rec.iv, rec.ciphertext)).toBe("kept");
+    expect(rec.sync).toBe("local");
+  });
+
+  it("does not revive a session closed during start", async () => {
+    const env = setup();
+    const { session } = await mk(env);
+    const starting = session.start();
+    session.close();
+    await starting;
+    await session.update("ignored");
+    expect(session.state.status).toBe("loading");
+    expect(session.state.text).toBe("");
+  });
+
+  it("expires an open session at the server expiry", async () => {
+    const env = setup();
+    const { session } = await mk(env);
+    await session.start();
+    expect(session.state.status).toBe("ready");
+    const realNow = Date.now;
+    try {
+      const shifted = realNow() + 31 * 86_400_000;
+      Date.now = () => shifted;
+      await env.flush();
+      await new Promise((r) => setTimeout(r, 0));
+      await session.update("too late");
+    } finally {
+      Date.now = realNow;
+    }
+    expect(session.state.status).toBe("expired");
+    expect(session.state.text).toBe("");
+  });
+});
