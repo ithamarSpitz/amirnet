@@ -46,7 +46,7 @@
         {
           "id": "sim-sc-l1-2-q1",
           "stem": "The weather was so cold that the lake turned to ____.",
-          "options": ["glass", "stone", "metal", "ice"],
+          "options": ["steam", "sand", "metal", "ice"],
           "answer": 3
         },
         {
@@ -151,7 +151,7 @@
         {
           "id": "sim-rs-l1-1-q1",
           "stem": "Nobody in the class arrived on time.",
-          "options": ["Only a few students in the class arrived late.", "Every student in the class arrived on time.", "All of the students in the class arrived late.", "Every student in the class will arrive late."],
+          "options": ["Only a few of the students who came arrived late.", "Every student in the class arrived on time.", "Everyone who came to the class arrived late.", "Everyone who comes to the class will arrive late."],
           "answer": 2
         },
         {
@@ -195,7 +195,7 @@
         {
           "id": "sim-rs-l1-2-q3",
           "stem": "Although the bus was late, we arrived before the film started.",
-          "options": ["The bus was late, so we arrived after the film started.", "The bus was on time, and we arrived before the film started.", "The bus was late, yet we were there before the film began.", "The bus was late because we arrived before the film started."],
+          "options": ["The bus was late, but we arrived after the film started.", "The bus was not late, but we arrived before the film started.", "The bus was late, yet we were there before the film began.", "The bus was late because we arrived before the film started."],
           "answer": 2
         }
       ]
@@ -228,7 +228,7 @@
         {
           "id": "sim-sc-l2-1-q4",
           "stem": "He did not have enough money to buy the ticket, ____ he asked a friend for help.",
-          "options": ["so", "because", "although", "unless"],
+          "options": ["so", "because", "if", "unless"],
           "answer": 0
         }
       ]
@@ -483,7 +483,7 @@
         {
           "id": "sim-sc-l3-3-q1",
           "stem": "The theory remained ____ until new data from the experiment finally supported it.",
-          "options": ["unlimited", "unrelated", "unproven", "unnoticed"],
+          "options": ["unlimited", "unrelated", "unproven", "unfriendly"],
           "answer": 2
         },
         {
@@ -511,7 +511,7 @@
       "type": "reading",
       "level": 3,
       "version": 1,
-      "passage": "Cities are often several degrees warmer than the countryside around them, a phenomenon scientists call the urban heat island effect. It arises largely because concrete, asphalt and brick absorb sunlight during the day and release it slowly after dark, so that buildings stay warm long after the sun has set. In addition, tall structures block the wind that would otherwise carry heat away, and vehicles, air conditioners and factories generate further warmth.\n\nThe consequences extend beyond discomfort. During heatwaves, elderly residents and people with heart conditions face a considerably higher risk of illness, and demand for electricity rises sharply as households switch on cooling systems. This in turn produces more emissions, which intensify the problem.\n\nPlanners have therefore begun to experiment with a range of remedies. Painting roofs white reflects a larger proportion of sunlight, while planting trees offers shade and cools the air through evaporation. Some cities have also created narrow corridors of parkland that allow breezes to penetrate the densest districts. Researchers caution, however, that no single measure is sufficient. A study of several European cities concluded that the greatest reductions in temperature occurred when vegetation, reflective materials and improved building design were combined. Such integrated strategies are more expensive at the outset, yet the authors argued that they pay for themselves by reducing medical costs and energy consumption over time.",
+      "passage": "Cities are often several degrees warmer than the countryside around them, a phenomenon scientists call the urban heat island effect. It arises largely because concrete, asphalt and brick absorb heat from sunlight during the day and release it slowly after dark, so that buildings stay warm long after the sun has set. In addition, tall structures block the wind that would otherwise carry heat away, and vehicles, air conditioners and factories generate further warmth.\n\nThe consequences extend beyond discomfort. During heatwaves, elderly residents and people with heart conditions face a considerably higher risk of illness, and demand for electricity rises sharply as households switch on cooling systems. This in turn produces more emissions, which intensify the problem.\n\nPlanners have therefore begun to experiment with a range of remedies. Painting roofs white reflects a larger proportion of sunlight, while planting trees offers shade and cools the air through evaporation. Some cities have also created narrow corridors of parkland that allow breezes to penetrate the densest districts. Researchers caution, however, that no single measure is sufficient. A study of several European cities concluded that the greatest reductions in temperature occurred when vegetation, reflective materials and improved building design were combined. Such integrated strategies are more expensive at the outset, yet the authors argued that they pay for themselves by reducing medical costs and energy consumption over time.",
       "questions": [
         {
           "id": "sim-rd-l3-1-q1",
