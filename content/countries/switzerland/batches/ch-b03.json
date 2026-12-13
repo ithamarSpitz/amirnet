@@ -60,7 +60,7 @@
       "rank": 1555,
       "lemma": "principal",
       "status": "included",
-      "senseIds": ["principal-adj"]
+      "senseIds": ["principal-adj", "principal-n-2"]
     },
     {
       "rank": 1556,
@@ -126,7 +126,7 @@
       "rank": 1566,
       "lemma": "rent",
       "status": "included",
-      "senseIds": ["rent-v"]
+      "senseIds": ["rent-v", "rent-n-2"]
     },
     {
       "rank": 1567,
@@ -138,7 +138,7 @@
       "rank": 1568,
       "lemma": "appearance",
       "status": "included",
-      "senseIds": ["appearance-n"]
+      "senseIds": ["appearance-n", "appearance-n-2"]
     },
     {
       "rank": 1569,
@@ -201,6 +201,12 @@
       "lemma": "principal",
       "pos": "adjective",
       "example": "The principal street of the village runs beside the river."
+    },
+    {
+      "id": "principal-n-2",
+      "lemma": "principal",
+      "pos": "noun",
+      "example": "The school principal welcomed the travellers to the village classroom."
     },
     {
       "id": "master-n",
@@ -269,6 +275,12 @@
       "example": "We decided to rent a small boat for the afternoon."
     },
     {
+      "id": "rent-n-2",
+      "lemma": "rent",
+      "pos": "noun",
+      "example": "The monthly rent for the flat included heating."
+    },
+    {
       "id": "shot-n",
       "lemma": "shot",
       "pos": "noun",
@@ -285,6 +297,12 @@
       "lemma": "appearance",
       "pos": "noun",
       "example": "The traveller's appearance surprised the villagers: he wore a long coat and carried a huge pack."
+    },
+    {
+      "id": "appearance-n-2",
+      "lemma": "appearance",
+      "pos": "noun",
+      "example": "The famous climber made a surprise appearance at the village festival."
     },
     {
       "id": "reasonable-adj",
@@ -397,12 +415,12 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "The young guide graduated in May. What did she do in May?",
+      "prompt": "The young guide graduated from university in May. What did she do in May?",
       "options": [
         "She began a new course at the university.",
         "She left her job at the hotel where she worked.",
         "She moved to a new city to find work.",
-        "She finished her studies and got a degree."
+        "She completed her university degree."
       ],
       "correctIndex": 3,
       "evidence": null
@@ -486,18 +504,18 @@
         "attribution": "AmirNet"
       },
       "kind": "choice",
-      "passage": "In the old town, a small shop sold watches with a name nobody knew. The owner said the brand was new, but the quality was already better than many famous ones. Tourists who bought one rarely came back to complain.",
+      "passage": "In the old town, a small shop sold watches with a name nobody knew. The owner said the brand was new, but its watches were already better made than many watches from famous brands. Tourists who bought one rarely came back to complain.",
       "prompt": "What does the owner say about the watches?",
       "options": [
         "Their name is famous all over Europe.",
         "They are cheaper than all other watches.",
         "They are made by tourists who visit the shop.",
-        "Their name is new, but they are very good."
+        "Their brand is new, but the watches are well made."
       ],
       "correctIndex": 3,
       "evidence": {
         "start": 68,
-        "end": 159
+        "end": 180
       }
     },
     {
@@ -725,7 +743,7 @@
       },
       "kind": "typed",
       "prompt": "The newspaper wrote about the ___ of power by the village mayor. (noun, wrong or harmful use; starts with ab)",
-      "acceptedAnswers": ["abuse"]
+      "acceptedAnswers": ["abuse", "abuses"]
     },
     {
       "id": "ch-b03-abuse-n-2",
@@ -1892,12 +1910,12 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "Which would be a reasonable price for a cup of tea in a village café?",
+      "prompt": "Nearby cafés charge four to six francs for tea. This café charges five francs. Why is that price reasonable?",
       "options": [
-        "Four hundred francs",
-        "Four francs",
-        "Forty thousand francs",
-        "Four million francs"
+        "It is slightly above the usual local range.",
+        "It is within the usual local range.",
+        "It is the lowest price charged by any nearby café.",
+        "Any price chosen by a café is automatically fair."
       ],
       "correctIndex": 1,
       "evidence": null
@@ -1928,6 +1946,216 @@
       "evidence": {
         "start": 156,
         "end": 220
+      }
+    },
+    {
+      "id": "ch-b03-principal-n-2-1",
+      "version": 1,
+      "familyId": "principal-n-2-f1",
+      "senseIds": ["principal-n-2"],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The school ___ greeted the new pupils and their parents. (noun, the head of a school; starts with prin)",
+      "acceptedAnswers": ["principal"]
+    },
+    {
+      "id": "ch-b03-principal-n-2-2",
+      "version": 1,
+      "familyId": "principal-n-2-f2",
+      "senseIds": ["principal-n-2"],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Who is the principal of a school?",
+      "options": [
+        "The person who leads the school",
+        "A pupil chosen to lead one class",
+        "A parent visiting for the afternoon",
+        "A driver who brings pupils to school"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-b03-principal-n-2-3",
+      "version": 1,
+      "familyId": "principal-n-2-f3",
+      "senseIds": ["principal-n-2"],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Snow blocked the road above the village after dark. The school principal opened the assembly hall to stranded hikers for the night. In the morning, the hikers thanked the school staff before leaving.",
+      "prompt": "How did the principal help the hikers?",
+      "options": [
+        "The principal gave them shelter in the school hall.",
+        "The principal taught them a lesson about the mountains.",
+        "The principal sold them maps of another road.",
+        "The principal repaired their vehicle during the night."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 52,
+        "end": 131
+      }
+    },
+    {
+      "id": "ch-b03-rent-n-2-1",
+      "version": 1,
+      "familyId": "rent-n-2-f1",
+      "senseIds": ["rent-n-2"],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The monthly ___ for our flat includes heating and water. (four-letter noun, payment for using a home; starts with re)",
+      "acceptedAnswers": ["rent"]
+    },
+    {
+      "id": "ch-b03-rent-n-2-2",
+      "version": 1,
+      "familyId": "rent-n-2-f2",
+      "senseIds": ["rent-n-2"],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "What is rent in the sentence, “The rent is due on the first day of each month”?",
+      "options": [
+        "A regular payment for using a property",
+        "A payment for permanently buying a property",
+        "A bill for repairing damage to a property",
+        "A tax charged to every visitor in a town"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-b03-rent-n-2-3",
+      "version": 1,
+      "familyId": "rent-n-2-f3",
+      "senseIds": ["rent-n-2"],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Lea rented a small flat near the station for the winter. Her monthly rent was nine hundred francs and included heating. She paid it to the owner on the first day of each month.",
+      "prompt": "What regular payment did Lea make for the flat?",
+      "options": [
+        "Nine hundred francs a month",
+        "Nine hundred francs every week",
+        "A separate heating bill each day",
+        "One payment after the winter ended"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 57,
+        "end": 119
+      }
+    },
+    {
+      "id": "ch-b03-appearance-n-2-1",
+      "version": 1,
+      "familyId": "appearance-n-2-f1",
+      "senseIds": ["appearance-n-2"],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The famous singer made a surprise ___ at the museum opening. (noun, the act of appearing in public; starts with app)",
+      "acceptedAnswers": ["appearance"]
+    },
+    {
+      "id": "ch-b03-appearance-n-2-2",
+      "version": 1,
+      "familyId": "appearance-n-2-f2",
+      "senseIds": ["appearance-n-2"],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "What does it mean if an actor makes an appearance at a festival?",
+      "options": [
+        "The actor attends or performs at the event.",
+        "The actor changes how the festival looks.",
+        "The actor describes another person's face.",
+        "The actor watches the event secretly from home."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-b03-appearance-n-2-3",
+      "version": 1,
+      "familyId": "appearance-n-2-f3",
+      "senseIds": ["appearance-n-2"],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "A winter festival filled the village square with music. At eight, a well-known violinist made an unexpected appearance and played two songs. The crowd had not known that she would come.",
+      "prompt": "What surprised the crowd at eight?",
+      "options": [
+        "A famous violinist came and performed.",
+        "The festival moved to another village.",
+        "The musicians stopped playing for the night.",
+        "The crowd was asked to perform two songs."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 56,
+        "end": 140
       }
     },
     {
