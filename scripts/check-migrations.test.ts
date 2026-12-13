@@ -137,6 +137,17 @@ describe("checkMigrations", () => {
     expect(checkMigrations(make({ [A]: split }))).toHaveLength(1);
   });
 
+  it("reads executed SQL: nested comments, comment-only mentions, RLS toggles", () => {
+    const nested = "do $$ begin drop /* a /* b */ c */ table public.t; end $$;";
+    expect(checkMigrations(make({ [A]: nested }))).toHaveLength(1);
+    const mention = "do $$ begin -- never truncate here\n perform 1; end $$;";
+    expect(checkMigrations(make({ [A]: mention }))).toEqual([]);
+    const toggled =
+      "create table public.t (id int);\nalter table public.t enable row level security;\n" +
+      "alter table public.t disable row level security;\n";
+    expect(checkMigrations(make({ [A]: toggled }))).toHaveLength(1);
+  });
+
   it("ends a SQL-standard body at its semicolon", () => {
     const sql =
       "create function public.f() returns int language sql security definer return 1;\n" +
