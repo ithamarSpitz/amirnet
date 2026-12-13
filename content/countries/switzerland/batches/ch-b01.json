@@ -88,7 +88,8 @@
       "lemma": "bright",
       "status": "included",
       "senseIds": [
-        "bright-adj"
+        "bright-adj",
+        "bright-adj-2"
       ]
     },
     {
@@ -112,7 +113,8 @@
       "lemma": "bond",
       "status": "included",
       "senseIds": [
-        "bond-n"
+        "bond-n",
+        "bond-n-2"
       ]
     },
     {
@@ -152,7 +154,8 @@
       "lemma": "chain",
       "status": "included",
       "senseIds": [
-        "chain-n"
+        "chain-n",
+        "chain-n-2"
       ]
     },
     {
@@ -259,6 +262,12 @@
       "example": "The bright sun lit the whole lake."
     },
     {
+      "id": "bright-adj-2",
+      "lemma": "bright",
+      "pos": "adjective",
+      "example": "The bright young engineer quickly understood how the old clock worked."
+    },
+    {
       "id": "frame-n",
       "lemma": "frame",
       "pos": "noun",
@@ -275,6 +284,12 @@
       "lemma": "bond",
       "pos": "noun",
       "example": "A strong bond grew between the traveller and the old guide."
+    },
+    {
+      "id": "bond-n-2",
+      "lemma": "bond",
+      "pos": "noun",
+      "example": "The museum invested part of its savings in a government bond."
     },
     {
       "id": "hire-v",
@@ -305,6 +320,12 @@
       "lemma": "chain",
       "pos": "noun",
       "example": "A long chain held the old boat to the shore."
+    },
+    {
+      "id": "chain-n-2",
+      "lemma": "chain",
+      "pos": "noun",
+      "example": "The travellers stayed at a hotel that belongs to a Swiss chain."
     },
     {
       "id": "literature-n",
@@ -441,8 +462,7 @@
       "kind": "typed",
       "prompt": "Type the word: a light, flag or sound that tells a train driver to go or stop is a ___. (6 letters)",
       "acceptedAnswers": [
-        "signal",
-        "signals"
+        "signal"
       ]
     },
     {
@@ -908,7 +928,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word: to end someone's sleep. Please ___ me at six, because the first train leaves early. (base form, starts with “w”)",
+      "prompt": "Type the word: to end someone's sleep. Please ___ me at six, because the first train leaves early. (base form, 4 letters)",
       "acceptedAnswers": [
         "wake"
       ]
@@ -1064,7 +1084,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word: giving or full of a lot of light. In the ___ morning light, the snow on the peaks was almost white as paper. (starts with “br”)",
+      "prompt": "Type the word: giving or full of a lot of light. In the ___ morning light, the snow on the peaks was almost white as paper. (6 letters, starts with “bri”)",
       "acceptedAnswers": [
         "bright"
       ]
@@ -1220,7 +1240,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word: at a low speed, not fast. The old train moved ___ because the hill was so steep. (starts with “sl”)",
+      "prompt": "Type the word: at a low speed, not fast. The old train moved ___ because the hill was so steep. (6 letters, starts with “slow”)",
       "acceptedAnswers": [
         "slowly"
       ]
@@ -1454,7 +1474,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word: an empty opening in something solid. Be careful, there is a ___ in the path, and you could fall in. (starts with “ho”)",
+      "prompt": "Type the word: an empty opening in something solid. Be careful, there is a ___ in the path, and you could fall in. (4 letters, starts with “ho”)",
       "acceptedAnswers": [
         "hole"
       ]
@@ -1610,7 +1630,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word: on the inside, not outside. The watchmaker opened the back and showed us the ___ parts of the clock. (starts with “inte”)",
+      "prompt": "Type the word: on the inside, not outside. The watchmaker opened the back and showed us the ___ parts of the clock. (8 letters, starts with “intern”)",
       "acceptedAnswers": [
         "internal"
       ]
@@ -2001,7 +2021,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word: a line or wall that separates two parts of something. A high wall made a clear ___ between the old and new parts of the town. (starts with “div”)",
+      "prompt": "Type the word: the act of separating something into parts. The town's ___ into old and new areas was marked by a high wall. (starts with “div”, ends with “sion”)",
       "acceptedAnswers": [
         "division"
       ]
@@ -2079,7 +2099,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word: safe and well protected against danger or theft. The watchmaker keeps the rare watches in a ___ box that nobody can open. (starts with “sec”)",
+      "prompt": "Type the word: safe and well protected against danger or theft. The watchmaker keeps the rare watches in a ___ box that nobody can open. (6 letters, starts with “sec”)",
       "acceptedAnswers": [
         "secure"
       ]
@@ -2103,7 +2123,7 @@
       "passage": null,
       "prompt": "Make sure the door is secure before you leave. What should you check?",
       "options": [
-        "That it is closed safely",
+        "That it is firmly fastened and locked",
         "That it is painted",
         "That it is open",
         "That it is new"
@@ -2217,6 +2237,240 @@
       "evidence": {
         "start": 59,
         "end": 142
+      }
+    },
+    {
+      "id": "ch-b01-bright-adj-2-1",
+      "version": 1,
+      "familyId": "bright-adj-2-f1",
+      "senseIds": [
+        "bright-adj-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: intelligent and quick to learn. The ___ student understood the difficult map at once. (6 letters, starts with “bri”)",
+      "acceptedAnswers": [
+        "bright"
+      ]
+    },
+    {
+      "id": "ch-b01-bright-adj-2-2",
+      "version": 1,
+      "familyId": "bright-adj-2-f2",
+      "senseIds": [
+        "bright-adj-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Leo is a bright student who solves difficult problems quickly. What does bright mean here?",
+      "options": [
+        "Intelligent and quick to learn",
+        "Full of strong light",
+        "Cheerful and colorful",
+        "Young and inexperienced"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-b01-bright-adj-2-3",
+      "version": 1,
+      "familyId": "bright-adj-2-f3",
+      "senseIds": [
+        "bright-adj-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Mara studied the complicated railway map for only a minute. She found the shortest route before anyone else, so the guide called her a bright student.",
+      "prompt": "Why did the guide call Mara bright?",
+      "options": [
+        "She wore a lamp on her coat",
+        "She quickly solved a difficult problem",
+        "She painted the map in vivid colors",
+        "She had travelled farther than the guide"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 60,
+        "end": 150
+      }
+    },
+    {
+      "id": "ch-b01-bond-n-2-1",
+      "version": 1,
+      "familyId": "bond-n-2-f1",
+      "senseIds": [
+        "bond-n-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: a financial certificate through which an investor lends money to a company or government. The museum bought a government ___. (4 letters, starts with “bo”)",
+      "acceptedAnswers": [
+        "bond"
+      ]
+    },
+    {
+      "id": "ch-b01-bond-n-2-2",
+      "version": 1,
+      "familyId": "bond-n-2-f2",
+      "senseIds": [
+        "bond-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The town issued bonds to raise money for a new station. What did investors buy?",
+      "options": [
+        "Financial instruments that the town must repay",
+        "Personal friendships with town officials",
+        "Tickets for unlimited train journeys",
+        "Shares giving them ownership of the station"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-b01-bond-n-2-3",
+      "version": 1,
+      "familyId": "bond-n-2-f3",
+      "senseIds": [
+        "bond-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The museum needed a safe place for its savings. Its director bought a government bond, which would repay the money with interest after ten years. He kept the certificate beside the journal.",
+      "prompt": "What did the director expect from the bond?",
+      "options": [
+        "Free entry to government museums",
+        "Repayment with interest after ten years",
+        "A closer friendship with the mayor",
+        "Ownership of part of the government"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 48,
+        "end": 145
+      }
+    },
+    {
+      "id": "ch-b01-chain-n-2-1",
+      "version": 1,
+      "familyId": "chain-n-2-f1",
+      "senseIds": [
+        "chain-n-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: a group of shops or hotels owned by the same company. This cafe belongs to a national ___. (5 letters, starts with “ch”)",
+      "acceptedAnswers": [
+        "chain"
+      ]
+    },
+    {
+      "id": "ch-b01-chain-n-2-2",
+      "version": 1,
+      "familyId": "chain-n-2-f2",
+      "senseIds": [
+        "chain-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The family sold its hotel to an international chain. What is the chain?",
+      "options": [
+        "A row of metal rings",
+        "A route connecting several towns",
+        "A company that operates many hotels",
+        "A family that visits hotels"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-b01-chain-n-2-3",
+      "version": 1,
+      "familyId": "chain-n-2-f3",
+      "senseIds": [
+        "chain-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Nora recognized the cafe's red mountain logo from Geneva. The waiter explained that both cafes belonged to the same chain, with branches across Switzerland. Nora expected their menus to be similar.",
+      "prompt": "Why did both cafes have the same logo?",
+      "options": [
+        "They were linked by a metal chain",
+        "They belonged to the same business group",
+        "They were both beside the same mountain",
+        "They shared one waiter"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 58,
+        "end": 156
       }
     },
     {
