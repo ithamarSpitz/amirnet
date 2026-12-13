@@ -24,12 +24,12 @@ function ev(familyId: string, aided: boolean): EvidenceEvent {
 }
 
 describe("exercisesForTask check", () => {
-  it("prefers unseen families, then reuses a family answered only with a hint", () => {
+  it("uses only unseen families; a hinted answer exposes its family too", () => {
     const allButOne = families.slice(0, -1).map((f) => ev(f, false));
     const last = families[families.length - 1]!;
     expect(exercisesForTask(`check:${sense}`, pack.exercises, allButOne)[0]?.exercise.familyId).toBe(last);
     const hinted = [...allButOne, ev(last, true)];
-    expect(exercisesForTask(`check:${sense}`, pack.exercises, hinted)[0]?.exercise.familyId).toBe(last);
+    expect(exercisesForTask(`check:${sense}`, pack.exercises, hinted)).toEqual([]);
     const counted = [...allButOne, ev(last, false)];
     expect(exercisesForTask(`check:${sense}`, pack.exercises, counted)).toEqual([]);
   });

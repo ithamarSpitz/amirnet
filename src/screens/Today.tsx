@@ -4,6 +4,7 @@ import {
   type LearningStore,
   type StoredPlan,
 } from "../data/learningStore.ts";
+import type { EvidenceEvent } from "../core/mastery.ts";
 import { planToday } from "../learning/planToday.ts";
 import { routeToHash } from "../app/router.ts";
 import { t } from "../i18n/index.ts";
@@ -11,6 +12,8 @@ import { t } from "../i18n/index.ts";
 type Props = {
   store: LearningStore;
   senseIds: string[];
+  /** Whether a task can be played with the content shown now (see planToday). */
+  playable?: (taskId: string, events: EvidenceEvent[]) => boolean;
   fatigue: string | null;
   onFatigue(id: string): void;
 };
@@ -27,7 +30,7 @@ type Load =
   | { status: "ready"; plan: StoredPlan }
   | { status: "error"; offline: boolean };
 
-export function Today({ store, senseIds, fatigue, onFatigue }: Props) {
+export function Today({ store, senseIds, playable, fatigue, onFatigue }: Props) {
   const [attempt, setAttempt] = useState(0);
   const [load, setLoad] = useState<Load>({ status: "loading" });
 
@@ -35,7 +38,7 @@ export function Today({ store, senseIds, fatigue, onFatigue }: Props) {
     if (fatigue === null) return;
     let cancelled = false;
     setLoad({ status: "loading" });
-    planToday(store, senseIds).then(
+    planToday(store, senseIds, playable).then(
       (plan) => {
         if (!cancelled) setLoad({ status: "ready", plan });
       },

@@ -1,5 +1,5 @@
 import { buildDailyPlan, type PlanTask } from "../core/planner";
-import { evaluateSense } from "../core/mastery";
+import { evaluateSense, type EvidenceEvent } from "../core/mastery";
 import { isServicePeriod, localDay } from "../core/time";
 import type { LearningStore, StoredPlan } from "../data/learningStore";
 
@@ -18,8 +18,17 @@ function previousDay(now: Date, day: string): string {
   throw new Error("could not find the previous local day");
 }
 
-/** Return today's saved plan, building and saving it first when it does not exist. */
-export async function planToday(store: LearningStore, senseIds: string[]): Promise<StoredPlan> {
+/**
+ * Return today's saved plan, building and saving it first when it does not exist.
+ * `playable` says whether a task can be played with the content shown now; a task that
+ * cannot (a check with no unseen exercise left) is neither planned nor carried forward,
+ * so it never blocks later work.
+ */
+export async function planToday(
+  store: LearningStore,
+  senseIds: string[],
+  playable: (taskId: string, events: EvidenceEvent[]) => boolean = () => true,
+): Promise<StoredPlan> {
   const now = await store.serverNow();
   const day = localDay(now);
   const existing = await store.getPlan(day);
@@ -28,8 +37,11 @@ export async function planToday(store: LearningStore, senseIds: string[]): Promi
   const yesterday = await store.getPlan(previousDay(now, day));
   const tasks: PlanTask[] = [];
   const taken = new Set<string>();
+  const events = await store.listEvidenceEvents();
   if (yesterday) {
-    const pending = yesterday.tasks.filter((t) => t.status === "pending");
+    const pending = yesterday.tasks.filter(
+      (t) => t.status === "pending" && playable(t.taskId, events),
+    );
     pending.forEach((t) => {
       tasks.push({
         id: t.taskId,
@@ -42,7 +54,6 @@ export async function planToday(store: LearningStore, senseIds: string[]): Promi
     });
   }
 
-  const events = await store.listEvidenceEvents();
   senseIds.forEach((senseId, index) => {
     const evaluation = evaluateSense(
       events.filter((e) => e.senseId === senseId),
@@ -54,7 +65,7 @@ export async function planToday(store: LearningStore, senseIds: string[]): Promi
       evaluation.nextCheckEarliest.getTime() <= now.getTime()
     ) {
       const id = `check:${senseId}`;
-      if (taken.has(id)) return;
+      if (taken.has(id) || !playable(id, events)) return;
       tasks.push({
         id,
         kind: "matured_assigned_check",

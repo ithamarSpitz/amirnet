@@ -137,7 +137,8 @@ export function checkMigrations(dir: string): string[] {
     // Tables and destructive statements count anywhere outside top-level comments.
     const full = maskSql(raw, true);
     const rls = new Set<string>();
-    for (const m of full.matchAll(ENABLE_RLS)) rls.add(identKey(m));
+    // RLS counts only as top-level code: not from a comment, a notice or a DO block.
+    for (const m of sql.matchAll(ENABLE_RLS)) rls.add(identKey(m));
     for (const m of full.matchAll(CREATE_TABLE)) {
       const table = identKey(m);
       if (!rls.has(table)) {
@@ -145,9 +146,14 @@ export function checkMigrations(dir: string): string[] {
       }
     }
     problems.push(...functionProblems(sql, file));
-    for (const m of full.matchAll(FORBIDDEN)) {
-      problems.push(`${file}: forbidden statement "${m[1]?.toLowerCase().replace(/\s+/g, " ")}"`);
-    }
+    // Also with every comment removed everywhere, so `drop /* x */ table` still counts.
+    const bare = full.replace(/\/\*[\s\S]*?\*\//g, " ").replace(/--[^\n]*/g, " ");
+    const forbidden = new Set(
+      [...full.matchAll(FORBIDDEN), ...bare.matchAll(FORBIDDEN)].map((m) =>
+        (m[1] ?? "").toLowerCase().replace(/\s+/g, " "),
+      ),
+    );
+    for (const f of forbidden) problems.push(`${file}: forbidden statement "${f}"`);
   }
   return problems;
 }

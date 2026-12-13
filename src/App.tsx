@@ -1,3 +1,5 @@
+import type { EvidenceEvent } from "./core/mastery.ts";
+import { exercisesForTask } from "./learning/taskExercises.ts";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { parseHash, routeToHash, type Route } from "./app/router.ts";
 import { signOut, type AuthPort } from "./auth/auth.ts";
@@ -196,6 +198,14 @@ function SignedIn({
     return sample.packId === pack.packId ? [] : [sample];
   }, [pack]);
   const senseIds = useMemo(() => pack.senses.map((s) => s.id), [pack]);
+  // Same rule as Play: a task is playable when some shown pack still has exercises for it.
+  const playable = useCallback(
+    (taskId: string, events: EvidenceEvent[]) =>
+      [pack, ...fallbackPacks].some(
+        (p) => exercisesForTask(taskId, p.exercises, events).length > 0,
+      ),
+    [pack, fallbackPacks],
+  );
   const rawRoute = useRoute();
   const route: Route =
     rawRoute.name === "writing" && !SHOW_WRITING ? { name: "today" } : rawRoute;
@@ -299,6 +309,7 @@ function SignedIn({
           <Today
             store={store}
             senseIds={senseIds}
+            playable={playable}
             fatigue={fatigue}
             onFatigue={onFatigue}
           />

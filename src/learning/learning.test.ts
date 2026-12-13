@@ -91,6 +91,38 @@ describe("planToday", () => {
   });
 });
 
+describe("planToday with a playable rule", () => {
+  const playable = (taskId: string, events: Parameters<typeof exercisesForTask>[2]) =>
+    exercisesForTask(taskId, bank, events).length > 0;
+
+  it("does not plan a check with no unseen exercise, nor carry one forward", async () => {
+    const { store, advance } = setup();
+    const a = await planToday(store, ["s1"], playable);
+    const initial = exercisesForTask("learn:s1", bank, []);
+    await answerAll(store, "learn:s1", "initial", initial.map((x) => x.exercise));
+    await finishTask(store, a.id, "learn:s1");
+    advance(25 * HOUR);
+    const b = await planToday(store, ["s1"], playable);
+    expect(b.tasks.map((x) => x.taskId)).toEqual(["check:s1"]);
+    // The last unseen family is answered with a hint (mastery ignores it): the check stays
+    // due, but nothing unseen is left, so tomorrow neither carries nor plans it.
+    const check = exercisesForTask("check:s1", bank, await store.listEvidenceEvents());
+    await recordAnswer(store, {
+      taskId: "check:s1",
+      attemptOrdinal: 1,
+      exercise: check[0]!.exercise,
+      phase: "delayed",
+      response: { kind: "typed", text: "right" },
+      confidence: "knew",
+      aided: true,
+      operationId: crypto.randomUUID(),
+    });
+    advance(24 * HOUR);
+    const c = await planToday(store, ["s1"], playable);
+    expect(c.tasks.map((x) => x.taskId)).toEqual([]);
+  });
+});
+
 describe("exercisesForTask", () => {
   it("gives comprehension then recall in different families", () => {
     const r = exercisesForTask("learn:s1", bank, []);

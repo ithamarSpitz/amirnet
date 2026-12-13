@@ -129,6 +129,14 @@ describe("checkMigrations", () => {
     expect(checkMigrations(make({ [A]: table }))).toHaveLength(1);
   });
 
+  it("needs top-level RLS and sees destructive statements split by comments", () => {
+    const fakeRls =
+      "create table public.t (id int);\ndo $$ begin raise notice 'alter table public.t enable row level security'; end $$;";
+    expect(checkMigrations(make({ [A]: fakeRls }))).toHaveLength(1);
+    const split = "do $$ begin drop /* x */ table public.t; end $$;";
+    expect(checkMigrations(make({ [A]: split }))).toHaveLength(1);
+  });
+
   it("ends a SQL-standard body at its semicolon", () => {
     const sql =
       "create function public.f() returns int language sql security definer return 1;\n" +
