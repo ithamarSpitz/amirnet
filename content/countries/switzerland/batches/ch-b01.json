@@ -591,7 +591,7 @@
       "correctIndex": 0,
       "evidence": {
         "start": 0,
-        "end": 101
+        "end": 224
       }
     },
     {
@@ -635,7 +635,7 @@
       "prompt": "The guide gave a signal, and the group stopped walking. What is a signal?",
       "options": [
         "a sign that gives information or an instruction",
-        "a very steep path",
+        "a spoken description of the path",
         "a map of the area",
         "a loud argument"
       ],
@@ -714,7 +714,7 @@
       "options": [
         "He pointed at the mountain with one finger.",
         "She wore a hat on her finger.",
-        "The river has five fingers.",
+        "He listened to the radio with one finger.",
         "He walked up the hill on his finger."
       ],
       "correctIndex": 0,
@@ -736,7 +736,7 @@
         "attribution": "AmirNet"
       },
       "kind": "choice",
-      "passage": "The watchmaker held the tiny wheel between two fingers. \"One finger too hard,\" he said, \"and the whole clock stops.\" The young traveller watched him in silence.",
+      "passage": "The watchmaker held the tiny wheel between two fingers. \"Press the wheel with one finger too hard,\" he said, \"and the whole clock stops.\" The young traveller watched him in silence.",
       "prompt": "How did the watchmaker hold the tiny wheel?",
       "options": [
         "Between two fingers",
@@ -903,7 +903,7 @@
       "correctIndex": 1,
       "evidence": {
         "start": 36,
-        "end": 124
+        "end": 207
       }
     },
     {
@@ -1026,7 +1026,7 @@
       "options": [
         "He wants to sell the shop",
         "He gives his work serious time and effort",
-        "He is afraid of clocks",
+        "He gives up whenever the work becomes difficult",
         "He works only on Sundays"
       ],
       "correctIndex": 1,
@@ -1078,7 +1078,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word: to end someone's sleep. Please ___ me at six, because the first train leaves early. (base form, 4 letters)",
+      "prompt": "Type the word: to end someone's sleep. Please ___ him up before the first train leaves. (base form, 4 letters, starts with “w”)",
       "acceptedAnswers": [
         "wake"
       ]
@@ -1105,7 +1105,7 @@
         "He fell asleep",
         "He lost his way",
         "He stopped sleeping",
-        "He started to sing"
+        "He put on a warm coat"
       ],
       "correctIndex": 2,
       "evidence": null
@@ -1234,7 +1234,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word: giving or full of a lot of light. In the ___ morning light, the snow on the peaks was almost white as paper. (6 letters, starts with “bri”)",
+      "prompt": "Type the word: giving or full of a lot of light. In the ___ morning light, the snow on the peaks was almost as white as paper. (6 letters, starts with “bri”)",
       "acceptedAnswers": [
         "bright"
       ]
@@ -1286,9 +1286,9 @@
       "prompt": "What was special about the window?",
       "options": [
         "It was covered by a heavy curtain",
-        "It was too dirty to see through",
+        "It was made of colored glass",
         "It let in very strong light",
-        "It was the only door to the room"
+        "It had a view of the lake"
       ],
       "correctIndex": 2,
       "evidence": {
@@ -1334,7 +1334,7 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "The museum put the old map in a glass frame. Why?",
+      "prompt": "The museum put the fragile old map in a glass frame to prevent further damage. Why?",
       "options": [
         "To make it larger",
         "To hide it",
@@ -1443,7 +1443,7 @@
       "options": [
         "At a low speed",
         "At high speed",
-        "Only in the dark",
+        "It stops at every village",
         "Faster than any other train"
       ],
       "correctIndex": 0,
@@ -1492,7 +1492,7 @@
       "passage": null,
       "prompt": "Sharing the long journey created a bond between the strangers. What is a bond?",
       "options": [
-        "a heavy bag",
+        "a shared travel plan",
         "a train ticket",
         "a close connection",
         "a quarrel"
@@ -1522,7 +1522,7 @@
         "It made them tired",
         "It made them argue",
         "It made them closer",
-        "It made them rich"
+        "It helped them reach the top"
       ],
       "correctIndex": 2,
       "evidence": {
@@ -1649,7 +1649,7 @@
       "prompt": "The traveller found a hole in his bag. What was the problem?",
       "options": [
         "The bag was too heavy",
-        "The bag was new",
+        "The bag could not be closed",
         "The bag was full of water",
         "Something could fall out of it"
       ],
@@ -1702,7 +1702,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word: to fasten something with a rope or string. Please ___ the boat to the post, or it will drift away. (base form, 3 letters)",
+      "prompt": "Type the word: to fasten something with a rope or string. Please ___ a secure knot in the rope. (base form, 3 letters)",
       "acceptedAnswers": [
         "tie"
       ]
@@ -1729,7 +1729,7 @@
         "Cut it into pieces",
         "Threw it away",
         "Fastened it with a knot",
-        "Counted it"
+        "Wrapped it loosely without a knot"
       ],
       "correctIndex": 2,
       "evidence": null
@@ -1963,7 +1963,7 @@
         "Novels, poems and plays",
         "Train timetables",
         "Weather reports",
-        "Road signs"
+        "Instruction manuals for repairing engines"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -2014,10 +2014,9 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word: a person who is hurt or harmed by a storm, a crime or an accident. Many people gave food and blankets to the ___ of the storm. (starts with “vi”)",
+      "prompt": "Type the word: people who are hurt or harmed by a storm, a crime or an accident. Many people gave food and blankets to all the ___ of the storm. (starts with “vi”)",
       "acceptedAnswers": [
-        "victims",
-        "victim"
+        "victims"
       ]
     },
     {
@@ -2037,12 +2036,12 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "The museum collected money for the victims of the fire. Who will receive it?",
+      "prompt": "The museum collected money for residents who were injured or lost their homes in the fire. Why are these residents called victims?",
       "options": [
-        "People hurt or harmed by the fire",
-        "The firefighters only",
-        "The museum guards",
-        "Tourists who visit"
+        "They were hurt or harmed by the fire",
+        "They work at the museum",
+        "They put out the fire",
+        "They donated money"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -2073,7 +2072,7 @@
       ],
       "correctIndex": 0,
       "evidence": {
-        "start": 49,
+        "start": 0,
         "end": 125
       }
     },
@@ -2145,7 +2144,7 @@
       "prompt": "What might the water do?",
       "options": [
         "Make the bridge famous",
-        "Move the boats",
+        "Flow safely beneath the bridge",
         "Clean the river",
         "Put the old bridge in danger"
       ],
@@ -2463,7 +2462,7 @@
       ],
       "correctIndex": 1,
       "evidence": {
-        "start": 60,
+        "start": 0,
         "end": 150
       }
     },
@@ -2508,7 +2507,7 @@
       "prompt": "The town issued bonds to raise money for a new station. What did investors buy?",
       "options": [
         "Financial instruments that the town must repay",
-        "Personal friendships with town officials",
+        "A permit to build the new station",
         "Tickets for unlimited train journeys",
         "Shares giving them ownership of the station"
       ],
@@ -2536,7 +2535,7 @@
       "options": [
         "Free entry to government museums",
         "Repayment with interest after ten years",
-        "A closer friendship with the mayor",
+        "A vote in the next election",
         "Ownership of part of the government"
       ],
       "correctIndex": 1,
@@ -2561,7 +2560,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word: a group of shops or hotels owned by the same company. This cafe belongs to a national ___. (5 letters, starts with “ch”)",
+      "prompt": "Type the word: a group of businesses, such as shops, cafes or hotels, that use the same name or brand. This cafe belongs to a national ___. (5 letters, starts with “ch”)",
       "acceptedAnswers": [
         "chain"
       ]
@@ -2587,7 +2586,7 @@
       "options": [
         "A row of metal rings",
         "A route connecting several towns",
-        "A company that operates many hotels",
+        "A business group whose name is used by many hotels",
         "A family that visits hotels"
       ],
       "correctIndex": 2,
@@ -2612,7 +2611,7 @@
       "passage": "Nora recognized the cafe's red mountain logo from Geneva. The waiter explained that both cafes belonged to the same chain, with branches across Switzerland. Nora expected their menus to be similar.",
       "prompt": "Why did both cafes have the same logo?",
       "options": [
-        "They were linked by a metal chain",
+        "They bought their signs from the same designer",
         "They belonged to the same business group",
         "They were both beside the same mountain",
         "They shared one waiter"
@@ -2690,7 +2689,7 @@
           "senseId": "leadership-n"
         },
         {
-          "english": "serious effort and promise to a task",
+          "english": "dedication to a task or responsibility",
           "senseId": "commitment-n"
         },
         {
