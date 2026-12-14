@@ -86,45 +86,45 @@
       "questions": [
         {
           "id": "sim-sc-l1-1-q1",
-          "stem": "We ____ a taxi home, and its driver dropped us at our door.",
+          "stem": "The taxi driver dropped us at our door, so we ____.",
           "options": [
-            "took",
-            "missed",
-            "kept",
-            "held"
+            "travelled home by taxi",
+            "walked all the way home",
+            "cycled home",
+            "flew home"
           ],
           "answer": 0
         },
         {
           "id": "sim-sc-l1-1-q2",
-          "stem": "The shop is closed on Sundays, so please come ____ Monday.",
+          "stem": "The sign says that the shop is closed on Sunday and open from Monday to Saturday. Therefore, the shop ____.",
           "options": [
-            "in",
-            "at",
-            "on",
-            "of"
+            "opens only on Sunday",
+            "stays closed on Monday",
+            "reopens on Monday",
+            "closes for the entire week"
           ],
           "answer": 2
         },
         {
           "id": "sim-sc-l1-1-q3",
-          "stem": "She has lived in this small town ____ ten years.",
+          "stem": "She moved to this small town in 2015 and still lives here. She ____.",
           "options": [
-            "since",
-            "for",
-            "during",
-            "from"
+            "left the town in 2015",
+            "has lived here since 2015",
+            "will move here after 2015",
+            "lived here only during 2015"
           ],
           "answer": 1
         },
         {
           "id": "sim-sc-l1-1-q4",
-          "stem": "My brother is very good ____ drawing animals.",
+          "stem": "My brother draws animals very well; he ____.",
           "options": [
-            "on",
-            "of",
-            "to",
-            "at"
+            "never draws animals",
+            "dislikes every drawing",
+            "is learning to read",
+            "is good at drawing them"
           ],
           "answer": 3
         }
@@ -161,12 +161,12 @@
         },
         {
           "id": "sim-sc-l1-2-q3",
-          "stem": "If it rains tomorrow, we ____ stay at home.",
+          "stem": "The forecast says rain is likely tomorrow. If it rains, ____.",
           "options": [
-            "were",
-            "has",
-            "will",
-            "had"
+            "we are outdoors now",
+            "we stayed home yesterday",
+            "we will stay at home",
+            "we had left yesterday"
           ],
           "answer": 2
         },
@@ -176,8 +176,8 @@
           "options": [
             "wet",
             "dry",
-            "tall",
-            "lazy"
+            "warm",
+            "clean"
           ],
           "answer": 0
         }
@@ -197,29 +197,29 @@
             "erase",
             "show",
             "avoid",
-            "forget"
+            "hide"
           ],
           "answer": 1
         },
         {
           "id": "sim-sc-l1-3-q2",
-          "stem": "There are too ____ people on the bus, so I cannot sit down.",
+          "stem": "There are ____ people on the bus, so I cannot sit down.",
           "options": [
-            "much",
-            "lot",
-            "little",
-            "many"
+            "too few",
+            "a few",
+            "too many",
+            "very few"
           ],
-          "answer": 3
+          "answer": 2
         },
         {
           "id": "sim-sc-l1-3-q3",
-          "stem": "My sister ____ her homework before dinner every day.",
+          "stem": "My sister ____ her homework before dinner every day, so it is always ready for class.",
           "options": [
-            "does",
-            "makes",
-            "plays",
-            "takes"
+            "completes",
+            "postpones",
+            "forgets",
+            "loses"
           ],
           "answer": 0
         },
@@ -227,12 +227,12 @@
           "id": "sim-sc-l1-3-q4",
           "stem": "This soup is too ____ to eat; wait until it cools down.",
           "options": [
-            "sweet",
-            "thin",
             "hot",
-            "dark"
+            "cold",
+            "icy",
+            "frozen"
           ],
-          "answer": 2
+          "answer": 0
         }
       ]
     },
@@ -241,7 +241,7 @@
       "type": "reading",
       "level": 1,
       "version": 1,
-      "passage": "Honey bees live together in large groups called colonies. A single colony can have more than fifty thousand bees, but only one of them is the queen. The queen lays all the eggs, and she can live for several years. Most of the other bees are workers, and they do many different jobs; a smaller number are male drones. Young workers clean the nest and look after the baby bees. Older workers fly out to find food.\n\nWhen a worker finds flowers with plenty of sweet juice, she returns to the nest and dances. The dance shows the other bees where the flowers are. If she moves in a straight line, it tells them the direction. If she moves faster, it tells them the flowers are close. This is a clever way to share news without any words.\n\nBees collect the sweet juice and turn it into honey. They store it in small wax rooms, so the colony has food in winter, when few flowers grow. People have taken honey from bees for thousands of years. Today, bees are also important for farmers, because they carry dust from one flower to another, and this helps fruit and vegetables to grow. Without bees, we would have much less to eat.",
+      "passage": "Honey bees live together in large groups called colonies. A single colony can have more than fifty thousand bees, but only one of them is the queen. The queen lays nearly all of the colony's eggs, and she can live for several years. Most of the other bees are workers, and they do many different jobs; a smaller number are male drones. Young workers clean the nest and look after the baby bees. Older workers fly out to find food.\n\nWhen a worker finds flowers with plenty of sweet juice, she returns to the nest and dances. The dance shows the other bees where the flowers are. If she moves in a straight line, it tells them the direction. If she moves faster, it tells them the flowers are close. This is a clever way to share news without any words.\n\nBees collect the sweet juice and turn it into honey. They store it in small wax rooms, so the colony has food in winter, when few flowers grow. People have taken honey from bees for thousands of years. Today, bees are also important for farmers, because they carry dust from one flower to another, and this helps fruit and vegetables to grow. Without bees, we would have much less to eat.",
       "questions": [
         {
           "id": "sim-rd-l1-1-q1",
@@ -260,8 +260,8 @@
           "options": [
             "They clean the nest and look after the baby bees.",
             "They fly out to look for flowers and food.",
-            "They lay all the eggs and live for years.",
-            "They take the honey away and sell it to people."
+            "They lay nearly all of the eggs and live for years.",
+            "They dance to show the others where food is."
           ],
           "answer": 0
         },
@@ -311,9 +311,9 @@
           "id": "sim-rs-l1-1-q1",
           "stem": "Nobody in the class arrived on time.",
           "options": [
-            "Only a few of the students who came arrived late.",
+            "Only a few of the students in the class arrived late.",
             "Every student in the class arrived on time.",
-            "Everyone who came to the class arrived late.",
+            "No student in the class arrived on time.",
             "Everyone who comes to the class will arrive late."
           ],
           "answer": 2
@@ -335,7 +335,7 @@
           "options": [
             "We stayed outdoors because it was raining heavily.",
             "We stayed indoors although it was raining heavily.",
-            "It rained heavily because we stayed indoors.",
+            "We stayed indoors before it started raining heavily.",
             "The heavy rain was the reason we stayed indoors."
           ],
           "answer": 3
@@ -378,7 +378,7 @@
             "The bus was late, but we arrived after the film started.",
             "The bus was not late, but we arrived before the film started.",
             "The bus was late, yet we were there before the film began.",
-            "The bus was late because we arrived before the film started."
+            "The bus was late, so we arrived before the film started."
           ],
           "answer": 2
         }
@@ -397,8 +397,8 @@
           "options": [
             "delay",
             "repeat",
-            "measure",
-            "shorten"
+            "extend",
+            "hasten"
           ],
           "answer": 0
         },
@@ -406,32 +406,32 @@
           "id": "sim-sc-l2-1-q2",
           "stem": "Although the road was ____, the driver reached the village before dark.",
           "options": [
-            "comfortable",
+            "short",
             "dangerous",
-            "straight",
-            "quiet"
+            "empty",
+            "familiar"
           ],
           "answer": 1
         },
         {
           "id": "sim-sc-l2-1-q3",
-          "stem": "The company ____ its prices when customers began to leave.",
+          "stem": "Hoping to win customers back by making its products more affordable, the company ____ its prices.",
           "options": [
-            "invented",
-            "inspected",
-            "shared",
+            "published",
+            "reviewed",
+            "raised",
             "lowered"
           ],
           "answer": 3
         },
         {
           "id": "sim-sc-l2-1-q4",
-          "stem": "He did not have enough money to buy the ticket, ____ he asked a friend for help.",
+          "stem": "He did not have enough money to buy the ticket; ____, he asked a friend for help.",
           "options": [
-            "so",
-            "because",
-            "if",
-            "unless"
+            "therefore",
+            "however",
+            "otherwise",
+            "nevertheless"
           ],
           "answer": 0
         }
@@ -457,34 +457,34 @@
         },
         {
           "id": "sim-sc-l2-2-q2",
-          "stem": "Tourists are advised to ____ their bags carefully, as thieves often work in busy stations.",
+          "stem": "To prevent thieves from taking their belongings in busy stations, tourists are advised to ____ their bags carefully.",
           "options": [
-            "bend",
-            "decorate",
+            "insure",
+            "label",
             "guard",
-            "celebrate"
+            "pack"
           ],
           "answer": 2
         },
         {
           "id": "sim-sc-l2-2-q3",
-          "stem": "The ____ between the two cities is only thirty kilometres, so the trip is short.",
+          "stem": "On the map, the two cities are thirty kilometres apart. Here, ‘apart’ refers to the ____ between them.",
           "options": [
             "distance",
-            "pressure",
-            "quantity",
-            "measure"
+            "direction",
+            "route",
+            "border"
           ],
           "answer": 0
         },
         {
           "id": "sim-sc-l2-2-q4",
-          "stem": "If you ____ the instructions carefully, you will not make mistakes.",
+          "stem": "To avoid mistakes, you should ____.",
           "options": [
-            "invite",
-            "prefer",
-            "wander",
-            "follow"
+            "ignore the instructions",
+            "abandon the task halfway",
+            "guess without reading",
+            "follow the instructions carefully"
           ],
           "answer": 3
         }
@@ -510,36 +510,36 @@
         },
         {
           "id": "sim-sc-l2-3-q2",
-          "stem": "My grandfather ____ for the railway company until he retired at sixty-five.",
+          "stem": "My grandfather was employed by the railway company from age twenty until he retired at sixty-five. In other words, he ____.",
           "options": [
-            "worked",
-            "works",
-            "will work",
-            "has worked"
+            "worked there for forty-five years",
+            "first visited it at age sixty-five",
+            "applied for a job after retiring",
+            "arrived there only once as a child"
           ],
           "answer": 0
         },
         {
           "id": "sim-sc-l2-3-q3",
-          "stem": "The ____ of the old bridge was completed only after three years of hard work.",
+          "stem": "Workers spent three years building every part of the new bridge. Its ____ was finally completed.",
           "options": [
-            "collection",
-            "competition",
+            "design",
+            "inspection",
             "construction",
-            "conversation"
+            "funding"
           ],
           "answer": 2
         },
         {
           "id": "sim-sc-l2-3-q4",
-          "stem": "Not a single guest ____ the dessert, which surprised the cook.",
+          "stem": "Not a single guest ____ the dessert, which is why every plate came back still full.",
           "options": [
-            "joined",
-            "touched",
-            "struck",
-            "wore"
+            "ate",
+            "ordered",
+            "recommended",
+            "admired"
           ],
-          "answer": 1
+          "answer": 0
         }
       ]
     },
@@ -567,7 +567,7 @@
           "options": [
             "They wanted to save oil for the winter.",
             "They had to warn ships about storms.",
-            "They needed to keep the staircase clean.",
+            "They wanted the oil to burn more slowly.",
             "A dirty wick made the light too weak."
           ],
           "answer": 3
@@ -576,10 +576,10 @@
           "id": "sim-rd-l2-1-q3",
           "stem": "In the sentence “...which was cheaper than paying a person to stay there,” what does “which” refer to?",
           "options": [
-            "The coming of dusk in the evening",
+            "Recording the weather each day",
             "Letting a machine control the lamp",
-            "Something going wrong at the tower",
-            "Paying the keepers' families more"
+            "Rescuing people from wrecked vessels",
+            "Turning the towers into museums"
           ],
           "answer": 1
         },
@@ -590,18 +590,18 @@
             "dangerous and difficult",
             "quiet but pleasant",
             "far from other people",
-            "poorly paid and tiring"
+            "crowded and noisy"
           ],
           "answer": 2
         },
         {
           "id": "sim-rd-l2-1-q5",
-          "stem": "What can be inferred about the supply boats?",
+          "stem": "What can be inferred about deliveries to the lighthouse?",
           "options": [
-            "They could not sail when the sea was rough.",
-            "They were too costly for most of the stations.",
-            "They were steered by the keepers' children.",
-            "They arrived every day, even in a storm."
+            "Rough seas could delay the arrival of supplies.",
+            "Automatic controls ended the need for all supply deliveries.",
+            "Deliveries usually reached the lighthouse by road.",
+            "Supplies always arrived on a fixed weekly schedule."
           ],
           "answer": 0
         }
@@ -631,8 +631,8 @@
           "options": [
             "Many visitors complained even though the queue was long.",
             "Few visitors complained even though the queue was short.",
-            "Hardly any visitors complained because of the long queue.",
-            "Hardly any visitors complained despite the long queue."
+            "Few visitors complained because of the long queue.",
+            "Not many visitors complained despite the long queue."
           ],
           "answer": 3
         },
@@ -662,7 +662,7 @@
           "options": [
             "The harvest was larger because the farmers received more rain.",
             "The farmers received more rain, so the harvest will be larger.",
-            "The harvest was not larger because there was too little rain.",
+            "The harvest was smaller than it would have been if the farmers had received more rain.",
             "The harvest was larger, although the farmers received less rain."
           ],
           "answer": 2
@@ -700,11 +700,11 @@
       "questions": [
         {
           "id": "sim-sc-l3-1-q1",
-          "stem": "The researchers ____ that the new method would reduce costs by twenty per cent.",
+          "stem": "Before collecting any data, the researchers ____ that the new method would reduce costs by twenty per cent.",
           "options": [
-            "abolished",
-            "accompanied",
-            "exhibited",
+            "proved",
+            "confirmed",
+            "demonstrated",
             "hypothesised"
           ],
           "answer": 3
@@ -713,10 +713,10 @@
           "id": "sim-sc-l3-1-q2",
           "stem": "The report's findings were ____ with earlier studies, which had reached the same conclusion.",
           "options": [
-            "reluctant",
+            "incompatible",
             "consistent",
-            "adjacent",
-            "spontaneous"
+            "conflicting",
+            "inconsistent"
           ],
           "answer": 1
         },
@@ -725,20 +725,20 @@
           "stem": "Economists warn that the sudden rise in prices could ____ the recovery of small businesses.",
           "options": [
             "undermine",
-            "accompany",
-            "nominate",
-            "simulate"
+            "strengthen",
+            "accelerate",
+            "sustain"
           ],
           "answer": 0
         },
         {
           "id": "sim-sc-l3-1-q4",
-          "stem": "A ____ of the population — fewer than half — had access to clean water before the project began.",
+          "stem": "Before the project began, clean water was available to ____ — fewer than half of all residents.",
           "options": [
-            "majority",
-            "priority",
-            "minority",
-            "authority"
+            "a majority of the population",
+            "exactly half of the population",
+            "a minority of the population",
+            "the entire population"
           ],
           "answer": 2
         }
@@ -767,31 +767,31 @@
           "stem": "Despite the initial ____, the plan was eventually approved by all members.",
           "options": [
             "enthusiasm",
-            "ambition",
-            "generosity",
+            "optimism",
+            "confidence",
             "scepticism"
           ],
           "answer": 3
         },
         {
           "id": "sim-sc-l3-2-q3",
-          "stem": "The author ____ a clear distinction between scientific theory and personal opinion.",
+          "stem": "In order to clarify her argument, the author ____ a clear distinction between scientific theory and personal opinion.",
           "options": [
-            "pulls",
-            "cuts",
-            "paints",
-            "draws"
+            "draws",
+            "blurs",
+            "ignores",
+            "erases"
           ],
-          "answer": 3
+          "answer": 0
         },
         {
           "id": "sim-sc-l3-2-q4",
-          "stem": "Rather than rely on a single source, good historians ____ information from several documents.",
+          "stem": "Rather than rely on a single source, good historians ____.",
           "options": [
-            "abandon",
-            "compile",
-            "resemble",
-            "restrict"
+            "quote only the first document they find",
+            "compile information from several documents",
+            "reject every document that disagrees",
+            "use one account without comparison"
           ],
           "answer": 1
         }
@@ -811,42 +811,42 @@
             "unlimited",
             "unrelated",
             "unproven",
-            "unfriendly"
+            "unnamed"
           ],
           "answer": 2
         },
         {
           "id": "sim-sc-l3-3-q2",
-          "stem": "The sudden collapse of the market had consequences that no one had ____.",
+          "stem": "The sudden collapse of the market took everyone by surprise; no one had ____ the severe consequences that followed.",
           "options": [
             "anticipated",
-            "reversed",
-            "imposed",
-            "enclosed"
+            "welcomed",
+            "minimised",
+            "concealed"
           ],
           "answer": 0
         },
         {
           "id": "sim-sc-l3-3-q3",
-          "stem": "Public opinion on the new tax is sharply ____, with almost equal numbers for and against.",
+          "stem": "Public opinion on the new tax is ____, with almost equal numbers for and against.",
           "options": [
-            "combined",
-            "divided",
-            "absorbed",
-            "enhanced"
+            "broadly united",
+            "sharply divided",
+            "overwhelmingly favourable",
+            "largely indifferent"
           ],
           "answer": 1
         },
         {
           "id": "sim-sc-l3-3-q4",
-          "stem": "A well-designed survey should avoid questions that ____ people toward a particular answer.",
+          "stem": "A well-designed survey should avoid wording that ____.",
           "options": [
-            "forgive",
-            "borrow",
-            "shrink",
-            "steer"
+            "biases people toward one answer",
+            "allows people to answer freely",
+            "presents every choice neutrally",
+            "uses language everyone understands"
           ],
-          "answer": 3
+          "answer": 0
         }
       ]
     },
@@ -908,7 +908,7 @@
             "They believe heat islands can never be reduced at all.",
             "They expect trees to cost more than white roofs.",
             "They think planners should wait for new technology.",
-            "They doubt that one measure alone can cool a city."
+            "They believe that one measure alone is not enough."
           ],
           "answer": 3
         }
@@ -926,7 +926,7 @@
           "stem": "The proposal was rejected, not because it was expensive, but because it lacked clear objectives.",
           "options": [
             "Its high cost, rather than its unclear objectives, led to its rejection.",
-            "Unclear objectives, rather than cost, were the reason it was rejected.",
+            "It was rejected because it lacked clear objectives, not because of its cost.",
             "The proposal was accepted despite its cost and its unclear objectives.",
             "The proposal was rejected because it was both costly and unclear."
           ],
@@ -934,12 +934,12 @@
         },
         {
           "id": "sim-rs-l3-1-q2",
-          "stem": "Had the committee been better informed, it might have avoided the error.",
+          "stem": "Better information might have helped the committee avoid the error.",
           "options": [
-            "The committee erred, possibly because it lacked information.",
-            "The committee avoided the error because it was well informed.",
-            "The committee will avoid the error if it is better informed.",
-            "The committee could not have avoided the error even if better informed."
+            "With better information, the committee might have avoided the error.",
+            "The committee certainly avoided the error by collecting more information.",
+            "The committee will avoid every error if it receives more information.",
+            "Additional information could not have helped the committee avoid the error."
           ],
           "answer": 0
         },
