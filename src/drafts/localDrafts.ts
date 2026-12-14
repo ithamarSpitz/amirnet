@@ -2,6 +2,8 @@
 
 export type LocalDraft = {
   draftId: string;
+  writerId: string;
+  contentHash: string;
   version: number;
   baseVersion: number;
   iv: Uint8Array;
@@ -24,6 +26,10 @@ export class LocalDraftError extends Error {
 
 export type LocalDrafts = {
   put(d: LocalDraft): Promise<void>;
+  markCloudIfMatch(
+    draftId: string,
+    expected: Pick<LocalDraft, "writerId" | "contentHash" | "version">,
+  ): Promise<boolean>;
   get(draftId: string): Promise<LocalDraft | undefined>;
   list(): Promise<LocalDraft[]>;
   delete(draftId: string): Promise<void>;
@@ -125,6 +131,30 @@ export async function openLocalDrafts(
     put: (d) =>
       run<void>(db, "readwrite", mapWriteError, (s) => {
         s.put(d);
+      }),
+    markCloudIfMatch: (draftId, expected) =>
+      new Promise<boolean>((resolve, reject) => {
+        let matched = false;
+        run<void>(db, "readwrite", mapWriteError, (s) => {
+          const get = s.get(draftId);
+          get.onsuccess = () => {
+            const current = get.result as LocalDraft | undefined;
+            if (
+              !current ||
+              current.writerId !== expected.writerId ||
+              current.contentHash !== expected.contentHash ||
+              current.version !== expected.version
+            ) {
+              return;
+            }
+            matched = true;
+            s.put({
+              ...current,
+              baseVersion: current.version,
+              sync: "cloud",
+            });
+          };
+        }).then(() => resolve(matched), reject);
       }),
     get: (draftId) =>
       run<LocalDraft | undefined>(db, "readonly", mapReadError, (s) =>
