@@ -472,7 +472,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The night train was almost ___: only two people sat in the whole carriage. (adjective, starts with e: with nothing or nobody inside)",
+      "prompt": "The whole night train was almost ___: only two passengers were aboard. (adjective, starts with e: with nothing or nobody inside)",
       "acceptedAnswers": [
         "empty"
       ]
@@ -496,10 +496,10 @@
       "passage": null,
       "prompt": "Which sentence shows that the café was empty?",
       "options": [
-        "Every table was taken by tourists.",
+        "Only one table was free, and all the others were occupied.",
         "There was not a single person inside the café.",
-        "The tables were very small.",
-        "The waiter was friendly."
+        "Several customers were waiting for a table.",
+        "Half the tables were occupied by a large tour group."
       ],
       "correctIndex": 1,
       "evidence": null
@@ -571,7 +571,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The seller gets a ___ of ten percent on every watch. (noun, starts with comm: extra money paid for each thing you sell)",
+      "prompt": "The seller gets a ___ of ten percent on every watch. (noun, starts with comm: pay calculated from the value of what you sell)",
       "acceptedAnswers": [
         "commission"
       ]
@@ -593,12 +593,12 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "A guide earns a commission on every ticket she sells. When does she earn more money?",
+      "prompt": "A guide earns a commission of two francs for every ticket she sells. When does she earn a larger commission?",
       "options": [
-        "When the weather is warmer",
-        "When the train is late",
+        "When she answers more questions but sells the same number of tickets",
+        "When she sells the same number of tickets at a different desk",
         "When she sells more tickets",
-        "When she walks faster"
+        "When she gives away more free maps"
       ],
       "correctIndex": 2,
       "evidence": null
@@ -667,7 +667,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "She joined a hiking ___ that organises free walks every Sunday. (noun, starts with a: an organised group of people with a shared interest)",
+      "prompt": "She paid her annual fee to the hiking ___ that organises free walks every Sunday. (noun, starts with asso: an organised group of people with a shared interest)",
       "acceptedAnswers": [
         "association"
       ]
@@ -742,10 +742,10 @@
       "passage": null,
       "prompt": "The guide read the height from an instrument on the wall. What is an instrument?",
       "options": [
-        "A path up the mountain",
+        "A wall calendar that shows the date",
         "A device used for measuring or for careful work",
-        "A person who gives advice",
-        "A kind of ticket"
+        "A framed timetable that lists train departures",
+        "A photograph of the mountain"
       ],
       "correctIndex": 1,
       "evidence": null
@@ -820,10 +820,10 @@
       "passage": null,
       "prompt": "At the village school every child learns an instrument, such as the piano or the flute. What is an instrument here?",
       "options": [
-        "a tool for measuring",
-        "a foreign language",
-        "a winter sport",
-        "something you play to make music"
+        "a device that only plays recorded music",
+        "a written piece of music",
+        "a case for carrying music books",
+        "an object you play to make music"
       ],
       "correctIndex": 3,
       "evidence": null
@@ -895,7 +895,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Her advice was very ___: bring warm socks and a paper map. (adjective, starts with prac: useful in real life, not only in theory)",
+      "prompt": "Her advice was very ___: bring warm socks and a paper map. (nine-letter adjective, starts with pract: sensible and useful in a real situation)",
       "acceptedAnswers": [
         "practical"
       ]
@@ -919,9 +919,9 @@
       "passage": null,
       "prompt": "Which advice is the most practical for a walk in the mountains?",
       "options": [
-        "Hope that the weather will be perfect.",
-        "Remember that mountains are beautiful.",
-        "Read a long poem about the Alps.",
+        "Wear smooth-soled shoes on the wet rocks.",
+        "Leave your drinking water at the hotel.",
+        "Begin the unfamiliar walk just before dark.",
         "Take warm clothes and a map in your bag."
       ],
       "correctIndex": 3,
@@ -943,7 +943,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "On the cold platform she bought a cup of hot ___. (noun, starts with t: a hot drink made from dried leaves)",
+      "prompt": "On the cold platform she ordered black ___ with milk. (noun, starts with t: a drink made by pouring hot water over leaves of the tea plant)",
       "acceptedAnswers": [
         "tea"
       ]
@@ -965,12 +965,12 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "Which sentence makes sense?",
+      "prompt": "She brewed dried leaves in boiling water, then added milk and sugar. What was she drinking?",
       "options": [
-        "She added milk and sugar to her shoes.",
-        "She added milk and sugar to her tea.",
-        "She added milk and sugar to her map.",
-        "She added milk and sugar to her ticket."
+        "Coffee",
+        "Tea",
+        "Hot chocolate",
+        "Warm milk"
       ],
       "correctIndex": 1,
       "evidence": null
@@ -1042,7 +1042,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "She put her head on a ___ pillow. (adjective, starts with s: the opposite of hard)",
+      "prompt": "She put her head on a ___ pillow. (four-letter adjective, starts with s: not hard to the touch)",
       "acceptedAnswers": [
         "soft"
       ]
@@ -1259,12 +1259,12 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "What do you usually need to open a lock?",
+      "prompt": "The lock has a keyhole. Which object is made to fit that keyhole and open the lock?",
       "options": [
-        "a ticket",
-        "an umbrella",
-        "a map",
-        "a key"
+        "a screwdriver",
+        "a hairpin",
+        "a coin",
+        "the matching key"
       ],
       "correctIndex": 3,
       "evidence": null
@@ -1285,7 +1285,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Before they left the hut, she remembered to ___ the door with her key. (verb, starts with l: to close something so that it needs a key to open)",
+      "prompt": "Before they left the hut, she remembered to ___ the already closed door with her key. (verb, starts with l: to secure something so that it cannot be opened freely)",
       "acceptedAnswers": [
         "lock"
       ]
@@ -1307,14 +1307,14 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "The guide locked the cabin door. What does this mean?",
+      "prompt": "The cabin door was already closed. The guide turned a key and locked it. What did he do?",
       "options": [
-        "He painted the door.",
-        "He closed it so that it needs a key to open.",
-        "He left the door wide open.",
-        "He broke the door."
+        "He secured the door against being opened freely.",
+        "He checked whether the door was made of wood.",
+        "He pushed the closed door farther into the doorway.",
+        "He removed the handle from the door."
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "evidence": null
     },
     {
@@ -1333,7 +1333,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The old bus stopped because the driver had forgotten to buy ___. (noun, starts with f: petrol, wood or gas used to make an engine or a fire work)",
+      "prompt": "The old bus stopped because the driver had forgotten to buy ___. (noun, starts with f: petrol, wood or gas that supplies energy or produces heat)",
       "acceptedAnswers": [
         "fuel"
       ]
@@ -1384,10 +1384,9 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The hotel was much better than my ___. (noun, starts with e: what you believe or hope will happen)",
+      "prompt": "Before arriving, I had one ___: that the hotel room would be clean. (singular noun, starts with e: a belief or hope about what will happen)",
       "acceptedAnswers": [
-        "expectation",
-        "expectations"
+        "expectation"
       ]
     },
     {
@@ -1458,12 +1457,12 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "Which sentence is about employment?",
+      "prompt": "Which sentence describes paid employment at the hotel?",
       "options": [
-        "The hotel is painted bright yellow.",
-        "The hotel has a view of the lake.",
-        "The hotel is very far from the station.",
-        "The hotel is looking for ten new workers this summer."
+        "Guests help carry their own bags to their rooms.",
+        "Local students volunteer at the hotel's charity event.",
+        "A tour group meets in the hotel lobby each morning.",
+        "The hotel pays ten workers to clean rooms this summer."
       ],
       "correctIndex": 3,
       "evidence": null
@@ -1484,7 +1483,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Every year on 1 August the Swiss ___ their national day with fireworks. (verb, starts with c: to do something enjoyable on a special day)",
+      "prompt": "Tomorrow the Swiss will ___ their national day with fireworks. (nine-letter base-form verb, starts with c: to do something enjoyable on a special day)",
       "acceptedAnswers": [
         "celebrate"
       ]
@@ -1611,7 +1610,7 @@
       ],
       "correctIndex": 2,
       "evidence": {
-        "start": 34,
+        "start": 0,
         "end": 91
       }
     },
@@ -1631,7 +1630,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Each summer the village becomes ___ popular with walkers. (adverb, starts with incr: more and more as time passes)",
+      "prompt": "Each summer the village becomes ___ popular with walkers. (twelve-letter adverb, starts with i: more and more as time passes)",
       "acceptedAnswers": [
         "increasingly"
       ]
@@ -1859,7 +1858,7 @@
           "senseId": "row-v"
         },
         {
-          "english": "to close a door with a key",
+          "english": "to secure a door against being opened freely",
           "senseId": "lock-v"
         },
         {
@@ -1884,7 +1883,7 @@
       "skill": "vocabulary",
       "template": "word_factory",
       "kind": "typed",
-      "prompt": "At the museum, a poster explained ___ reproduction in flowering plants. (adjective, starts with s: made when a male cell and a female cell join)",
+      "prompt": "At the museum, a poster explained ___ reproduction in flowering plants. (adjective, starts with s: involving the joining of a male cell and a female cell)",
       "acceptedAnswers": [
         "sexual"
       ]
@@ -1905,7 +1904,7 @@
       "skill": "reading",
       "template": "archive",
       "kind": "choice",
-      "passage": "The museum's garden room had a display about sexual reproduction in plants. It showed how pollen, which holds male cells, reaches the female part of a flower, so that seeds can grow. A guide said that many plants use bees for this.",
+      "passage": "The museum's garden room had a display about sexual reproduction in plants. It explained that pollen carries male cells to the female part of a flower. There, a male cell joins a female cell, and the fertilized ovule later develops into a seed. A guide said that many plants use bees to carry pollen.",
       "prompt": "What does sexual reproduction mean in this display?",
       "options": [
         "making new plants when a male cell and a female cell join",
@@ -1916,7 +1915,7 @@
       "correctIndex": 0,
       "evidence": {
         "start": 0,
-        "end": 182
+        "end": 244
       }
     },
     {
@@ -1936,12 +1935,12 @@
       "template": "cafe",
       "kind": "choice",
       "passage": null,
-      "prompt": "Which word completes the biology sentence: \"When a male cell and a female cell join to make a seed, this is called ___ reproduction\"?",
+      "prompt": "Which word completes the biology sentence: \"When male and female cells join and the fertilized ovule later develops into a seed, this is ___ reproduction\"?",
       "options": [
         "sexual",
-        "empty",
-        "soft",
-        "lovely"
+        "asexual",
+        "vegetative",
+        "clonal"
       ],
       "correctIndex": 0,
       "evidence": null
