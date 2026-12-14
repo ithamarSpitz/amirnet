@@ -5,6 +5,7 @@ import { t } from "../i18n/index.ts";
 import type { SimBank, SimSection, SimSectionType } from "../sim/bank.ts";
 import { CORE_PLAN } from "../sim/engine.ts";
 import { createMemorySimStore } from "../sim/memorySimStore.ts";
+import type { SimStore } from "../sim/simStore.ts";
 import { Simulation } from "./Simulation.tsx";
 
 const QUESTIONS: Record<SimSectionType, number> = {
@@ -80,8 +81,14 @@ async function click(el: HTMLElement) {
   await settle();
 }
 
-function mount(props: { bank?: SimBank | null; finePointer?: boolean } = {}) {
-  const store = createMemorySimStore();
+function mount(
+  props: {
+    bank?: SimBank | null;
+    finePointer?: boolean;
+    store?: SimStore;
+  } = {},
+) {
+  const store = props.store ?? createMemorySimStore();
   const onDone = vi.fn();
   render(
     <Simulation
@@ -196,5 +203,55 @@ describe("Simulation", () => {
     expect(screen.queryByText(t("simulation.verdict.valid"))).toBeNull();
     await click(screen.getByRole("button", { name: t("simulation.done") }));
     expect(onDone).toHaveBeenCalled();
+  });
+
+  it("reconciles an unattended deadline when the window regains focus", async () => {
+    let time = 1_800_000_000_000;
+    const store = createMemorySimStore({ now: () => new Date(time) });
+    mount({ store });
+    await settle();
+    await click(screen.getByRole("button", { name: t("simulation.start") }));
+    expect(screen.getByText(progress(1))).toBeTruthy();
+    time += 5 * 60_000;
+    window.dispatchEvent(new Event("focus"));
+    await settle();
+    expect(screen.getByText(progress(2))).toBeTruthy();
+  });
+
+  it("marks the device before a phone resume can finish an expired final section", async () => {
+    let time = 1_800_000_000_000;
+    const store = createMemorySimStore({ now: () => new Date(time) });
+    const bank = makeBank();
+    const started = await store.start({
+      mode: "readiness",
+      profileId: "test",
+      profileVersion: 1,
+      bankVersion: bank.version,
+      algorithm: "test",
+    });
+    const used = new Set<string>();
+    for (const plan of CORE_PLAN) {
+      const section = bank.sections.find(
+        (candidate) => candidate.type === plan.type && !used.has(candidate.id),
+      )!;
+      used.add(section.id);
+      await store.openSection({
+        sessionId: started.id,
+        position: plan.position,
+        sectionId: section.id,
+        sectionType: section.type,
+        level: section.level,
+        minutes: plan.minutes,
+      });
+      if (plan.position < CORE_PLAN.length)
+        await store.closeSection(started.id, plan.position);
+    }
+    time += (CORE_PLAN.at(-1)!.minutes + 1) * 60_000;
+
+    mount({ bank, store, finePointer: false });
+    await settle();
+    expect(screen.getByText(t("simulation.finished.title"))).toBeTruthy();
+    expect(screen.getByText(t("simulation.verdict.invalid"))).toBeTruthy();
+    expect((await store.listSessions())[0]!.disqualified).toContain("device");
   });
 });
