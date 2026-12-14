@@ -151,6 +151,31 @@ describe("simSession", () => {
     s.close();
   });
 
+  it("scales section time and report totals to the questions served", async () => {
+    const e = setup();
+    const shortened = e.bank.sections.find(
+      (section) =>
+        section.type === "sentence_completion" &&
+        section.level === 2 &&
+        section.id.endsWith("-1"),
+    )!;
+    shortened.questions = shortened.questions.slice(0, 3);
+    const s = e.make();
+    await s.ready();
+    await s.begin();
+    expect(s.getState().section?.id).toBe(shortened.id);
+    expect(s.getState().section?.questions).toHaveLength(3);
+    expect(s.getState().remainingMs).toBe(3 * 60_000);
+    expect((await e.store.getActive())!.sections[0]!.minutes).toBe(3);
+    for (let i = 0; i < 6; i++) await answerSection(s, true);
+    const report = s.getState().report!;
+    expect(report.sections[0]!.allocated).toBe(3);
+    expect(report.sections.reduce((n, section) => n + section.allocated, 0)).toBe(
+      22,
+    );
+    s.close();
+  });
+
   it("moveOn does nothing until every question is answered", async () => {
     const e = setup();
     const s = e.make();

@@ -305,8 +305,10 @@ export function loadSimBank(
       bank.version > best.version ||
       (bank.version === best.version && bank.bankId > best.bankId);
     if (better) {
-      // DEC-32: sections with an open review finding are held back.
-      const held = new Set(
+      // DEC-33: a section-level finding holds the section back. Question-level
+      // findings remove those questions, unless two or more are removed from
+      // the same section, in which case the whole section is held back.
+      const excluded = new Set(
         (Array.isArray(value.excluded_by_review) ? value.excluded_by_review : [])
           .filter(isRecord)
           .map((e) => str(e.id)),
@@ -314,7 +316,15 @@ export function loadSimBank(
       best = {
         bankId: bank.bankId,
         version: bank.version,
-        sections: bank.sections.filter((sec) => !held.has(sec.id)),
+        sections: bank.sections.flatMap((section) => {
+          if (excluded.has(section.id)) return [];
+          const questions = section.questions.filter(
+            (question) => !excluded.has(question.id),
+          );
+          const dropped = section.questions.length - questions.length;
+          if (dropped >= 2) return [];
+          return dropped === 0 ? [section] : [{ ...section, questions }];
+        }),
         explanations: he.explanations,
       };
     }

@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import {
   bankProblems,
   inventoryProblems,
+  loadSimBank,
   type SimBankFile,
   type SimBankHebrew,
 } from "./bank";
@@ -68,6 +69,11 @@ function practiceTexts(): string[] {
 }
 
 describe("bank-v1 content", () => {
+  it("loads with its current review exclusions", () => {
+    expect(() => loadSimBank()).not.toThrow();
+    expect(loadSimBank()?.bankId).toBe("bank-v1");
+  });
+
   it("has no bank or inventory problems", () => {
     const texts = practiceTexts();
     expect(texts.length).toBeGreaterThan(100);

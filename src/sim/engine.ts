@@ -91,6 +91,13 @@ export function remainingMs(deadline: Date, serverNow: Date): number {
   return Math.max(0, deadline.getTime() - serverNow.getTime());
 }
 
+export function scaledSectionMinutes(
+  plan: { questions: number; minutes: number },
+  keptQuestions: number,
+): number {
+  return (plan.minutes * keptQuestions) / plan.questions;
+}
+
 export function readinessDeviceOk(d: { confirmedDesktop: boolean; finePointer: boolean }): boolean {
   return d.confirmedDesktop && d.finePointer;
 }

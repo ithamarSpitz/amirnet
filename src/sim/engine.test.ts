@@ -9,6 +9,7 @@ import {
   readinessDeviceOk,
   readinessValid,
   remainingMs,
+  scaledSectionMinutes,
 } from "./engine";
 
 const c = (level: 1 | 2 | 3, correct: number, allocated: number) => ({ level, correct, allocated });
@@ -76,6 +77,11 @@ describe("misc", () => {
   it("remainingMs", () => {
     expect(remainingMs(new Date(5000), new Date(2000))).toBe(3000);
     expect(remainingMs(new Date(1000), new Date(2000))).toBe(0);
+  });
+  it("scales minutes to the questions served", () => {
+    expect(scaledSectionMinutes({ questions: 4, minutes: 4 }, 3)).toBe(3);
+    expect(scaledSectionMinutes({ questions: 5, minutes: 15 }, 4)).toBe(12);
+    expect(scaledSectionMinutes({ questions: 3, minutes: 6 }, 2)).toBe(4);
   });
   it("device", () => {
     expect(readinessDeviceOk({ confirmedDesktop: true, finePointer: true })).toBe(true);
