@@ -210,7 +210,8 @@
       "lemma": "guarantee",
       "status": "included",
       "senseIds": [
-        "guarantee-v"
+        "guarantee-v",
+        "guarantee-n-2"
       ]
     },
     {
@@ -388,6 +389,12 @@
   ],
   "senses": [
     {
+      "id": "guarantee-n-2",
+      "lemma": "guarantee",
+      "pos": "noun",
+      "example": "The camera I bought in Zurich came with a two-year guarantee covering repairs for defects."
+    },
+    {
       "id": "guarantee-v",
       "lemma": "guarantee",
       "pos": "verb",
@@ -562,7 +569,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The shop will ___ that the watch works for two years. (starts with g)",
+      "prompt": "The shop will ___ every watch against defects for two years. (nine letters, starts with gu; to promise formally)",
       "acceptedAnswers": [
         "guarantee"
       ]
@@ -591,9 +598,9 @@
     {
       "id": "ch-b04-guarantee-v-3",
       "version": 1,
-      "familyId": "guarantee-v-f3",
+      "familyId": "guarantee-n-2-f3",
       "senseIds": [
-        "guarantee-v"
+        "guarantee-n-2"
       ],
       "evidenceType": "comprehension",
       "skill": "reading",
@@ -604,18 +611,18 @@
         "attribution": "AmirNet"
       },
       "kind": "choice",
-      "passage": "The watchmaker handed me a small card. \"I guarantee this watch for ten years,\" he said. \"If it stops, bring it back and I will repair it free.\" I put the card carefully in my journal.",
-      "prompt": "What does the watchmaker do when he says, \"I guarantee this watch for ten years\"?",
+      "passage": "In the watchmaker's shop, I bought a watch with a ten-year guarantee. The card stated that the shop would repair it free if it stopped working during those ten years. I kept the card in my travel journal.",
+      "prompt": "What does the ten-year guarantee provide?",
       "options": [
-        "He asks the buyer to pay for ten years.",
-        "He promises it will work, or he will fix it.",
-        "He warns that the watch is very old.",
-        "He refuses to sell the watch."
+        "A plan for paying for the watch over ten years.",
+        "A promise of free repairs if the watch stops working within ten years.",
+        "A record showing that the watch was made ten years ago.",
+        "A promise to exchange the watch whenever the buyer wants a different style."
       ],
       "correctIndex": 1,
       "evidence": {
-        "start": 89,
-        "end": 142
+        "start": 0,
+        "end": 166
       }
     },
     {
@@ -634,7 +641,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The mountain shop stays open ___ nine o'clock in the evening. (starts with ti, a short form of until)",
+      "prompt": "The mountain shop stays open ___ nine o'clock in the evening. (starts with ti; means up to the stated time)",
       "acceptedAnswers": [
         "till"
       ]
@@ -655,7 +662,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "We can sit by the lake ___ sunset. (starts with ti, a short form of until)",
+      "prompt": "We can sit by the lake ___ sunset. (starts with ti; means up to the stated time)",
       "acceptedAnswers": [
         "till"
       ]
@@ -703,7 +710,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The ___ of the exhibition is life in the mountains. (starts with th, the central idea)",
+      "prompt": "The five-letter ___ of the exhibition is life in the mountains. (starts with th; the central subject)",
       "acceptedAnswers": [
         "theme"
       ]
@@ -797,7 +804,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "I trust her ___ because she knows these mountains well. (starts with j)",
+      "prompt": "I trust her ___ because she knows these mountains well. (starts with judg; the ability to make sensible decisions)",
       "acceptedAnswers": [
         "judgment",
         "judgement"
@@ -820,12 +827,12 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "The guide used good ___ and stopped the group before the narrow path.",
+      "prompt": "Because she considered the danger before deciding to stop, the guide showed good ___.",
       "options": [
         "judgment",
-        "luggage",
-        "platform",
-        "souvenir"
+        "balance",
+        "eyesight",
+        "luck"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -846,7 +853,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "It is ___ that the shop is closed in the middle of the day. (starts with o, strange or unusual)",
+      "prompt": "It is ___ that the shop is closed in the middle of the day. (three letters, starts with o; strange or unusual)",
       "acceptedAnswers": [
         "odd"
       ]
@@ -867,7 +874,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The traveller heard an ___ sound coming from the old tower. (starts with o, strange or unusual)",
+      "prompt": "The traveller heard an ___ sound coming from the old tower. (three letters, starts with o; strange or unusual)",
       "acceptedAnswers": [
         "odd"
       ]
@@ -962,8 +969,8 @@
       "options": [
         "It is greater than ten.",
         "It cannot be divided evenly by two.",
-        "It appears beside a drawing.",
-        "It is the final page in the journal."
+        "It is a prime number.",
+        "It has two digits."
       ],
       "correctIndex": 1,
       "evidence": {
@@ -1056,7 +1063,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The bank gave the farmer a ___ to buy a new barn. (starts with l)",
+      "prompt": "The bank gave the farmer a ___ to buy a new barn. (four letters, starts with lo; money that must be repaid)",
       "acceptedAnswers": [
         "loan"
       ]
@@ -1098,18 +1105,18 @@
         "attribution": "AmirNet"
       },
       "kind": "choice",
-      "passage": "The old hotelkeeper needed money to repair the roof. He asked the bank for a loan of two thousand francs. The bank agreed, but he must pay back the money in monthly parts.",
+      "passage": "The old hotelkeeper needed money to repair the roof. He asked the bank for a loan of two thousand francs. The bank agreed, but he must repay the money in monthly instalments.",
       "prompt": "What must the hotelkeeper do with the money?",
       "options": [
         "Keep it as a gift",
-        "Give it to the bank's guests",
-        "Spend it on a new hotel",
-        "Pay it back in monthly parts"
+        "Invest it on behalf of the bank",
+        "Return the full amount the next morning",
+        "Repay it in monthly instalments"
       ],
       "correctIndex": 3,
       "evidence": {
         "start": 106,
-        "end": 171
+        "end": 174
       }
     },
     {
@@ -1149,7 +1156,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "If you do not know a word, look for its ___ in the dictionary. (starts with def)",
+      "prompt": "If you do not know a word, look for its ___ in the dictionary. (singular noun, ten letters, starts with def)",
       "acceptedAnswers": [
         "definition"
       ]
@@ -1175,7 +1182,7 @@
       "options": [
         "Explain what the word means",
         "Draw a map of the valley",
-        "Walk to the nearest valley",
+        "Use the word in an example sentence",
         "Spell the word backwards"
       ],
       "correctIndex": 0,
@@ -1244,7 +1251,7 @@
       "options": [
         "She bought the town hall.",
         "People voted for her.",
-        "The old mayor gave her his coat.",
+        "She inherited the position from a relative.",
         "She was born in the village."
       ],
       "correctIndex": 1,
@@ -1383,9 +1390,9 @@
       "passage": null,
       "prompt": "The museum shows how the atmosphere protects the Earth. What is the atmosphere here?",
       "options": [
-        "A very large mountain",
-        "A kind of weather map",
-        "The ground under the glacier",
+        "The weather forecast for a single day",
+        "The temperature at the Earth's surface",
+        "The empty space beyond the Moon",
         "The layer of air around the Earth"
       ],
       "correctIndex": 3,
@@ -1407,7 +1414,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "A ___ in the valley keeps cows and makes cheese. (starts with far, a person)",
+      "prompt": "A ___ in the valley owns the cows and runs the farm. (six letters, starts with far)",
       "acceptedAnswers": [
         "farmer"
       ]
@@ -1428,7 +1435,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The ___ gets up early to feed the animals. (starts with far, a person)",
+      "prompt": "The ___ who owns and manages the farm gets up early to feed the animals. (six letters, starts with far)",
       "acceptedAnswers": [
         "farmer"
       ]
@@ -1522,14 +1529,14 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "In ___ with last year, fewer tourists came to the lake this summer.",
+      "prompt": "The report uses a ___ to show that fewer tourists came this summer than last summer.",
       "options": [
-        "addition",
         "comparison",
-        "exception",
-        "direction"
+        "forecast",
+        "map",
+        "questionnaire"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "evidence": null
     },
     {
@@ -1593,10 +1600,10 @@
       "passage": null,
       "prompt": "One characteristic of this lake is its clear green water. What is a characteristic?",
       "options": [
-        "A very old building",
-        "A place for swimming",
+        "A change that happened recently",
+        "A problem that needs to be repaired",
         "A typical quality of something",
-        "A small boat"
+        "A boundary drawn around something"
       ],
       "correctIndex": 2,
       "evidence": null
@@ -1662,12 +1669,12 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "A boat driver on the lake must have a license. What does the license show?",
+      "prompt": "A boat driver on the lake must have a license to operate the boat. What does the license show?",
       "options": [
         "He is the oldest driver.",
         "He owns the lake.",
         "He has never had an accident.",
-        "He has official permission to work."
+        "He has official permission to operate the boat."
       ],
       "correctIndex": 3,
       "evidence": null
@@ -1688,7 +1695,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "You can ___ on this old map; it is very accurate. (starts with r)",
+      "prompt": "You can ___ on this old map; it is very accurate. (four letters, starts with rel; to depend on)",
       "acceptedAnswers": [
         "rely"
       ]
@@ -1709,7 +1716,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The village ___ on tourists for most of its income. (starts with r, present tense, one s)",
+      "prompt": "The village ___ on tourists for most of its income. (five letters, starts with rel and ends with ies)",
       "acceptedAnswers": [
         "relies"
       ]
@@ -1731,12 +1738,12 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "Choose the correct sentence.",
+      "prompt": "Which sentence means that we depend on the guide to find the path?",
       "options": [
         "We rely on the guide to find the path.",
-        "We rely the guide to find the path.",
-        "We rely of the guide to find the path.",
-        "We rely in the guide to find the path."
+        "We greet the guide before finding the path.",
+        "We pay the guide after finding the path.",
+        "We wait for the guide beside the path."
       ],
       "correctIndex": 0,
       "evidence": null
@@ -1778,7 +1785,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Only one car can cross the ___ bridge at a time. (starts with n, not wide)",
+      "prompt": "Only one car can cross the ___ bridge at a time. (six letters, starts with nar; not wide)",
       "acceptedAnswers": [
         "narrow"
       ]
@@ -1802,10 +1809,10 @@
       "passage": "The road to the high village is narrow. Two buses cannot pass each other, so a driver must wait at the wider places. On our trip we waited ten minutes for a bus coming the other way.",
       "prompt": "Why must a driver wait at wider places?",
       "options": [
-        "The buses are always full.",
+        "The drivers need to read the road signs there.",
         "The road is not wide enough for two buses.",
-        "The road is covered with snow.",
-        "The village has no bus stop."
+        "The wider places have a lower speed limit.",
+        "The drivers take their scheduled breaks there."
       ],
       "correctIndex": 1,
       "evidence": {
@@ -1850,7 +1857,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "If you practise every day, you will ___ in learning the language. (starts with s)",
+      "prompt": "If you practise every day, you will ___ in learning the language. (seven letters, starts with suc; achieve the desired result)",
       "acceptedAnswers": [
         "succeed"
       ]
@@ -1875,7 +1882,7 @@
       "prompt": "The group succeeded in crossing the pass before dark. What happened?",
       "options": [
         "They decided not to cross it.",
-        "They lost their way.",
+        "They were unable to cross it.",
         "They managed to cross it.",
         "They crossed it too late."
       ],
@@ -1898,7 +1905,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "In spring, the new mayor will ___ the old mayor. (starts with s, to take the place of someone in a job)",
+      "prompt": "In spring, the new mayor will ___ the old mayor. (seven letters, starts with suc; take over the role in an established order)",
       "acceptedAnswers": [
         "succeed"
       ]
@@ -1919,7 +1926,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Ana will ___ her father as head of the watch workshop. (starts with s, to take the place of someone in a job)",
+      "prompt": "Ana will ___ her father as head of the watch workshop. (seven letters, starts with suc; take over the role in an established order)",
       "acceptedAnswers": [
         "succeed"
       ]
@@ -1945,7 +1952,7 @@
       "options": [
         "He helped his father win a game.",
         "He lived in the same house.",
-        "He travelled with his father.",
+        "He defeated his father in an election.",
         "He became king after his father."
       ],
       "correctIndex": 3,
@@ -2039,7 +2046,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The hotel clerk sat behind the ___ and gave me a key. (starts with d)",
+      "prompt": "The hotel clerk sat behind the ___ and gave me a key. (four letters, starts with de; a counter or table for work)",
       "acceptedAnswers": [
         "desk"
       ]
@@ -2060,7 +2067,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "There was a pen and a map on the ___. (starts with d, a table for writing or work)",
+      "prompt": "There was a pen and a map on the ___. (four letters, starts with de; a table for writing or work)",
       "acceptedAnswers": [
         "desk"
       ]
@@ -2111,7 +2118,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The guard will not ___ us to enter the cellar without a ticket. (starts with p)",
+      "prompt": "The guard will not ___ us to enter the cellar without a ticket. (six letters, starts with per; allow)",
       "acceptedAnswers": [
         "permit"
       ]
@@ -2132,7 +2139,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Smoking is not ___ in the train carriage. (starts with pe, passive: after \"is not\")",
+      "prompt": "Smoking is not ___ in the train carriage. (nine letters, starts with perm; allowed)",
       "acceptedAnswers": [
         "permitted"
       ]
@@ -2158,7 +2165,7 @@
       "options": [
         "Cameras must be used.",
         "Cameras cost extra money.",
-        "You are not allowed to use cameras.",
+        "You are not allowed to bring cameras in.",
         "Cameras are sold here."
       ],
       "correctIndex": 2,
@@ -2201,7 +2208,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Please show your parking ___ at the village office. (starts with per, a document giving official permission)",
+      "prompt": "Please show your parking ___ at the village office. (six letters, starts with per; an official document)",
       "acceptedAnswers": [
         "permit"
       ]
@@ -2232,7 +2239,7 @@
       ],
       "correctIndex": 0,
       "evidence": {
-        "start": 40,
+        "start": 0,
         "end": 134
       }
     },
@@ -2252,7 +2259,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "You must take the storm warning ___. (starts with s)",
+      "prompt": "You must take the storm warning ___. (nine letters, starts with ser; in an earnest, non-joking manner)",
       "acceptedAnswers": [
         "seriously"
       ]
@@ -2300,7 +2307,7 @@
         "In a loud and funny way",
         "In a very quiet way",
         "In a way that nobody heard",
-        "In a careful way, not joking"
+        "In an earnest way, not joking"
       ],
       "correctIndex": 3,
       "evidence": null
@@ -2321,7 +2328,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "In the high meadows, ___ flowers grow naturally without being planted. (starts with wi, growing in nature rather than cultivated)",
+      "prompt": "In the high meadows, ___ flowers grow naturally without being planted. (four letters, starts with wi; not cultivated)",
       "acceptedAnswers": [
         "wild"
       ]
@@ -2342,7 +2349,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Nobody planted them: the meadow was full of ___ flowers. (starts with w, growing naturally)",
+      "prompt": "Nobody planted them: the meadow was full of ___ flowers. (four letters, starts with wi; growing naturally)",
       "acceptedAnswers": [
         "wild"
       ]
@@ -2366,7 +2373,7 @@
       "passage": "In the early morning, we climbed above the village and saw a group of goats on the rocks. They were not the farmer's goats; they were wild and moved away quickly when we came near. Our guide said they live there all year.",
       "prompt": "Why does the writer say the goats were wild?",
       "options": [
-        "They lived free and ran away from people.",
+        "They lived free and moved quickly away from people.",
         "They belonged to the farmer.",
         "They ate the guide's food.",
         "They were very small."
@@ -2534,7 +2541,7 @@
           "senseId": "wild-adj"
         },
         {
-          "english": "in a way that is not joking",
+          "english": "with earnest intent, not as a joke",
           "senseId": "seriously-adv"
         }
       ]
