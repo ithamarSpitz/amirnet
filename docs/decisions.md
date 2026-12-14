@@ -143,6 +143,14 @@ Format: decision — one-line rationale. Spec references in brackets.
   item is excluded (`sweep-2026-12-13-*` finding ids), so "no finding" now means checked
   clean. A unit the sweep did not finish would return to `pending_cross_provider`.
 
+- **DEC-33 Per-question bank gate (2026-12-14, operator for the user).** Refines DEC-32 for
+  `bank-v1`. `excluded_by_review` lists question ids. A section stays usable when at most
+  one of its questions is excluded; it is then served without that question and its time
+  limit scales with the questions kept (4→3 questions: 4→3 min; reading 5→4: 15→12 min;
+  restatement 3→2: 6→4 min), and scoring counts the questions actually allocated. A
+  section with two or more excluded questions is held back. An entry naming a section id
+  still holds back the whole section.
+
 ## Technology
 
 - **DEC-15 Front end.** A static PWA: TypeScript, React, Vite. Unit tests with Vitest,
