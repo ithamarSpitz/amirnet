@@ -89,7 +89,7 @@
           "stem": "We were tired, so we ____ a taxi home.",
           "options": [
             "took",
-            "made",
+            "missed",
             "kept",
             "held"
           ],
@@ -142,8 +142,8 @@
           "stem": "The weather was so cold that the lake turned to ____.",
           "options": [
             "steam",
-            "sand",
-            "metal",
+            "water",
+            "snow",
             "ice"
           ],
           "answer": 3
@@ -197,7 +197,7 @@
             "say",
             "show",
             "speak",
-            "look"
+            "give"
           ],
           "answer": 1
         },
@@ -241,7 +241,7 @@
       "type": "reading",
       "level": 1,
       "version": 1,
-      "passage": "Honey bees live together in large groups called colonies. A single colony can have more than fifty thousand bees, but only one of them is the queen. The queen lays all the eggs, and she can live for several years. The other bees are workers, and they do many different jobs. Young workers clean the nest and look after the baby bees. Older workers fly out to find food.\n\nWhen a worker finds flowers with plenty of sweet juice, she returns to the nest and dances. The dance shows the other bees where the flowers are. If she moves in a straight line, it tells them the direction. If she moves faster, it tells them the flowers are close. This is a clever way to share news without any words.\n\nBees collect the sweet juice and turn it into honey. They store it in small wax rooms, so the colony has food in winter, when few flowers grow. People have taken honey from bees for thousands of years. Today, bees are also important for farmers, because they carry dust from one flower to another, and this helps fruit and vegetables to grow. Without bees, we would have much less to eat.",
+      "passage": "Honey bees live together in large groups called colonies. A single colony can have more than fifty thousand bees, but only one of them is the queen. The queen lays all the eggs, and she can live for several years. Most of the other bees are workers, and they do many different jobs; a smaller number are male drones. Young workers clean the nest and look after the baby bees. Older workers fly out to find food.\n\nWhen a worker finds flowers with plenty of sweet juice, she returns to the nest and dances. The dance shows the other bees where the flowers are. If she moves in a straight line, it tells them the direction. If she moves faster, it tells them the flowers are close. This is a clever way to share news without any words.\n\nBees collect the sweet juice and turn it into honey. They store it in small wax rooms, so the colony has food in winter, when few flowers grow. People have taken honey from bees for thousands of years. Today, bees are also important for farmers, because they carry dust from one flower to another, and this helps fruit and vegetables to grow. Without bees, we would have much less to eat.",
       "questions": [
         {
           "id": "sim-rd-l1-1-q1",
@@ -333,7 +333,7 @@
           "id": "sim-rs-l1-1-q3",
           "stem": "We stayed indoors because it was raining heavily.",
           "options": [
-            "We stayed indoors, and then it began to rain heavily.",
+            "We stayed outdoors because it was raining heavily.",
             "We stayed indoors although it was raining heavily.",
             "It rained heavily because we stayed indoors.",
             "The heavy rain was the reason we stayed indoors."
@@ -351,11 +351,11 @@
       "questions": [
         {
           "id": "sim-rs-l1-2-q1",
-          "stem": "Anna will visit her aunt after she finishes work.",
+          "stem": "After finishing work, Anna will visit her aunt.",
           "options": [
-            "Anna will visit her aunt before she finishes work.",
-            "Anna visited her aunt after she finished work.",
-            "Anna may visit her aunt after she finishes work.",
+            "Anna will visit her aunt before finishing work.",
+            "Anna visited her aunt after finishing work.",
+            "Anna may visit her aunt after finishing work.",
             "Anna will finish work and then visit her aunt."
           ],
           "answer": 3
@@ -398,7 +398,7 @@
             "delay",
             "repeat",
             "measure",
-            "borrow"
+            "shorten"
           ],
           "answer": 0
         },
@@ -449,7 +449,7 @@
           "stem": "The scientist's ____ was that the river had become much cleaner since the factory closed.",
           "options": [
             "ceremony",
-            "ingredient",
+            "schedule",
             "conclusion",
             "appointment"
           ],
@@ -499,12 +499,12 @@
       "questions": [
         {
           "id": "sim-sc-l2-3-q1",
-          "stem": "The film was so ____ that several people left before the end.",
+          "stem": "The film was so ____ that several people left before the end, saying that nothing interesting happened.",
           "options": [
             "thrilling",
             "boring",
             "amusing",
-            "moving"
+            "colourful"
           ],
           "answer": 1
         },
@@ -548,7 +548,7 @@
       "type": "reading",
       "level": 2,
       "version": 1,
-      "passage": "For hundreds of years, lighthouses protected ships along rocky coasts, and each one needed a keeper who lived nearby. The keeper's main duty was to make sure the lamp burned all night. In the early days, this meant carrying oil up a long staircase and trimming the flame by hand, because a dirty wick produced a weak light that sailors might not see. If the lamp failed during a storm, a ship could easily hit the rocks.\n\nKeepers also recorded the weather, repaired equipment and, when necessary, rescued people from wrecked vessels. Their families often lived with them, and children sometimes learned to help with the lamp as soon as they were tall enough. Life was isolated, since supplies arrived by boat only when the sea was calm, and some stations were cut off for weeks.\n\nDuring the twentieth century, electric lamps and automatic controls gradually replaced the keepers. A machine could switch on the light at dusk and send a warning if something went wrong, which was cheaper than paying a person to stay there. Although most towers are now empty, many have been turned into museums. Visitors can climb the staircase, examine the old lamps and imagine what it was like to depend on one small flame. They often leave with a deeper respect for the people who once kept it burning.",
+      "passage": "For hundreds of years, lighthouses protected ships along rocky coasts, and each one needed a keeper who lived nearby. The keeper's main duty was to make sure the lamp burned all night. In the early days, this meant carrying oil up a long staircase and trimming the wick by hand, because a dirty wick produced a weak light that sailors might not see. If the lamp failed during a storm, a ship could easily hit the rocks.\n\nKeepers also recorded the weather, repaired equipment and, when necessary, rescued people from wrecked vessels. Their families often lived with them, and children sometimes learned to help with the lamp as soon as they were tall enough. Life was isolated, since supplies arrived by boat only when the sea was calm, and some stations were cut off for weeks.\n\nDuring the twentieth century, electric lamps and automatic controls gradually replaced the keepers. A machine could switch on the light at dusk and send a warning if something went wrong, which was cheaper than paying a person to stay there. Although most towers are now empty, many have been turned into museums. Visitors can climb the staircase, examine the old lamps and imagine what it was like to depend on one small flame. They often leave with a deeper respect for the people who once kept it burning.",
       "questions": [
         {
           "id": "sim-rd-l2-1-q1",
@@ -563,7 +563,7 @@
         },
         {
           "id": "sim-rd-l2-1-q2",
-          "stem": "Why did keepers trim the flame by hand?",
+          "stem": "Why did keepers trim the wick by hand?",
           "options": [
             "They wanted to save oil for the winter.",
             "They had to warn ships about storms.",
@@ -619,7 +619,7 @@
           "stem": "The council has not yet decided whether to close the old library.",
           "options": [
             "The council has decided not to close the old library.",
-            "The council is still deciding if the old library should close.",
+            "The council has still not decided whether the old library should close.",
             "The council has decided to close the old library.",
             "The council will never decide whether to close the old library."
           ],
@@ -685,7 +685,7 @@
             "The rescue team had reached the island before the storm ended.",
             "The rescue team reached the island and the storm ended afterwards.",
             "The rescue team reached the island only when the storm was over.",
-            "The rescue team may reach the island as soon as the storm ends."
+            "The rescue team failed to reach the island after the storm ended."
           ],
           "answer": 2
         }
@@ -733,7 +733,7 @@
         },
         {
           "id": "sim-sc-l3-1-q4",
-          "stem": "Only a ____ of the population had access to clean water before the project began.",
+          "stem": "A ____ of the population — fewer than half — had access to clean water before the project began.",
           "options": [
             "majority",
             "priority",
@@ -758,7 +758,7 @@
             "inevitable",
             "inconclusive",
             "immense",
-            "intense"
+            "persuasive"
           ],
           "answer": 1
         },
@@ -806,7 +806,7 @@
       "questions": [
         {
           "id": "sim-sc-l3-3-q1",
-          "stem": "The theory remained ____ until new data from the experiment finally supported it.",
+          "stem": "The theory remained ____ until new data from the experiment finally proved it.",
           "options": [
             "unlimited",
             "unrelated",
@@ -864,7 +864,7 @@
             "Cities grow warmer than nearby land, and planners try to cool them.",
             "Heatwaves have become more frequent in the European countryside.",
             "Electricity costs more in cities than it does in the countryside.",
-            "White roofs were invented to protect elderly residents from illness."
+            "Painting roofs white alone is enough to remove urban heat."
           ],
           "answer": 0
         },
@@ -978,10 +978,10 @@
           "id": "sim-rs-l3-2-q2",
           "stem": "Whereas urban residents tend to rely on public transport, rural residents depend largely on private cars.",
           "options": [
-            "Private cars are more commonly used in cities, while public transport matters more in the countryside.",
+            "Rural residents tend to rely on public transport, while urban residents largely depend on private cars.",
             "Both urban and rural residents depend largely on public transport.",
             "Urban residents rely on public transport only because rural residents depend on cars.",
-            "Public transport is more commonly used in cities, while cars matter more in the countryside."
+            "Urban residents tend to rely on public transport, while rural residents largely depend on private cars."
           ],
           "answer": 3
         },
