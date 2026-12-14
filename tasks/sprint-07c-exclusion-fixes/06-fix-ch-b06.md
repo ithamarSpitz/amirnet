@@ -125,6 +125,17 @@ learners. The rest of the batch is live. The original brief still applies:
 4. Leave `review_status` and `excluded_by_review` exactly as they are; a re-review
    removes fixed exercises from the list.
 
+5. Codex review of the previous attempt (2026-12-14, FAIL). Fix every point; it supersedes
+   nothing above, it only lists what is still wrong:
+
+   1. Only 71 of the 73 required exercise IDs changed. `ch-b06-authority-n-1` still teaches only an official body, not “power or right to act” ([exercise] (content/countries/switzerland/batches/ch-b06.json:1749), [sense] (content/countries/switzerland/batches/ch-b06.json:804)). `ch-b06-identification-n-1` still teaches only identity documents, not the process of recognizing or determining something ([exercise] (content/countries/switzerland/batches/ch-b06.json:3467), [sense] (content/countries/switzerland/batches/ch-b06.json:936)). This directly misses acceptance criterion 1.
+
+   2. Two revised choice items now have multiple defensible answers. In `ch-b06-obtain-v-2`, both “obtain” and “renew” a hiking permit can require filling in a form ([line 1084] (content/countries/switzerland/batches/ch-b06.json:1084)). In `ch-b06-publish-v-2`, a company can either “prepare” or “publish” letters as a book ([line 1630] (content/countries/switzerland/batches/ch-b06.json:1630)). This violates the requirement for exactly one correct option.
+
+   3. `ch-b06-developmental-adj-2` retains the specifically rejected distractor “departmental”; “departmental stages of childhood growth” remains implausible despite the stem rewrite ([line 3738] (content/countries/switzerland/batches/ch-b06.json:3738)). Thus the listed finding was only partially addressed.
+
+   4. `ch-b06-bound-adj-2` replaced emotional distractors with “busy,” “broken,” and “brief,” but none is grammatical in the supplied construction: “is ___ to be crowded” ([line 2489] (content/countries/switzerland/batches/ch-b06.json:2489)). This still violates the explicit plausible, grammatical distractor rule.
+
 ## Acceptance criteria
 
 1. Every listed exercise is fixed; the report lists any that could not be, with the reason.

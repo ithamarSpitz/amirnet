@@ -72,6 +72,19 @@ learners. The rest of the bank is live. The original brief still applies:
 4. Leave `review_status` and `excluded_by_review` exactly as they are; a re-review
    removes fixed sections from the list.
 
+5. Codex review of the previous attempt (2026-12-14, FAIL). Fix every point; it supersedes
+   nothing above, it only lists what is still wrong:
+
+   1. [content/simulations/bank-v1.json:92] (content/simulations/bank-v1.json:92): `missed` creates another defensible completion for “We were tired, so we ____ a taxi home.” Someone can miss a taxi home, so the item no longer has exactly one clearly correct answer.
+
+   2. [content/simulations/bank-v1.json:200] (content/simulations/bank-v1.json:200): Replacing `look` with `give` does not satisfy the required fix. “Give me the way to the station” remains unidiomatic and implausible rather than a plausible, grammatical, clearly wrong distractor.
+
+   3. [content/simulations/bank-v1.json:401] (content/simulations/bank-v1.json:401): “Shorten our visit until the following week” is semantically malformed. This replaces one implausible verb-object combination with another and therefore leaves `sim-sc-l2-1` unfixed.
+
+   4. [content/simulations/bank-v1.json:452] (content/simulations/bank-v1.json:452): “The scientist’s schedule was that the river had become much cleaner” is no more plausible than the rejected `ingredient` wording. The required plausible, grammatical distractor was not supplied.
+
+   5. [content/simulations/bank-v1.json:761] (content/simulations/bank-v1.json:761), [content/simulations/he/bank-v1.json:54] (content/simulations/he/bank-v1.json:54): `persuasive` is defensible: persuasive evidence can prompt a committee to request further investigation. The Hebrew explanation compounds the ambiguity by asserting without support that persuasive evidence would have prevented further investigation.
+
 ## Acceptance criteria
 
 1. Every listed section is fixed; the report lists any that could not be, with the reason.

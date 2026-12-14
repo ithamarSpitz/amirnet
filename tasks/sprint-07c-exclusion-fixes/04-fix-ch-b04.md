@@ -100,6 +100,15 @@ learners. The rest of the batch is live. The original brief still applies:
 4. Leave `review_status` and `excluded_by_review` exactly as they are; a re-review
    removes fixed exercises from the list.
 
+5. Codex review of the previous attempt (2026-12-14, FAIL). Fix every point; it supersedes
+   nothing above, it only lists what is still wrong:
+
+   1. [`ch-b04.json:392`] (content/countries/switzerland/batches/ch-b04.json:392) adds `guarantee-n-2`, but [`ch-b04-guarantee-v-3`] (content/countries/switzerland/batches/ch-b04.json:599) is its only exercise family. After all 48 findings are hypothetically removed, [`applyReviewExclusions`] (src/content/countryPack.ts:32) still hides this sense because it has fewer than three families, and consequently hides `ch-b04-guarantee-v-3`. Therefore that held-back exercise cannot return to learners, violating the goal and acceptance criterion 1. The passing tests validate filtered-pack consistency but do not assert that fixed IDs become visible after re-review.
+   For this one: make `ch-b04-guarantee-v-3` reachable. Either give the new `guarantee-n-2` sense
+   at least three exercise families with one recall and one comprehension exercise (new ids
+   are allowed), or, if the exercise fits the existing verb sense, attach it there and drop the
+   new sense. Check with `applyReviewExclusions` on a copy with the exclusion list emptied.
+
 ## Acceptance criteria
 
 1. Every listed exercise is fixed; the report lists any that could not be, with the reason.
