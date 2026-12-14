@@ -232,3 +232,10 @@ Each unit's `excluded_by_review` is now exactly what this sweep flagged
 Shown now: 41 senses, 119 exercises, 54 stations (was 33 / 88 / 39); the simulation still
 has no section. "Newly flagged" items passed the 2026-12-13 sweep: Codex sweeps are not
 deterministic, so each sweep is a sample, not a proof.
+
+## Sprint 07d and the bank sweep (2026-12-14)
+
+07d (bank-v1) merged at 6f69d21: Codex implemented, Cursor reviewed (an earlier Cursor-only
+attempt was stopped by the self-review guard). The uncapped Codex sweep of all 69 questions
+then flagged 22 (was 49): 13 of 18 sections stay held back (was 18), 5 return. A fresh
+simulation run still needs more sections, so the Simulation screen still offers none.

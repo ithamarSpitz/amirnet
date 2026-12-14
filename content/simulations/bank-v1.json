@@ -5,75 +5,55 @@
   "excluded_by_review": [
     {
       "id": "sim-sc-l1-1",
-      "finding": "sweep-2026-12-14-bank-v1-sim-sc-l1-1-q1: sim-sc-l1-1-q1: “Kept a taxi home” and “held a taxi home” are implausible ways to describe the ride."
+      "finding": "sweep3-2026-12-14-bank-v1-sim-sc-l1-1-q4: sim-sc-l1-1-q4: “Is learning to read” is unrelated to drawing ability, and the Hebrew feedback wrongly treats disliking drawings as incompatible with drawing well."
     },
     {
       "id": "sim-sc-l1-2",
-      "finding": "sweep-2026-12-14-bank-v1-sim-sc-l1-2-q1: sim-sc-l1-2-q1: The Hebrew feedback incorrectly glosses “steam” as heat."
+      "finding": "sweep3-2026-12-14-bank-v1-sim-sc-l1-2-q1: sim-sc-l1-2-q1: “Water” and “snow” are implausible distractors because a lake already consists of water and freezing does not turn it into snow."
     },
     {
       "id": "sim-sc-l1-3",
-      "finding": "sweep-2026-12-14-bank-v1-sim-sc-l1-3-q1: sim-sc-l1-3-q1: Asking someone to “forget the route to the station on this map” is implausible for a lost speaker seeking directions."
-    },
-    {
-      "id": "sim-rd-l1-1",
-      "finding": "sweep-2026-12-14-bank-v1-sim-rd-l1-1-q1: sim-rd-l1-1-q1: The passage incorrectly says the queen lays all the eggs. Worker honey bees can also lay eggs."
+      "finding": "sweep3-2026-12-14-bank-v1-sim-sc-l1-3-q3: sim-sc-l1-3-q3: The Hebrew feedback wrongly assumes that postponing homework before dinner would prevent it from being ready for class."
     },
     {
       "id": "sim-rs-l1-1",
-      "finding": "sweep-2026-12-14-bank-v1-sim-rs-l1-1-q1: sim-rs-l1-1-q1: The key assumes every arrival was late and broadens “in the class” to anyone who came to the class."
-    },
-    {
-      "id": "sim-rs-l1-2",
-      "finding": "sweep-2026-12-14-bank-v1-sim-rs-l1-2-q3: sim-rs-l1-2-q3: The distractor claiming that arriving before the film started caused the bus to be late assigns the lateness an implausible cause."
+      "finding": "sweep3-2026-12-14-bank-v1-sim-rs-l1-1-q3: sim-rs-l1-1-q3: The Hebrew feedback says the “although” option reverses a contrast, but that option introduces a contrast in place of the original cause."
     },
     {
       "id": "sim-sc-l2-1",
-      "finding": "sweep-2026-12-14-bank-v1-sim-sc-l2-1-q1: sim-sc-l2-1-q1: “Measure our visit” is implausible, and “shorten our visit” is defensible because the group could both shorten and reschedule it."
+      "finding": "sweep3-2026-12-14-bank-v1-sim-sc-l2-1-q1: sim-sc-l2-1-q1: The Hebrew feedback wrongly says extending the visit contradicts delaying it. A visit can start later and last longer."
     },
     {
       "id": "sim-sc-l2-2",
-      "finding": "sweep-2026-12-14-bank-v1-sim-sc-l2-2-q2: sim-sc-l2-2-q2: “Celebrate their bags” is an implausible action for tourists responding to a theft warning."
+      "finding": "sweep3-2026-12-14-bank-v1-sim-sc-l2-2-q2: sim-sc-l2-2-q2: “Pack” also fits because packing valuables in secure compartments can help prevent theft at busy stations."
     },
     {
       "id": "sim-sc-l2-3",
-      "finding": "sweep-2026-12-14-bank-v1-sim-sc-l2-3-q2: sim-sc-l2-3-q2: “Works,” “will work,” and “has worked” are incompatible with the completed past endpoint “until he retired.”"
-    },
-    {
-      "id": "sim-rd-l2-1",
-      "finding": "sweep-2026-12-14-bank-v1-sim-rd-l2-1-q2: sim-rd-l2-1-q2: Keeping the staircase clean is an implausible reason for trimming the lamp wick."
+      "finding": "sweep3-2026-12-14-bank-v1-sim-sc-l2-3-q2: sim-sc-l2-3-q2: The Hebrew feedback wrongly says applying for a job after retirement contradicts the stated employment history."
     },
     {
       "id": "sim-rs-l2-1",
-      "finding": "sweep-2026-12-14-bank-v1-sim-rs-l2-1-q2: sim-rs-l2-1-q2: The key and feedback equate “few” with “hardly any,” which strengthens a small number of complaints to almost none."
+      "finding": "sweep3-2026-12-14-bank-v1-sim-rs-l2-1-q3: sim-rs-l2-1-q3: The Hebrew feedback says all distractors reverse the exemption, but option C removes it entirely."
     },
     {
       "id": "sim-rs-l2-2",
-      "finding": "sweep-2026-12-14-bank-v1-sim-rs-l2-2-q1: sim-rs-l2-2-q1: The key and Hebrew feedback turn a comparison with a larger hypothetical harvest into a claim of insufficient rain, and the feedback also says the harvest failed to grow."
+      "finding": "sweep3-2026-12-14-bank-v1-sim-rs-l2-2-q2: sim-rs-l2-2-q2: “It” can refer to either phone, making both options B and C defensible."
     },
     {
       "id": "sim-sc-l3-1",
-      "finding": "sweep-2026-12-14-bank-v1-sim-sc-l3-1-q1: sim-sc-l3-1-q1: “Abolished that” and “accompanied that” cannot introduce the content clause in this sentence."
+      "finding": "sweep3-2026-12-14-bank-v1-sim-sc-l3-1-q1: sim-sc-l3-1-q1: The Hebrew feedback wrongly says proof or demonstration requires collected data. A theoretical calculation could establish the projected cost reduction."
     },
     {
       "id": "sim-sc-l3-2",
-      "finding": "sweep-2026-12-14-bank-v1-sim-sc-l3-2-q2: sim-sc-l3-2-q2: “Ambition” also fits if the plan’s ambitious scope was an obstacle to unanimous approval."
+      "finding": "sweep3-2026-12-14-bank-v1-sim-sc-l3-2-q2: sim-sc-l3-2-q2: “Enthusiasm” also fits if “eventually” signals that approval took longer than the initial enthusiasm led people to expect."
     },
     {
       "id": "sim-sc-l3-3",
-      "finding": "sweep-2026-12-14-bank-v1-sim-sc-l3-3-q1: sim-sc-l3-3-q1: “Unfriendly” is an implausible description of a theory whose status changes when experimental data prove it."
-    },
-    {
-      "id": "sim-rd-l3-1",
-      "finding": "sweep-2026-12-14-bank-v1-sim-rd-l3-1-q5: sim-rd-l3-1-q5: The key implies a single measure may provide no cooling, although the passage says individual measures cool the air and are insufficient on their own."
-    },
-    {
-      "id": "sim-rs-l3-1",
-      "finding": "sweep-2026-12-14-bank-v1-sim-rs-l3-1-q1: sim-rs-l3-1-q1: The key presupposes that the proposal had objectives. The stem also allows for a proposal with no objectives at all."
+      "finding": "sweep3-2026-12-14-bank-v1-sim-sc-l3-3-q1: sim-sc-l3-3-q1: “Unrelated” is an incomplete distractor in context because the item supplies nothing for the theory to be unrelated to."
     },
     {
       "id": "sim-rs-l3-2",
-      "finding": "sweep-2026-12-14-bank-v1-sim-rs-l3-2-q2: sim-rs-l3-2-q2: The Hebrew explanation drops both qualifications, “tend to” and “largely,” making the two transport claims categorical."
+      "finding": "sweep3-2026-12-14-bank-v1-sim-rs-l3-2-q1: sim-rs-l3-2-q1: The Hebrew feedback misses that option A changes the labor shortage to an abundance of workers and presents the earlier expansion as fact."
     }
   ],
   "sections": [
