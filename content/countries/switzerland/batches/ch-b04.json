@@ -626,6 +626,48 @@
       }
     },
     {
+      "id": "ch-b04-guarantee-n-2-1",
+      "version": 1,
+      "familyId": "guarantee-n-2-f1",
+      "senseIds": [
+        "guarantee-n-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The receipt says the camera is under ___ for two years, so repairs for manufacturing defects are free. (nine letters, starts with gu; a noun)",
+      "acceptedAnswers": [
+        "guarantee"
+      ]
+    },
+    {
+      "id": "ch-b04-guarantee-n-2-2",
+      "version": 1,
+      "familyId": "guarantee-n-2-f2",
+      "senseIds": [
+        "guarantee-n-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The headphones came with a three-year ___ that covers repairs for defects. (nine letters, starts with gu; a written repair promise)",
+      "acceptedAnswers": [
+        "guarantee"
+      ]
+    },
+    {
       "id": "ch-b04-till-prep-1",
       "version": 1,
       "familyId": "till-prep-f1",
