@@ -561,16 +561,19 @@
         "attribution": "AmirNet"
       },
       "kind": "choice",
-      "passage": null,
-      "prompt": "Which sentence uses consist correctly?",
+      "passage": "A railway note says, \"Six old carriages make up this train.\"",
+      "prompt": "Which sentence restates the note using consist?",
       "options": [
         "The train consists of six old carriages.",
-        "The train consists six old carriages.",
-        "The train consist of six old carriages.",
-        "The train consists with six old carriages."
+        "The route consists of six mountain tunnels.",
+        "The station consists of six ticket offices.",
+        "The timetable consists of six daily departures."
       ],
       "correctIndex": 0,
-      "evidence": null
+      "evidence": {
+        "start": 22,
+        "end": 59
+      }
     },
     {
       "id": "ch-b03-consist-v-3",
@@ -618,7 +621,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "She worked in the mountain hotel after she ___ from university. (graduate; past tense)",
+      "prompt": "In 2024, she ___ from university and then began work at the mountain hotel. (graduate; simple past)",
       "acceptedAnswers": [
         "graduated"
       ]
@@ -718,12 +721,12 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "Complete: \"Many tourists buy this ___ of Swiss chocolate because of its famous name.\"",
+      "prompt": "Complete: \"Alpine Star is the famous ___ name printed on every chocolate bar.\"",
       "options": [
-        "branch",
-        "bridge",
+        "flavour",
+        "ingredient",
         "brand",
-        "border"
+        "weight"
       ],
       "correctIndex": 2,
       "evidence": null
@@ -749,7 +752,7 @@
       "options": [
         "Their name is famous all over Europe.",
         "They are cheaper than all other watches.",
-        "They are made by tourists who visit the shop.",
+        "They are returned by most tourists who buy them.",
         "Their brand is new, but the watches are well made."
       ],
       "correctIndex": 3,
@@ -800,7 +803,7 @@
       "options": [
         "A guide buys a new pair of boots for the long walk.",
         "A guide returns money that a tourist paid by mistake.",
-        "A guide checks the weather map before the morning walk.",
+        "A guide chooses the shortest route to save time.",
         "A guide walks much faster when the path goes uphill."
       ],
       "correctIndex": 1,
@@ -826,7 +829,7 @@
       "prompt": "Why did the traveller hand in the purse?",
       "options": [
         "She hoped to get a reward from the owner.",
-        "The clerk asked her to bring it to the office.",
+        "She wanted to keep the purse for herself.",
         "She believed it was the right thing to do.",
         "She was afraid that someone had seen her."
       ],
@@ -852,7 +855,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The old man ___ on paying for our tea. (insist; past tense)",
+      "prompt": "Yesterday, the old man ___ on paying for our tea. (insist; simple past)",
       "acceptedAnswers": [
         "insisted"
       ]
@@ -874,12 +877,12 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "Which sentence uses insist correctly?",
+      "prompt": "Which sentence says that she firmly refused to leave before the last train?",
       "options": [
         "She insisted on waiting for the last train.",
-        "She insisted to wait for the last train.",
-        "She insisted wait for the last train.",
-        "She insisted in waiting for the last train."
+        "She considered waiting for the last train.",
+        "She avoided waiting for the last train.",
+        "She forgot about waiting for the last train."
       ],
       "correctIndex": 0,
       "evidence": null
@@ -1008,10 +1011,9 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The newspaper wrote about the ___ of power by the village mayor. (noun, wrong or harmful use; starts with ab)",
+      "prompt": "The newspaper described one clear ___ of power by the village mayor. (noun, wrong or harmful use; starts with ab)",
       "acceptedAnswers": [
-        "abuse",
-        "abuses"
+        "abuse"
       ]
     },
     {
@@ -1033,10 +1035,10 @@
       "passage": null,
       "prompt": "The council investigated \"the abuse of the village fund.\" What had happened?",
       "options": [
-        "Someone had added a lot more money to it.",
+        "Someone had added a large donation to it.",
         "Someone had counted the money twice by mistake.",
         "Someone had used the money in a harmful way.",
-        "Someone had moved out of the village last year."
+        "Someone had returned every unused franc to the donors."
       ],
       "correctIndex": 2,
       "evidence": null
@@ -1109,12 +1111,12 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "Complete: \"Be careful: the path is covered with ___ and is very slippery.\"",
+      "prompt": "Complete: \"The rain froze overnight, so the path is covered with ___ and is very slippery.\"",
       "options": [
-        "icy",
+        "snow",
         "ice",
-        "an ice",
-        "ices"
+        "mud",
+        "dust"
       ],
       "correctIndex": 1,
       "evidence": null
@@ -1267,10 +1269,10 @@
       "passage": null,
       "prompt": "What does master mean in \"a master clockmaker\"?",
       "options": [
-        "A complete beginner at work",
-        "A lazy and careless worker",
-        "A rich customer of the shop",
-        "A highly skilled expert"
+        "A clockmaker who has just begun training",
+        "A clockmaker who avoids difficult repairs",
+        "A clockmaker who only sells clocks",
+        "A highly skilled clockmaker"
       ],
       "correctIndex": 3,
       "evidence": null
@@ -1421,12 +1423,12 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "Complete: \"The museum offers a drawing ___ for children every Saturday.\"",
+      "prompt": "Complete: \"Visitors book each weekly drawing ___ separately; every meeting lasts one hour.\"",
       "options": [
-        "season",
+        "exhibition",
         "session",
-        "position",
-        "sensation"
+        "collection",
+        "membership"
       ],
       "correctIndex": 1,
       "evidence": null
@@ -1451,7 +1453,7 @@
       "prompt": "Who can join the afternoon session?",
       "options": [
         "Adults",
-        "Only watchmakers",
+        "Visitors without a booking",
         "Children",
         "Nobody"
       ],
@@ -1499,12 +1501,12 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "Complete: \"Her ___ in the exam was ninety out of a hundred.\"",
+      "prompt": "She answered ninety of one hundred questions correctly. Complete: \"Her final ___ was 90%.\"",
       "options": [
         "grade",
-        "grave",
-        "grain",
-        "graph"
+        "rank",
+        "position",
+        "time"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -1580,7 +1582,7 @@
       "prompt": "Choose the best word: \"The ticket was expensive. ___, she bought it.\"",
       "options": [
         "Therefore",
-        "Because",
+        "For example",
         "Similarly",
         "Nevertheless"
       ],
@@ -1811,12 +1813,12 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "Complete: \"She wore a thick hat for ___ against the cold.\"",
+      "prompt": "She wore a thick hat to protect herself against the cold. What did the hat provide?",
       "options": [
         "protection",
-        "projection",
-        "production",
-        "prediction"
+        "decoration",
+        "identification",
+        "communication"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -1840,7 +1842,7 @@
       "passage": "Snow fell hard on the pass, and the travellers looked for shelter. A stone wall at the side of the road gave them some protection from the wind, though not from the cold. They ate their bread standing close together.",
       "prompt": "What did the wall give the travellers?",
       "options": [
-        "Complete warmth from the cold",
+        "Protection from the cold",
         "Some shelter from the wind",
         "A clear path to the next village",
         "Food and drink for the night"
@@ -2047,10 +2049,10 @@
       "passage": null,
       "prompt": "Which sentence means that the traveller paid to use a boat for a day?",
       "options": [
-        "She sold a boat for the day.",
+        "She borrowed a boat for free.",
         "She rented a boat for the day.",
-        "She built a boat for the day.",
-        "She lost a boat for the day."
+        "She reserved a boat without paying.",
+        "She inspected a boat before buying it."
       ],
       "correctIndex": 1,
       "evidence": null
@@ -2126,9 +2128,9 @@
       "prompt": "The photographer waited all morning for the perfect shot of the glacier. What was she trying to get?",
       "options": [
         "A good photograph",
-        "A loud noise from a gun",
-        "A quick injection from a doctor",
-        "A small glass of strong drink"
+        "A new camera lens",
+        "A place to stand",
+        "A clear weather forecast"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -2201,12 +2203,12 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "\"I missed the train, but I will have another shot tomorrow.\" What will she do tomorrow?",
+      "prompt": "\"I failed to climb the hill today, but I will have another shot at reaching the top tomorrow.\" What will she do tomorrow?",
       "options": [
-        "Take a photograph of the train",
-        "Get an injection from a doctor",
+        "Take a photograph from the valley",
+        "Get an injection before the climb",
         "Ask for her money back",
-        "Try again"
+        "Try to reach the top again"
       ],
       "correctIndex": 3,
       "evidence": null
@@ -2279,7 +2281,7 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "Which sentence is about someone's appearance?",
+      "prompt": "Which sentence describes someone's physical appearance?",
       "options": [
         "He is kind and always helps other people.",
         "He lives in a small house near the river.",
@@ -2308,9 +2310,9 @@
       "passage": "The old inn looked tired from the outside. Its appearance was poor, with peeling paint and a crooked door, but inside the rooms were warm and clean. We slept better there than in any hotel on our trip.",
       "prompt": "What is said about the inn's appearance?",
       "options": [
-        "It was modern, bright and very clean.",
-        "It was grand, with a new wooden door.",
-        "It was clean outside and very quiet.",
+        "It had bright new paint.",
+        "Its door was straight and newly fitted.",
+        "Its outside walls were warm and clean.",
         "It was poor, with peeling paint."
       ],
       "correctIndex": 3,
@@ -2362,7 +2364,7 @@
         "It is slightly above the usual local range.",
         "It is within the usual local range.",
         "It is the lowest price charged by any nearby café.",
-        "Any price chosen by a café is automatically fair."
+        "It includes a full meal with the tea."
       ],
       "correctIndex": 1,
       "evidence": null
@@ -2389,7 +2391,7 @@
         "It was too high.",
         "It was too low.",
         "It was fair.",
-        "It was free."
+        "It exactly matched their original budget."
       ],
       "correctIndex": 2,
       "evidence": {
@@ -2438,9 +2440,9 @@
       "prompt": "Who is the principal of a school?",
       "options": [
         "The person who leads the school",
-        "A pupil chosen to lead one class",
-        "A parent visiting for the afternoon",
-        "A driver who brings pupils to school"
+        "A pupil chosen to represent one class",
+        "A teacher responsible for one class",
+        "A caretaker who maintains the building"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -2544,7 +2546,7 @@
       "options": [
         "Nine hundred francs a month",
         "Nine hundred francs every week",
-        "A separate heating bill each day",
+        "A separate electricity bill each month",
         "One payment after the winter ended"
       ],
       "correctIndex": 0,
@@ -2596,7 +2598,7 @@
         "The actor attends or performs at the event.",
         "The actor changes how the festival looks.",
         "The actor describes another person's face.",
-        "The actor watches the event secretly from home."
+        "The actor lends a costume for a festival display."
       ],
       "correctIndex": 0,
       "evidence": null
@@ -2622,7 +2624,7 @@
       "options": [
         "A famous violinist came and performed.",
         "The festival moved to another village.",
-        "The musicians stopped playing for the night.",
+        "The scheduled band began its usual set.",
         "The crowd was asked to perform two songs."
       ],
       "correctIndex": 0,
