@@ -4,56 +4,92 @@
   "review_status": "passed",
   "excluded_by_review": [
     {
-      "id": "sim-sc-l1-1",
-      "finding": "sweep3-2026-12-14-bank-v1-sim-sc-l1-1-q4: sim-sc-l1-1-q4: “Is learning to read” is unrelated to drawing ability, and the Hebrew feedback wrongly treats disliking drawings as incompatible with drawing well."
+      "id": "sim-sc-l1-1-q4",
+      "finding": "sweep3-2026-12-14: “Is learning to read” is unrelated to drawing ability, and the Hebrew feedback wrongly treats disliking drawings as incompatible with drawing well."
     },
     {
-      "id": "sim-sc-l1-2",
-      "finding": "sweep3-2026-12-14-bank-v1-sim-sc-l1-2-q1: sim-sc-l1-2-q1: “Water” and “snow” are implausible distractors because a lake already consists of water and freezing does not turn it into snow."
+      "id": "sim-sc-l1-2-q1",
+      "finding": "sweep3-2026-12-14: “Water” and “snow” are implausible distractors because a lake already consists of water and freezing does not turn it into snow."
     },
     {
-      "id": "sim-sc-l1-3",
-      "finding": "sweep3-2026-12-14-bank-v1-sim-sc-l1-3-q3: sim-sc-l1-3-q3: The Hebrew feedback wrongly assumes that postponing homework before dinner would prevent it from being ready for class."
+      "id": "sim-sc-l1-2-q3",
+      "finding": "sweep3-2026-12-14: All three distractors pair tomorrow’s possible rain with a consequence in the present or past, producing incoherent timelines."
     },
     {
-      "id": "sim-rs-l1-1",
-      "finding": "sweep3-2026-12-14-bank-v1-sim-rs-l1-1-q3: sim-rs-l1-1-q3: The Hebrew feedback says the “although” option reverses a contrast, but that option introduces a contrast in place of the original cause."
+      "id": "sim-sc-l1-2-q4",
+      "finding": "sweep3-2026-12-14: Rain can rinse someone clean, so “clean” is a defensible completion that the Hebrew feedback wrongly rules out."
     },
     {
-      "id": "sim-sc-l2-1",
-      "finding": "sweep3-2026-12-14-bank-v1-sim-sc-l2-1-q1: sim-sc-l2-1-q1: The Hebrew feedback wrongly says extending the visit contradicts delaying it. A visit can start later and last longer."
+      "id": "sim-sc-l1-3-q3",
+      "finding": "sweep3-2026-12-14: The Hebrew feedback wrongly assumes that postponing homework before dinner would prevent it from being ready for class."
     },
     {
-      "id": "sim-sc-l2-2",
-      "finding": "sweep3-2026-12-14-bank-v1-sim-sc-l2-2-q2: sim-sc-l2-2-q2: “Pack” also fits because packing valuables in secure compartments can help prevent theft at busy stations."
+      "id": "sim-rs-l1-1-q3",
+      "finding": "sweep3-2026-12-14: The Hebrew feedback says the “although” option reverses a contrast, but that option introduces a contrast in place of the original cause."
     },
     {
-      "id": "sim-sc-l2-3",
-      "finding": "sweep3-2026-12-14-bank-v1-sim-sc-l2-3-q2: sim-sc-l2-3-q2: The Hebrew feedback wrongly says applying for a job after retirement contradicts the stated employment history."
+      "id": "sim-sc-l2-1-q1",
+      "finding": "sweep3-2026-12-14: The Hebrew feedback wrongly says extending the visit contradicts delaying it. A visit can start later and last longer."
     },
     {
-      "id": "sim-rs-l2-1",
-      "finding": "sweep3-2026-12-14-bank-v1-sim-rs-l2-1-q3: sim-rs-l2-1-q3: The Hebrew feedback says all distractors reverse the exemption, but option C removes it entirely."
+      "id": "sim-sc-l2-1-q3",
+      "finding": "sweep3-2026-12-14: “Reviewed” also fits because the company could review its prices with the stated aim of making its products more affordable."
     },
     {
-      "id": "sim-rs-l2-2",
-      "finding": "sweep3-2026-12-14-bank-v1-sim-rs-l2-2-q2: sim-rs-l2-2-q2: “It” can refer to either phone, making both options B and C defensible."
+      "id": "sim-sc-l2-1-q4",
+      "finding": "sweep3-2026-12-14: “However” also fits if asking a friend for help is presented as a way around the initial obstacle."
     },
     {
-      "id": "sim-sc-l3-1",
-      "finding": "sweep3-2026-12-14-bank-v1-sim-sc-l3-1-q1: sim-sc-l3-1-q1: The Hebrew feedback wrongly says proof or demonstration requires collected data. A theoretical calculation could establish the projected cost reduction."
+      "id": "sim-sc-l2-2-q2",
+      "finding": "sweep3-2026-12-14: “Pack” also fits because packing valuables in secure compartments can help prevent theft at busy stations."
     },
     {
-      "id": "sim-sc-l3-2",
-      "finding": "sweep3-2026-12-14-bank-v1-sim-sc-l3-2-q2: sim-sc-l3-2-q2: “Enthusiasm” also fits if “eventually” signals that approval took longer than the initial enthusiasm led people to expect."
+      "id": "sim-sc-l2-3-q2",
+      "finding": "sweep3-2026-12-14: The Hebrew feedback wrongly says applying for a job after retirement contradicts the stated employment history."
     },
     {
-      "id": "sim-sc-l3-3",
-      "finding": "sweep3-2026-12-14-bank-v1-sim-sc-l3-3-q1: sim-sc-l3-3-q1: “Unrelated” is an incomplete distractor in context because the item supplies nothing for the theory to be unrelated to."
+      "id": "sim-sc-l2-3-q3",
+      "finding": "sweep3-2026-12-14: “Inspection” is a defensible completion because a bridge inspection can be completed after the building work."
     },
     {
-      "id": "sim-rs-l3-2",
-      "finding": "sweep3-2026-12-14-bank-v1-sim-rs-l3-2-q1: sim-rs-l3-2-q1: The Hebrew feedback misses that option A changes the labor shortage to an abundance of workers and presents the earlier expansion as fact."
+      "id": "sim-sc-l2-3-q4",
+      "finding": "sweep3-2026-12-14: The Hebrew feedback assumes dessert can only be served after an order. Pre-plated desserts could go unrequested and come back untouched, making “ordered” defensible."
+    },
+    {
+      "id": "sim-rs-l2-1-q3",
+      "finding": "sweep3-2026-12-14: The Hebrew feedback says all distractors reverse the exemption, but option C removes it entirely."
+    },
+    {
+      "id": "sim-rs-l2-2-q2",
+      "finding": "sweep3-2026-12-14: “It” can refer to either phone, making both options B and C defensible."
+    },
+    {
+      "id": "sim-sc-l3-1-q1",
+      "finding": "sweep3-2026-12-14: The Hebrew feedback wrongly says proof or demonstration requires collected data. A theoretical calculation could establish the projected cost reduction."
+    },
+    {
+      "id": "sim-sc-l3-2-q2",
+      "finding": "sweep3-2026-12-14: “Enthusiasm” also fits if “eventually” signals that approval took longer than the initial enthusiasm led people to expect."
+    },
+    {
+      "id": "sim-sc-l3-2-q3",
+      "finding": "sweep3-2026-12-14: The Hebrew feedback groups “ignores” with verbs that blur or erase a distinction, although ignoring a distinction leaves it intact."
+    },
+    {
+      "id": "sim-sc-l3-3-q1",
+      "finding": "sweep3-2026-12-14: “Unrelated” is an incomplete distractor in context because the item supplies nothing for the theory to be unrelated to."
+    },
+    {
+      "id": "sim-sc-l3-3-q2",
+      "finding": "sweep3-2026-12-14: “Concealed” is an implausible distractor because the past perfect places the action before the collapse, while the consequences occurred afterward."
+    },
+    {
+      "id": "sim-sc-l3-3-q3",
+      "finding": "sweep3-2026-12-14: “Largely indifferent” is also possible because the groups for and against the tax could be equally small."
+    },
+    {
+      "id": "sim-rs-l3-2-q1",
+      "finding": "sweep3-2026-12-14: The Hebrew feedback misses that option A changes the labor shortage to an abundance of workers and presents the earlier expansion as fact."
     }
   ],
   "sections": [

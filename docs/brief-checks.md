@@ -239,3 +239,10 @@ deterministic, so each sweep is a sample, not a proof.
 attempt was stopped by the self-review guard). The uncapped Codex sweep of all 69 questions
 then flagged 22 (was 49): 13 of 18 sections stay held back (was 18), 5 return. A fresh
 simulation run still needs more sections, so the Simulation screen still offers none.
+
+## Sprint 07e, 07f and the DEC-33 bank gate (2026-12-15)
+
+07e and 07f merged (Codex implemented, Cursor reviewed). With per-question exclusions
+(DEC-33), bank-v1 serves 13 of 18 sections (8 of them with one question dropped); the 5
+held back are sentence-completion sections with 2-3 flagged questions, so a fresh run
+(3 sentence-completion sections per level) is not yet possible. 07d2 fixes the 22 questions.

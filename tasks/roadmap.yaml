@@ -352,3 +352,10 @@ sprints:
         file: tasks/sprint-07f-sim-client/02-bank-per-question.md
         stage: 2
         depends_on: [S07F-T1]
+  sprint-07d2-bank-fixes:
+    name: Bank v1 - second round on the 22 questions flagged after 07d
+    tasks:
+      S07D2-T1:
+        file: tasks/sprint-07d2-bank-fixes/01-fix-bank-v1.md
+        stage: 1
+        depends_on: []
