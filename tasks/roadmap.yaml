@@ -327,3 +327,10 @@ sprints:
         file: tasks/sprint-07c-exclusion-fixes/07-fix-bank-v1.md
         stage: 1
         depends_on: []
+  sprint-07d-bank-fixes:
+    name: bank-v1 fixes - every question flagged by the 2026-12-14 sweep
+    tasks:
+      S07D-T1:
+        file: tasks/sprint-07d-bank-fixes/01-fix-bank-v1.md
+        stage: 1
+        depends_on: []
