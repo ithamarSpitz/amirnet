@@ -82,7 +82,7 @@ function Run({
     let cancelled = false;
     setSession(null);
     setState(null);
-    const s = createSimSession({ store, bank });
+    const s = createSimSession({ store, bank, finePointer });
     const unsubscribe = s.subscribe((next) => {
       if (!cancelled) setState(next);
     });
@@ -96,7 +96,23 @@ function Run({
       unsubscribe();
       s.close();
     };
-  }, [store, bank]);
+  }, [store, bank, finePointer]);
+
+  useEffect(() => {
+    if (!session) return;
+    const reconcile = () => void session.reconcile();
+    const onVisibility = () => {
+      if (document.visibilityState === "visible") reconcile();
+    };
+    window.addEventListener("focus", reconcile);
+    window.addEventListener("online", reconcile);
+    document.addEventListener("visibilitychange", onVisibility);
+    return () => {
+      window.removeEventListener("focus", reconcile);
+      window.removeEventListener("online", reconcile);
+      document.removeEventListener("visibilitychange", onVisibility);
+    };
+  }, [session]);
 
   // Readiness is desktop only (spec §8): a run resumed without a fine pointer, for example
   // on a phone, is recorded as a device disqualification and stays practice.

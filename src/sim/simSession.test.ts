@@ -96,8 +96,16 @@ function setup(
     await flush();
   }
   const bank = makeBank();
-  const make = (deviceNow: () => Date = now) =>
-    createSimSession({ store, bank, mode: opts.mode, now: deviceNow, schedule, online });
+  const make = (deviceNow: () => Date = now, finePointer?: boolean) =>
+    createSimSession({
+      store,
+      bank,
+      mode: opts.mode,
+      now: deviceNow,
+      schedule,
+      online,
+      finePointer,
+    });
   return {
     clock,
     store,
@@ -515,6 +523,49 @@ describe("simSession", () => {
 });
 
 describe("review fixes (Codex, 2026-12-13)", () => {
+  it("sends only the flag so a stale tab cannot overwrite a newer answer", async () => {
+    let base!: SimStore;
+    const calls: Parameters<SimStore["saveAnswer"]>[0][] = [];
+    const e = setup({
+      storeWrap: (store) => {
+        base = store;
+        return {
+          ...store,
+          saveAnswer: (input) => {
+            calls.push(input);
+            return store.saveAnswer(input);
+          },
+        };
+      },
+    });
+    const s = e.make();
+    await s.ready();
+    await s.begin();
+    const q = s.getState().section!.questions[0]!;
+    await s.answer(q.id, 0);
+    const id = s.getState().sessionId!;
+    await base.saveAnswer({
+      sessionId: id,
+      position: 1,
+      questionId: q.id,
+      choice: 3,
+      outcome: q.answer === 3 ? "correct" : "incorrect",
+      flagged: false,
+    });
+    await s.toggleFlag(q.id);
+    expect(calls.at(-1)).toMatchObject({
+      questionId: q.id,
+      choice: null,
+      outcome: null,
+      flagged: true,
+    });
+    expect((await base.getActive())!.answers[0]).toMatchObject({
+      choice: 3,
+      flagged: true,
+    });
+    s.close();
+  });
+
   it("does not close a section early when the device clock jumps forward", async () => {
     const e = setup();
     let skew = 0;
@@ -559,5 +610,117 @@ describe("review fixes (Codex, 2026-12-13)", () => {
     } finally {
       vi.unstubAllGlobals();
     }
+  });
+
+  it("keeps the outage start across a refresh before the loss threshold", async () => {
+    const mem = new Map<string, string>();
+    vi.stubGlobal("localStorage", {
+      getItem: (k: string) => mem.get(k) ?? null,
+      setItem: (k: string, v: string) => void mem.set(k, v),
+      removeItem: (k: string) => void mem.delete(k),
+    });
+    try {
+      const e = setup({ mode: "readiness" });
+      const first = e.make();
+      await first.ready();
+      await first.begin("readiness");
+      e.setOnline(false);
+      await e.advance(20_000);
+      first.close();
+
+      const resumed = e.make();
+      await resumed.ready();
+      await e.advance(11_000);
+      expect(resumed.getState().disqualified).toContain("network_loss");
+      resumed.close();
+    } finally {
+      vi.unstubAllGlobals();
+    }
+  });
+
+  it("waits for server time when a forward clock jump triggers an early check", async () => {
+    let failTime = false;
+    const e = setup({
+      storeWrap: (base) => ({
+        ...base,
+        serverNow: () =>
+          failTime ? Promise.reject(new Error("offline")) : base.serverNow(),
+      }),
+    });
+    let skew = 0;
+    const s = e.make(() => new Date(e.clock.t + skew));
+    await s.ready();
+    await s.begin();
+    skew = 20 * 60_000;
+    failTime = true;
+    await e.advance(1_000);
+    expect(s.getState().position).toBe(1);
+    expect((await e.store.getActive())!.sections[0]!.closedAt).toBeNull();
+    failTime = false;
+    skew = 0;
+    await e.advance(1_000);
+    expect(s.getState().position).toBe(1);
+    s.close();
+  });
+
+  it("reconciles an unattended deadline and disqualifies readiness continuity", async () => {
+    const e = setup({ mode: "readiness" });
+    const first = e.make();
+    await first.ready();
+    await first.begin("readiness");
+    first.close();
+    e.clock.t += 5 * 60_000;
+
+    const resumed = e.make();
+    await resumed.ready();
+    expect(resumed.getState().position).toBe(2);
+    expect(resumed.getState().disqualified).toContain("pause");
+    expect((await e.store.getActive())!.sections[0]!.closeReason).toBe("expired");
+    resumed.close();
+  });
+
+  it("reconciles an offline expiry after reconnect instead of staying in error", async () => {
+    let offline = false;
+    const e = setup({
+      storeWrap: (base) => ({
+        ...base,
+        closeSection: (id, position) =>
+          offline
+            ? Promise.reject(new Error("offline"))
+            : base.closeSection(id, position),
+      }),
+    });
+    const s = e.make();
+    await s.ready();
+    await s.begin();
+    offline = true;
+    e.setOnline(false);
+    await e.advance(5 * 60_000);
+    expect(s.getState().phase).toBe("error");
+    expect(s.getState().error).toBe("offline");
+    offline = false;
+    e.setOnline(true);
+    await s.ready();
+    expect(s.getState().phase).toBe("in_section");
+    expect(s.getState().position).toBe(2);
+    expect(s.getState().error).toBeNull();
+    s.close();
+  });
+
+  it("checks the resumed device before an expired final section can finish", async () => {
+    const e = setup({ mode: "readiness" });
+    const first = e.make();
+    await first.ready();
+    await first.begin("readiness");
+    for (let i = 0; i < 5; i++) await answerSection(first, true);
+    first.close();
+    e.clock.t += 7 * 60_000;
+
+    const phone = e.make(() => new Date(e.clock.t), false);
+    await phone.ready();
+    expect(phone.getState().phase).toBe("finished");
+    expect(phone.getState().disqualified).toContain("device");
+    expect(phone.getState().report!.readinessValid).toBe(false);
+    phone.close();
   });
 });

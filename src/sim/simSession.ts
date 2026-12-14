@@ -70,6 +70,8 @@ export type SimSession = {
   pause(): Promise<void>;
   resume(): Promise<void>;
   disqualify(reason: "device" | "aid"): Promise<void>;
+  /** Re-read server time/state after the screen was unattended or reconnected. */
+  reconcile(): Promise<void>;
   abandon(): Promise<void>;
   close(): void;
 };
@@ -98,6 +100,9 @@ const codeOf = (e: unknown): string =>
   e instanceof StoreError ? e.code : e instanceof Error ? e.message : "unknown";
 
 const PENDING_LOSS_KEY = "amirnet-sim-pending-loss";
+const OFFLINE_SINCE_KEY = "amirnet-sim-offline-since";
+
+type StoredOutage = { sessionId: string; since: number };
 
 /** The pending loss survives a refresh, so a readiness run cannot shed it offline. */
 function readPendingLoss(): string | null {
@@ -117,6 +122,29 @@ function writePendingLoss(id: string | null) {
   }
 }
 
+function readOutage(): StoredOutage | null {
+  try {
+    const raw = globalThis.localStorage?.getItem(OFFLINE_SINCE_KEY);
+    if (!raw) return null;
+    const value = JSON.parse(raw) as Partial<StoredOutage>;
+    return typeof value.sessionId === "string" && typeof value.since === "number"
+      ? { sessionId: value.sessionId, since: value.since }
+      : null;
+  } catch {
+    return null;
+  }
+}
+
+function writeOutage(value: StoredOutage | null) {
+  try {
+    if (value)
+      globalThis.localStorage?.setItem(OFFLINE_SINCE_KEY, JSON.stringify(value));
+    else globalThis.localStorage?.removeItem(OFFLINE_SINCE_KEY);
+  } catch {
+    // Storage unavailable: the in-memory timer still protects this page load.
+  }
+}
+
 export function createSimSession(opts: {
   store: SimStore;
   bank: SimBank;
@@ -124,6 +152,8 @@ export function createSimSession(opts: {
   now?: () => Date;
   schedule?: Schedule;
   online?: OnlineSource;
+  /** Supplied by the screen so a resumed readiness run is checked before finishing. */
+  finePointer?: boolean;
 }): SimSession {
   const { store, bank } = opts;
   const now = opts.now ?? (() => new Date());
@@ -206,14 +236,15 @@ export function createSimSession(opts: {
     cancelTick?.();
     cancelTick = null;
   }
-  function stopNetwork() {
+  function stopNetwork(preserveOutage = false) {
     cancelNetwork?.();
     cancelNetwork = null;
     offlineSince = null;
+    if (!preserveOutage) writeOutage(null);
   }
-  function stopTimers() {
+  function stopTimers(preserveOutage = false) {
     stopTicker();
-    stopNetwork();
+    stopNetwork(preserveOutage);
   }
 
   // ---- bank helpers -------------------------------------------------------
@@ -330,11 +361,12 @@ export function createSimSession(opts: {
    * NETWORK_LOSS_MS cancels it. Reaching it records `network_loss` locally at once
    * and sends it to the server, retrying until the server has it.
    */
-  function syncNetwork() {
+  function syncNetwork(reconcileOnline = false) {
     if (closed) return;
     if (online.isOnline()) {
       stopNetwork();
       void retryLoss();
+      if (reconcileOnline && activeId) void session.reconcile();
       return;
     }
     if (
@@ -345,14 +377,24 @@ export function createSimSession(opts: {
     ) {
       return;
     }
-    offlineSince = now().getTime();
+    const stored = readOutage();
+    offlineSince =
+      stored?.sessionId === activeId ? stored.since : now().getTime();
+    writeOutage({ sessionId: activeId, since: offlineSince });
+    const remaining = Math.max(0, NETWORK_LOSS_MS - (now().getTime() - offlineSince));
+    if (remaining === 0) {
+      const id = activeId;
+      offlineSince = null;
+      markLoss(id);
+      return;
+    }
     cancelNetwork = schedule(() => {
       cancelNetwork = null;
       offlineSince = null;
       if (closed || online.isOnline() || !activeId) return;
       if (state.mode !== "readiness") return;
       markLoss(activeId);
-    }, NETWORK_LOSS_MS);
+    }, remaining);
   }
 
   function markLoss(id: string) {
@@ -398,7 +440,13 @@ export function createSimSession(opts: {
       set({ phase: "error", error: "bank_mismatch" });
       return;
     }
-    await measureOffset();
+    let hasServerTime = false;
+    try {
+      await measureOffset();
+      hasServerTime = true;
+    } catch {
+      // The section remains open until an authoritative server time is available.
+    }
     set({
       phase: "in_section",
       position: row.position,
@@ -408,7 +456,7 @@ export function createSimSession(opts: {
     });
     updateRemaining();
     if (state.paused) return;
-    if (state.remainingMs <= 0) {
+    if (state.remainingMs <= 0 && hasServerTime) {
       await expire(row.position);
       return;
     }
@@ -480,7 +528,9 @@ export function createSimSession(opts: {
     try {
       await measureOffset();
     } catch {
-      // Offline: keep the local estimate.
+      // Local time can only prompt a check. It can never close a server deadline.
+      startTicker();
+      return;
     }
     updateRemaining();
     if (state.remainingMs > 0) {
@@ -510,7 +560,7 @@ export function createSimSession(opts: {
   }
 
   async function init() {
-    stopTimers();
+    stopTimers(true);
     rows = [];
     pausedRemainingMs = null;
     saved = {};
@@ -524,7 +574,15 @@ export function createSimSession(opts: {
         writePendingLoss(null);
       }
       loadFull(active);
-      await advance();
+      if (
+        opts.finePointer === false &&
+        active.mode === "readiness" &&
+        !active.disqualified.includes("device")
+      ) {
+        await store.disqualify(active.id, "device");
+        set({ disqualified: [...state.disqualified, "device"] });
+      }
+      await reconcile();
       void retryLoss();
       return;
     }
@@ -551,9 +609,46 @@ export function createSimSession(opts: {
     }
   }
 
+  async function reconcile() {
+    const active = await store.getActive();
+    if (!active) {
+      if (activeId) await init();
+      return;
+    }
+    loadFull(active);
+    const open = openRow();
+    if (!open) {
+      await advance();
+      return;
+    }
+    try {
+      await measureOffset();
+    } catch {
+      await enterSection(open);
+      return;
+    }
+    if (!state.paused && serverTime().getTime() >= open.deadlineAt.getTime()) {
+      if (state.mode === "readiness" && !state.disqualified.includes("pause")) {
+        await store.disqualify(active.id, "pause");
+        set({ disqualified: [...state.disqualified, "pause"] });
+      }
+      set({
+        phase: "in_section",
+        position: open.position,
+        section: bankSection(open.sectionId) ?? null,
+        deadlineAt: open.deadlineAt,
+        error: null,
+      });
+      await closeOpen(open.position);
+      await advance();
+      return;
+    }
+    await enterSection(open);
+  }
+
   // ---- commands -----------------------------------------------------------
 
-  const unsubscribeOnline = online.subscribe(() => syncNetwork());
+  const unsubscribeOnline = online.subscribe(() => syncNetwork(true));
 
   const session: SimSession = {
     subscribe(fn) {
@@ -599,23 +694,43 @@ export function createSimSession(opts: {
       const q = section.questions.find((x) => x.id === questionId);
       if (!q) return Promise.resolve();
       const position = state.position;
-      set({ answers: { ...state.answers, [questionId]: choice } });
-      return enqueue(() => save(position, questionId, choice, q.answer));
+      return enqueue(() => {
+        set({ answers: { ...state.answers, [questionId]: choice } });
+        return save(position, questionId, choice, q.answer);
+      });
     },
 
     toggleFlag(questionId) {
       const section = state.section;
       if (state.phase !== "in_section" || state.paused || !section)
         return Promise.resolve();
-      const q = section.questions.find((x) => x.id === questionId);
-      if (!q) return Promise.resolve();
+      if (!section.questions.some((x) => x.id === questionId))
+        return Promise.resolve();
       const position = state.position;
-      set({
-        flagged: { ...state.flagged, [questionId]: !state.flagged[questionId] },
+      return enqueue(async () => {
+        if (state.phase !== "in_section" || state.position !== position) return;
+        const flagged = !state.flagged[questionId];
+        set({
+          flagged: { ...state.flagged, [questionId]: flagged },
+        });
+        try {
+          await store.saveAnswer({
+            sessionId: state.sessionId as string,
+            position,
+            questionId,
+            choice: null,
+            outcome: null,
+            flagged,
+          });
+        } catch (e) {
+          set({ flagged: { ...state.flagged, [questionId]: !flagged } });
+          if (e instanceof StoreError && e.code === "section_closed") {
+            await expire(position);
+            return;
+          }
+          set({ error: codeOf(e) });
+        }
       });
-      return enqueue(() =>
-        save(position, questionId, state.answers[questionId] ?? null, q.answer),
-      );
     },
 
     moveOn() {
@@ -664,6 +779,10 @@ export function createSimSession(opts: {
       });
     },
 
+    reconcile() {
+      return enqueue(reconcile);
+    },
+
     abandon() {
       return enqueue(async () => {
         stopTimers();
@@ -682,7 +801,9 @@ export function createSimSession(opts: {
 
     close() {
       closed = true;
-      stopTimers();
+      stopTimers(
+        !!activeId && state.mode === "readiness" && !online.isOnline(),
+      );
       unsubscribeOnline();
       listeners.clear();
     },
