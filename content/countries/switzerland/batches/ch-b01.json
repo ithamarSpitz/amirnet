@@ -5,152 +5,144 @@
   "review_status": "passed",
   "excluded_by_review": [
     {
-      "id": "ch-b01-finger-n-2",
-      "finding": "codex-2026-12-13-ch-b01-2: The prompt asks which sentence uses “finger” correctly, and “The river has five fingers” also works as a figurative description of its branches"
-    },
-    {
-      "id": "ch-b01-asset-n-3",
-      "finding": "codex-2026-12-13-ch-b01-3: The evidence span identifies the journal as valuable but omits the sentence that establishes its value relative to the paintings"
-    },
-    {
-      "id": "ch-b01-necessarily-adv-3",
-      "finding": "codex-2026-12-13-ch-b01-4: The Hebrew explanation says Lena assumed cheap hotels are always bad, but the passage only says she expected this hotel to be bad"
-    },
-    {
-      "id": "ch-b01-internal-adj-3",
-      "finding": "codex-2026-12-13-ch-b01-5: The Hebrew explanation renders the clock’s “hands” as [Hebrew word] instead of [Hebrew word]"
-    },
-    {
       "id": "ch-b01-asset-n-2",
-      "finding": "sweep-2026-12-13-ch-b01-ch-b01-asset-n-2: The Hebrew feedback incorrectly presents “payment” as another meaning of “asset.”"
+      "finding": "sweep-2026-12-14-ch-b01-ch-b01-asset-n-2: “A heavy tool” and “a kind of payment” are implausible interpretations of patience being an asset."
     },
     {
       "id": "ch-b01-signal-n-2",
-      "finding": "sweep-2026-12-13-ch-b01-ch-b01-signal-n-2: “A very steep path” is implausible as a signal the guide gave the group to stop."
+      "finding": "sweep-2026-12-14-ch-b01-ch-b01-signal-n-2: “A loud argument” is implausible as a signal deliberately given by a guide, and the Hebrew feedback confuses the instruction to stop with the act of stopping."
     },
     {
       "id": "ch-b01-signal-n-3",
-      "finding": "sweep-2026-12-13-ch-b01-ch-b01-signal-n-3: The Hebrew feedback identifies the railway guard as a security guard without support from the passage."
+      "finding": "sweep-2026-12-14-ch-b01-ch-b01-signal-n-3: The evidence span gives the instruction to wait but omits the preceding sentence identifying the red light as the signal."
     },
     {
-      "id": "ch-b01-finger-n-3",
-      "finding": "sweep-2026-12-13-ch-b01-ch-b01-finger-n-3: “One finger too hard” is missing the action that conveys applying too much pressure."
+      "id": "ch-b01-finger-n-2",
+      "finding": "sweep-2026-12-14-ch-b01-ch-b01-finger-n-2: Wearing a tiny hat on a finger is possible, so that sentence also uses “finger” correctly. Walking uphill on one finger is implausible."
+    },
+    {
+      "id": "ch-b01-relevant-adj-2",
+      "finding": "sweep-2026-12-14-ch-b01-ch-b01-relevant-adj-2: The Hebrew feedback says the guide requested only a subset of the papers, although all the papers could meet the relevance requirement."
     },
     {
       "id": "ch-b01-explore-v-2",
-      "finding": "sweep-2026-12-13-ch-b01-ch-b01-explore-v-2: The Hebrew feedback for sleeping in a hotel uses an ungrammatical subject construction."
+      "finding": "sweep-2026-12-14-ch-b01-ch-b01-explore-v-2: Exploring a valley does not establish that the group walked, but the key and the Hebrew feedback present walking as certain."
     },
     {
-      "id": "ch-b01-explore-v-3",
-      "finding": "sweep-2026-12-13-ch-b01-ch-b01-explore-v-3: The evidence span shows Tom deciding to explore and omits the outcome that supports the claim that he learned about the village."
+      "id": "ch-b01-leadership-n-2",
+      "finding": "sweep-2026-12-14-ch-b01-ch-b01-leadership-n-2: “Taking photographs” is implausible as a meaning of “leadership” in the account of a guide leading a group across a pass."
     },
     {
       "id": "ch-b01-leadership-n-3",
-      "finding": "sweep-2026-12-13-ch-b01-ch-b01-leadership-n-3: The Hebrew feedback says everyone held the rope, while the passage only says Elena told them to hold it."
+      "finding": "sweep-2026-12-14-ch-b01-ch-b01-leadership-n-3: Selling tickets is an implausible reason for the village to thank Elena after the rescue."
     },
     {
-      "id": "ch-b01-commitment-n-2",
-      "finding": "sweep-2026-12-13-ch-b01-ch-b01-commitment-n-2: Being afraid of clocks is an implausible interpretation of a watchmaker showing commitment to his work."
-    },
-    {
-      "id": "ch-b01-wake-v-1",
-      "finding": "sweep-2026-12-13-ch-b01-ch-b01-wake-v-1: “Call” is also a four-letter verb that can mean waking someone at a requested time."
+      "id": "ch-b01-commitment-n-3",
+      "finding": "sweep-2026-12-14-ch-b01-ch-b01-commitment-n-3: The evidence span describes Anna’s repeated attendance and lack of pay but omits the sentence explaining that she came to teach."
     },
     {
       "id": "ch-b01-wake-v-2",
-      "finding": "sweep-2026-12-13-ch-b01-ch-b01-wake-v-2: “He started to sing” is an implausible interpretation of cold air waking Daniel."
+      "finding": "sweep-2026-12-14-ch-b01-ch-b01-wake-v-2: “He lost his way” is an implausible interpretation of cold air waking Daniel."
     },
     {
       "id": "ch-b01-necessarily-adv-2",
-      "finding": "sweep-2026-12-13-ch-b01-ch-b01-necessarily-adv-2: The Hebrew feedback turns “may not be the best” into the stronger claim that it is sometimes inferior."
+      "finding": "sweep-2026-12-14-ch-b01-ch-b01-necessarily-adv-2: “Every mountain is equally high” is an implausible interpretation of a comparison involving the highest mountain."
     },
     {
-      "id": "ch-b01-bright-adj-1",
-      "finding": "sweep-2026-12-13-ch-b01-ch-b01-bright-adj-1: “Almost white as paper” is missing the first “as” in the comparison."
+      "id": "ch-b01-necessarily-adv-3",
+      "finding": "sweep-2026-12-14-ch-b01-ch-b01-necessarily-adv-3: The Hebrew feedback treats “Rooms should be clean” as a detail from the passage, which states only that Lena’s room was clean."
     },
     {
-      "id": "ch-b01-bright-adj-3",
-      "finding": "sweep-2026-12-13-ch-b01-ch-b01-bright-adj-3: The door distractor is implausible for an object identified as a window, and the Hebrew feedback wrongly assumes a dirty window cannot transmit intense light."
+      "id": "ch-b01-bright-adj-2",
+      "finding": "sweep-2026-12-14-ch-b01-ch-b01-bright-adj-2: The key describes the lake as full of strong light, while the sentence describes how it looked when lit by the sun."
     },
     {
       "id": "ch-b01-frame-n-2",
-      "finding": "sweep-2026-12-13-ch-b01-ch-b01-frame-n-2: With no stated motive, both protecting the map and preparing it for sale are defensible reasons to frame it."
+      "finding": "sweep-2026-12-14-ch-b01-ch-b01-frame-n-2: Hiding the map is an implausible purpose for putting it in a glass frame."
     },
     {
       "id": "ch-b01-slowly-adv-3",
-      "finding": "sweep-2026-12-13-ch-b01-ch-b01-slowly-adv-3: The Hebrew feedback infers that the trip takes place outside darkness solely from the tourists enjoying the view."
+      "finding": "sweep-2026-12-14-ch-b01-ch-b01-slowly-adv-3: The Hebrew feedback incorrectly concludes that travelling slowly rules out being faster than every other train."
     },
     {
       "id": "ch-b01-bond-n-2",
-      "finding": "sweep-2026-12-13-ch-b01-ch-b01-bond-n-2: A heavy bag is an implausible thing for strangers to create between themselves by sharing a journey."
+      "finding": "sweep-2026-12-14-ch-b01-ch-b01-bond-n-2: A train ticket is an implausible thing for strangers to create between themselves by sharing a journey."
     },
     {
       "id": "ch-b01-bond-n-3",
-      "finding": "sweep-2026-12-13-ch-b01-ch-b01-bond-n-3: Becoming rich is an implausible outcome of the mountain walk described."
+      "finding": "sweep-2026-12-14-ch-b01-ch-b01-bond-n-3: The Hebrew feedback claims Hans and his grandson did not argue, although the passage only says they laughed and shared stories."
     },
     {
-      "id": "ch-b01-hole-n-2",
-      "finding": "sweep-2026-12-13-ch-b01-ch-b01-hole-n-2: “The bag was new” is implausible as an answer to what was wrong with it."
+      "id": "ch-b01-hire-v-2",
+      "finding": "sweep-2026-12-14-ch-b01-ch-b01-hire-v-2: “Visited them” is an implausible interpretation of a hotel hiring cooks."
     },
     {
-      "id": "ch-b01-tie-v-1",
-      "finding": "sweep-2026-12-13-ch-b01-ch-b01-tie-v-1: “Fix” also fits the three-letter blank and can mean fastening the boat to the post."
+      "id": "ch-b01-hire-v-3",
+      "finding": "sweep-2026-12-14-ch-b01-ch-b01-hire-v-3: The Hebrew feedback claims Luca did not pay for lessons, although the passage says only that the owner hired him."
     },
     {
-      "id": "ch-b01-tie-v-2",
-      "finding": "sweep-2026-12-13-ch-b01-ch-b01-tie-v-2: “Counted it” is implausible for a single rope, and the Hebrew feedback incorrectly calls cutting the opposite of tying."
+      "id": "ch-b01-internal-adj-2",
+      "finding": "sweep-2026-12-14-ch-b01-ch-b01-internal-adj-2: “Modern” is an implausible synonym for “internal.”"
+    },
+    {
+      "id": "ch-b01-chain-n-2",
+      "finding": "sweep-2026-12-14-ch-b01-ch-b01-chain-n-2: A strip of cloth could tie a gate shut, but it is implausible as a device for locking it."
     },
     {
       "id": "ch-b01-chain-n-3",
-      "finding": "sweep-2026-12-13-ch-b01-ch-b01-chain-n-3: The Hebrew feedback invents the claim that the guard did not close the gate by hand, although a chain can secure a gate after someone closes it."
+      "finding": "sweep-2026-12-14-ch-b01-ch-b01-chain-n-3: The passage and question conflate physically closing the gate with securing it shut, making the guard’s hands defensible under the ordinary meaning of “closed.”"
     },
     {
       "id": "ch-b01-literature-n-2",
-      "finding": "sweep-2026-12-13-ch-b01-ch-b01-literature-n-2: Road signs are an implausible answer to what someone reads as part of studying literature at university."
+      "finding": "sweep-2026-12-14-ch-b01-ch-b01-literature-n-2: Train timetables and weather reports are implausible as the expected reading in a university literature course."
     },
     {
-      "id": "ch-b01-victim-n-1",
-      "finding": "sweep-2026-12-13-ch-b01-ch-b01-victim-n-1: Both “victim” and “victims” are accepted and fit the sentence because the number of recipients is unspecified."
-    },
-    {
-      "id": "ch-b01-victim-n-2",
-      "finding": "sweep-2026-12-13-ch-b01-ch-b01-victim-n-2: The Hebrew feedback rules out guards and tourists as victims, although the prompt gives no information about who was harmed."
+      "id": "ch-b01-literature-n-3",
+      "finding": "sweep-2026-12-14-ch-b01-ch-b01-literature-n-3: The Hebrew feedback mistranslates “guidebooks” as “[Hebrew word],” which reads as a guide’s books."
     },
     {
       "id": "ch-b01-victim-n-3",
-      "finding": "sweep-2026-12-13-ch-b01-ch-b01-victim-n-3: The evidence span mentions victims but omits the preceding sentence that identifies the flood."
+      "finding": "sweep-2026-12-14-ch-b01-ch-b01-victim-n-3: The Hebrew feedback rules out teachers as flood victims, although the passage does not identify the victims by occupation."
+    },
+    {
+      "id": "ch-b01-threaten-v-2",
+      "finding": "sweep-2026-12-14-ch-b01-ch-b01-threaten-v-2: Bringing tourists is an implausible interpretation of a storm threatening a village."
     },
     {
       "id": "ch-b01-threaten-v-3",
-      "finding": "sweep-2026-12-13-ch-b01-ch-b01-threaten-v-3: “Move the boats” is also defensible because rising water could carry them away, and the mayor’s instruction does not rule that out."
+      "finding": "sweep-2026-12-14-ch-b01-ch-b01-threaten-v-3: “Flow safely beneath the bridge” is also defensible because the broad question asks what might happen and the mayor’s warning leaves that outcome open."
+    },
+    {
+      "id": "ch-b01-division-n-2",
+      "finding": "sweep-2026-12-14-ch-b01-ch-b01-division-n-2: “It names them” is implausible as an explanation of how a mountain range divides two regions."
+    },
+    {
+      "id": "ch-b01-division-n-3",
+      "finding": "sweep-2026-12-14-ch-b01-ch-b01-division-n-3: The evidence span omits the examples that establish the division is geographic and merely refers to a division between languages."
+    },
+    {
+      "id": "ch-b01-secure-adj-2",
+      "finding": "sweep-2026-12-14-ch-b01-ch-b01-secure-adj-2: Painting and newness are implausible security checks, and the key treats a lock as necessary even though a door can also be secured with a bar or bolt."
+    },
+    {
+      "id": "ch-b01-secure-v-2-2",
+      "finding": "sweep-2026-12-14-ch-b01-ch-b01-secure-v-2-2: “She checked the lock” is implausible for obtaining a train ticket and does not express the alternative sense of fastening or locking something."
     },
     {
       "id": "ch-b01-bright-adj-2-3",
-      "finding": "sweep-2026-12-13-ch-b01-ch-b01-bright-adj-2-3: The evidence span omits the wording that establishes the map’s complexity and how little time Mara spent studying it."
-    },
-    {
-      "id": "ch-b01-bond-n-2-2",
-      "finding": "sweep-2026-12-13-ch-b01-ch-b01-bond-n-2-2: Personal friendships with officials are an implausible thing for investors to buy through a municipal bond issue."
+      "finding": "sweep-2026-12-14-ch-b01-ch-b01-bright-adj-2-3: The Hebrew feedback uses “[Hebrew word],” literally “put on a lamp” as clothing, for a lamp attached to a coat."
     },
     {
       "id": "ch-b01-bond-n-2-3",
-      "finding": "sweep-2026-12-13-ch-b01-ch-b01-bond-n-2-3: A closer friendship with the mayor is an implausible return on the museum’s purchase of a government bond."
-    },
-    {
-      "id": "ch-b01-chain-n-2-1",
-      "finding": "sweep-2026-12-13-ch-b01-ch-b01-chain-n-2-1: The definition lists only shops and hotels despite using a café as its example, and it misleadingly makes common ownership a requirement."
+      "finding": "sweep-2026-12-14-ch-b01-ch-b01-bond-n-2-3: Voting rights and ownership of part of the government are implausible benefits of holding a government bond."
     },
     {
       "id": "ch-b01-chain-n-2-2",
-      "finding": "sweep-2026-12-13-ch-b01-ch-b01-chain-n-2-2: The Hebrew feedback presents common ownership as a requirement, although a hotel chain can include independently owned franchises."
+      "finding": "sweep-2026-12-14-ch-b01-ch-b01-chain-n-2-2: A route connecting towns is an implausible buyer of a hotel."
     },
     {
       "id": "ch-b01-chain-n-2-3",
-      "finding": "sweep-2026-12-13-ch-b01-ch-b01-chain-n-2-3: A physical metal chain linking the cafés is an implausible explanation for their shared business logo."
-    },
-    {
-      "id": "ch-b01-explore-v-4",
-      "finding": "sweep-2026-12-13-ch-b01-ch-b01-explore-v-4: “Serious effort and promise to a task” uses the unidiomatic construction “promise to a task” and conflates commitment with effort already expended."
+      "finding": "sweep-2026-12-14-ch-b01-ch-b01-chain-n-2-3: Sharing a waiter is an implausible reason for two cafés to use the same logo."
     }
   ],
   "source": {

@@ -5,196 +5,128 @@
   "review_status": "passed",
   "excluded_by_review": [
     {
-      "id": "ch-b04-permit-v-2",
-      "finding": "codex-2026-12-13-ch-b04-1: “Penalized” also fits the sentence and the passive-voice clue"
-    },
-    {
-      "id": "ch-b04-judgment-n-2",
-      "finding": "codex-2026-12-13-ch-b04-2: “Journal” also fits the sentence and the initial-letter clue"
-    },
-    {
-      "id": "ch-b04-desk-n-1",
-      "finding": "codex-2026-12-13-ch-b04-3: “Divider” also fits the sentence and the initial-letter clue"
-    },
-    {
-      "id": "ch-b04-license-n-3",
-      "finding": "codex-2026-12-13-ch-b04-4: The keyed answer says the license authorizes paid work, but the prompt only establishes a license to operate a boat"
-    },
-    {
-      "id": "ch-b04-guarantee-v-3",
-      "finding": "codex-2026-12-13-ch-b04-5: The batch omits the common noun sense of “guarantee” as a warranty, illustrated by the watchmaker’s card"
-    },
-    {
-      "id": "ch-b04-guarantee-v-1",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-guarantee-v-1: “Guess” also fits the sentence and the initial-letter clue."
+      "id": "ch-b04-guarantee-v-2",
+      "finding": "sweep-2026-12-14-ch-b04-ch-b04-guarantee-v-2: “Guaranty,” a less common verb spelling, also fits the sentence and the clue."
     },
     {
       "id": "ch-b04-till-prep-1",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-till-prep-1: The clue incorrectly describes the older word “till” as a shortening of “until.”"
+      "finding": "sweep-2026-12-14-ch-b04-ch-b04-till-prep-1: The informal spelling “til” also starts with “ti” and fits the sentence."
     },
     {
       "id": "ch-b04-till-prep-2",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-till-prep-2: The clue incorrectly describes the older word “till” as a shortening of “until.”"
-    },
-    {
-      "id": "ch-b04-till-prep-3",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-till-prep-3: The Hebrew feedback incorrectly describes the older word “till” as a shortening of “until.”"
-    },
-    {
-      "id": "ch-b04-theme-n-1",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-theme-n-1: “Thread” can also mean a unifying idea and fits the sentence and prefix clue."
+      "finding": "sweep-2026-12-14-ch-b04-ch-b04-till-prep-2: The informal spelling “til” also starts with “ti” and fits the sentence."
     },
     {
       "id": "ch-b04-judgment-n-3",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-judgment-n-3: “Platform” and “souvenir” need determiners in this sentence, and the Hebrew feedback incorrectly builds “good” into the meaning of “judgment.”"
+      "finding": "sweep-2026-12-14-ch-b04-ch-b04-judgment-n-3: “The guide showed good luck” is unidiomatic because people have good luck rather than demonstrate it through a decision."
     },
     {
       "id": "ch-b04-odd-adj-1",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-odd-adj-1: “Outlandish” also fits the initial-letter and meaning clues."
+      "finding": "sweep-2026-12-14-ch-b04-ch-b04-odd-adj-1: The colloquial adjective “off,” meaning strange or amiss, also fits the sentence and the three-letter clue."
     },
     {
       "id": "ch-b04-odd-adj-2",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-odd-adj-2: “Offbeat” also fits the initial-letter and meaning clues."
+      "finding": "sweep-2026-12-14-ch-b04-ch-b04-odd-adj-2: “Off” also fits the three-letter clue because “an off sound” can mean a sound that seems wrong or unusual."
     },
     {
-      "id": "ch-b04-odd-adj-2-3",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-odd-adj-2-3: Appearing beside a drawing and being the final page are implausible explanations for a number’s parity."
+      "id": "ch-b04-approve-v-1",
+      "finding": "sweep-2026-12-14-ch-b04-ch-b04-approve-v-1: “Approbate” also starts with “ap” and means to approve or sanction officially."
     },
     {
-      "id": "ch-b04-approve-v-3",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-approve-v-3: The Hebrew feedback incorrectly asserts that losing the plan would mean it had never been approved."
+      "id": "ch-b04-approve-v-2",
+      "finding": "sweep-2026-12-14-ch-b04-ch-b04-approve-v-2: “Approbated” also fits the prefix, past-tense clue, and meaning."
     },
     {
-      "id": "ch-b04-loan-n-1",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-loan-n-1: “Line,” in the banking sense of a line of credit, also fits the sentence and initial-letter clue."
-    },
-    {
-      "id": "ch-b04-loan-n-3",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-loan-n-3: “Give it to the bank’s guests” is implausible, and “monthly parts” is unidiomatic for loan repayments."
-    },
-    {
-      "id": "ch-b04-definition-n-2",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-definition-n-2: The plural “definitions” also fits the sentence and prefix clue."
+      "id": "ch-b04-definition-n-1",
+      "finding": "sweep-2026-12-14-ch-b04-ch-b04-definition-n-1: “Definiens,” the expression that defines a term, also fits the sentence and the prefix."
     },
     {
       "id": "ch-b04-definition-n-3",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-definition-n-3: Walking to the nearest valley is an implausible response to a teacher’s request for a word definition."
+      "finding": "sweep-2026-12-14-ch-b04-ch-b04-definition-n-3: Spelling the word backwards is an implausible response to a request for its definition."
     },
     {
       "id": "ch-b04-elect-v-3",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-elect-v-3: Receiving the old mayor’s coat is an implausible explanation for becoming mayor."
+      "finding": "sweep-2026-12-14-ch-b04-ch-b04-elect-v-3: Buying the town hall is an implausible way to become mayor."
+    },
+    {
+      "id": "ch-b04-atmosphere-n-3",
+      "finding": "sweep-2026-12-14-ch-b04-ch-b04-atmosphere-n-3: A broken heater is an implausible interpretation of the writer’s description of a warm atmosphere."
     },
     {
       "id": "ch-b04-atmosphere-n-2-3",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-atmosphere-n-2-3: A mountain and the ground beneath a glacier are implausible interpretations of the Earth’s protective atmosphere."
-    },
-    {
-      "id": "ch-b04-farmer-n-1",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-farmer-n-1: “Farmhand” also fits the sentence and the clue for a person whose title starts with “far.”"
-    },
-    {
-      "id": "ch-b04-farmer-n-2",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-farmer-n-2: “Farmhand” also fits the sentence and the clue for a person whose title starts with “far.”"
+      "finding": "sweep-2026-12-14-ch-b04-ch-b04-atmosphere-n-2-3: Empty space beyond the Moon is implausible as a layer that protects Earth."
     },
     {
       "id": "ch-b04-farmer-n-3",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-farmer-n-3: The Hebrew feedback for the road-repair option assigns the repair to the traveller, while the question asks what the farmer was doing."
+      "finding": "sweep-2026-12-14-ch-b04-ch-b04-farmer-n-3: Selling watches to tourists is an implausible distractor in a passage about a farmer carrying milk and talking about his cows."
+    },
+    {
+      "id": "ch-b04-comparison-n-2",
+      "finding": "sweep-2026-12-14-ch-b04-ch-b04-comparison-n-2: “Comparative analysis” also starts with “com” and describes examining similarities and differences between the villages."
     },
     {
       "id": "ch-b04-comparison-n-3",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-comparison-n-3: “Addition,” “exception,” and “direction” form ungrammatical phrases with the fixed “in” and “with.”"
+      "finding": "sweep-2026-12-14-ch-b04-ch-b04-comparison-n-3: A map displaying tourist counts for both summers can also show the reported decline."
     },
     {
       "id": "ch-b04-characteristic-n-3",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-characteristic-n-3: A building and a small boat are implausible meanings of “characteristic” when it describes the lake’s clear green water."
+      "finding": "sweep-2026-12-14-ch-b04-ch-b04-characteristic-n-3: A boundary drawn around the lake is an implausible interpretation of its clear green water."
     },
     {
-      "id": "ch-b04-rely-v-1",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-rely-v-1: “Reckon” also fits because “reckon on” can mean “depend on.”"
-    },
-    {
-      "id": "ch-b04-rely-v-2",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-rely-v-2: “Reckons” also fits the sentence and all the spelling and tense clues."
-    },
-    {
-      "id": "ch-b04-rely-v-3",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-rely-v-3: All three distractors use ungrammatical constructions with “rely.”"
-    },
-    {
-      "id": "ch-b04-narrow-adj-2",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-narrow-adj-2: “Narrowish” also fits the initial-letter clue and describes a bridge that is somewhat narrow."
+      "id": "ch-b04-license-n-3",
+      "finding": "sweep-2026-12-14-ch-b04-ch-b04-license-n-3: Owning the entire lake is an implausible implication of a boat operator’s license, and the Hebrew feedback overstates the case by saying the license has no connection to age."
     },
     {
       "id": "ch-b04-narrow-adj-3",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-narrow-adj-3: Full buses are an implausible reason for a driver to wait at a wider point in the road."
+      "finding": "sweep-2026-12-14-ch-b04-ch-b04-narrow-adj-3: A lower speed limit is an implausible explanation for why a driver must stop and wait."
     },
     {
-      "id": "ch-b04-succeed-v-2",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-succeed-v-2: “Shine” also fits because it can mean excelling at an activity."
-    },
-    {
-      "id": "ch-b04-succeed-v-3",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-succeed-v-3: The Hebrew feedback incorrectly treats getting lost as incompatible with ultimately crossing the pass successfully."
-    },
-    {
-      "id": "ch-b04-succeed-v-2-1",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-succeed-v-2-1: “Supplant” also starts with “s” and means taking the old mayor’s place."
-    },
-    {
-      "id": "ch-b04-succeed-v-2-2",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-succeed-v-2-2: “Supplant” also starts with “s” and means taking her father’s place as head of the workshop."
+      "id": "ch-b04-succeed-v-1",
+      "finding": "sweep-2026-12-14-ch-b04-ch-b04-succeed-v-1: “Saw success” also starts with “s,” is in the past tense, and fits the sentence."
     },
     {
       "id": "ch-b04-succeed-v-2-3",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-succeed-v-2-3: Travelling with his father is an implausible interpretation of succeeding him as king."
+      "finding": "sweep-2026-12-14-ch-b04-ch-b04-succeed-v-2-3: Helping his father win a game is an implausible interpretation of succeeding him as king."
+    },
+    {
+      "id": "ch-b04-identity-n-1",
+      "finding": "sweep-2026-12-14-ch-b04-ch-b04-identity-n-1: The Hebrew gloss uses the malformed phrase “[Hebrew word]” for “who a person is.”"
+    },
+    {
+      "id": "ch-b04-identity-n-2",
+      "finding": "sweep-2026-12-14-ch-b04-ch-b04-identity-n-2: The Hebrew gloss uses the malformed phrase “[Hebrew word]” for “who a person is.”"
     },
     {
       "id": "ch-b04-identity-n-3",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-identity-n-3: The Hebrew feedback presents the identity check as completed, while the passage only explicitly states that the officer wanted to perform it."
+      "finding": "sweep-2026-12-14-ch-b04-ch-b04-identity-n-3: The Hebrew feedback asserts that the officer did not check the passport’s age, although the passage only states what she wanted to check, and the shared gloss uses the malformed phrase “[Hebrew word].”"
     },
     {
-      "id": "ch-b04-desk-n-2",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-desk-n-2: “Davenport,” a type of writing desk, also fits the sentence and clue."
-    },
-    {
-      "id": "ch-b04-permit-v-1",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-permit-v-1: “Persuade” and “pressure” both fit the sentence and initial-letter clue."
+      "id": "ch-b04-desk-n-3",
+      "finding": "sweep-2026-12-14-ch-b04-ch-b04-desk-n-3: The train platform is an implausible distractor for the location of a clerk seated inside the hotel."
     },
     {
       "id": "ch-b04-permit-v-3",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-permit-v-3: The key limits the ban to using cameras, while the sign can prohibit bringing them in at all."
+      "finding": "sweep-2026-12-14-ch-b04-ch-b04-permit-v-3: “Cameras are sold here” is an implausible reading of a sign that prohibits cameras."
     },
     {
-      "id": "ch-b04-permit-n-2-2",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-permit-n-2-2: “Parking permission” also fits if the official authorization is written and can be shown."
+      "id": "ch-b04-permit-n-2-1",
+      "finding": "sweep-2026-12-14-ch-b04-ch-b04-permit-n-2-1: “Permission letter” also fits the prefix and can refer to written authorization from the park office."
     },
     {
       "id": "ch-b04-permit-n-2-3",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-permit-n-2-3: The evidence span leaves out the antecedent of “there,” which establishes that the permit covers camping near the glacier."
-    },
-    {
-      "id": "ch-b04-seriously-adv-1",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-seriously-adv-1: “Soberly” also fits the sentence and initial-letter clue."
+      "finding": "sweep-2026-12-14-ch-b04-ch-b04-permit-n-2-3: Driving a car across the glacier is an implausible activity to authorize in the camping context."
     },
     {
       "id": "ch-b04-seriously-adv-3",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-seriously-adv-3: The key adds carefulness, which speaking seriously does not imply."
-    },
-    {
-      "id": "ch-b04-wild-adj-1",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-wild-adj-1: “Wild-growing” also fits the prefix and meaning clues."
-    },
-    {
-      "id": "ch-b04-wild-adj-2",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-wild-adj-2: “Wild-growing” also fits the initial-letter and meaning clues."
+      "finding": "sweep-2026-12-14-ch-b04-ch-b04-seriously-adv-3: The Hebrew feedback misleadingly treats being funny as the opposite of speaking seriously, although earnest speech can still be funny."
     },
     {
       "id": "ch-b04-wild-adj-3",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-wild-adj-3: The key says the goats ran, although the evidence only says they moved away quickly."
+      "finding": "sweep-2026-12-14-ch-b04-ch-b04-wild-adj-3: The goats’ small size is an implausible explanation for why the writer calls them wild."
     },
     {
-      "id": "ch-b04-odd-adj-4",
-      "finding": "sweep-2026-12-13-ch-b04-ch-b04-odd-adj-4: “In a way that is not joking” incorrectly makes the manner the subject of “joking.”"
+      "id": "ch-b04-judgment-n-4",
+      "finding": "sweep-2026-12-14-ch-b04-ch-b04-judgment-n-4: The definition of “farmer” also covers ordinary pet owners, and the Hebrew gloss for “identity” uses the malformed phrase “[Hebrew word].”"
     }
   ],
   "source": {

@@ -4,76 +4,76 @@
   "review_status": "passed",
   "excluded_by_review": [
     {
-      "id": "sim-rs-l1-1",
-      "finding": "codex-2026-12-13-bank-v1-1: sim-rs-l1-1-q3: The first distractor removes the causal link and moves the onset of heavy rain to after the group stayed indoors."
-    },
-    {
-      "id": "sim-sc-l2-3",
-      "finding": "codex-2026-12-13-bank-v1-2: sim-sc-l2-3-q1: Both “boring” and “moving” fit. Viewers could leave because they were emotionally overwhelmed."
-    },
-    {
-      "id": "sim-rs-l2-2",
-      "finding": "codex-2026-12-13-bank-v1-3: sim-rs-l2-2-q3: The fourth option changes both time and modality, turning a past arrival into a future possibility."
-    },
-    {
-      "id": "sim-sc-l3-1",
-      "finding": "codex-2026-12-13-bank-v1-4: sim-sc-l3-1-q4: Both “minority” and “majority” fit. “Only a majority” can express disappointment that access fell short of a higher target."
-    },
-    {
-      "id": "sim-rs-l3-2",
-      "finding": "codex-2026-12-13-bank-v1-5: sim-rs-l3-2-q2: The keyed option adds comparisons between cities and rural areas that the stem does not establish."
-    },
-    {
       "id": "sim-sc-l1-1",
-      "finding": "sweep-2026-12-13-bank-v1-sim-sc-l1-1-q1: sim-sc-l1-1-q1: “Made a taxi home” is an implausible distractor for describing how the speakers got home."
+      "finding": "sweep-2026-12-14-bank-v1-sim-sc-l1-1-q1: sim-sc-l1-1-q1: “Kept a taxi home” and “held a taxi home” are implausible ways to describe the ride."
     },
     {
       "id": "sim-sc-l1-2",
-      "finding": "sweep-2026-12-13-bank-v1-sim-sc-l1-2-q1: sim-sc-l1-2-q1: “Sand” and “metal” are implausible distractors because neither can result from a lake freezing."
+      "finding": "sweep-2026-12-14-bank-v1-sim-sc-l1-2-q1: sim-sc-l1-2-q1: The Hebrew feedback incorrectly glosses “steam” as heat."
     },
     {
       "id": "sim-sc-l1-3",
-      "finding": "sweep-2026-12-13-bank-v1-sim-sc-l1-3-q1: sim-sc-l1-3-q1: “Look me the way” is ungrammatical because “look” cannot take those two objects."
+      "finding": "sweep-2026-12-14-bank-v1-sim-sc-l1-3-q1: sim-sc-l1-3-q1: Asking someone to “forget the route to the station on this map” is implausible for a lost speaker seeking directions."
     },
     {
       "id": "sim-rd-l1-1",
-      "finding": "sweep-2026-12-13-bank-v1-sim-rd-l1-1-q1: sim-rd-l1-1-q1: The passage falsely describes every bee other than the queen as a worker, omitting male drones."
+      "finding": "sweep-2026-12-14-bank-v1-sim-rd-l1-1-q1: sim-rd-l1-1-q1: The passage incorrectly says the queen lays all the eggs. Worker honey bees can also lay eggs."
+    },
+    {
+      "id": "sim-rs-l1-1",
+      "finding": "sweep-2026-12-14-bank-v1-sim-rs-l1-1-q1: sim-rs-l1-1-q1: The key assumes every arrival was late and broadens “in the class” to anyone who came to the class."
     },
     {
       "id": "sim-rs-l1-2",
-      "finding": "sweep-2026-12-13-bank-v1-sim-rs-l1-2-q1: sim-rs-l1-2-q1: “She” can refer to Anna or her aunt, while the key specifies that Anna finishes work."
+      "finding": "sweep-2026-12-14-bank-v1-sim-rs-l1-2-q3: sim-rs-l1-2-q3: The distractor claiming that arriving before the film started caused the bus to be late assigns the lateness an implausible cause."
     },
     {
       "id": "sim-sc-l2-1",
-      "finding": "sweep-2026-12-13-bank-v1-sim-sc-l2-1-q1: sim-sc-l2-1-q1: “Borrow our visit” is an implausible verb–object combination in this context."
+      "finding": "sweep-2026-12-14-bank-v1-sim-sc-l2-1-q1: sim-sc-l2-1-q1: “Measure our visit” is implausible, and “shorten our visit” is defensible because the group could both shorten and reschedule it."
     },
     {
       "id": "sim-sc-l2-2",
-      "finding": "sweep-2026-12-13-bank-v1-sim-sc-l2-2-q1: sim-sc-l2-2-q1: “Ingredient” cannot introduce the scientist’s finding in the construction “The scientist’s ingredient was that…”"
+      "finding": "sweep-2026-12-14-bank-v1-sim-sc-l2-2-q2: sim-sc-l2-2-q2: “Celebrate their bags” is an implausible action for tourists responding to a theft warning."
+    },
+    {
+      "id": "sim-sc-l2-3",
+      "finding": "sweep-2026-12-14-bank-v1-sim-sc-l2-3-q2: sim-sc-l2-3-q2: “Works,” “will work,” and “has worked” are incompatible with the completed past endpoint “until he retired.”"
     },
     {
       "id": "sim-rd-l2-1",
-      "finding": "sweep-2026-12-13-bank-v1-sim-rd-l2-1-q1: sim-rd-l2-1-q1: The passage says keepers trimmed the flame by hand, confusing the flame with the wick that needed trimming."
+      "finding": "sweep-2026-12-14-bank-v1-sim-rd-l2-1-q2: sim-rd-l2-1-q2: Keeping the staircase clean is an implausible reason for trimming the lamp wick."
     },
     {
       "id": "sim-rs-l2-1",
-      "finding": "sweep-2026-12-13-bank-v1-sim-rs-l2-1-q1: sim-rs-l2-1-q1: The key says the council is actively deciding, while the stem establishes only that it has yet to decide."
+      "finding": "sweep-2026-12-14-bank-v1-sim-rs-l2-1-q2: sim-rs-l2-1-q2: The key and feedback equate “few” with “hardly any,” which strengthens a small number of complaints to almost none."
+    },
+    {
+      "id": "sim-rs-l2-2",
+      "finding": "sweep-2026-12-14-bank-v1-sim-rs-l2-2-q1: sim-rs-l2-2-q1: The key and Hebrew feedback turn a comparison with a larger hypothetical harvest into a claim of insufficient rain, and the feedback also says the harvest failed to grow."
+    },
+    {
+      "id": "sim-sc-l3-1",
+      "finding": "sweep-2026-12-14-bank-v1-sim-sc-l3-1-q1: sim-sc-l3-1-q1: “Abolished that” and “accompanied that” cannot introduce the content clause in this sentence."
     },
     {
       "id": "sim-sc-l3-2",
-      "finding": "sweep-2026-12-13-bank-v1-sim-sc-l3-2-q1: sim-sc-l3-2-q1: “Intense evidence” is an implausible description of the evidentiary finding that prompted further investigation."
+      "finding": "sweep-2026-12-14-bank-v1-sim-sc-l3-2-q2: sim-sc-l3-2-q2: “Ambition” also fits if the plan’s ambitious scope was an obstacle to unanimous approval."
     },
     {
       "id": "sim-sc-l3-3",
-      "finding": "sweep-2026-12-13-bank-v1-sim-sc-l3-3-q1: sim-sc-l3-3-q1: The stem and Hebrew feedback imply that the new data proved the theory, although the sentence says only that the data supported it."
+      "finding": "sweep-2026-12-14-bank-v1-sim-sc-l3-3-q1: sim-sc-l3-3-q1: “Unfriendly” is an implausible description of a theory whose status changes when experimental data prove it."
     },
     {
       "id": "sim-rd-l3-1",
-      "finding": "sweep-2026-12-13-bank-v1-sim-rd-l3-1-q1: sim-rd-l3-1-q1: The distractor claiming white roofs were invented to protect elderly residents from illness gives an implausible origin for a measure the passage presents as a way to reflect sunlight."
+      "finding": "sweep-2026-12-14-bank-v1-sim-rd-l3-1-q5: sim-rd-l3-1-q5: The key implies a single measure may provide no cooling, although the passage says individual measures cool the air and are insufficient on their own."
     },
     {
       "id": "sim-rs-l3-1",
-      "finding": "sweep-2026-12-13-bank-v1-sim-rs-l3-1-q1: sim-rs-l3-1-q1: The Hebrew explanation says the proposal lacked objectives entirely, while the stem says it lacked clear objectives."
+      "finding": "sweep-2026-12-14-bank-v1-sim-rs-l3-1-q1: sim-rs-l3-1-q1: The key presupposes that the proposal had objectives. The stem also allows for a proposal with no objectives at all."
+    },
+    {
+      "id": "sim-rs-l3-2",
+      "finding": "sweep-2026-12-14-bank-v1-sim-rs-l3-2-q2: sim-rs-l3-2-q2: The Hebrew explanation drops both qualifications, “tend to” and “largely,” making the two transport claims categorical."
     }
   ],
   "sections": [

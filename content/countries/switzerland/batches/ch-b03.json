@@ -5,160 +5,116 @@
   "review_status": "passed",
   "excluded_by_review": [
     {
-      "id": "ch-b03-appearance-n-2",
-      "finding": "codex-2026-12-13-ch-b03-1: The question leaves the sense of “appearance” unspecified, so the early-train arrival is also defensible"
-    },
-    {
-      "id": "ch-b03-consist-v-3",
-      "finding": "codex-2026-12-13-ch-b03-2: The Hebrew explanation reduces “more than two hundred parts” to exactly two hundred"
-    },
-    {
-      "id": "ch-b03-combination-n-3",
-      "finding": "codex-2026-12-13-ch-b03-3: The Hebrew explanation translates “three numbers” as “three digits,” although the lock could use multi-digit numbers"
+      "id": "ch-b03-consist-v-2",
+      "finding": "sweep-2026-12-14-ch-b03-ch-b03-consist-v-2: All three distractors switch from the train to unrelated subjects, so none is a plausible restatement of the note."
     },
     {
       "id": "ch-b03-brand-n-2",
-      "finding": "codex-2026-12-13-ch-b03-4: “Branch,” “bridge,” and “border” are all implausible in the chocolate-brand context"
-    },
-    {
-      "id": "ch-b03-consist-v-2",
-      "finding": "sweep-2026-12-13-ch-b03-ch-b03-consist-v-2: The distractors “consists six old carriages,” “The train consist,” and “consists with six old carriages” are ungrammatical."
-    },
-    {
-      "id": "ch-b03-graduate-v-1",
-      "finding": "sweep-2026-12-13-ch-b03-ch-b03-graduate-v-1: The past-tense cue also allows “had graduated,” but the key accepts only “graduated.”"
-    },
-    {
-      "id": "ch-b03-brand-n-3",
-      "finding": "sweep-2026-12-13-ch-b03-ch-b03-brand-n-3: Tourists manufacturing the watches is an implausible distractor, and the Hebrew feedback claims they did not make any watches when the passage only describes them buying some."
+      "finding": "sweep-2026-12-14-ch-b03-ch-b03-brand-n-2: “Flavour name” is also defensible because the sentence never establishes whether Alpine Star is a brand or a named flavour."
     },
     {
       "id": "ch-b03-moral-adj-2",
-      "finding": "sweep-2026-12-13-ch-b03-ch-b03-moral-adj-2: Checking the weather before leading a walk can also be a moral choice because the guide is responsible for the walkers’ safety."
+      "finding": "sweep-2026-12-14-ch-b03-ch-b03-moral-adj-2: Walking much faster uphill is an implausible distractor in a question about moral choices."
     },
     {
       "id": "ch-b03-moral-adj-3",
-      "finding": "sweep-2026-12-13-ch-b03-ch-b03-moral-adj-3: The Hebrew feedback cites the clerk’s later thanks as grounds for ruling out an earlier request, but both could have happened."
+      "finding": "sweep-2026-12-14-ch-b03-ch-b03-moral-adj-3: Wanting to keep the purse is an implausible reason for handing it in, and the Hebrew feedback confuses nobody seeing her with her knowing that nobody saw her."
     },
     {
-      "id": "ch-b03-insist-v-1",
-      "finding": "sweep-2026-12-13-ch-b03-ch-b03-insist-v-1: “Was insisting” also fits the sentence and the past-tense cue, but the key accepts only “insisted.”"
+      "id": "ch-b03-combination-n-1",
+      "finding": "sweep-2026-12-14-ch-b03-ch-b03-combination-n-1: The accepted answers omit “combo,” which fits both the sentence and the noun clue."
     },
     {
-      "id": "ch-b03-insist-v-2",
-      "finding": "sweep-2026-12-13-ch-b03-ch-b03-insist-v-2: The distractors use ungrammatical constructions, and the Hebrew feedback implies that “insist on” always takes an -ing form even though it can also take a noun phrase."
+      "id": "ch-b03-combination-n-2",
+      "finding": "sweep-2026-12-14-ch-b03-ch-b03-combination-n-2: The no-furniture distractor is implausible because the prompt explicitly describes the room's furniture."
     },
     {
-      "id": "ch-b03-abuse-n-1",
-      "finding": "sweep-2026-12-13-ch-b03-ch-b03-abuse-n-1: The sentence leaves the number unspecified, so both “abuse” and “abuses” are defensible and accepted."
-    },
-    {
-      "id": "ch-b03-abuse-n-2",
-      "finding": "sweep-2026-12-13-ch-b03-ch-b03-abuse-n-2: Moving out of the village is an implausible distractor because it has no connection to the fund or its use."
-    },
-    {
-      "id": "ch-b03-abuse-n-3",
-      "finding": "sweep-2026-12-13-ch-b03-ch-b03-abuse-n-3: The Hebrew feedback claims the villagers did not pay more, but the passage only says they asked the mayor to set a fair price."
+      "id": "ch-b03-combination-n-3",
+      "finding": "sweep-2026-12-14-ch-b03-ch-b03-combination-n-3: Calling the watchmaker is an implausible answer to how the lock is opened because the call itself cannot open it."
     },
     {
       "id": "ch-b03-ice-n-2",
-      "finding": "sweep-2026-12-13-ch-b03-ch-b03-ice-n-2: “Icy” is ungrammatical after “covered with” without a noun, and “an ice” and “ices” are implausible for the frozen water on the path."
+      "finding": "sweep-2026-12-14-ch-b03-ch-b03-ice-n-2: Dust is an implausible distractor for the slippery layer left by freezing rain."
     },
     {
       "id": "ch-b03-principal-adj-3",
-      "finding": "sweep-2026-12-13-ch-b03-ch-b03-principal-adj-3: The Hebrew feedback says only pigeons visit the other squares and drops the passage’s qualifier “most days.”"
+      "finding": "sweep-2026-12-14-ch-b03-ch-b03-principal-adj-3: The Hebrew feedback treats one of the other squares as the quietest, although the passage describes both as quiet without ranking them."
     },
     {
       "id": "ch-b03-master-n-2",
-      "finding": "sweep-2026-12-13-ch-b03-ch-b03-master-n-2: “A rich customer of the shop” is an implausible distractor because it describes a customer instead of a kind of clockmaker."
+      "finding": "sweep-2026-12-14-ch-b03-ch-b03-master-n-2: “A clockmaker who only sells clocks” is an implausible distractor because its ordinary reading describes a retailer."
     },
     {
-      "id": "ch-b03-master-n-3",
-      "finding": "sweep-2026-12-13-ch-b03-ch-b03-master-n-3: The Hebrew feedback says the man repairs every watch in the valley, but the passage says he is capable of repairing any watch there."
+      "id": "ch-b03-definitely-adv-3",
+      "finding": "sweep-2026-12-14-ch-b03-ch-b03-definitely-adv-3: The Hebrew feedback claims Lena rules out an early departure, although her statement establishes only her certainty about the scheduled time."
     },
     {
       "id": "ch-b03-session-n-2",
-      "finding": "sweep-2026-12-13-ch-b03-ch-b03-session-n-2: “Drawing position” and “drawing sensation” are implausible names for the museum’s weekly activity."
+      "finding": "sweep-2026-12-14-ch-b03-ch-b03-session-n-2: “Drawing collection” and “drawing membership” are implausible completions for a weekly meeting that visitors book individually."
     },
     {
       "id": "ch-b03-session-n-3",
-      "finding": "sweep-2026-12-13-ch-b03-ch-b03-session-n-3: The Hebrew feedback translates “watchmakers” as jewelers or goldsmiths."
+      "finding": "sweep-2026-12-14-ch-b03-ch-b03-session-n-3: “Nobody” is implausible when the museum explicitly offers the afternoon session to children."
     },
     {
       "id": "ch-b03-grade-n-2",
-      "finding": "sweep-2026-12-13-ch-b03-ch-b03-grade-n-2: “Grave,” “grain,” and “graph” are all implausible completions for an exam result of ninety out of a hundred."
+      "finding": "sweep-2026-12-14-ch-b03-ch-b03-grade-n-2: “Time” is an implausible completion for a result expressed as a percentage of correctly answered questions."
+    },
+    {
+      "id": "ch-b03-grade-n-3",
+      "finding": "sweep-2026-12-14-ch-b03-ch-b03-grade-n-3: The evidence establishes that Tom led his class in geography but gives no results from other subjects to establish his personal best."
     },
     {
       "id": "ch-b03-nevertheless-adv-2",
-      "finding": "sweep-2026-12-13-ch-b03-ch-b03-nevertheless-adv-2: “Because” cannot stand alone as a sentence connector before the comma in this construction."
+      "finding": "sweep-2026-12-14-ch-b03-ch-b03-nevertheless-adv-2: “For example” is an implausible connector because buying the ticket does not illustrate that it was expensive."
     },
     {
-      "id": "ch-b03-predict-v-3",
-      "finding": "sweep-2026-12-13-ch-b03-ch-b03-predict-v-3: The Hebrew feedback describes someone causing the boat to sink, while the option only says the boat would sink."
+      "id": "ch-b03-nevertheless-adv-3",
+      "finding": "sweep-2026-12-14-ch-b03-ch-b03-nevertheless-adv-3: The Hebrew feedback treats leaving at six as proof that the hikers had not waited for rain to stop, although the passage gives no earlier rain timeline."
     },
     {
       "id": "ch-b03-previously-adv-2",
-      "finding": "sweep-2026-12-13-ch-b03-ch-b03-previously-adv-2: The Hebrew feedback reverses the implication for “nearly a school” and fails to explain that “nearly” does not establish former use."
+      "finding": "sweep-2026-12-14-ch-b03-ch-b03-previously-adv-2: “The café is nearly a school” is an implausible standalone distractor because the sentence provides no context for how it is almost a school."
     },
     {
       "id": "ch-b03-protection-n-2",
-      "finding": "sweep-2026-12-13-ch-b03-ch-b03-protection-n-2: “Projection,” “production,” and “prediction” are all implausible reasons to wear a thick hat against the cold."
+      "finding": "sweep-2026-12-14-ch-b03-ch-b03-protection-n-2: “Identification” and “communication” are implausible distractors for what a thick hat provides against the cold."
     },
     {
       "id": "ch-b03-protection-n-3",
-      "finding": "sweep-2026-12-13-ch-b03-ch-b03-protection-n-3: “Complete warmth from the cold” is an unnatural distractor, and the Hebrew feedback adds that the travellers brought the bread, which the passage does not say."
+      "finding": "sweep-2026-12-14-ch-b03-ch-b03-protection-n-3: A clear path and food and drink are implausible things for the roadside wall to provide in this passage."
     },
     {
       "id": "ch-b03-rent-v-2",
-      "finding": "sweep-2026-12-13-ch-b03-ch-b03-rent-v-2: “She sold a boat for the day” is an implausible distractor because an ordinary sale does not expire at the end of the day."
-    },
-    {
-      "id": "ch-b03-rent-v-3",
-      "finding": "sweep-2026-12-13-ch-b03-ch-b03-rent-v-3: The Hebrew feedback says the shop took back the equipment, but the passage only says the owner promised to take it back."
-    },
-    {
-      "id": "ch-b03-shot-n-2",
-      "finding": "sweep-2026-12-13-ch-b03-ch-b03-shot-n-2: An injection and a glass of liquor are implausible readings of “the perfect shot of the glacier.”"
+      "finding": "sweep-2026-12-14-ch-b03-ch-b03-rent-v-2: The Hebrew feedback changes reserving a boat into reserving a place and implies that no payment for use was made, although the option only rules out payment at booking."
     },
     {
       "id": "ch-b03-shot-n-3",
-      "finding": "sweep-2026-12-13-ch-b03-ch-b03-shot-n-3: The Hebrew feedback rules out Nina going home or visiting her grandmother, although the passage only says she sent the photograph that evening."
+      "finding": "sweep-2026-12-14-ch-b03-ch-b03-shot-n-3: The Hebrew feedback treats Nina's already having a camera as evidence that she did not buy one at six."
     },
     {
       "id": "ch-b03-shot-n-2-2",
-      "finding": "sweep-2026-12-13-ch-b03-ch-b03-shot-n-2-2: “Have another shot tomorrow” can also mean get another injection if missing the train prevented her from reaching an appointment."
+      "finding": "sweep-2026-12-14-ch-b03-ch-b03-shot-n-2-2: Asking for money back is an implausible distractor because the failed climb involves no transaction."
     },
     {
-      "id": "ch-b03-appearance-n-3",
-      "finding": "sweep-2026-12-13-ch-b03-ch-b03-appearance-n-3: The Hebrew feedback treats the inn’s worn exterior as proof that it was neither grand nor clean outside, which the passage does not establish."
+      "id": "ch-b03-shot-n-2-3",
+      "finding": "sweep-2026-12-14-ch-b03-ch-b03-shot-n-2-3: The Hebrew feedback says the boat was not cancelled, confusing the vessel with the sailing."
     },
     {
-      "id": "ch-b03-reasonable-adj-2",
-      "finding": "sweep-2026-12-13-ch-b03-ch-b03-reasonable-adj-2: The claim that any price a café chooses is automatically fair is an implausible distractor."
+      "id": "ch-b03-principal-n-2-3",
+      "finding": "sweep-2026-12-14-ch-b03-ch-b03-principal-n-2-3: Repairing the hikers' vehicle is an implausible distractor in a passage where the principal offers stranded hikers shelter and no vehicle is mentioned."
     },
     {
-      "id": "ch-b03-reasonable-adj-3",
-      "finding": "sweep-2026-12-13-ch-b03-ch-b03-reasonable-adj-3: “It was free” is an implausible distractor when the passage explicitly gives the price as two hundred francs."
-    },
-    {
-      "id": "ch-b03-principal-n-2-2",
-      "finding": "sweep-2026-12-13-ch-b03-ch-b03-principal-n-2-2: An afternoon visitor and a driver are implausible distractors for the person who leads a school."
+      "id": "ch-b03-rent-n-2-2",
+      "finding": "sweep-2026-12-14-ch-b03-ch-b03-rent-n-2-2: A tax charged to every visitor is an implausible distractor for a payment due on the first of each month."
     },
     {
       "id": "ch-b03-rent-n-2-3",
-      "finding": "sweep-2026-12-13-ch-b03-ch-b03-rent-n-2-3: A separate heating bill every day is an implausible distractor for a regular payment on the flat."
+      "finding": "sweep-2026-12-14-ch-b03-ch-b03-rent-n-2-3: The evidence span states the rent amount but omits the sentence confirming that Lea actually paid it each month."
     },
     {
       "id": "ch-b03-appearance-n-2-2",
-      "finding": "sweep-2026-12-13-ch-b03-ch-b03-appearance-n-2-2: Secretly watching from home is an implausible interpretation of making an appearance at a festival."
-    },
-    {
-      "id": "ch-b03-appearance-n-2-3",
-      "finding": "sweep-2026-12-13-ch-b03-ch-b03-appearance-n-2-3: The Hebrew feedback claims the other musicians did not stop performing, which the passage does not establish."
-    },
-    {
-      "id": "ch-b03-consist-v-4",
-      "finding": "sweep-2026-12-13-ch-b03-ch-b03-consist-v-4: The Hebrew gloss also defines “consist of” as “be based on parts,” which confuses what something is made of with what it is based on."
+      "finding": "sweep-2026-12-14-ch-b03-ch-b03-appearance-n-2-2: Describing another person's face and lending a costume are implausible interpretations of making an appearance at a festival."
     }
   ],
   "source": {

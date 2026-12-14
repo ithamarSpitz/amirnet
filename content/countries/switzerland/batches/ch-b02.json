@@ -5,88 +5,52 @@
   "review_status": "passed",
   "excluded_by_review": [
     {
-      "id": "ch-b02-concentrate-v-1",
-      "finding": "codex-2026-12-13-ch-b02-1: The Hebrew feedback claims the writer is holding the book, which the prompt never establishes"
-    },
-    {
-      "id": "ch-b02-friendly-adj-1",
-      "finding": "codex-2026-12-13-ch-b02-2: The Hebrew feedback mistranslates “strange” as “foreign” or “unfamiliar” and wrongly calls “strange and silent” the opposite of “friendly”"
-    },
-    {
-      "id": "ch-b02-investigate-v-1",
-      "finding": "codex-2026-12-13-ch-b02-3: The keyed option says the guard wanted to find out what caused the bell, when he wanted to find out why it rang"
-    },
-    {
       "id": "ch-b02-label-n-1",
-      "finding": "codex-2026-12-13-ch-b02-4: The distractors describe providing a view, shade, or power, none of which is a plausible function of a label as the brief requires"
-    },
-    {
-      "id": "ch-b02-root-n-1",
-      "finding": "codex-2026-12-13-ch-b02-5: The batch omits the common second sense of “root” as an underlying cause or origin"
-    },
-    {
-      "id": "ch-b02-amaze-v-1",
-      "finding": "sweep-2026-12-13-ch-b02-ch-b02-amaze-v-1: The key and Hebrew feedback make admiration part of the answer, although “amazed” can express extreme surprise alone."
-    },
-    {
-      "id": "ch-b02-device-n-1",
-      "finding": "sweep-2026-12-13-ch-b02-ch-b02-device-n-1: The Hebrew feedback describes a clock located in three cities, misreading the distractor about a device that tells the time for three cities."
-    },
-    {
-      "id": "ch-b02-device-n-2",
-      "finding": "sweep-2026-12-13-ch-b02-ch-b02-device-n-2: The definition misleadingly limits devices to one job and uses a phone, which can serve many functions, as its example."
-    },
-    {
-      "id": "ch-b02-forest-n-3",
-      "finding": "sweep-2026-12-13-ch-b02-ch-b02-forest-n-3: The key accepts “forests,” which conflicts with the singular clue “a large area of trees.”"
+      "finding": "sweep-2026-12-14-ch-b02-ch-b02-label-n-1: Instructions for repairing the glass jar are an implausible distractor for a honey label."
     },
     {
       "id": "ch-b02-factory-n-1",
-      "finding": "sweep-2026-12-13-ch-b02-ch-b02-factory-n-1: The Hebrew feedback gives the workforce as exactly 200 when the passage says over 200, and the manager-only production distractor is implausible for a factory of this scale."
-    },
-    {
-      "id": "ch-b02-expense-n-1",
-      "finding": "sweep-2026-12-13-ch-b02-ch-b02-expense-n-1: The key defines an expense as money that must be spent, but the travellers avoid the hotel expense by sleeping in a hut."
+      "finding": "sweep-2026-12-14-ch-b02-ch-b02-factory-n-1: The passage describes past production, but the key uses the present tense and the Hebrew feedback claims the factory is still operating."
     },
     {
       "id": "ch-b02-channel-n-1",
-      "finding": "sweep-2026-12-13-ch-b02-ch-b02-channel-n-1: The Hebrew feedback claims that changing channels cannot change the map, even though switching channels can change the map displayed on TV."
-    },
-    {
-      "id": "ch-b02-channel-n-3",
-      "finding": "sweep-2026-12-13-ch-b02-ch-b02-channel-n-3: The key accepts “channels,” which conflicts with the singular clue “a television station.”"
+      "finding": "sweep-2026-12-14-ch-b02-ch-b02-channel-n-1: Changing a planned train is an implausible way to watch the hotel weather forecast."
     },
     {
       "id": "ch-b02-channel-n-2-1",
-      "finding": "sweep-2026-12-13-ch-b02-ch-b02-channel-n-2-1: “Rain from the lake” is an implausible direct source of water, and “Buckets carried by workers” names containers instead of their contents."
+      "finding": "sweep-2026-12-14-ch-b02-ch-b02-channel-n-2-1: Workers’ buckets are an implausible source for filling the canal, and the shared Hebrew gloss uses a singular verb with the plural subject [Hebrew word]."
     },
     {
-      "id": "ch-b02-resident-n-1",
-      "finding": "sweep-2026-12-13-ch-b02-ch-b02-resident-n-1: The Hebrew feedback attributes the festival’s organization to the residents, while the passage only says they welcome visitors with it."
+      "id": "ch-b02-channel-n-2-2",
+      "finding": "sweep-2026-12-14-ch-b02-ch-b02-channel-n-2-2: The Hebrew gloss uses the singular [Hebrew word] with the plural subject [Hebrew word]."
     },
     {
-      "id": "ch-b02-provision-n-2-1",
-      "finding": "sweep-2026-12-13-ch-b02-ch-b02-provision-n-2-1: A spoken greeting is an implausible interpretation of a rental agreement term that requires guests to close the gate."
+      "id": "ch-b02-channel-n-2-3",
+      "finding": "sweep-2026-12-14-ch-b02-ch-b02-channel-n-2-3: The Hebrew gloss uses the singular [Hebrew word] with the plural subject [Hebrew word]."
     },
     {
-      "id": "ch-b02-plenty-n-1",
-      "finding": "sweep-2026-12-13-ch-b02-ch-b02-plenty-n-1: “Too old to eat” describes condition rather than quantity, and “exactly one” is incompatible with the mass noun “bread” in this sentence."
+      "id": "ch-b02-investigate-v-1",
+      "finding": "sweep-2026-12-14-ch-b02-ch-b02-investigate-v-1: The evidence span omits the bell, so it fails to establish what the guard wanted to investigate."
     },
     {
-      "id": "ch-b02-entirely-adv-1",
-      "finding": "sweep-2026-12-13-ch-b02-ch-b02-entirely-adv-1: The Hebrew feedback conflates light snow coverage with incomplete coverage, even though a thin layer can cover the entire village."
+      "id": "ch-b02-typical-adj-1",
+      "finding": "sweep-2026-12-14-ch-b02-ch-b02-typical-adj-1: The Hebrew explanation uses the malformed phrase [Hebrew word] for “like most days of that kind.”"
     },
     {
-      "id": "ch-b02-strongly-adv-1",
-      "finding": "sweep-2026-12-13-ch-b02-ch-b02-strongly-adv-1: The Hebrew feedback treats the guide’s emphatic advice as a warning without any stated danger or consequence."
+      "id": "ch-b02-friendly-adj-1",
+      "finding": "sweep-2026-12-14-ch-b02-ch-b02-friendly-adj-1: The Hebrew feedback for “Old and tired” and “Rude and unpleasant” uses singular predicates with unmarked plural subjects."
     },
     {
-      "id": "ch-b02-bridge-n-1",
-      "finding": "sweep-2026-12-13-ch-b02-ch-b02-bridge-n-1: Hiding the bridge from visitors is an implausible purpose for its roof, and the Hebrew feedback invents the detail that the bridge is shown to visitors."
+      "id": "ch-b02-provision-n-1",
+      "finding": "sweep-2026-12-14-ch-b02-ch-b02-provision-n-1: The distractor that a remote mountain hut grows all its own food is implausible."
     },
     {
-      "id": "ch-b02-amaze-v-4",
-      "finding": "sweep-2026-12-13-ch-b02-ch-b02-amaze-v-4: The matching definition misleadingly restricts a device to a small machine designed for a single job."
+      "id": "ch-b02-concentrate-v-1",
+      "finding": "sweep-2026-12-14-ch-b02-ch-b02-concentrate-v-1: The keyed phrase “keep attention on the book” is unidiomatic without a possessive, such as “keep their attention on the book.”"
+    },
+    {
+      "id": "ch-b02-channel-n-4",
+      "finding": "sweep-2026-12-14-ch-b02-ch-b02-channel-n-4: The Hebrew match for the waterway sense uses the singular [Hebrew word] with the plural subject [Hebrew word]."
     }
   ],
   "source": {

@@ -206,3 +206,29 @@ so the simulation reports none available. Gate re-checks: S6 drafts SQL PASS (17
 - s6-sql: [minor] src/db/drafts.test.ts:148: exact-expiry test converts a microsecond timestamp through a JavaScript Date and can flake.
 - content coverage (DEC-32, no item excluded): ch-b01 second senses of hire, tie, division, literature; ch-b03 graduate (degree holder), moral (lesson), grade (school year); ch-b05 association (connection).
 - known limits: a sense with three families may lack a fresh family for a second delayed check; the country gate during a partial rollout; tasks of a withdrawn batch show "missing".
+
+## Sprint 07c and the second uncapped sweep (2026-12-14)
+
+07c fixed the held-back items (Codex implemented, Cursor `auto` reviewed; T2 reviewed by
+Claude). After Codex's 5-hour quota ran out mid-run the harness let Cursor review its own
+work (T2, T4, T7, T6); the run was stopped before merging, T4/T6/T7 failed a Codex
+re-review, were retried with the findings in their briefs, and passed a cross-provider
+review. Merged at c865522.
+
+A second uncapped Codex sweep then checked every item of every unit (all counts complete).
+Each unit's `excluded_by_review` is now exactly what this sweep flagged
+(`sweep-2026-12-14-*` ids).
+
+| Unit | Excluded before | Excluded now | Returned | Newly flagged |
+|---|---|---|---|---|
+| ch-b01 | 37 | 35 | 16 | 14 |
+| ch-b02 | 21 | 12 | 14 | 5 |
+| ch-b03 | 39 | 28 | 19 | 8 |
+| ch-b04 | 48 | 31 | 29 | 12 |
+| ch-b05 | 29 | 27 | 18 | 16 |
+| ch-b06 | 73 | 55 | 29 | 11 |
+| bank-v1 | 18 sections | 18 sections | 0 | 0 |
+
+Shown now: 41 senses, 119 exercises, 54 stations (was 33 / 88 / 39); the simulation still
+has no section. "Newly flagged" items passed the 2026-12-13 sweep: Codex sweeps are not
+deterministic, so each sweep is a sample, not a proof.

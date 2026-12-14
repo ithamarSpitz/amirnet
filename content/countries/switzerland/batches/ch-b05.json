@@ -5,120 +5,112 @@
   "review_status": "passed",
   "excluded_by_review": [
     {
-      "id": "ch-b05-celebrate-v-1",
-      "finding": "codex-2026-12-13-ch-b05-1: Both “celebrate” and “celebrated” fit because “every year” allows a present or past habit"
-    },
-    {
-      "id": "ch-b05-expectation-n-1",
-      "finding": "codex-2026-12-13-ch-b05-2: Both “expectation” and “expectations” fit and are accepted, violating the one-natural-answer rule"
-    },
-    {
-      "id": "ch-b05-sexual-adj-2",
-      "finding": "codex-2026-12-13-ch-b05-3: The evidence describes pollen reaching the female part of a flower but never explains the joining of cells asserted by the keyed answer"
-    },
-    {
-      "id": "ch-b05-tea-n-2",
-      "finding": "codex-2026-12-13-ch-b05-5: Shoes, a map, and a ticket are implausible distractors for something to which a person adds milk and sugar"
-    },
-    {
-      "id": "ch-b05-empty-adj-1",
-      "finding": "sweep-2026-12-13-ch-b05-ch-b05-empty-adj-1: The clue gives the occupancy of one carriage and draws a conclusion about the entire train."
-    },
-    {
       "id": "ch-b05-empty-adj-2",
-      "finding": "sweep-2026-12-13-ch-b05-ch-b05-empty-adj-2: Table size and waiter friendliness are implausible clues to café occupancy."
+      "finding": "sweep-2026-12-14-ch-b05-ch-b05-empty-adj-2: The Hebrew feedback assumes customers waiting for a table are inside, although they could be waiting outside an empty café."
     },
     {
-      "id": "ch-b05-commission-n-2-1",
-      "finding": "sweep-2026-12-13-ch-b05-ch-b05-commission-n-2-1: The clue defines commission as extra pay, although commission can be the seller’s entire compensation."
+      "id": "ch-b05-commission-n-2",
+      "finding": "sweep-2026-12-14-ch-b05-ch-b05-commission-n-2: A kind of rope and a lone bridge guide are implausible interpretations of a commission described as having five members."
     },
     {
-      "id": "ch-b05-commission-n-2-2",
-      "finding": "sweep-2026-12-13-ch-b05-ch-b05-commission-n-2-2: The key assumes a constant commission per ticket, and walking faster is an implausible distractor."
+      "id": "ch-b05-unique-adj-1",
+      "finding": "sweep-2026-12-14-ch-b05-ch-b05-unique-adj-1: “Unparalleled” also starts with u and fits a bridge with no counterpart anywhere in the world."
     },
     {
       "id": "ch-b05-unique-adj-2",
-      "finding": "sweep-2026-12-13-ch-b05-ch-b05-unique-adj-2: The keyed sentence establishes uniqueness within one country, while the Hebrew feedback claims unrestricted uniqueness."
+      "finding": "sweep-2026-12-14-ch-b05-ch-b05-unique-adj-2: The Hebrew feedback changes “clocks like this one” to “identical clocks” and “the cheapest” to “cheaper.”"
     },
     {
-      "id": "ch-b05-association-n-1",
-      "finding": "sweep-2026-12-13-ch-b05-ch-b05-association-n-1: “Alliance” also fits the sentence and the clue for an organized group with a shared interest."
+      "id": "ch-b05-association-n-2",
+      "finding": "sweep-2026-12-14-ch-b05-ch-b05-association-n-2: A kind of pier is an implausible distractor for an association that collects dues and repairs the pier."
+    },
+    {
+      "id": "ch-b05-instrument-n-1",
+      "finding": "sweep-2026-12-14-ch-b05-ch-b05-instrument-n-1: The Hebrew gloss implies that an instrument must be delicate, although the clue covers measuring devices generally."
     },
     {
       "id": "ch-b05-instrument-n-2",
-      "finding": "sweep-2026-12-13-ch-b05-ch-b05-instrument-n-2: A mountain path and a person who gives advice are implausible options for something mounted on a wall that displays a height."
+      "finding": "sweep-2026-12-14-ch-b05-ch-b05-instrument-n-2: The calendar, timetable, and photograph are implausible sources for the stated height reading, and the Hebrew gloss misleadingly implies that instruments must be delicate."
+    },
+    {
+      "id": "ch-b05-instrument-n-2-2",
+      "finding": "sweep-2026-12-14-ch-b05-ch-b05-instrument-n-2-2: A meeting room is an implausible meaning for “instrument” in a passage about families owning objects used to play music."
     },
     {
       "id": "ch-b05-instrument-n-2-3",
-      "finding": "sweep-2026-12-13-ch-b05-ch-b05-instrument-n-2-3: A foreign language and a winter sport are implausible categories for a piano or flute."
+      "finding": "sweep-2026-12-14-ch-b05-ch-b05-instrument-n-2-3: A case for carrying music books is an implausible category for a piano or flute that a child learns to play."
     },
     {
-      "id": "ch-b05-practical-adj-1",
-      "finding": "sweep-2026-12-13-ch-b05-ch-b05-practical-adj-1: “Practicable” also fits the sentence and can describe advice that can be put into practice."
+      "id": "ch-b05-investor-n-2",
+      "finding": "sweep-2026-12-14-ch-b05-ch-b05-investor-n-2: The highlighted evidence refers to the recipient of the money only as “it,” with the factory named outside the span."
     },
     {
       "id": "ch-b05-practical-adj-2",
-      "finding": "sweep-2026-12-13-ch-b05-ch-b05-practical-adj-2: Remembering that mountains are beautiful and reading a long poem are implausible distractors for practical hiking advice."
+      "finding": "sweep-2026-12-14-ch-b05-ch-b05-practical-adj-2: Leaving drinking water behind and deliberately wearing smooth-soled shoes on wet rocks are implausible candidates for practical hiking advice."
     },
     {
-      "id": "ch-b05-tea-n-1",
-      "finding": "sweep-2026-12-13-ch-b05-ch-b05-tea-n-1: “Tisane” also fits the initial-letter clue and can be a hot drink made from dried leaves."
+      "id": "ch-b05-lovely-adj-1",
+      "finding": "sweep-2026-12-14-ch-b05-ch-b05-lovely-adj-1: The informal British adjective “lush” also starts with l and can describe a very enjoyable evening."
     },
     {
-      "id": "ch-b05-soft-adj-1",
-      "finding": "sweep-2026-12-13-ch-b05-ch-b05-soft-adj-1: “Squishy” also fits the initial-letter clue and naturally describes a soft pillow."
+      "id": "ch-b05-row-n-1",
+      "finding": "sweep-2026-12-14-ch-b05-ch-b05-row-n-1: “Rank” also starts with r and can mean a line of seats, so it fits the stated clue."
     },
     {
-      "id": "ch-b05-lock-n-2",
-      "finding": "sweep-2026-12-13-ch-b05-ch-b05-lock-n-2: An umbrella and a map are implausible options for opening a lock."
+      "id": "ch-b05-youth-n-2",
+      "finding": "sweep-2026-12-14-ch-b05-ch-b05-youth-n-2: The Hebrew feedback says the writer travelled by train at eighty, but the passage gives eighty as her age when she wrote the journal."
     },
     {
-      "id": "ch-b05-lock-v-1",
-      "finding": "sweep-2026-12-13-ch-b05-ch-b05-lock-v-1: The clue defines locking as closing, although a door can already be closed when it is locked."
+      "id": "ch-b05-lock-n-1",
+      "finding": "sweep-2026-12-14-ch-b05-ch-b05-lock-n-1: The clue defines a lock as requiring a key, although combination locks also secure doors."
     },
     {
       "id": "ch-b05-lock-v-2",
-      "finding": "sweep-2026-12-13-ch-b05-ch-b05-lock-v-2: The key and Hebrew feedback assume the guide closed the door and that reopening it requires a key, neither of which follows from “locked.”"
-    },
-    {
-      "id": "ch-b05-fuel-n-1",
-      "finding": "sweep-2026-12-13-ch-b05-ch-b05-fuel-n-1: The English clue says fuel makes a fire “work,” and the Hebrew gloss likewise describes fuel as operating a fire."
+      "finding": "sweep-2026-12-14-ch-b05-ch-b05-lock-v-2: Checking the door’s material and removing its handle are implausible interpretations of turning a key to lock it."
     },
     {
       "id": "ch-b05-fuel-n-2",
-      "finding": "sweep-2026-12-13-ch-b05-ch-b05-fuel-n-2: The Hebrew gloss misleadingly describes fuel as operating a fire."
+      "finding": "sweep-2026-12-14-ch-b05-ch-b05-fuel-n-2: Cold winter air is an implausible candidate for stove fuel."
+    },
+    {
+      "id": "ch-b05-expectation-n-2",
+      "finding": "sweep-2026-12-14-ch-b05-ch-b05-expectation-n-2: Having little money is an implausible paraphrase of expecting an unimpressive glacier."
     },
     {
       "id": "ch-b05-employment-n-2",
-      "finding": "sweep-2026-12-13-ch-b05-ch-b05-employment-n-2: The hotel’s paint, view, and distance from the station are implausible distractors for a question about employment."
+      "finding": "sweep-2026-12-14-ch-b05-ch-b05-employment-n-2: A tour group meeting in the lobby is an implausible example of paid hotel work."
     },
     {
-      "id": "ch-b05-breath-n-1",
-      "finding": "sweep-2026-12-13-ch-b05-ch-b05-breath-n-1: The Hebrew gloss uses the plural verb form “[Hebrew word]” with the singular noun “[Hebrew word].”"
+      "id": "ch-b05-celebrate-v-2",
+      "finding": "sweep-2026-12-14-ch-b05-ch-b05-celebrate-v-2: Cancelling and delaying the opening are implausible purposes for festivities held when the line has already opened."
     },
     {
-      "id": "ch-b05-breath-n-2",
-      "finding": "sweep-2026-12-13-ch-b05-ch-b05-breath-n-2: The evidence span omits the sentence establishing that the path was steep, and the Hebrew gloss has a singular–plural agreement error."
+      "id": "ch-b05-shoulder-n-2",
+      "finding": "sweep-2026-12-14-ch-b05-ch-b05-shoulder-n-2: The fingertip and the area behind the ear are implausible shoulder locations."
     },
     {
-      "id": "ch-b05-increasingly-adv-1",
-      "finding": "sweep-2026-12-13-ch-b05-ch-b05-increasingly-adv-1: “Incrementally” also fits the initial-letter clue and can describe popularity growing in stages each summer."
+      "id": "ch-b05-increasingly-adv-2",
+      "finding": "sweep-2026-12-14-ch-b05-ch-b05-increasingly-adv-2: Warmth limited to nighttime is an implausible interpretation of a change toward warmer weather."
     },
     {
-      "id": "ch-b05-commission-n-2-3",
-      "finding": "sweep-2026-12-13-ch-b05-ch-b05-commission-n-2-3: The Hebrew gloss for fuel misleadingly describes it as operating a fire."
+      "id": "ch-b05-commission-n-3",
+      "finding": "sweep-2026-12-14-ch-b05-ch-b05-commission-n-3: The Hebrew gloss describes the instrument itself as delicate, while the English pair describes the work as delicate."
     },
     {
-      "id": "ch-b05-row-v-3",
-      "finding": "sweep-2026-12-13-ch-b05-ch-b05-row-v-3: The English clue for “lock” confuses closing a door with securing it, and the Hebrew gloss for “breath” has a singular–plural agreement error."
+      "id": "ch-b05-tea-n-3",
+      "finding": "sweep-2026-12-14-ch-b05-ch-b05-tea-n-3: “A fastening that needs a key” misleadingly excludes keyless locks."
     },
     {
       "id": "ch-b05-sexual-adj-1",
-      "finding": "sweep-2026-12-13-ch-b05-ch-b05-sexual-adj-1: The clue “made when” describes a product of cell fusion and misdefines the adjective as used in “sexual reproduction.”"
+      "finding": "sweep-2026-12-14-ch-b05-ch-b05-sexual-adj-1: “Syngamic” also starts with s and describes reproduction involving the fusion of male and female gametes."
+    },
+    {
+      "id": "ch-b05-sexual-adj-2",
+      "finding": "sweep-2026-12-14-ch-b05-ch-b05-sexual-adj-2: All three distractors describe activities unrelated to producing new plants."
     },
     {
       "id": "ch-b05-sexual-adj-3",
-      "finding": "sweep-2026-12-13-ch-b05-ch-b05-sexual-adj-3: The stem conflates fertilization with sexual reproduction and skips the development from fertilized ovule to seed. All three distractors are implausible."
+      "finding": "sweep-2026-12-14-ch-b05-ch-b05-sexual-adj-3: The Hebrew feedback misstates what develops from plant parts in vegetative reproduction by attributing that development to the process itself."
     }
   ],
   "source": {
