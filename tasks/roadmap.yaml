@@ -296,3 +296,34 @@ sprints:
         file: tasks/sprint-07b-review-fixes/07-fix-bank-v1.md
         stage: 1
         depends_on: []
+  sprint-07c-exclusion-fixes:
+    name: Exclusion fixes - every item held back by the DEC-32 review (6 batches, bank-v1)
+    tasks:
+      S07C-T1:
+        file: tasks/sprint-07c-exclusion-fixes/01-fix-ch-b01.md
+        stage: 1
+        depends_on: []
+      S07C-T2:
+        file: tasks/sprint-07c-exclusion-fixes/02-fix-ch-b02.md
+        stage: 1
+        depends_on: []
+      S07C-T3:
+        file: tasks/sprint-07c-exclusion-fixes/03-fix-ch-b03.md
+        stage: 1
+        depends_on: []
+      S07C-T4:
+        file: tasks/sprint-07c-exclusion-fixes/04-fix-ch-b04.md
+        stage: 1
+        depends_on: []
+      S07C-T5:
+        file: tasks/sprint-07c-exclusion-fixes/05-fix-ch-b05.md
+        stage: 1
+        depends_on: []
+      S07C-T6:
+        file: tasks/sprint-07c-exclusion-fixes/06-fix-ch-b06.md
+        stage: 1
+        depends_on: []
+      S07C-T7:
+        file: tasks/sprint-07c-exclusion-fixes/07-fix-bank-v1.md
+        stage: 1
+        depends_on: []
