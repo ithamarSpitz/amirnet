@@ -390,7 +390,8 @@
       "lemma": "authority",
       "status": "included",
       "senseIds": [
-        "authority-n"
+        "authority-n",
+        "authority-n-2"
       ]
     },
     {
@@ -713,7 +714,8 @@
       "lemma": "identification",
       "status": "included",
       "senseIds": [
-        "identification-n"
+        "identification-n",
+        "identification-n-2"
       ]
     },
     {
@@ -804,7 +806,13 @@
       "id": "authority-n",
       "lemma": "authority",
       "pos": "noun",
-      "example": "The local authority closed the pass because of snow."
+      "example": "The cantonal authority is responsible for safety on public paths."
+    },
+    {
+      "id": "authority-n-2",
+      "lemma": "authority",
+      "pos": "noun",
+      "example": "The ranger has the authority to close the road when conditions are dangerous."
     },
     {
       "id": "graph-n",
@@ -936,7 +944,13 @@
       "id": "identification-n",
       "lemma": "identification",
       "pos": "noun",
-      "example": "Please show identification at the border."
+      "example": "The receptionist asked to see identification, such as a passport or an ID card."
+    },
+    {
+      "id": "identification-n-2",
+      "lemma": "identification",
+      "pos": "noun",
+      "example": "Early identification of avalanche risk factors can prevent accidents."
     },
     {
       "id": "partial-adj",
@@ -1008,7 +1022,7 @@
         "repertoire",
         "souvenir",
         "platform",
-        "ticket"
+        "register"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -1081,12 +1095,12 @@
       "template": "cafe",
       "kind": "choice",
       "passage": null,
-      "prompt": "To ___ a hiking permit, visitors must fill in a form at the village office.",
+      "prompt": "To ___ their first hiking permit, visitors must fill in a form at the village office.",
       "options": [
         "avoid",
         "obtain",
         "delay",
-        "praise"
+        "renew"
       ],
       "correctIndex": 1,
       "evidence": null
@@ -1164,7 +1178,7 @@
         "collection",
         "invention",
         "distribution",
-        "decision"
+        "density"
       ],
       "correctIndex": 2,
       "evidence": null
@@ -1191,7 +1205,7 @@
         "There were no factories in the east.",
         "The map had been drawn by hand.",
         "The factories were all close to the museum.",
-        "The factories were spread unevenly across the country."
+        "The factories were spread unevenly between east and west."
       ],
       "correctIndex": 3,
       "evidence": {
@@ -1239,8 +1253,8 @@
       "passage": null,
       "prompt": "The watchmaker said that the key ___ of a good watch are accuracy, size and strength.",
       "options": [
-        "passengers",
-        "pastures",
+        "promises",
+        "patterns",
         "parcels",
         "parameters"
       ],
@@ -1264,7 +1278,7 @@
       "template": "archive",
       "kind": "choice",
       "passage": "The guide set three parameters for the day's walk: it had to be under ten kilometres, finish before dark, and avoid the steep ridge. Anna checked the map. Only one path fitted all three limits.",
-      "prompt": "What was true of the path Anna chose?",
+      "prompt": "What was true of the only path that fitted the guide's parameters?",
       "options": [
         "It met all of the guide's conditions.",
         "It was the steepest route.",
@@ -1318,7 +1332,7 @@
       "prompt": "Weather is an important ___ of travel in the Alps, but not the only one.",
       "options": [
         "aspect",
-        "argument",
+        "article",
         "anchor",
         "accident"
       ],
@@ -1474,9 +1488,9 @@
       "prompt": "The new tunnel had a huge ___ on the village: more visitors came, and the old inn grew busy.",
       "options": [
         "insurance",
-        "island",
+        "impression",
         "impact",
-        "instrument"
+        "import"
       ],
       "correctIndex": 2,
       "evidence": null
@@ -1497,7 +1511,7 @@
       "skill": "reading",
       "template": "archive",
       "kind": "choice",
-      "passage": "In 1890 the railway reached the village of Andermatt. Before that, the journey from the lake took two days. The railway had a great impact on trade, because farmers could sell cheese in the city within hours. Soon the village doubled in size.",
+      "passage": "In 1890 the railway reached the village of Andermatt. Before that, the journey from the lake took two days. The railway had a great impact on trade: farmers could sell cheese in the city within hours, and trade grew quickly. Soon the village doubled in size.",
       "prompt": "How did the railway change life in the village?",
       "options": [
         "It made the journey to the lake longer.",
@@ -1508,7 +1522,7 @@
       "correctIndex": 3,
       "evidence": {
         "start": 108,
-        "end": 208
+        "end": 224
       }
     },
     {
@@ -1552,7 +1566,7 @@
       "prompt": "Repairing watches is Herr Keller's ___, but he knows nothing about boats.",
       "options": [
         "dozen",
-        "dealer",
+        "diary",
         "delay",
         "domain"
       ],
@@ -1579,7 +1593,7 @@
       "prompt": "What does the watchmaker mean?",
       "options": [
         "Measuring time is the area he knows best.",
-        "He owns the whole village.",
+        "He prefers trains to clocks.",
         "He is always late.",
         "He dislikes watches."
       ],
@@ -1627,10 +1641,10 @@
       "template": "cafe",
       "kind": "choice",
       "passage": null,
-      "prompt": "A small Lucerne company decided to ___ the traveller's letters as a book.",
+      "prompt": "After it had finished preparing the traveller's letters, a small Lucerne company decided to ___ them as a book for public sale.",
       "options": [
         "publish",
-        "pretend",
+        "prepare",
         "punish",
         "polish"
       ],
@@ -1683,7 +1697,7 @@
       "skill": "vocabulary",
       "template": "word_factory",
       "kind": "typed",
-      "prompt": "On the map, a red cross is used to ___ a mountain hut. (to be a sign of something) Starts with \"d\".",
+      "prompt": "On the map, a red cross is used to ___ a mountain hut: the symbol means “hut” by itself, without naming it. (to be a sign of / stand for something) Starts with \"d\" and has six letters.",
       "acceptedAnswers": [
         "denote"
       ]
@@ -1707,9 +1721,9 @@
       "passage": null,
       "prompt": "On the trail map, a small triangle ___ a mountain peak.",
       "options": [
-        "defeats",
+        "declares",
         "denotes",
-        "deserves",
+        "describes",
         "divides"
       ],
       "correctIndex": 1,
@@ -1749,7 +1763,8 @@
       "id": "ch-b06-authority-n-1",
       "version": 1,
       "senseIds": [
-        "authority-n"
+        "authority-n",
+        "authority-n-2"
       ],
       "licence": {
         "source": "amirnet-original",
@@ -1761,17 +1776,17 @@
       "skill": "vocabulary",
       "template": "word_factory",
       "kind": "typed",
-      "prompt": "The local ___ closed the mountain road because of snow. (the official body in charge) Starts with \"a\".",
+      "prompt": "Which single word completes both blanks? The park ___ gave its ranger the legal ___ to close the mountain road when snow made it dangerous. (first: an official body; second: the power or right to act) Starts with \"a\".",
       "acceptedAnswers": [
-        "authority",
-        "authorities"
+        "authority"
       ]
     },
     {
       "id": "ch-b06-authority-n-2",
       "version": 1,
       "senseIds": [
-        "authority-n"
+        "authority-n",
+        "authority-n-2"
       ],
       "licence": {
         "source": "amirnet-original",
@@ -1784,21 +1799,22 @@
       "template": "cafe",
       "kind": "choice",
       "passage": null,
-      "prompt": "Only the park ___ can give permission to camp beside the lake.",
+      "prompt": "Which sentence uses \"authority\" first for an official body and then for its legal power?",
       "options": [
-        "audience",
-        "ancestor",
-        "authority",
-        "average"
+        "The park audience listened while a ranger explained the camping rules.",
+        "The park authority has the legal authority to issue camping permits.",
+        "The author asked the park office for permission to camp.",
+        "The ranger had permission but did not work for the park."
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "evidence": null
     },
     {
       "id": "ch-b06-authority-n-3",
       "version": 1,
       "senseIds": [
-        "authority-n"
+        "authority-n",
+        "authority-n-2"
       ],
       "licence": {
         "source": "amirnet-original",
@@ -1810,18 +1826,18 @@
       "skill": "reading",
       "template": "archive",
       "kind": "choice",
-      "passage": "A notice on the station wall said that the lake path was closed. It was signed by the cantonal authority, which is responsible for safety on public paths. Hikers must use the road until further notice. The traveller took the bus.",
-      "prompt": "Who closed the lake path?",
+      "passage": "A notice on the station wall said that the lake path was closed. It was signed by the cantonal authority. The notice explained that this official body had the legal authority to close public paths for safety. Hikers must use the road until further notice.",
+      "prompt": "What do the two uses of \"authority\" refer to?",
       "options": [
-        "The bus company.",
-        "A group of hikers.",
-        "The station staff.",
-        "The official body responsible for safety."
+        "The first means the station staff; the second means a suggested route.",
+        "The first means an official body; the second means its legal power to act.",
+        "The first means legal power; the second means a group of hikers.",
+        "Both mean the traveller's personal opinion."
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "evidence": {
         "start": 65,
-        "end": 154
+        "end": 208
       }
     },
     {
@@ -1840,7 +1856,7 @@
       "skill": "vocabulary",
       "template": "word_factory",
       "kind": "typed",
-      "prompt": "The museum had a ___ of temperatures through the year, with months along the bottom. (a diagram showing how numbers change) Starts with \"g\".",
+      "prompt": "The museum had a line ___ of temperatures through the year, with months along the bottom and a rising curve. (a diagram that plots how numbers change) Starts with \"g\" and has five letters.",
       "acceptedAnswers": [
         "graph"
       ]
@@ -1864,9 +1880,9 @@
       "passage": null,
       "prompt": "The line on the ___ shows that rainfall peaks in July.",
       "options": [
-        "glacier",
+        "gauge",
         "gallery",
-        "garden",
+        "guide",
         "graph"
       ],
       "correctIndex": 3,
@@ -1918,7 +1934,7 @@
       "skill": "vocabulary",
       "template": "word_factory",
       "kind": "typed",
-      "prompt": "Researchers found a strong ___ between a village's height and its yearly snowfall. (a link between two things that change together) Starts with \"c\".",
+      "prompt": "Researchers found a strong statistical ___ between a village's height and its yearly snowfall: as one rose, so did the other. (a measured link between two variables that change together) Starts with \"c\" and has eleven letters.",
       "acceptedAnswers": [
         "correlation"
       ]
@@ -1943,7 +1959,7 @@
       "prompt": "The guide noticed a ___ between warm evenings and crowded lakeside cafés: the warmer it was, the fuller they were.",
       "options": [
         "correlation",
-        "collision",
+        "ceremony",
         "competition",
         "collection"
       ],
@@ -1996,7 +2012,7 @@
       "skill": "vocabulary",
       "template": "word_factory",
       "kind": "typed",
-      "prompt": "High altitude can ___ headaches in some visitors. (to cause something to happen) Starts with \"i\".",
+      "prompt": "High altitude can ___ headaches in some visitors without any other cause. (to bring about a physical effect or reaction) Starts with \"i\" and has six letters.",
       "acceptedAnswers": [
         "induce"
       ]
@@ -2022,7 +2038,7 @@
       "options": [
         "inspect",
         "induce",
-        "insist",
+        "ignore",
         "inform"
       ],
       "correctIndex": 1,
@@ -2048,7 +2064,7 @@
       "prompt": "What can climbing too fast cause, according to the doctor?",
       "options": [
         "Hunger and thirst.",
-        "Cold and snow.",
+        "Better night vision.",
         "Headaches and tiredness.",
         "Loss of voice."
       ],
@@ -2101,7 +2117,7 @@
         "invitations",
         "instruments",
         "intervals",
-        "insects"
+        "incidents"
       ],
       "correctIndex": 2,
       "evidence": null
@@ -2176,7 +2192,7 @@
       "passage": null,
       "prompt": "At the town meeting, the ___ about the new road was calm and respectful, although opinions differed.",
       "options": [
-        "discount",
+        "document",
         "disaster",
         "distance",
         "discourse"
@@ -2257,7 +2273,7 @@
         "stimulus",
         "solution",
         "strategy",
-        "souvenir"
+        "schedule"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -2335,7 +2351,7 @@
         "alphabet",
         "algorithm",
         "altitude",
-        "ambulance"
+        "argument"
       ],
       "correctIndex": 1,
       "evidence": null
@@ -2411,9 +2427,9 @@
       "prompt": "The mechanic added a special ___ to the brakes of the mountain train.",
       "options": [
         "fabric",
-        "fence",
+        "filter",
         "fluid",
-        "feather"
+        "frame"
       ],
       "correctIndex": 2,
       "evidence": null
@@ -2439,7 +2455,7 @@
       "options": [
         "It makes the train faster.",
         "It keeps the windows clean.",
-        "Passengers drink it.",
+        "It cools the passenger seats.",
         "The brakes need enough of it to work."
       ],
       "correctIndex": 3,
@@ -2486,12 +2502,12 @@
       "template": "cafe",
       "kind": "choice",
       "passage": null,
-      "prompt": "With so many visitors this summer, the narrow path is ___ to be crowded.",
+      "prompt": "The guide said, 'There is no doubt: with all these tour buses, the narrow path ___ crowded before noon.'",
       "options": [
-        "eager",
-        "pleased",
-        "ashamed",
-        "bound"
+        "might become",
+        "is unlikely to become",
+        "will not become",
+        "is bound to become"
       ],
       "correctIndex": 3,
       "evidence": null
@@ -2567,9 +2583,9 @@
       "prompt": "The ferry that just left the pier is ___ for the town of Brunnen, where it will arrive at noon.",
       "options": [
         "famous",
-        "grateful",
+        "responsible",
         "bound",
-        "sorry"
+        "suitable"
       ],
       "correctIndex": 2,
       "evidence": null
@@ -2620,7 +2636,7 @@
       "skill": "vocabulary",
       "template": "word_factory",
       "kind": "typed",
-      "prompt": "The ___ of the old mill into a hotel took two years. (a complete change in form or appearance) Starts with \"transf\".",
+      "prompt": "The ___ of the old mill into a hotel took two years of building work. (a complete change of something into something else) Starts with \"transf\" and has fourteen letters.",
       "acceptedAnswers": [
         "transformation"
       ]
@@ -2646,7 +2662,7 @@
       "options": [
         "transformation",
         "translation",
-        "transaction",
+        "tradition",
         "transport"
       ],
       "correctIndex": 0,
@@ -2668,18 +2684,18 @@
       "skill": "reading",
       "template": "archive",
       "kind": "choice",
-      "passage": "The journal showed a drawing of an old textile mill beside the river. The traveller found the same building today, but it was now a hotel with a glass roof. The transformation was complete: only the chimney remained. She booked a room beneath the old chimney.",
+      "passage": "The journal showed a drawing of an old textile mill beside the river. When the traveller reached the spot, almost nothing of the mill remained. The transformation was complete: only the chimney stood where the building had been. She stood beneath the old chimney and compared it with the drawing.",
       "prompt": "What remains of the old mill?",
       "options": [
         "The textile machines.",
         "Only the chimney.",
-        "The glass roof.",
+        "A glass hotel roof.",
         "The river wheel."
       ],
       "correctIndex": 1,
       "evidence": {
-        "start": 157,
-        "end": 216
+        "start": 144,
+        "end": 228
       }
     },
     {
@@ -2700,7 +2716,8 @@
       "kind": "typed",
       "prompt": "Pilots and mapmakers need strong ___ skills: the ability to imagine objects and places in space. (relating to space) Starts with \"s\".",
       "acceptedAnswers": [
-        "spatial"
+        "spatial",
+        "spacial"
       ]
     },
     {
@@ -2724,7 +2741,7 @@
       "options": [
         "seasonal",
         "spatial",
-        "spiral",
+        "special",
         "sudden"
       ],
       "correctIndex": 1,
@@ -2746,7 +2763,7 @@
       "skill": "reading",
       "template": "archive",
       "kind": "choice",
-      "passage": "The museum's puzzle room tested spatial thinking. Visitors had to fit wooden pieces into a box without looking at the picture. Marta found it easy, because she had spent years reading maps. Her brother, however, kept turning the pieces the wrong way.",
+      "passage": "The museum's puzzle room tested spatial thinking. Visitors had to fit wooden pieces into a box without looking at the picture. Marta found it easy, because years of reading maps had trained her spatial sense: she could imagine shapes in space. Her brother, however, kept turning the pieces the wrong way.",
       "prompt": "Why did Marta find the puzzle easy?",
       "options": [
         "She looked at the picture.",
@@ -2757,7 +2774,7 @@
       "correctIndex": 2,
       "evidence": {
         "start": 127,
-        "end": 189
+        "end": 243
       }
     },
     {
@@ -2800,7 +2817,7 @@
       "passage": null,
       "prompt": "The menu has an English ___ beneath each German dish name.",
       "options": [
-        "transaction",
+        "transcription",
         "transformation",
         "translation",
         "transition"
@@ -2854,7 +2871,7 @@
       "skill": "vocabulary",
       "template": "word_factory",
       "kind": "typed",
-      "prompt": "Before the storm, engineers ran a computer ___ of the flood to test the dam. (an imitation of a real situation) Starts with \"sim\".",
+      "prompt": "Before the storm, engineers ran a full computer ___ of the flood to test the dam. (an imitation of a real situation, usually on a computer) Starts with \"sim\" and has ten letters.",
       "acceptedAnswers": [
         "simulation"
       ]
@@ -2878,7 +2895,7 @@
       "passage": null,
       "prompt": "In the safety centre, a computer ___ shows how an avalanche moves down a slope.",
       "options": [
-        "sensation",
+        "summary",
         "situation",
         "solution",
         "simulation"
@@ -2912,7 +2929,7 @@
       ],
       "correctIndex": 0,
       "evidence": {
-        "start": 87,
+        "start": 31,
         "end": 176
       }
     },
@@ -2958,8 +2975,8 @@
       "options": [
         "regime",
         "region",
-        "recipe",
-        "recess"
+        "register",
+        "request"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -2986,7 +3003,7 @@
         "She had lost them earlier.",
         "The government of the time controlled crossings strictly.",
         "The town was a tourist attraction.",
-        "The café was closed."
+        "The border office was closed for lunch."
       ],
       "correctIndex": 1,
       "evidence": {
@@ -3034,7 +3051,7 @@
       "passage": null,
       "prompt": "Follow the yellow ___ painted on the rocks and you will not lose the path.",
       "options": [
-        "market",
+        "marble",
         "marker",
         "mirror",
         "master"
@@ -3115,7 +3132,7 @@
         "emotional",
         "elegant",
         "empirical",
-        "enormous"
+        "imaginary"
       ],
       "correctIndex": 2,
       "evidence": null
@@ -3188,10 +3205,10 @@
       "template": "cafe",
       "kind": "choice",
       "passage": null,
-      "prompt": "At the watch museum, a friendly ___ greets visitors and hands out maps.",
+      "prompt": "At the watch museum, a small metal ___ greets visitors automatically and hands out maps.",
       "options": [
-        "rooster",
-        "rabbit",
+        "runner",
+        "ranger",
         "referee",
         "robot"
       ],
@@ -3244,7 +3261,7 @@
       "skill": "vocabulary",
       "template": "word_factory",
       "kind": "typed",
-      "prompt": "A tightrope walker must keep her ___, or she will fall. (a state of balance) Starts with \"e\".",
+      "prompt": "A tightrope walker must keep her ___, or she will fall into the net. (a state of physical balance) Starts with \"e\" and has eleven letters.",
       "acceptedAnswers": [
         "equilibrium"
       ]
@@ -3270,7 +3287,7 @@
       "options": [
         "equilibrium",
         "elevation",
-        "expedition",
+        "equipment",
         "entrance"
       ],
       "correctIndex": 0,
@@ -3322,7 +3339,7 @@
       "skill": "vocabulary",
       "template": "word_factory",
       "kind": "typed",
-      "prompt": "At high altitude, the ___ of the sunlight is much stronger, so you need sun cream. (strength or force) Starts with \"i\".",
+      "prompt": "At high altitude, the ___ of the sunlight is much greater, so you need sun cream. (strength or force) Starts with \"i\".",
       "acceptedAnswers": [
         "intensity"
       ]
@@ -3346,9 +3363,9 @@
       "passage": null,
       "prompt": "The ___ of the storm grew until the guide told everyone to go inside.",
       "options": [
-        "invention",
+        "intention",
         "intensity",
-        "interview",
+        "interest",
         "insurance"
       ],
       "correctIndex": 1,
@@ -3400,7 +3417,7 @@
       "skill": "vocabulary",
       "template": "word_factory",
       "kind": "typed",
-      "prompt": "After the examination, the doctor gave her ___: it was only a mild cold. (a decision about what illness a person has) Starts with \"d\".",
+      "prompt": "After the examination, the doctor wrote her ___: it was only a mild cold, not flu. (the identified illness a doctor decides a patient has) Starts with \"d\" and has nine letters.",
       "acceptedAnswers": [
         "diagnosis"
       ]
@@ -3424,7 +3441,7 @@
       "passage": null,
       "prompt": "The mountain doctor made a quick ___: the traveller had a sprained ankle, not a broken one.",
       "options": [
-        "discussion",
+        "description",
         "decoration",
         "diagnosis",
         "direction"
@@ -3436,7 +3453,8 @@
       "id": "ch-b06-diagnosis-n-3",
       "version": 1,
       "senseIds": [
-        "diagnosis-n"
+        "diagnosis-n",
+        "identification-n-2"
       ],
       "licence": {
         "source": "amirnet-original",
@@ -3448,25 +3466,26 @@
       "skill": "reading",
       "template": "archive",
       "kind": "choice",
-      "passage": "On the second day, the traveller twisted her ankle. A doctor in the village examined it carefully and gave his diagnosis: a sprain, not a break. He bandaged it and told her to rest for three days. She did not enjoy the news, but she was relieved.",
-      "prompt": "What did the doctor decide?",
+      "passage": "On the second day, the traveller twisted her ankle. A doctor examined it carefully. His identification of the injury as a sprain rather than a break formed the basis of his diagnosis. He bandaged it and told her to rest for three days.",
+      "prompt": "What did the doctor identify and diagnose?",
       "options": [
-        "Her ankle was broken.",
-        "She needed an operation.",
-        "She could climb the next day.",
-        "The injury was a sprain."
+        "An ankle fracture.",
+        "An injury needing an operation.",
+        "A minor pain requiring no rest.",
+        "An ankle sprain."
       ],
       "correctIndex": 3,
       "evidence": {
-        "start": 52,
-        "end": 144
+        "start": 84,
+        "end": 183
       }
     },
     {
       "id": "ch-b06-identification-n-1",
       "version": 1,
       "senseIds": [
-        "identification-n"
+        "identification-n",
+        "identification-n-2"
       ],
       "licence": {
         "source": "amirnet-original",
@@ -3478,7 +3497,7 @@
       "skill": "vocabulary",
       "template": "word_factory",
       "kind": "typed",
-      "prompt": "Visitors must show some form of ___, such as a passport, at the hotel desk. (official proof of who you are) Starts with \"i\".",
+      "prompt": "Which single word completes both blanks? Careful ___ of avalanche risks is as important to a guide as carrying ___ is to a traveller. (first: the process of recognizing or determining something; second: proof of identity, such as a passport) Starts with \"i\".",
       "acceptedAnswers": [
         "identification"
       ]
@@ -3487,7 +3506,8 @@
       "id": "ch-b06-identification-n-2",
       "version": 1,
       "senseIds": [
-        "identification-n"
+        "identification-n",
+        "identification-n-2"
       ],
       "licence": {
         "source": "amirnet-original",
@@ -3500,14 +3520,14 @@
       "template": "cafe",
       "kind": "choice",
       "passage": null,
-      "prompt": "The clerk at the hotel asked for ___ before handing over the room key: a passport or an ID card.",
+      "prompt": "Which sentence uses \"identification\" first for a process of recognizing something and then for proof of identity?",
       "options": [
-        "imagination",
-        "invitation",
-        "instruction",
-        "identification"
+        "Identification of the avalanche risks came before the guide showed her identification at the checkpoint.",
+        "The guide imagined an avalanche and later accepted an invitation.",
+        "The clerk gave instructions after reading information about the route.",
+        "The traveller identified the path and showed a train ticket."
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "evidence": null
     },
     {
@@ -3582,7 +3602,7 @@
       "options": [
         "partial",
         "perfect",
-        "popular",
+        "practical",
         "private"
       ],
       "correctIndex": 0,
@@ -3634,7 +3654,7 @@
       "skill": "vocabulary",
       "template": "word_factory",
       "kind": "typed",
-      "prompt": "Hotel prices and snowfall tend to ___: when one rises, the other usually rises too. (to be linked by changing together) Starts with \"c\".",
+      "prompt": "Hotel prices and snowfall tend to ___: when one rises, the other usually rises too. (to vary together in a statistical relationship) Starts with \"c\" and has nine letters.",
       "acceptedAnswers": [
         "correlate"
       ]
@@ -3658,7 +3678,7 @@
       "passage": null,
       "prompt": "In winter, the number of tourists ___ with the depth of snow: more snow, more visitors.",
       "options": [
-        "contradicts",
+        "conflicts",
         "correlates",
         "collapses",
         "cancels"
@@ -3682,18 +3702,18 @@
       "skill": "reading",
       "template": "archive",
       "kind": "choice",
-      "passage": "A statistician in Bern studied the village's sales records. She found that ice-cream sales correlate with sunny weather, since both rise in July. She also noted that sales fell on cloudy days. The traveller bought an ice cream to support the research.",
+      "passage": "A statistician in Bern studied the village's sales records. She found that ice-cream sales correlate with hours of sunshine, since both rise in July. She also noted that sales fell on cloudy days. The traveller bought an ice cream to support the research.",
       "prompt": "What did the statistician find?",
       "options": [
         "Cloudy days boosted sales.",
         "Sales were unrelated to the weather.",
-        "Ice-cream sales rise and fall with the weather.",
+        "Ice-cream sales rise and fall with hours of sunshine.",
         "Sales were highest in winter."
       ],
       "correctIndex": 2,
       "evidence": {
         "start": 60,
-        "end": 192
+        "end": 196
       }
     },
     {
@@ -3712,7 +3732,7 @@
       "skill": "vocabulary",
       "template": "word_factory",
       "kind": "typed",
-      "prompt": "Learning to walk is an important ___ stage in a baby's life. (relating to growth and change over time) Starts with \"d\".",
+      "prompt": "Learning to walk is an important ___ milestone in a baby's life. (adjective: relating to growth and change over time) Starts with \"d\" and has thirteen letters.",
       "acceptedAnswers": [
         "developmental"
       ]
@@ -3734,12 +3754,12 @@
       "template": "cafe",
       "kind": "choice",
       "passage": null,
-      "prompt": "The school in Lausanne studies the ___ stages of children, from first words to first books.",
+      "prompt": "The adjective meaning 'related to growth and change' is used in the phrase '___ stages of childhood.'",
       "options": [
-        "departmental",
+        "different",
         "dangerous",
         "developmental",
-        "decisive"
+        "decorative"
       ],
       "correctIndex": 2,
       "evidence": null
@@ -3764,7 +3784,7 @@
       "prompt": "What does the panel say about the stages?",
       "options": [
         "All children reach them at the same age.",
-        "Only girls pass through them.",
+        "They skip the crawling stage entirely.",
         "They end before babies learn to sit.",
         "Children go through them at different speeds."
       ],
@@ -3790,7 +3810,7 @@
       "skill": "vocabulary",
       "template": "word_factory",
       "kind": "typed",
-      "prompt": "___ data, such as averages and percentages, show that July is the busiest month. (relating to statistics) Starts with \"s\".",
+      "prompt": "___ tables of averages and percentages show that July is the busiest month. (adjective: relating to statistics) Starts with \"s\" and has eleven letters.",
       "acceptedAnswers": [
         "statistical"
       ]
@@ -3816,7 +3836,7 @@
       "options": [
         "stationary",
         "sensible",
-        "spiritual",
+        "seasonal",
         "statistical"
       ],
       "correctIndex": 3,
