@@ -334,3 +334,17 @@ sprints:
         file: tasks/sprint-07d-bank-fixes/01-fix-bank-v1.md
         stage: 1
         depends_on: []
+  sprint-07e-writing-client:
+    name: Writing client - draft session blockers from the cross-provider review
+    tasks:
+      S07E-T1:
+        file: tasks/sprint-07e-writing-client/01-draft-session-fixes.md
+        stage: 1
+        depends_on: []
+  sprint-07f-sim-client:
+    name: Simulation client - flag resend blocker and client majors from the cross-provider review
+    tasks:
+      S07F-T1:
+        file: tasks/sprint-07f-sim-client/01-sim-client-fixes.md
+        stage: 1
+        depends_on: []
