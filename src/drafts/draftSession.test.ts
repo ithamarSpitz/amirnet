@@ -1,5 +1,5 @@
 import { IDBFactory } from "fake-indexeddb";
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 import { StoreError } from "../data/learningStore";
 import { decryptDraft, encryptDraft, importDraftKey } from "./crypto";
 import { createDraftSession, type DraftSessionState } from "./draftSession";
@@ -386,6 +386,8 @@ describe("draftSession", () => {
     const { session, l } = await mk(env);
     await l.put({
       draftId: "stale",
+      writerId: "old-session",
+      contentHash: "old-envelope",
       version: 1,
       baseVersion: 0,
       iv: new Uint8Array(12),
@@ -400,6 +402,146 @@ describe("draftSession", () => {
 });
 
 describe("review fixes (Codex, 2026-12-13)", () => {
+  it("persists a newer edit locally while the previous upload is stalled", async () => {
+    const env = setup();
+    const { session, l } = await mk(env);
+    await session.start();
+    await session.update("first");
+    const id = (await env.mem.listDrafts())[0]!.draftId;
+    const held = env.hold();
+    const uploading = env.flush();
+    await held.entered;
+
+    await session.update("newer while stalled");
+    const rec = (await l.get(id))!;
+    const key = await importDraftKey(await env.mem.getKey(id));
+    expect(await decryptDraft(key, id, rec.version, rec.iv, rec.ciphertext)).toBe(
+      "newer while stalled",
+    );
+    expect(rec.sync).toBe("local");
+
+    held.release();
+    await uploading;
+    expect(session.state.status).toBe("saved_device");
+    expect(session.state.text).toBe("newer while stalled");
+  });
+
+  it("two sessions sharing IndexedDB upload only their own ciphertext", async () => {
+    const env = setup();
+    const local = await openLocalDrafts(new IDBFactory());
+    const first = sessionOver(env, local);
+    const second = sessionOver(env, local);
+    await Promise.all([first.start(), second.start()]);
+    await first.update("first tab");
+    const held = env.hold();
+    const uploading = env.flush();
+    await held.entered;
+    await second.update("second tab");
+    held.release();
+    await uploading;
+
+    const id = (await env.mem.listDrafts())[0]!.draftId;
+    expect(await serverText(env, id)).toBe("first tab");
+    expect(first.state.status).toBe("saved_cloud");
+    expect(first.state.text).toBe("first tab");
+    expect(second.state.status).toBe("saved_device");
+    expect(second.state.text).toBe("second tab");
+    const rec = (await local.get(id))!;
+    const key = await importDraftKey(await env.mem.getKey(id));
+    expect(await decryptDraft(key, id, rec.version, rec.iv, rec.ciphertext)).toBe(
+      "second tab",
+    );
+  });
+
+  it("focus and visibility resume re-check server expiry while an upload is pending", async () => {
+    const env = setup();
+    const documentEvents = new EventTarget();
+    const fakeDocument = Object.assign(documentEvents, {
+      visibilityState: "visible",
+    });
+    const windowEvents = new EventTarget();
+    const oldDocument = globalThis.document;
+    const oldWindow = globalThis.window;
+    Object.defineProperty(globalThis, "document", {
+      configurable: true,
+      value: fakeDocument,
+    });
+    Object.defineProperty(globalThis, "window", {
+      configurable: true,
+      value: windowEvents,
+    });
+    try {
+      const { session, l } = await mk(env);
+      await session.start();
+      await session.update("must disappear");
+      windowEvents.dispatchEvent(new Event("focus"));
+      expect(session.state.text).toBe("");
+      await vi.waitFor(() => expect(session.state.text).toBe("must disappear"));
+      await session.update("must disappear");
+      const id = (await env.mem.listDrafts())[0]!.draftId;
+      const expiry = (await env.mem.listDrafts())[0]!.expiresAt;
+      const held = env.hold();
+      const uploading = env.flush();
+      await held.entered;
+      env.setNow(expiry);
+      fakeDocument.visibilityState = "hidden";
+      documentEvents.dispatchEvent(new Event("visibilitychange"));
+      expect(session.state.text).toBe("");
+      fakeDocument.visibilityState = "visible";
+      documentEvents.dispatchEvent(new Event("visibilitychange"));
+      await vi.waitFor(() => expect(session.state.status).toBe("expired"));
+      expect(session.state.text).toBe("");
+      held.release();
+      await uploading;
+      expect(session.state.status).toBe("expired");
+      expect(await l.get(id)).toBeUndefined();
+    } finally {
+      Object.defineProperty(globalThis, "document", {
+        configurable: true,
+        value: oldDocument,
+      });
+      Object.defineProperty(globalThis, "window", {
+        configurable: true,
+        value: oldWindow,
+      });
+    }
+  });
+
+  it("does not restore plaintext when closed during startup decryption", async () => {
+    const env = setup();
+    const { session, l } = await mk(env);
+    await session.start();
+    await session.update("startup plaintext");
+    await env.flush();
+
+    let entered!: () => void;
+    let release!: () => void;
+    const decrypting = new Promise<void>((resolve) => (entered = resolve));
+    const released = new Promise<void>((resolve) => (release = resolve));
+    const original = globalThis.crypto.subtle.decrypt.bind(globalThis.crypto.subtle);
+    const spy = vi.spyOn(globalThis.crypto.subtle, "decrypt").mockImplementation(
+      async (...args: Parameters<SubtleCrypto["decrypt"]>) => {
+        entered();
+        await released;
+        return original(...args);
+      },
+    );
+    try {
+      const reopening = sessionOver(env, l);
+      const starting = reopening.start();
+      await decrypting;
+      reopening.close();
+      release();
+      await starting;
+      expect(reopening.state.text).toBe("");
+      expect(reopening.state.conflict).toBeNull();
+      await reopening.update("ignored");
+      expect(reopening.state.text).toBe("");
+    } finally {
+      spy.mockRestore();
+    }
+  });
+
   it("never shows saved_cloud while a newer edit is still being written", async () => {
     const env = setup();
     const { session } = await mk(env);

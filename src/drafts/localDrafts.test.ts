@@ -10,6 +10,8 @@ import {
 function draft(id: string, over: Partial<LocalDraft> = {}): LocalDraft {
   return {
     draftId: id,
+    writerId: "writer-a",
+    contentHash: "hash-a",
     version: 1,
     baseVersion: 0,
     iv: new Uint8Array([1, 2, 3]),
@@ -47,6 +49,51 @@ describe("localDrafts", () => {
     await db.delete("a");
     expect((await db.list()).map((d) => d.draftId)).toEqual(["b"]);
     expect(await db.get("a")).toBeUndefined();
+  });
+
+  it("marks an acknowledged record in the same transaction only when it still matches", async () => {
+    const db = await openLocalDrafts(new IDBFactory());
+    await db.put(draft("a"));
+    expect(
+      await db.markCloudIfMatch("a", {
+        writerId: "other-tab",
+        contentHash: "hash-a",
+        version: 1,
+      }),
+    ).toBe(false);
+    expect((await db.get("a"))?.sync).toBe("local");
+
+    expect(
+      await db.markCloudIfMatch("a", {
+        writerId: "writer-a",
+        contentHash: "hash-a",
+        version: 1,
+      }),
+    ).toBe(true);
+    expect(await db.get("a")).toMatchObject({
+      sync: "cloud",
+      baseVersion: 1,
+    });
+  });
+
+  it("does not let an acknowledgement erase a concurrently queued newer tab record", async () => {
+    const db = await openLocalDrafts(new IDBFactory());
+    const old = draft("a");
+    const newer = draft("a", {
+      writerId: "writer-b",
+      contentHash: "hash-b",
+      ciphertext: new Uint8Array([4, 5, 6]),
+    });
+    await db.put(old);
+    await Promise.all([
+      db.markCloudIfMatch("a", old),
+      db.put(newer),
+    ]);
+    expect(await db.get("a")).toMatchObject({
+      writerId: "writer-b",
+      contentHash: "hash-b",
+      sync: "local",
+    });
   });
 
   it("deleteExpired removes records at or past serverNow", async () => {
