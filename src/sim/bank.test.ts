@@ -9,6 +9,7 @@ import {
   type SimSection,
   type SimSectionType,
 } from "./bank";
+import { hasFreshInventory } from "./engine";
 
 const COUNTS: Record<SimSectionType, number> = {
   sentence_completion: 4,
@@ -256,7 +257,42 @@ describe("loadSimBank", () => {
     ).not.toThrow();
   });
 
-  it("holds back sections excluded by review (DEC-32)", () => {
+  it("keeps a section with one excluded question and removes that question", () => {
+    const made = makeBank("bank-x", 1, "passed");
+    const bank = made.bank as SimBankFile & {
+      excluded_by_review?: { id: string; finding: string }[];
+    };
+    const first = bank.sections[0]!;
+    const excluded = first.questions[1]!.id;
+    bank.excluded_by_review = [{ id: excluded, finding: "f-1" }];
+    const loaded = loadSimBank({ files: files(made), includePending: false });
+    const served = loaded?.sections.find((section) => section.id === first.id);
+    expect(served?.questions).toHaveLength(first.questions.length - 1);
+    expect(served?.questions.some((question) => question.id === excluded)).toBe(
+      false,
+    );
+    expect(loaded?.sections).toHaveLength(bank.sections.length);
+    expect(hasFreshInventory(loaded!.sections, new Set())).toBe(true);
+  });
+
+  it("holds back a section with two excluded questions", () => {
+    const made = makeBank("bank-x", 1, "passed");
+    const bank = made.bank as SimBankFile & {
+      excluded_by_review?: { id: string; finding: string }[];
+    };
+    const first = bank.sections[0]!;
+    bank.excluded_by_review = first.questions.slice(0, 2).map((question, i) => ({
+      id: question.id,
+      finding: `f-${i}`,
+    }));
+    const loaded = loadSimBank({ files: files(made), includePending: false });
+    expect(loaded?.sections.some((section) => section.id === first.id)).toBe(
+      false,
+    );
+    expect(loaded?.sections).toHaveLength(bank.sections.length - 1);
+  });
+
+  it("holds back sections named directly by an exclusion", () => {
     const made = makeBank("bank-x", 1, "passed");
     const bank = made.bank as SimBankFile & {
       excluded_by_review?: { id: string; finding: string }[];

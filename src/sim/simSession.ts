@@ -14,6 +14,7 @@ import {
   nextLevel,
   pickSection,
   readinessValid,
+  scaledSectionMinutes,
   type ClosedSection,
   type Level,
 } from "./engine";
@@ -488,20 +489,21 @@ export function createSimSession(opts: {
       set({ ...blank(state.mode), phase: "no_inventory" });
       return;
     }
+    const minutes = scaledSectionMinutes(plan, pick.questions.length);
     const opened = await store.openSection({
       sessionId: id,
       position,
       sectionId: pick.id,
       sectionType: pick.type,
       level: pick.level,
-      minutes: plan.minutes,
+      minutes,
     });
     rows.push({
       position,
       sectionId: pick.id,
       sectionType: pick.type,
       level: pick.level,
-      minutes: plan.minutes,
+      minutes,
       openedAt: opened.openedAt,
       deadlineAt: opened.deadlineAt,
       closedAt: null,
