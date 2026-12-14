@@ -53,9 +53,9 @@ const NAV: { name: Exclude<Route["name"], "play" | "signup">; key: string }[] =
     { name: "settings", key: "nav.settings" },
   ];
 
-// Writing stays hidden until the drafts client passes the cross-provider review
-// (operator, 2026-12-13); VITE_SHOW_WRITING=true shows it.
-const SHOW_WRITING = import.meta.env.VITE_SHOW_WRITING === "true";
+// Writing is shown since the drafts client passed the cross-provider review (S07E,
+// 2026-12-14); VITE_SHOW_WRITING=false hides it again.
+const SHOW_WRITING = import.meta.env.VITE_SHOW_WRITING !== "false";
 const VISIBLE_NAV = NAV.filter((n) => n.name !== "writing" || SHOW_WRITING);
 
 function navHash(name: (typeof NAV)[number]["name"]): string {

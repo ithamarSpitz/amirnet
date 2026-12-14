@@ -348,3 +348,7 @@ sprints:
         file: tasks/sprint-07f-sim-client/01-sim-client-fixes.md
         stage: 1
         depends_on: []
+      S07F-T2:
+        file: tasks/sprint-07f-sim-client/02-bank-per-question.md
+        stage: 2
+        depends_on: [S07F-T1]
