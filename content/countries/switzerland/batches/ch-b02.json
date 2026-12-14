@@ -457,7 +457,7 @@
       "passage": null,
       "prompt": "The journal says: \"The size of the glacier amazed me.\" How did the writer feel?",
       "options": [
-        "Very surprised and impressed",
+        "Very surprised",
         "Bored and sleepy",
         "Afraid of the cold",
         "Angry with the guide"
@@ -553,7 +553,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (starts with dev): a small machine or tool made for one job, such as a phone, is a ___.",
+      "prompt": "Type the word (starts with dev): a piece of equipment designed for a particular purpose is a ___.",
       "acceptedAnswers": [
         "device"
       ]
@@ -717,8 +717,7 @@
       "kind": "typed",
       "prompt": "Deer and foxes live in the ___ above the village. (starts with fore; a large area of trees)",
       "acceptedAnswers": [
-        "forest",
-        "forests"
+        "forest"
       ]
     },
     {
@@ -738,12 +737,12 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "Where would you most likely find a label?",
+      "prompt": "A label on a honey jar reads: \"Alpine Honey — 500 g — Ingredients: honey.\" What information does the label give?",
       "options": [
-        "On a jar of honey, giving its name and ingredients",
-        "At the top of a mountain, giving a view",
-        "Under a bridge, giving shade",
-        "Inside a train engine, giving power"
+        "The product's name, weight, and ingredients",
+        "The shop's opening hours and address",
+        "Directions from the village to the mountain",
+        "Instructions for repairing the glass jar"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -879,7 +878,7 @@
       "prompt": "What does the passage say about the factory's production?",
       "options": [
         "It stopped making chocolate in 1880.",
-        "It makes bars only for the manager.",
+        "It makes hundreds of machines every day.",
         "It makes thousands of bars every day.",
         "It makes only two hundred bars a week."
       ],
@@ -948,10 +947,10 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "A traveller writes: \"The hotel was a large expense, so we slept in a hut.\" What does expense mean here?",
+      "prompt": "A traveller writes: \"The hotel would have been a large expense, so we slept in a hut.\" What does expense mean here?",
       "options": [
         "A place to rest",
-        "Money that must be spent",
+        "A cost or amount of money spent",
         "A pleasant surprise",
         "A long delay"
       ],
@@ -1066,8 +1065,7 @@
       "kind": "typed",
       "prompt": "The remote control lets you change the ___ on the TV. (starts with chan; a television station)",
       "acceptedAnswers": [
-        "channel",
-        "channels"
+        "channel"
       ]
     },
     {
@@ -1089,9 +1087,9 @@
       "passage": "The old canal ran through the village in a narrow channel of stone. In spring, melting snow filled the channel and carried water down to the lake. Children sailed paper boats along it.",
       "prompt": "What filled the channel in spring?",
       "options": [
-        "Rain from the lake",
-        "Water from the factory",
-        "Buckets carried by workers",
+        "Rainwater flowing down the hills",
+        "Water pumped from the factory",
+        "Water poured from workers' buckets",
         "Melting snow"
       ],
       "correctIndex": 3,
@@ -1163,7 +1161,7 @@
       "options": [
         "He wanted to close the museum early.",
         "He was looking for the window cleaner.",
-        "He wanted to find out what caused the bell.",
+        "He wanted to find out why the bell rang.",
         "He was taking the cat home."
       ],
       "correctIndex": 2,
@@ -1512,7 +1510,7 @@
         "Old and tired",
         "Kind and pleasant to others",
         "Rich and busy",
-        "Strange and silent"
+        "Rude and unpleasant"
       ],
       "correctIndex": 1,
       "evidence": null
@@ -1725,7 +1723,7 @@
         "A clause that states a rule",
         "A supply of food for the guests",
         "A receipt showing that rent was paid",
-        "A friendly spoken greeting"
+        "A recommendation about nearby restaurants"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -1860,10 +1858,10 @@
       "passage": null,
       "prompt": "\"We have plenty of bread, so please take more.\" What does plenty of mean?",
       "options": [
-        "Too old to eat",
+        "A small amount",
         "More than enough",
-        "Almost none",
-        "Exactly one"
+        "Not enough",
+        "None at all"
       ],
       "correctIndex": 1,
       "evidence": null
@@ -1998,9 +1996,9 @@
       "passage": null,
       "prompt": "\"The village was entirely covered with snow.\" What does entirely mean here?",
       "options": [
-        "Partly",
-        "Slowly",
-        "Lightly",
+        "Only around the edges",
+        "In scattered places",
+        "Across most of it",
         "Completely"
       ],
       "correctIndex": 3,
@@ -2136,7 +2134,7 @@
       "passage": "A wooden bridge crosses the river just outside the village. It was built in 1720 and is covered by a roof to protect it from snow. Many visitors walk across it to take photographs.",
       "prompt": "Why does the bridge have a roof?",
       "options": [
-        "To hide it from visitors",
+        "To protect it from strong sunlight",
         "To protect it from snow",
         "To give shade to walkers",
         "To keep photographers dry"
@@ -2214,7 +2212,7 @@
           "senseId": "amaze-v"
         },
         {
-          "english": "a small machine made for one job",
+          "english": "a piece of equipment designed for a particular purpose",
           "senseId": "device-n"
         },
         {
