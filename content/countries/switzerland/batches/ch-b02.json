@@ -706,7 +706,7 @@
         "The product's name, weight, and ingredients",
         "The shop's opening hours and address",
         "Directions from the village to the mountain",
-        "Instructions for repairing the glass jar"
+        "The date by which the honey should be used"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -842,9 +842,9 @@
       "prompt": "What does the passage say about the factory's production?",
       "options": [
         "It stopped making chocolate in 1880.",
-        "It makes hundreds of machines every day.",
-        "It makes thousands of bars every day.",
-        "It makes only two hundred bars a week."
+        "It made hundreds of machines every day.",
+        "It made thousands of bars every day.",
+        "It made only two hundred bars a week."
       ],
       "correctIndex": 2,
       "evidence": {
@@ -985,7 +985,7 @@
         "The television station she was watching",
         "The room she was staying in",
         "The map she was reading",
-        "The train she planned to take"
+        "The television's volume setting"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -1053,7 +1053,7 @@
       "options": [
         "Rainwater flowing down the hills",
         "Water pumped from the factory",
-        "Water poured from workers' buckets",
+        "Water diverted from a nearby river",
         "Melting snow"
       ],
       "correctIndex": 3,
@@ -1130,7 +1130,7 @@
       ],
       "correctIndex": 2,
       "evidence": {
-        "start": 42,
+        "start": 0,
         "end": 112
       }
     },
@@ -1614,7 +1614,7 @@
       "options": [
         "Walkers bring it every day.",
         "A train delivers it daily.",
-        "The hut grows all its food.",
+        "The staff carry it up the mountain each week.",
         "A helicopter brings it every week."
       ],
       "correctIndex": 3,
@@ -1755,7 +1755,7 @@
       "options": [
         "Could not afford the book",
         "Could not carry the book",
-        "Could not keep attention on the book",
+        "Could not keep their attention on the book",
         "Could not find the book"
       ],
       "correctIndex": 2,
