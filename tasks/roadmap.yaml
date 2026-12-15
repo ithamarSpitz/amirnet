@@ -359,3 +359,10 @@ sprints:
         file: tasks/sprint-07d2-bank-fixes/01-fix-bank-v1.md
         stage: 1
         depends_on: []
+  sprint-07d3-bank-fixes:
+    name: Bank v1 - third round on the 10 questions flagged after 07d2
+    tasks:
+      S07D3-T1:
+        file: tasks/sprint-07d3-bank-fixes/01-fix-bank-v1.md
+        stage: 1
+        depends_on: []

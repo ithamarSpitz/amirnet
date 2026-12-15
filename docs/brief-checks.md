@@ -246,3 +246,10 @@ simulation run still needs more sections, so the Simulation screen still offers 
 (DEC-33), bank-v1 serves 13 of 18 sections (8 of them with one question dropped); the 5
 held back are sentence-completion sections with 2-3 flagged questions, so a fresh run
 (3 sentence-completion sections per level) is not yet possible. 07d2 fixes the 22 questions.
+
+## Sprint 07d2 and the fourth bank sweep (2026-12-15)
+
+07d2 merged at c21a49d (Codex implemented, Cursor reviewed; recovered from a harness
+false-FAIL parse). The uncapped sweep flagged 10 of 69 questions; under DEC-33 bank-v1
+serves 16 of 18 sections. Held: sim-sc-l1-2 and sim-sc-l3-3 (2 flags each). Levels 1 and 3
+have 2 of the 3 sentence-completion sections a fresh run needs; 07d3 fixes the 10.
