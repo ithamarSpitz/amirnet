@@ -270,3 +270,7 @@ swept those four batches item by item with the files inline and no tools: all ex
 checked, 4 flagged (ch-b01 2, ch-b03 1, ch-b04 1, ch-b05 0). Shown Switzerland content: 41
 senses / 119 exercises -> 130 / 379. ch-b02 and ch-b06 keep their second-sweep lists until a
 non-author provider (Codex or Cursor) sweeps them.
+
+Pending (operator, 2026-12-15): after the Codex weekly reset (2026-12-20), an uncapped
+Codex sweep of all six ch batches as a second opinion on the agy sweep; ch-b02 and ch-b06
+are cleared only by that sweep (or by Cursor's).
