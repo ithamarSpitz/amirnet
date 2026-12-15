@@ -260,3 +260,13 @@ have 2 of the 3 sentence-completion sections a fresh run needs; 07d3 fixes the 1
 sweep flagged 6 of 69 questions, at most one per section, so under DEC-33 bank-v1 serves
 all 18 sections (6 with one question dropped and a scaled time limit) and
 `hasFreshInventory` is true: the Simulation screen offers a full fresh run.
+
+## Sprint 07g and the agy sweep (2026-12-15)
+
+07g merged at 1b3fe42 (T1/T3/T4/T5 Codex implemented, Cursor reviewed; T2/T6 agy
+implemented, Claude reviewed). Claude co-authored every ch batch (S05, S07B attempts), so it
+is not an independent sweeper for them. agy (Gemini, never an author of ch-b01/b03/b04/b05)
+swept those four batches item by item with the files inline and no tools: all exercises
+checked, 4 flagged (ch-b01 2, ch-b03 1, ch-b04 1, ch-b05 0). Shown Switzerland content: 41
+senses / 119 exercises -> 130 / 379. ch-b02 and ch-b06 keep their second-sweep lists until a
+non-author provider (Codex or Cursor) sweeps them.
