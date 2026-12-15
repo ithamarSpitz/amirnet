@@ -393,3 +393,38 @@ sprints:
         file: tasks/sprint-07g-exclusion-fixes/06-fix-ch-b06.md
         stage: 1
         depends_on: []
+  sprint-08-content-england:
+    name: England - multi-country app, six content batches and the story
+    tasks:
+      S08-T1:
+        file: tasks/sprint-08-content-england/01-multi-country.md
+        stage: 1
+        depends_on: []
+      S08-T2:
+        file: tasks/sprint-08-content-england/02-batch-en-b01.md
+        stage: 2
+        depends_on: [S08-T1]
+      S08-T3:
+        file: tasks/sprint-08-content-england/03-batch-en-b02.md
+        stage: 2
+        depends_on: [S08-T1]
+      S08-T4:
+        file: tasks/sprint-08-content-england/04-batch-en-b03.md
+        stage: 2
+        depends_on: [S08-T1]
+      S08-T5:
+        file: tasks/sprint-08-content-england/05-batch-en-b04.md
+        stage: 2
+        depends_on: [S08-T1]
+      S08-T6:
+        file: tasks/sprint-08-content-england/06-batch-en-b05.md
+        stage: 2
+        depends_on: [S08-T1]
+      S08-T7:
+        file: tasks/sprint-08-content-england/07-batch-en-b06.md
+        stage: 2
+        depends_on: [S08-T1]
+      S08-T8:
+        file: tasks/sprint-08-content-england/08-story-england.md
+        stage: 3
+        depends_on: [S08-T2, S08-T3, S08-T4, S08-T5, S08-T6, S08-T7]
