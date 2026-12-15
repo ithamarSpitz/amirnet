@@ -366,3 +366,30 @@ sprints:
         file: tasks/sprint-07d3-bank-fixes/01-fix-bank-v1.md
         stage: 1
         depends_on: []
+  sprint-07g-exclusion-fixes:
+    name: Switzerland batches - fix round for the 188 exercises held back by the second sweep
+    tasks:
+      S07G-T1:
+        file: tasks/sprint-07g-exclusion-fixes/01-fix-ch-b01.md
+        stage: 1
+        depends_on: []
+      S07G-T2:
+        file: tasks/sprint-07g-exclusion-fixes/02-fix-ch-b02.md
+        stage: 1
+        depends_on: []
+      S07G-T3:
+        file: tasks/sprint-07g-exclusion-fixes/03-fix-ch-b03.md
+        stage: 1
+        depends_on: []
+      S07G-T4:
+        file: tasks/sprint-07g-exclusion-fixes/04-fix-ch-b04.md
+        stage: 1
+        depends_on: []
+      S07G-T5:
+        file: tasks/sprint-07g-exclusion-fixes/05-fix-ch-b05.md
+        stage: 1
+        depends_on: []
+      S07G-T6:
+        file: tasks/sprint-07g-exclusion-fixes/06-fix-ch-b06.md
+        stage: 1
+        depends_on: []
