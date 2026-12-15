@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { openCountries, ROUTE } from "../content/route.ts";
 import type { SamplePack } from "../content/samplePack.ts";
 import { evaluateGate, type GateMissing } from "../core/gate.ts";
 import { evaluateSense } from "../core/mastery.ts";
@@ -7,8 +8,6 @@ import type { LearningStore } from "../data/learningStore.ts";
 import { t } from "../i18n/index.ts";
 
 type Props = { store: LearningStore; packs: Record<string, SamplePack> };
-
-const ROUTE = ["switzerland", "england", "italy", "japan"] as const;
 
 type Active = {
   countryId: string;
@@ -40,10 +39,7 @@ async function load(
     store.listEvidenceEvents(),
     store.serverNow(),
   ]);
-  // A log entry for a country means its gate was passed, so the next country opens.
-  const open = ROUTE.filter(
-    (_, i) => i === 0 || unlocks.some((u) => u.countryId === ROUTE[i - 1]),
-  );
+  const open = openCountries(unlocks);
   const activeId = open[open.length - 1] ?? ROUTE[0];
   const pack = Object.hasOwn(packs, activeId) ? packs[activeId] : undefined;
   const lemmas: Record<string, string> = {};

@@ -5,7 +5,9 @@ import { parseHash, routeToHash, type Route } from "./app/router.ts";
 import { signOut, type AuthPort } from "./auth/auth.ts";
 import type { SignUpPort } from "./auth/signUp.ts";
 import { loadCountryPack } from "./content/countryPack.ts";
-import { loadSamplePack } from "./content/samplePack.ts";
+import { openCountries, ROUTE, type CountryId } from "./content/route.ts";
+import { loadSamplePack, type SamplePack } from "./content/samplePack.ts";
+import type { UnlockEntry } from "./core/gate.ts";
 import { createMemoryStore } from "./data/memoryStore.ts";
 import {
   StoreError,
@@ -161,6 +163,26 @@ type SettingsState =
   | { status: "error"; offline: boolean }
   | { status: "ready"; settings: Settings | null };
 
+// With no open pack (a later, still locked country loaded but the open ones did not) the
+// result is an empty pack for the first open country: the sample is only for when no
+// country pack loads at all.
+function combinePacks(openPacks: SamplePack[], emptyCountryId: string): SamplePack {
+  if (openPacks.length === 1) return openPacks[0]!;
+  const last = openPacks[openPacks.length - 1];
+  return {
+    packId: openPacks.map((p) => p.packId).join("+"),
+    countryId: last?.countryId ?? emptyCountryId,
+    senses: openPacks.flatMap((p) => p.senses),
+    rules: openPacks.flatMap((p) => p.rules),
+    stations: openPacks.flatMap((p) => p.stations),
+    exercises: openPacks.flatMap((p) => p.exercises),
+    explanations: Object.assign(
+      {},
+      ...openPacks.map((p) => p.explanations),
+    ) as Record<string, string[]>,
+  };
+}
+
 function SignedIn({
   store,
   drafts,
@@ -184,14 +206,86 @@ function SignedIn({
   fatigue: string | null;
   onFatigue(id: string): void;
 }) {
-  const pack = useMemo(
-    () =>
-      loadCountryPack("switzerland", {
-        includePending: import.meta.env.VITE_SHOW_PENDING_CONTENT === "true",
-      }) ?? loadSamplePack(),
-    [],
+  const loadedPacks = useMemo(() => {
+    const includePending = import.meta.env.VITE_SHOW_PENDING_CONTENT === "true";
+    const result: Partial<Record<CountryId, SamplePack>> = {};
+    for (const id of ROUTE) {
+      const loaded = loadCountryPack(id, { includePending });
+      if (loaded) result[id] = loaded;
+    }
+    return result;
+  }, []);
+  const [unlocks, setUnlocks] = useState<UnlockEntry[]>([]);
+  // Only the latest unlock read may land, so a slow read started before an unlock was
+  // recorded cannot replace the newer list.
+  const unlockRead = useRef(0);
+  const mounted = useRef(true);
+  const refreshUnlocks = useCallback(() => {
+    const read = ++unlockRead.current;
+    store.listUnlocks().then(
+      (list) => {
+        if (mounted.current && read === unlockRead.current) setUnlocks(list);
+      },
+      () => {},
+    );
+  }, [store]);
+  useEffect(() => {
+    mounted.current = true;
+    refreshUnlocks();
+    return () => {
+      mounted.current = false;
+      unlockRead.current++;
+    };
+  }, [refreshUnlocks]);
+  // Play records unlocks; the shell rereads them once the write completes, even if the
+  // learner has already left Play.
+  const playStore = useMemo<LearningStore>(
+    () => ({
+      ...store,
+      recordUnlock: async (countryId: string) => {
+        const entry = await store.recordUnlock(countryId);
+        if (mounted.current) {
+          setUnlocks((prev) =>
+            prev.some((u) => u.countryId === entry.countryId)
+              ? prev
+              : [...prev, entry],
+          );
+          refreshUnlocks();
+        }
+        return entry;
+      },
+    }),
+    [store, refreshUnlocks],
   );
-  const packs = useMemo(() => ({ [pack.countryId]: pack }), [pack]);
+
+  const rawRoute = useRoute();
+  const route: Route =
+    rawRoute.name === "writing" && !SHOW_WRITING ? { name: "today" } : rawRoute;
+
+  const open = useMemo(() => openCountries(unlocks), [unlocks]);
+  const hasLoadedCountry = useMemo(
+    () => ROUTE.some((id) => loadedPacks[id] !== undefined),
+    [loadedPacks],
+  );
+  const pack = useMemo(() => {
+    if (!hasLoadedCountry) return loadSamplePack();
+    const openPacks = open
+      .map((id) => loadedPacks[id])
+      .filter((p): p is SamplePack => p !== undefined);
+    return combinePacks(openPacks, open[0] ?? ROUTE[0]);
+  }, [hasLoadedCountry, loadedPacks, open]);
+  const packs = useMemo<Record<string, SamplePack>>(() => {
+    if (!hasLoadedCountry) {
+      const sample = loadSamplePack();
+      return { [sample.countryId]: sample };
+    }
+    const result: Record<string, SamplePack> = {};
+    for (const id of ROUTE) {
+      const p = loadedPacks[id];
+      if (p) result[id] = p;
+    }
+    return result;
+  }, [hasLoadedCountry, loadedPacks]);
   // Tasks planned on the sample pack stay playable after reviewed country content replaces it.
   const fallbackPacks = useMemo(() => {
     const sample = loadSamplePack();
@@ -206,9 +300,6 @@ function SignedIn({
       ),
     [pack, fallbackPacks],
   );
-  const rawRoute = useRoute();
-  const route: Route =
-    rawRoute.name === "writing" && !SHOW_WRITING ? { name: "today" } : rawRoute;
   const [state, setState] = useState<SettingsState>({ status: "loading" });
   const [attempt, setAttempt] = useState(0);
 
@@ -274,7 +365,15 @@ function SignedIn({
         body = <Notebook pack={pack} store={store} />;
         break;
       case "diagnosis":
-        body = <Diagnosis store={store} pack={pack} onDone={goToday} />;
+        // Diagnosis picks its items on mount, so it restarts when the open countries change.
+        body = (
+          <Diagnosis
+            key={pack.packId}
+            store={store}
+            pack={pack}
+            onDone={goToday}
+          />
+        );
         break;
       case "writing":
         body = (
@@ -296,7 +395,7 @@ function SignedIn({
         body = (
           <Play
             key={route.taskId}
-            store={store}
+            store={playStore}
             pack={pack}
             fallbackPacks={fallbackPacks}
             taskId={route.taskId}
