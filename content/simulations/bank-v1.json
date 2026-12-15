@@ -59,7 +59,7 @@
             "travelled home by taxi",
             "walked all the way home",
             "cycled home",
-            "flew home"
+            "took a bus home"
           ],
           "answer": 0
         },
@@ -122,8 +122,8 @@
           "options": [
             "quietly",
             "loudly",
-            "politely",
-            "happily"
+            "quickly",
+            "softly"
           ],
           "answer": 1
         },
@@ -131,10 +131,10 @@
           "id": "sim-sc-l1-2-q3",
           "stem": "The organisers announced that if it rains tomorrow, the outdoor concert ____ so the audience will remain dry.",
           "options": [
-            "will include an extra song",
-            "will begin at eight o'clock",
+            "will be moved to another open field",
+            "will remain in the uncovered park",
             "will be moved indoors",
-            "will have cheaper tickets"
+            "will be held on the roof terrace"
           ],
           "answer": 2
         },
@@ -449,9 +449,9 @@
           "id": "sim-sc-l2-2-q4",
           "stem": "The technician explained that completing every step exactly as written would prevent errors, so to finish the task correctly you should ____.",
           "options": [
-            "ignore the instructions",
-            "abandon the task halfway",
-            "guess without reading",
+            "perform the steps in a different order",
+            "skip any step that seems familiar",
+            "rely on memory instead of the guide",
             "follow the instructions carefully"
           ],
           "answer": 3
@@ -668,11 +668,11 @@
       "questions": [
         {
           "id": "sim-sc-l3-1-q1",
-          "stem": "Without claiming to have established the result, the researchers merely ____ that the new method might reduce costs by twenty per cent.",
+          "stem": "Before collecting any data and without claiming to have established the result, the researchers merely ____ that the new method might reduce costs by twenty per cent.",
           "options": [
             "proved",
             "confirmed",
-            "demonstrated",
+            "observed",
             "hypothesised"
           ],
           "answer": 3
@@ -758,7 +758,7 @@
           "options": [
             "quote only the first document they find",
             "compile information from several documents",
-            "reject every document that disagrees",
+            "accept documents without checking their origin",
             "use one account without comparison"
           ],
           "answer": 1
@@ -779,7 +779,7 @@
             "confirmed",
             "verified",
             "unproven",
-            "demonstrated"
+            "well supported"
           ],
           "answer": 2
         },
@@ -789,7 +789,7 @@
           "options": [
             "foresight",
             "hindsight",
-            "indifference",
+            "short-sightedness",
             "confusion"
           ],
           "answer": 0
