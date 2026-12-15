@@ -548,8 +548,8 @@
       "passage": null,
       "prompt": "In the watchmaker's workshop, patience is a great asset. What does asset mean here?",
       "options": [
-        "a heavy tool",
-        "a kind of payment",
+        "a personal weakness",
+        "an unnecessary delay",
         "something useful and valuable",
         "a danger to avoid"
       ],
@@ -629,7 +629,7 @@
         "a sign that gives information or an instruction",
         "a spoken description of the path",
         "a map of the area",
-        "a loud argument"
+        "a request for advice"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -660,7 +660,7 @@
       ],
       "correctIndex": 0,
       "evidence": {
-        "start": 50,
+        "start": 22,
         "end": 95
       }
     },
@@ -702,12 +702,12 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "Which sentence uses finger correctly?",
+      "prompt": "In the sentence ‘He pointed at the mountain with one finger,’ what is a finger?",
       "options": [
-        "He pointed at the mountain with one finger.",
-        "She wore a hat on her finger.",
-        "He listened to the radio with one finger.",
-        "He walked up the hill on his finger."
+        "One of the parts extending from a hand",
+        "The joint in the middle of a leg",
+        "The nail at the end of a toe",
+        "The whole hand from wrist to fingertips"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -861,7 +861,7 @@
       "prompt": "They spent the morning exploring the valley. What did they do?",
       "options": [
         "Slept in a hotel",
-        "Walked around to learn about it",
+        "Investigated the place to learn about it",
         "Sold things in the market",
         "Drew a map from memory at home"
       ],
@@ -941,7 +941,7 @@
         "carrying heavy bags",
         "buying tickets",
         "guiding and directing others",
-        "taking photographs"
+        "following another person's directions"
       ],
       "correctIndex": 2,
       "evidence": null
@@ -968,7 +968,7 @@
         "She built a new road",
         "She guided the group safely",
         "She found the rope",
-        "She sold the tickets"
+        "She described the snowfall afterward"
       ],
       "correctIndex": 1,
       "evidence": {
@@ -1050,7 +1050,7 @@
       ],
       "correctIndex": 3,
       "evidence": {
-        "start": 69,
+        "start": 0,
         "end": 178
       }
     },
@@ -1095,7 +1095,7 @@
       "prompt": "The cold air woke Daniel before sunrise. What happened?",
       "options": [
         "He fell asleep",
-        "He lost his way",
+        "He began dreaming",
         "He stopped sleeping",
         "He put on a warm coat"
       ],
@@ -1174,7 +1174,7 @@
       "options": [
         "The highest one is never good",
         "The highest one may not be the best",
-        "Every mountain is equally high",
+        "The highest one is automatically the best",
         "Climbing is always necessary"
       ],
       "correctIndex": 1,
@@ -1253,7 +1253,7 @@
         "very deep",
         "quite cold",
         "covered in ice",
-        "full of strong light"
+        "shining in the sunlight"
       ],
       "correctIndex": 3,
       "evidence": null
@@ -1329,7 +1329,7 @@
       "prompt": "The museum put the fragile old map in a glass frame to prevent further damage. Why?",
       "options": [
         "To make it larger",
-        "To hide it",
+        "To copy it onto paper",
         "To sell it",
         "To hold and protect it"
       ],
@@ -1436,7 +1436,7 @@
         "At a low speed",
         "At high speed",
         "It stops at every village",
-        "Faster than any other train"
+        "Without giving tourists time to see the view"
       ],
       "correctIndex": 0,
       "evidence": {
@@ -1485,7 +1485,7 @@
       "prompt": "Sharing the long journey created a bond between the strangers. What is a bond?",
       "options": [
         "a shared travel plan",
-        "a train ticket",
+        "an agreement about the fare",
         "a close connection",
         "a quarrel"
       ],
@@ -1564,7 +1564,7 @@
       "options": [
         "Taught them to cook",
         "Fired them",
-        "Visited them",
+        "Paid them for one meal",
         "Gave them jobs"
       ],
       "correctIndex": 3,
@@ -1799,7 +1799,7 @@
         "distant",
         "public",
         "inside",
-        "modern"
+        "nearby"
       ],
       "correctIndex": 2,
       "evidence": null
@@ -1876,7 +1876,7 @@
       "options": [
         "A single wooden bar",
         "Metal rings joined in a line",
-        "A strip of cloth",
+        "A thick rope",
         "A bunch of keys"
       ],
       "correctIndex": 1,
@@ -1898,18 +1898,18 @@
         "attribution": "AmirNet"
       },
       "kind": "choice",
-      "passage": "At the harbour, a heavy chain closed the gate every night. The old guard kept the key in his pocket. In the morning he opened the gate, and the first boats left for the far shore.",
-      "prompt": "What closed the harbour gate at night?",
+      "passage": "At the harbour, a heavy chain secured the gate every night. The old guard kept the key in his pocket. In the morning he unlocked the gate, and the first boats left for the far shore.",
+      "prompt": "What secured the harbour gate at night?",
       "options": [
         "A wooden bar",
         "Heavy metal rings joined in a line",
         "A thick rope",
-        "The guard's hands"
+        "The key in the guard's pocket"
       ],
       "correctIndex": 1,
       "evidence": {
-        "start": 0,
-        "end": 58
+        "start": 16,
+        "end": 59
       }
     },
     {
@@ -1953,9 +1953,9 @@
       "prompt": "She studies literature at the university. What does she read?",
       "options": [
         "Novels, poems and plays",
-        "Train timetables",
-        "Weather reports",
-        "Instruction manuals for repairing engines"
+        "Historical records and official reports",
+        "Scientific articles and laboratory notes",
+        "Legal cases and contracts"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -2111,7 +2111,7 @@
         "The storm will make it famous",
         "The storm may cause harm to it",
         "The storm has already ended",
-        "The storm will bring tourists"
+        "The storm may pass near it without damage"
       ],
       "correctIndex": 1,
       "evidence": null
@@ -2133,7 +2133,7 @@
       },
       "kind": "choice",
       "passage": "The river grew higher every hour. The mayor warned that the water might threaten the old bridge. \"We must move the boats now,\" he said, and everyone hurried to the shore.",
-      "prompt": "What might the water do?",
+      "prompt": "What danger did the mayor warn about?",
       "options": [
         "Make the bridge famous",
         "Flow safely beneath the bridge",
@@ -2187,7 +2187,7 @@
       "prompt": "The mountain range is a natural division between two regions. What does it do?",
       "options": [
         "It joins them",
-        "It names them",
+        "It lies above them",
         "It warms them",
         "It separates them"
       ],
@@ -2221,7 +2221,7 @@
       "correctIndex": 1,
       "evidence": {
         "start": 0,
-        "end": 82
+        "end": 224
       }
     },
     {
@@ -2262,12 +2262,12 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "Make sure the door is secure before you leave. What should you check?",
+      "prompt": "Make sure the door is secure before you leave. What should you make sure of?",
       "options": [
-        "That it is firmly fastened and locked",
-        "That it is painted",
+        "That it is firmly fastened so it cannot open easily",
+        "That its hinges make no noise",
         "That it is open",
-        "That it is new"
+        "That its surface is clean"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -2344,7 +2344,7 @@
       "options": [
         "She lost her ticket",
         "She sold her ticket",
-        "She checked the lock",
+        "She fastened her suitcase",
         "She managed to get a ticket"
       ],
       "correctIndex": 3,
@@ -2527,8 +2527,8 @@
       "options": [
         "Free entry to government museums",
         "Repayment with interest after ten years",
-        "A vote in the next election",
-        "Ownership of part of the government"
+        "Protection from every possible fall in value",
+        "Immediate repayment whenever it was requested"
       ],
       "correctIndex": 1,
       "evidence": {
@@ -2577,7 +2577,7 @@
       "prompt": "The family sold its hotel to an international chain. What is the chain?",
       "options": [
         "A row of metal rings",
-        "A route connecting several towns",
+        "A company that supplies furniture to hotels",
         "A business group whose name is used by many hotels",
         "A family that visits hotels"
       ],
@@ -2603,10 +2603,10 @@
       "passage": "Nora recognized the cafe's red mountain logo from Geneva. The waiter explained that both cafes belonged to the same chain, with branches across Switzerland. Nora expected their menus to be similar.",
       "prompt": "Why did both cafes have the same logo?",
       "options": [
-        "They bought their signs from the same designer",
+        "They copied a popular local design",
         "They belonged to the same business group",
         "They were both beside the same mountain",
-        "They shared one waiter"
+        "They served the same kind of coffee"
       ],
       "correctIndex": 1,
       "evidence": {
