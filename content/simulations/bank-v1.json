@@ -4,44 +4,28 @@
   "review_status": "passed",
   "excluded_by_review": [
     {
-      "id": "sim-sc-l1-1-q1",
-      "finding": "sweep4-2026-12-15: “Flew home” is an implausible distractor for a journey from the station directly to the front door."
-    },
-    {
       "id": "sim-sc-l1-2-q2",
-      "finding": "sweep4-2026-12-15: “Politely” and “happily” are implausible distractors because neither addresses the listener’s difficulty hearing."
+      "finding": "sweep5-2026-12-15: “Quickly” is an implausible distractor because speaking faster does not address difficulty hearing the speaker."
     },
     {
-      "id": "sim-sc-l1-2-q3",
-      "finding": "sweep4-2026-12-15: Adding a song or reducing ticket prices has no plausible connection to keeping the audience dry."
+      "id": "sim-rd-l1-1-q4",
+      "finding": "sweep5-2026-12-15: “A dangerous kind of” is an implausible meaning of “plenty of” in a passage about bees directing others to desirable food."
     },
     {
-      "id": "sim-rd-l1-1-q3",
-      "finding": "sweep4-2026-12-15: The Hebrew explanation incorrectly attributes both direction and distance to the immediately preceding sentence, which describes only distance."
-    },
-    {
-      "id": "sim-sc-l2-2-q4",
-      "finding": "sweep4-2026-12-15: “Abandon the task halfway” is an implausible recommendation for finishing the task correctly."
+      "id": "sim-sc-l2-3-q1",
+      "finding": "sweep5-2026-12-15: “Colourful” is an implausible distractor because the film’s colourfulness has no meaningful connection to viewers leaving for lack of interesting events."
     },
     {
       "id": "sim-sc-l3-1-q1",
-      "finding": "sweep4-2026-12-15: “Demonstrated” is also defensible because researchers can demonstrate that a reduction is possible without establishing that it will occur."
+      "finding": "sweep5-2026-12-15: “Observed” can mean “remarked,” making it defensible before data collection, contrary to the Hebrew explanation that it necessarily requires an empirical observation."
     },
     {
       "id": "sim-sc-l3-2-q4",
-      "finding": "sweep4-2026-12-15: “Reject every document that disagrees” lacks a clear reference for what the documents disagree with."
-    },
-    {
-      "id": "sim-sc-l3-3-q1",
-      "finding": "sweep4-2026-12-15: “The theory remained demonstrated” is an unnatural English construction and an implausible distractor."
+      "finding": "sweep5-2026-12-15: The Hebrew feedback incorrectly claims that quoting only one document or failing to check documents’ origins prevents cross-checking sources."
     },
     {
       "id": "sim-sc-l3-3-q2",
-      "finding": "sweep4-2026-12-15: “Indifference” is an implausible distractor because accurately predicting a market collapse provides no indication of the analyst’s personal concern."
-    },
-    {
-      "id": "sim-rs-l3-2-q3",
-      "finding": "sweep4-2026-12-15: The Hebrew feedback incorrectly treats clear evidence of failure in option B as conclusive disproof, although evidence need not constitute proof."
+      "finding": "sweep5-2026-12-15: “Confusion” is an implausible distractor because accurately predicting a market collapse provides no indication of confusion."
     }
   ],
   "sections": [

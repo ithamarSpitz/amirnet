@@ -253,3 +253,10 @@ held back are sentence-completion sections with 2-3 flagged questions, so a fres
 false-FAIL parse). The uncapped sweep flagged 10 of 69 questions; under DEC-33 bank-v1
 serves 16 of 18 sections. Held: sim-sc-l1-2 and sim-sc-l3-3 (2 flags each). Levels 1 and 3
 have 2 of the 3 sentence-completion sections a fresh run needs; 07d3 fixes the 10.
+
+## Sprint 07d3 and the fifth bank sweep (2026-12-15)
+
+07d3 merged at cdf7ed8 (Codex implemented, Cursor reviewed, attempt 3). The uncapped
+sweep flagged 6 of 69 questions, at most one per section, so under DEC-33 bank-v1 serves
+all 18 sections (6 with one question dropped and a scaled time limit) and
+`hasFreshInventory` is true: the Simulation screen offers a full fresh run.
