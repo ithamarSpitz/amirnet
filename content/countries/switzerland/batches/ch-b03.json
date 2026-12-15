@@ -521,9 +521,9 @@
       "prompt": "Which sentence restates the note using consist?",
       "options": [
         "The train consists of six old carriages.",
-        "The route consists of six mountain tunnels.",
-        "The station consists of six ticket offices.",
-        "The timetable consists of six daily departures."
+        "The train consists of five old carriages.",
+        "The train consists of six new carriages.",
+        "The train consists of six old engines."
       ],
       "correctIndex": 0,
       "evidence": {
@@ -677,7 +677,7 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "Complete: \"Alpine Star is the famous ___ name printed on every chocolate bar.\"",
+      "prompt": "Complete: \"Alpine Star is the famous ___ under which the company sells every chocolate bar.\"",
       "options": [
         "flavour",
         "ingredient",
@@ -760,7 +760,7 @@
         "A guide buys a new pair of boots for the long walk.",
         "A guide returns money that a tourist paid by mistake.",
         "A guide chooses the shortest route to save time.",
-        "A guide walks much faster when the path goes uphill."
+        "A guide chooses a waterproof coat because rain is forecast."
       ],
       "correctIndex": 1,
       "evidence": null
@@ -785,7 +785,7 @@
       "prompt": "Why did the traveller hand in the purse?",
       "options": [
         "She hoped to get a reward from the owner.",
-        "She wanted to keep the purse for herself.",
+        "She thought the purse belonged to the ticket clerk.",
         "She believed it was the right thing to do.",
         "She was afraid that someone had seen her."
       ],
@@ -889,7 +889,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "A ___ of snow and strong wind made the pass dangerous. (noun, a mix of two things; starts with comb)",
+      "prompt": "A ___ of snow and strong wind made the pass dangerous. (noun, a mix of two things; starts with combin and ends with ation)",
       "acceptedAnswers": [
         "combination"
       ]
@@ -915,7 +915,7 @@
       "options": [
         "It had only old furniture from the village.",
         "It had only modern furniture and a new lamp.",
-        "It had no furniture at all in the main room.",
+        "Its old furniture had been replaced by modern furniture.",
         "It had both old and modern furniture."
       ],
       "correctIndex": 3,
@@ -943,7 +943,7 @@
         "By entering the right three numbers.",
         "With a small silver key from his desk.",
         "With a note from the watchmaker.",
-        "By calling the watchmaker on the phone."
+        "By turning three numbered keys at the same time."
       ],
       "correctIndex": 0,
       "evidence": {
@@ -1072,7 +1072,7 @@
         "snow",
         "ice",
         "mud",
-        "dust"
+        "oil"
       ],
       "correctIndex": 1,
       "evidence": null
@@ -1227,7 +1227,7 @@
       "options": [
         "A clockmaker who has just begun training",
         "A clockmaker who avoids difficult repairs",
-        "A clockmaker who only sells clocks",
+        "A clockmaker who works without an apprentice",
         "A highly skilled clockmaker"
       ],
       "correctIndex": 3,
@@ -1379,12 +1379,12 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "Complete: \"Visitors book each weekly drawing ___ separately; every meeting lasts one hour.\"",
+      "prompt": "Visitors book a single one-hour period of guided drawing practice. Complete: \"They book a drawing ___.\"",
       "options": [
         "exhibition",
         "session",
-        "collection",
-        "membership"
+        "course",
+        "club"
       ],
       "correctIndex": 1,
       "evidence": null
@@ -1411,7 +1411,7 @@
         "Adults",
         "Visitors without a booking",
         "Children",
-        "Nobody"
+        "Museum staff"
       ],
       "correctIndex": 2,
       "evidence": {
@@ -1462,7 +1462,7 @@
         "grade",
         "rank",
         "position",
-        "time"
+        "attendance"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -1484,12 +1484,12 @@
       },
       "kind": "choice",
       "passage": "Tom's report from the mountain school arrived by post. His grade in geography was the highest in the class, but his handwriting still needed work. His mother pinned the report to the kitchen wall.",
-      "prompt": "What was Tom's best result?",
+      "prompt": "What does the report say about Tom's geography grade?",
       "options": [
-        "His neat handwriting",
-        "His geography grade",
-        "His maths grade",
-        "His painting skills"
+        "It still needed work.",
+        "It was the highest in the class.",
+        "It was lower than his maths grade.",
+        "It was missing from the report."
       ],
       "correctIndex": 1,
       "evidence": {
@@ -1538,7 +1538,7 @@
       "prompt": "Choose the best word: \"The ticket was expensive. ___, she bought it.\"",
       "options": [
         "Therefore",
-        "For example",
+        "In addition",
         "Similarly",
         "Nevertheless"
       ],
@@ -1696,7 +1696,7 @@
         "The café will soon be a school.",
         "The café was previously a school.",
         "The café is next to a school.",
-        "The café is nearly a school."
+        "The café resembles a school."
       ],
       "correctIndex": 1,
       "evidence": null
@@ -1773,8 +1773,8 @@
       "options": [
         "protection",
         "decoration",
-        "identification",
-        "communication"
+        "shade",
+        "visibility"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -1795,18 +1795,18 @@
         "attribution": "AmirNet"
       },
       "kind": "choice",
-      "passage": "Snow fell hard on the pass, and the travellers looked for shelter. A stone wall at the side of the road gave them some protection from the wind, though not from the cold. They ate their bread standing close together.",
+      "passage": "Snow fell hard on the pass, and the travellers looked for shelter. A stone wall at the side of the road blocked the wind but offered no cover from the snow or cold. They ate their bread standing close together.",
       "prompt": "What did the wall give the travellers?",
       "options": [
         "Protection from the cold",
         "Some shelter from the wind",
-        "A clear path to the next village",
-        "Food and drink for the night"
+        "Cover from the falling snow",
+        "A dry place to sleep"
       ],
       "correctIndex": 1,
       "evidence": {
         "start": 67,
-        "end": 170
+        "end": 164
       }
     },
     {
@@ -2163,7 +2163,7 @@
       "options": [
         "Take a photograph from the valley",
         "Get an injection before the climb",
-        "Ask for her money back",
+        "Wait a week before trying again",
         "Try to reach the top again"
       ],
       "correctIndex": 3,
@@ -2425,7 +2425,7 @@
         "The principal gave them shelter in the school hall.",
         "The principal taught them a lesson about the mountains.",
         "The principal sold them maps of another road.",
-        "The principal repaired their vehicle during the night."
+        "The principal arranged rooms at a village hotel."
       ],
       "correctIndex": 0,
       "evidence": {
@@ -2476,7 +2476,7 @@
         "A regular payment for using a property",
         "A payment for permanently buying a property",
         "A bill for repairing damage to a property",
-        "A tax charged to every visitor in a town"
+        "A fee for a one-night hotel stay"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -2508,7 +2508,7 @@
       "correctIndex": 0,
       "evidence": {
         "start": 57,
-        "end": 119
+        "end": 176
       }
     },
     {
@@ -2553,8 +2553,8 @@
       "options": [
         "The actor attends or performs at the event.",
         "The actor changes how the festival looks.",
-        "The actor describes another person's face.",
-        "The actor lends a costume for a festival display."
+        "The actor is named in the programme but does not attend.",
+        "The actor changes into a costume for the event."
       ],
       "correctIndex": 0,
       "evidence": null
