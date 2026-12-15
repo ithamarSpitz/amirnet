@@ -1,0 +1,2451 @@
+{
+  "batchId": "en-b03",
+  "countryId": "england",
+  "version": 1,
+  "review_status": "pending_cross_provider",
+  "source": {
+    "list": "NGSL 1.2",
+    "ranks": [
+      1659,
+      1681
+    ]
+  },
+  "coverage": [
+    {
+      "rank": 1659,
+      "lemma": "tip",
+      "status": "included",
+      "senseIds": [
+        "tip-n",
+        "tip-n-2"
+      ]
+    },
+    {
+      "rank": 1660,
+      "lemma": "discount",
+      "status": "included",
+      "senseIds": [
+        "discount-n"
+      ]
+    },
+    {
+      "rank": 1661,
+      "lemma": "peak",
+      "status": "included",
+      "senseIds": [
+        "peak-n"
+      ]
+    },
+    {
+      "rank": 1662,
+      "lemma": "chairman",
+      "status": "included",
+      "senseIds": [
+        "chairman-n"
+      ]
+    },
+    {
+      "rank": 1663,
+      "lemma": "proportion",
+      "status": "included",
+      "senseIds": [
+        "proportion-n"
+      ]
+    },
+    {
+      "rank": 1664,
+      "lemma": "ear",
+      "status": "included",
+      "senseIds": [
+        "ear-n"
+      ]
+    },
+    {
+      "rank": 1665,
+      "lemma": "disappear",
+      "status": "included",
+      "senseIds": [
+        "disappear-v"
+      ]
+    },
+    {
+      "rank": 1666,
+      "lemma": "shout",
+      "status": "included",
+      "senseIds": [
+        "shout-v"
+      ]
+    },
+    {
+      "rank": 1667,
+      "lemma": "yard",
+      "status": "included",
+      "senseIds": [
+        "yard-n"
+      ]
+    },
+    {
+      "rank": 1668,
+      "lemma": "constant",
+      "status": "included",
+      "senseIds": [
+        "constant-adj"
+      ]
+    },
+    {
+      "rank": 1669,
+      "lemma": "significantly",
+      "status": "included",
+      "senseIds": [
+        "significantly-adv"
+      ]
+    },
+    {
+      "rank": 1670,
+      "lemma": "hill",
+      "status": "included",
+      "senseIds": [
+        "hill-n"
+      ]
+    },
+    {
+      "rank": 1671,
+      "lemma": "considerable",
+      "status": "included",
+      "senseIds": [
+        "considerable-adj"
+      ]
+    },
+    {
+      "rank": 1672,
+      "lemma": "instruction",
+      "status": "included",
+      "senseIds": [
+        "instruction-n"
+      ]
+    },
+    {
+      "rank": 1673,
+      "lemma": "intelligence",
+      "status": "included",
+      "senseIds": [
+        "intelligence-n"
+      ]
+    },
+    {
+      "rank": 1674,
+      "lemma": "ideal",
+      "status": "included",
+      "senseIds": [
+        "ideal-adj"
+      ]
+    },
+    {
+      "rank": 1675,
+      "lemma": "folk",
+      "status": "included",
+      "senseIds": [
+        "folk-adj"
+      ]
+    },
+    {
+      "rank": 1676,
+      "lemma": "surely",
+      "status": "included",
+      "senseIds": [
+        "surely-adv"
+      ]
+    },
+    {
+      "rank": 1677,
+      "lemma": "guard",
+      "status": "included",
+      "senseIds": [
+        "guard-n"
+      ]
+    },
+    {
+      "rank": 1678,
+      "lemma": "cat",
+      "status": "included",
+      "senseIds": [
+        "cat-n"
+      ]
+    },
+    {
+      "rank": 1679,
+      "lemma": "somewhat",
+      "status": "included",
+      "senseIds": [
+        "somewhat-adv"
+      ]
+    },
+    {
+      "rank": 1680,
+      "lemma": "kiss",
+      "status": "included",
+      "senseIds": [
+        "kiss-v"
+      ]
+    },
+    {
+      "rank": 1681,
+      "lemma": "presentation",
+      "status": "included",
+      "senseIds": [
+        "presentation-n"
+      ]
+    }
+  ],
+  "senses": [
+    {
+      "id": "tip-n",
+      "lemma": "tip",
+      "pos": "noun",
+      "example": "We left a tip for the waiter at the harbour café."
+    },
+    {
+      "id": "tip-n-2",
+      "lemma": "tip",
+      "pos": "noun",
+      "example": "The librarian gave Mira a useful tip about finding old maps."
+    },
+    {
+      "id": "discount-n",
+      "lemma": "discount",
+      "pos": "noun",
+      "example": "The ticket office offered a discount for students."
+    },
+    {
+      "id": "peak-n",
+      "lemma": "peak",
+      "pos": "noun",
+      "example": "Clouds covered the peak of the mountain all morning."
+    },
+    {
+      "id": "chairman-n",
+      "lemma": "chairman",
+      "pos": "noun",
+      "example": "The chairman of the village council opened the meeting."
+    },
+    {
+      "id": "proportion-n",
+      "lemma": "proportion",
+      "pos": "noun",
+      "example": "A large proportion of the visitors arrive by train."
+    },
+    {
+      "id": "ear-n",
+      "lemma": "ear",
+      "pos": "noun",
+      "example": "She whispered something in his ear."
+    },
+    {
+      "id": "disappear-v",
+      "lemma": "disappear",
+      "pos": "verb",
+      "example": "The coast disappeared in the mist."
+    },
+    {
+      "id": "shout-v",
+      "lemma": "shout",
+      "pos": "verb",
+      "example": "The boys shouted from the other side of the canal."
+    },
+    {
+      "id": "yard-n",
+      "lemma": "yard",
+      "pos": "noun",
+      "example": "Chickens ran around the yard of the farm."
+    },
+    {
+      "id": "constant-adj",
+      "lemma": "constant",
+      "pos": "adjective",
+      "example": "The constant noise of the trains kept us awake."
+    },
+    {
+      "id": "significantly-adv",
+      "lemma": "significantly",
+      "pos": "adverb",
+      "example": "Prices rose significantly during the summer."
+    },
+    {
+      "id": "hill-n",
+      "lemma": "hill",
+      "pos": "noun",
+      "example": "A small church stands on the hill above the village."
+    },
+    {
+      "id": "considerable-adj",
+      "lemma": "considerable",
+      "pos": "adjective",
+      "example": "The new bridge cost a considerable amount of money."
+    },
+    {
+      "id": "instruction-n",
+      "lemma": "instruction",
+      "pos": "noun",
+      "example": "Read the instructions before you buy a ticket from the machine."
+    },
+    {
+      "id": "intelligence-n",
+      "lemma": "intelligence",
+      "pos": "noun",
+      "example": "Mira's intelligence helped her read the old map and find the quickest path to the canal."
+    },
+    {
+      "id": "ideal-adj",
+      "lemma": "ideal",
+      "pos": "adjective",
+      "example": "The sunny beach was an ideal place for a picnic."
+    },
+    {
+      "id": "folk-adj",
+      "lemma": "folk",
+      "pos": "adjective",
+      "example": "We listened to folk music in the pub."
+    },
+    {
+      "id": "surely-adv",
+      "lemma": "surely",
+      "pos": "adverb",
+      "example": "The sky is dark, so it will surely rain."
+    },
+    {
+      "id": "guard-n",
+      "lemma": "guard",
+      "pos": "noun",
+      "example": "A guard stood at the gate of the castle."
+    },
+    {
+      "id": "cat-n",
+      "lemma": "cat",
+      "pos": "noun",
+      "example": "A ginger cat slept on the harbour wall."
+    },
+    {
+      "id": "somewhat-adv",
+      "lemma": "somewhat",
+      "pos": "adverb",
+      "example": "The train was somewhat late."
+    },
+    {
+      "id": "kiss-v",
+      "lemma": "kiss",
+      "pos": "verb",
+      "example": "She kissed her aunt goodbye at the station."
+    },
+    {
+      "id": "presentation-n",
+      "lemma": "presentation",
+      "pos": "noun",
+      "example": "The student gave a short presentation about the old canal."
+    }
+  ],
+  "rules": [],
+  "exercises": [
+    {
+      "id": "en-b03-tip-n-1",
+      "version": 1,
+      "familyId": "tip-n-f1",
+      "senseIds": [
+        "tip-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: The taxi driver carried our bags, so we gave him a small extra payment for his service, a ___ of two pounds.",
+      "acceptedAnswers": [
+        "tip"
+      ]
+    },
+    {
+      "id": "en-b03-tip-n-2",
+      "version": 1,
+      "familyId": "tip-n-f2",
+      "senseIds": [
+        "tip-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In England, many people leave a tip in a restaurant. What is a tip?",
+      "options": [
+        "a small extra payment for good service",
+        "the full price of the meal",
+        "a fee for entering the restaurant",
+        "a lower price for regular customers"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b03-tip-n-3",
+      "version": 1,
+      "familyId": "tip-n-f3",
+      "senseIds": [
+        "tip-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The taxi from the port cost eleven pounds. Mira gave the driver thirteen and said he could keep the change as a tip. He thanked her and carried her bag to the door.",
+      "prompt": "What did Mira do with the extra two pounds?",
+      "options": [
+        "She used it to buy a bus ticket.",
+        "She gave it to the driver as a small thank-you.",
+        "She kept it as change for herself.",
+        "She paid it to the port office."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 0,
+        "end": 116
+      }
+    },
+    {
+      "id": "en-b03-tip-n-2-1",
+      "version": 1,
+      "familyId": "tip-n-2-f1",
+      "senseIds": [
+        "tip-n-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word that starts with t: My uncle gave me one useful ___, a small piece of practical advice, for travelling by train: buy your ticket early.",
+      "acceptedAnswers": [
+        "tip"
+      ]
+    },
+    {
+      "id": "en-b03-tip-n-2-2",
+      "version": 1,
+      "familyId": "tip-n-2-f2",
+      "senseIds": [
+        "tip-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence uses tip to mean a piece of useful advice?",
+      "options": [
+        "Mira left the waiter a tip after the meal.",
+        "A cloud covered the tip of the church tower.",
+        "The guide gave us a tip: arrive before nine to avoid the queue.",
+        "The tip of the pencil broke on the map."
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-b03-tip-n-2-3",
+      "version": 1,
+      "familyId": "tip-n-2-f3",
+      "senseIds": [
+        "tip-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "A student at the university library gave Mira a tip. The old maps are kept on the top floor, and the room is quiet before ten. Mira went up early the next morning.",
+      "prompt": "What was the student's tip about?",
+      "options": [
+        "How to get a library card",
+        "Which train goes to the town",
+        "Which book to borrow first",
+        "Where and when to look at old maps"
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 53,
+        "end": 126
+      }
+    },
+    {
+      "id": "en-b03-discount-n-1",
+      "version": 1,
+      "familyId": "discount-n-f1",
+      "senseIds": [
+        "discount-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: The railcard gives young travellers a ___ of a third on every ticket, so they pay less than the usual price.",
+      "acceptedAnswers": [
+        "discount"
+      ]
+    },
+    {
+      "id": "en-b03-discount-n-2",
+      "version": 1,
+      "familyId": "discount-n-f2",
+      "senseIds": [
+        "discount-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "A shop gives you a discount. What happens?",
+      "options": [
+        "You pay less than the usual price.",
+        "You pay more than the usual price.",
+        "You pay before you enter the shop.",
+        "You receive the goods later."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b03-discount-n-3",
+      "version": 1,
+      "familyId": "discount-n-f3",
+      "senseIds": [
+        "discount-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The market stall sold woollen hats for twelve pounds each. Because it was closing time, the seller offered a discount: two hats for twenty pounds. Mira bought two.",
+      "prompt": "How much did Mira pay?",
+      "options": [
+        "Twelve pounds",
+        "Twenty pounds",
+        "Twenty-four pounds",
+        "Eight pounds"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 59,
+        "end": 163
+      }
+    },
+    {
+      "id": "en-b03-peak-n-1",
+      "version": 1,
+      "familyId": "peak-n-f1",
+      "senseIds": [
+        "peak-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word that starts with pe: We climbed all day and reached the highest ___ of the mountain before noon.",
+      "acceptedAnswers": [
+        "peak"
+      ]
+    },
+    {
+      "id": "en-b03-peak-n-2",
+      "version": 1,
+      "familyId": "peak-n-f2",
+      "senseIds": [
+        "peak-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which word is closest in meaning to peak in \"the peak of the mountain\"?",
+      "options": [
+        "slope",
+        "valley",
+        "summit",
+        "path"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-b03-peak-n-3",
+      "version": 1,
+      "familyId": "peak-n-f3",
+      "senseIds": [
+        "peak-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Mira rested at a stone hut. After that the path to the peak was steep. By midday she stood at the top, and the sea was a grey line far to the east.",
+      "prompt": "What is the peak in this passage?",
+      "options": [
+        "A stone hut",
+        "The end of a path by the sea",
+        "A village in the east",
+        "The highest point she climbed to"
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 28,
+        "end": 147
+      }
+    },
+    {
+      "id": "en-b03-chairman-n-1",
+      "version": 1,
+      "familyId": "chairman-n-f1",
+      "senseIds": [
+        "chairman-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the 8-letter word that starts with ch: The ___ of the committee asked everyone to be quiet and began the meeting.",
+      "acceptedAnswers": [
+        "chairman"
+      ]
+    },
+    {
+      "id": "en-b03-chairman-n-2",
+      "version": 1,
+      "familyId": "chairman-n-f2",
+      "senseIds": [
+        "chairman-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Who is the chairman of a meeting?",
+      "options": [
+        "The person who leads it and keeps order",
+        "The person who writes notes about it",
+        "A visitor who only watches it",
+        "The person who cleans the hall afterwards"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b03-chairman-n-3",
+      "version": 1,
+      "familyId": "chairman-n-f3",
+      "senseIds": [
+        "chairman-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The village hall was full on Thursday evening. The chairman stood up, asked for silence and read the first question: should the old canal path be repaired? Then he asked who wanted to speak.",
+      "prompt": "What was the first question at the meeting?",
+      "options": [
+        "Whether the hall needs new chairs",
+        "Whether the canal path should be repaired",
+        "Whether the market should move",
+        "Who should be the next chairman"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 47,
+        "end": 155
+      }
+    },
+    {
+      "id": "en-b03-proportion-n-1",
+      "version": 1,
+      "familyId": "proportion-n-f1",
+      "senseIds": [
+        "proportion-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word that starts with pro: Only a small ___ of the villagers, about one in ten, owns a car.",
+      "acceptedAnswers": [
+        "proportion"
+      ]
+    },
+    {
+      "id": "en-b03-proportion-n-2",
+      "version": 1,
+      "familyId": "proportion-n-f2",
+      "senseIds": [
+        "proportion-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "A large ___ of the students at the university come from other countries.",
+      "options": [
+        "direction",
+        "expression",
+        "proportion",
+        "collection"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-b03-proportion-n-3",
+      "version": 1,
+      "familyId": "proportion-n-f3",
+      "senseIds": [
+        "proportion-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The harbour museum counted its visitors last summer. Sixty out of every hundred came from England. All the others came from abroad.",
+      "prompt": "What proportion of the visitors came from abroad?",
+      "options": [
+        "Three in five",
+        "One in ten",
+        "Half",
+        "Two in five"
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 53,
+        "end": 131
+      }
+    },
+    {
+      "id": "en-b03-ear-n-1",
+      "version": 1,
+      "familyId": "ear-n-f1",
+      "senseIds": [
+        "ear-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: We hear with our ___, and my left one hurt in the cold wind.",
+      "acceptedAnswers": [
+        "ear",
+        "ears"
+      ]
+    },
+    {
+      "id": "en-b03-ear-n-2",
+      "version": 1,
+      "familyId": "ear-n-f2",
+      "senseIds": [
+        "ear-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The wind was so cold that Mira pulled her hat down to keep her ___ warm.",
+      "options": [
+        "ears",
+        "feet",
+        "hands",
+        "knees"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b03-ear-n-3",
+      "version": 1,
+      "familyId": "ear-n-f3",
+      "senseIds": [
+        "ear-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The village band played on the green. A little boy covered his ears and ran to his mother. \"Too loud!\" he cried.",
+      "prompt": "Why did the boy cover his ears?",
+      "options": [
+        "He was cold.",
+        "The music was too loud for him.",
+        "He wanted to sleep.",
+        "He did not like the band's clothes."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 0,
+        "end": 112
+      }
+    },
+    {
+      "id": "en-b03-disappear-v-1",
+      "version": 1,
+      "familyId": "disappear-v-f1",
+      "senseIds": [
+        "disappear-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word that starts with dis: When the fog came in from the sea, the lighthouse began to ___, and soon we could not see it at all.",
+      "acceptedAnswers": [
+        "disappear"
+      ]
+    },
+    {
+      "id": "en-b03-disappear-v-2",
+      "version": 1,
+      "familyId": "disappear-v-f2",
+      "senseIds": [
+        "disappear-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "restatement",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence means the same as \"The boat disappeared in the fog\"?",
+      "options": [
+        "The boat sank to the bottom of the sea.",
+        "The boat stopped in the fog.",
+        "We could no longer see the boat.",
+        "We saw the boat clearly."
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-b03-disappear-v-3",
+      "version": 1,
+      "familyId": "disappear-v-f3",
+      "senseIds": [
+        "disappear-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Mira walked along the canal at dawn. A grey boat had been tied by the bridge the night before, but now it had disappeared. Only a rope hung from the post.",
+      "prompt": "What did Mira find by the bridge in the morning?",
+      "options": [
+        "The same boat, still tied up",
+        "A new boat with a new rope",
+        "A broken bridge",
+        "No boat, only a rope on the post"
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 37,
+        "end": 154
+      }
+    },
+    {
+      "id": "en-b03-shout-v-1",
+      "version": 1,
+      "familyId": "shout-v-f1",
+      "senseIds": [
+        "shout-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word that starts with s: The wind was so loud that we had to ___, which means to speak very loudly, to hear each other.",
+      "acceptedAnswers": [
+        "shout"
+      ]
+    },
+    {
+      "id": "en-b03-shout-v-2",
+      "version": 1,
+      "familyId": "shout-v-f2",
+      "senseIds": [
+        "shout-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The farmer ___ across the field so that his friend on the far hill would hear him.",
+      "options": [
+        "shouted",
+        "whispered",
+        "murmured",
+        "sighed"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b03-shout-v-3",
+      "version": 1,
+      "familyId": "shout-v-f3",
+      "senseIds": [
+        "shout-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "At the market, a fish seller stood on a box. \"Fresh cod! Two pounds!\" he shouted over the noise of the crowd. A woman near the front smiled and held up her hand.",
+      "prompt": "How did the fish seller speak?",
+      "options": [
+        "Very quietly, because he was tired",
+        "Very loudly, so people could hear",
+        "In a whisper, to keep the price secret",
+        "By singing a song"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 45,
+        "end": 109
+      }
+    },
+    {
+      "id": "en-b03-yard-n-1",
+      "version": 1,
+      "familyId": "yard-n-f1",
+      "senseIds": [
+        "yard-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word that starts with y: The hens walked out of the barn and across the muddy farm ___.",
+      "acceptedAnswers": [
+        "yard"
+      ]
+    },
+    {
+      "id": "en-b03-yard-n-2",
+      "version": 1,
+      "familyId": "yard-n-f2",
+      "senseIds": [
+        "yard-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "During the break, the children played football outside in the school ___.",
+      "options": [
+        "classroom",
+        "library",
+        "yard",
+        "corridor"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-b03-yard-n-3",
+      "version": 1,
+      "familyId": "yard-n-f3",
+      "senseIds": [
+        "yard-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Behind the old inn was a small yard with a stone well. The cook fed the hens there each morning. Mira sat on a bench by the well and wrote in her journal.",
+      "prompt": "Where did Mira write in her journal?",
+      "options": [
+        "In the kitchen of the inn",
+        "In the front room of the inn",
+        "On the bridge by the canal",
+        "In the yard behind the inn"
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 0,
+        "end": 154
+      }
+    },
+    {
+      "id": "en-b03-constant-adj-1",
+      "version": 1,
+      "familyId": "constant-adj-f1",
+      "senseIds": [
+        "constant-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the 8-letter word that starts with c: The ___ rain, which fell all week without stopping, made the roads muddy.",
+      "acceptedAnswers": [
+        "constant"
+      ]
+    },
+    {
+      "id": "en-b03-constant-adj-2",
+      "version": 1,
+      "familyId": "constant-adj-f2",
+      "senseIds": [
+        "constant-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "\"The harbour has a constant wind.\" What does this mean?",
+      "options": [
+        "The wind blows all the time.",
+        "The wind comes only in winter.",
+        "The wind changes every hour.",
+        "The wind is always warm."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b03-constant-adj-3",
+      "version": 1,
+      "familyId": "constant-adj-f3",
+      "senseIds": [
+        "constant-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Mira stayed in a room above the station. All night she heard the constant sound of trains. By morning she had stopped noticing it.",
+      "prompt": "What was the sound of the trains like?",
+      "options": [
+        "It stopped at midnight.",
+        "It continued through the night.",
+        "It came only at dawn.",
+        "It was louder in the morning."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 41,
+        "end": 90
+      }
+    },
+    {
+      "id": "en-b03-significantly-adv-1",
+      "version": 1,
+      "familyId": "significantly-adv-f1",
+      "senseIds": [
+        "significantly-adv"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word that starts with sig: Train tickets cost ___ more in August than in March: nearly double.",
+      "acceptedAnswers": [
+        "significantly"
+      ]
+    },
+    {
+      "id": "en-b03-significantly-adv-2",
+      "version": 1,
+      "familyId": "significantly-adv-f2",
+      "senseIds": [
+        "significantly-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The number of visitors was two hundred last year. After the new bridge opened, it rose ___ to over two thousand.",
+      "options": [
+        "slightly",
+        "hardly",
+        "significantly",
+        "barely"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-b03-significantly-adv-3",
+      "version": 1,
+      "familyId": "significantly-adv-f3",
+      "senseIds": [
+        "significantly-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Last spring a ticket to the coast cost nine pounds. This spring it costs nineteen. The railway company says that prices have risen significantly because of the new trains.",
+      "prompt": "How have ticket prices changed?",
+      "options": [
+        "They have fallen a little.",
+        "They have stayed the same.",
+        "They have risen by a few pence.",
+        "They have risen by a large amount."
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 0,
+        "end": 171
+      }
+    },
+    {
+      "id": "en-b03-hill-n-1",
+      "version": 1,
+      "familyId": "hill-n-f1",
+      "senseIds": [
+        "hill-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: The village is built on a green ___ above the river; it is higher than the fields but lower than a mountain.",
+      "acceptedAnswers": [
+        "hill"
+      ]
+    },
+    {
+      "id": "en-b03-hill-n-2",
+      "version": 1,
+      "familyId": "hill-n-f2",
+      "senseIds": [
+        "hill-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which kind of place is higher than the land around it, but lower than a mountain?",
+      "options": [
+        "A hill",
+        "A valley",
+        "A harbour",
+        "A canal"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b03-hill-n-3",
+      "version": 1,
+      "familyId": "hill-n-f3",
+      "senseIds": [
+        "hill-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The cottage stood halfway up a steep hill. Every morning the postman pushed his bicycle up the slope. At the top he rested by a gate before riding down the other side.",
+      "prompt": "Why did the postman push his bicycle?",
+      "options": [
+        "Because the bicycle was broken",
+        "Because the road went steeply uphill",
+        "Because the road was flooded",
+        "Because the cottage had no door"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 0,
+        "end": 101
+      }
+    },
+    {
+      "id": "en-b03-considerable-adj-1",
+      "version": 1,
+      "familyId": "considerable-adj-f1",
+      "senseIds": [
+        "considerable-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word that starts with c: The storm caused ___ damage to the harbour, and repairs will cost a great deal.",
+      "acceptedAnswers": [
+        "considerable"
+      ]
+    },
+    {
+      "id": "en-b03-considerable-adj-2",
+      "version": 1,
+      "familyId": "considerable-adj-f2",
+      "senseIds": [
+        "considerable-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "\"The old library holds a considerable number of maps.\" What does this mean?",
+      "options": [
+        "A small number of maps",
+        "An unknown number of maps",
+        "A large number of maps",
+        "A growing number of maps"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-b03-considerable-adj-3",
+      "version": 1,
+      "familyId": "considerable-adj-f3",
+      "senseIds": [
+        "considerable-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The museum had raised a considerable sum for the new roof. Mira read the board at the entrance: more than eighty thousand pounds had been given by local people. Work will begin in spring.",
+      "prompt": "What does the board say about the money?",
+      "options": [
+        "The museum has not found enough money.",
+        "The money came from the government.",
+        "The roof cost less than expected.",
+        "Local people gave a large amount."
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 59,
+        "end": 160
+      }
+    },
+    {
+      "id": "en-b03-instruction-n-1",
+      "version": 1,
+      "familyId": "instruction-n-f1",
+      "senseIds": [
+        "instruction-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word that starts with ins: The ticket machine shows simple ___ on the screen that tell you what to do, step by step: first choose a station.",
+      "acceptedAnswers": [
+        "instructions",
+        "instruction"
+      ]
+    },
+    {
+      "id": "en-b03-instruction-n-2",
+      "version": 1,
+      "familyId": "instruction-n-f2",
+      "senseIds": [
+        "instruction-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The guide gave clear ___ for crossing the marsh: stay on the wooden path.",
+      "options": [
+        "instructions",
+        "invitations",
+        "descriptions",
+        "decisions"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b03-instruction-n-3",
+      "version": 1,
+      "familyId": "instruction-n-f3",
+      "senseIds": [
+        "instruction-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The cafe sold a small kit for making tea. A card in the box gave three instructions: heat the water, wait two minutes, and pour. Mira followed them in order.",
+      "prompt": "What should you do after heating the water?",
+      "options": [
+        "Pour the tea at once",
+        "Wait two minutes",
+        "Add more water",
+        "Stir for two minutes"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 42,
+        "end": 157
+      }
+    },
+    {
+      "id": "en-b03-intelligence-n-1",
+      "version": 1,
+      "familyId": "intelligence-n-f1",
+      "senseIds": [
+        "intelligence-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word that starts with i: Mira's quick answers showed her high ___.",
+      "acceptedAnswers": [
+        "intelligence"
+      ]
+    },
+    {
+      "id": "en-b03-intelligence-n-2",
+      "version": 1,
+      "familyId": "intelligence-n-f2",
+      "senseIds": [
+        "intelligence-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "A person with a lot of intelligence is good at what?",
+      "options": [
+        "Running fast",
+        "Saving money",
+        "Understanding and learning things",
+        "Cooking meals"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-b03-intelligence-n-3",
+      "version": 1,
+      "familyId": "intelligence-n-f3",
+      "senseIds": [
+        "intelligence-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The village schoolmaster kept a clever dog. It could open the gate and carry letters to the post box. \"Such intelligence in an animal is rare,\" he told Mira.",
+      "prompt": "What does the schoolmaster admire about the dog?",
+      "options": [
+        "How fast it runs",
+        "How friendly it is to visitors",
+        "How quietly it behaves",
+        "How clever it is"
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 44,
+        "end": 157
+      }
+    },
+    {
+      "id": "en-b03-ideal-adj-1",
+      "version": 1,
+      "familyId": "ideal-adj-f1",
+      "senseIds": [
+        "ideal-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word that starts with i: Clear skies and a light wind made it the ___ day for a walk on the cliffs; it could not have been better.",
+      "acceptedAnswers": [
+        "ideal"
+      ]
+    },
+    {
+      "id": "en-b03-ideal-adj-2",
+      "version": 1,
+      "familyId": "ideal-adj-f2",
+      "senseIds": [
+        "ideal-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "\"The weather was ideal for sailing.\" What does this mean?",
+      "options": [
+        "The weather was as good as it could be.",
+        "The weather was a little dangerous.",
+        "The weather was quite ordinary.",
+        "The weather kept changing."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b03-ideal-adj-3",
+      "version": 1,
+      "familyId": "ideal-adj-f3",
+      "senseIds": [
+        "ideal-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Mira wanted a quiet room with a view of the sea. The first hotel was noisy, and the second had no windows. The third was ideal: it was quiet, and its window looked straight out over the sea.",
+      "prompt": "What was good about the third hotel?",
+      "options": [
+        "It was the cheapest.",
+        "It was quiet and had a view of the sea.",
+        "It was the nearest to the station.",
+        "It was the oldest."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 0,
+        "end": 190
+      }
+    },
+    {
+      "id": "en-b03-folk-adj-1",
+      "version": 1,
+      "familyId": "folk-adj-f1",
+      "senseIds": [
+        "folk-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: Tonight a band will play traditional ___ music, old songs of the countryside.",
+      "acceptedAnswers": [
+        "folk"
+      ]
+    },
+    {
+      "id": "en-b03-folk-adj-2",
+      "version": 1,
+      "familyId": "folk-adj-f2",
+      "senseIds": [
+        "folk-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "What kind of music is folk music?",
+      "options": [
+        "Music played only by a large orchestra",
+        "Music made by computers",
+        "Traditional music of ordinary people in a region",
+        "Music written for the church"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-b03-folk-adj-3",
+      "version": 1,
+      "familyId": "folk-adj-f3",
+      "senseIds": [
+        "folk-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "On Friday the pub in the village held a folk evening. An old man played the fiddle, and the whole room sang a very old song about the sea. Every child in the town learns it at school. Mira did not know the words, but she clapped.",
+      "prompt": "What kind of song did the room sing?",
+      "options": [
+        "A new song written for the evening",
+        "A song from a famous film",
+        "A hymn from a church service",
+        "A traditional local song"
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 0,
+        "end": 183
+      }
+    },
+    {
+      "id": "en-b03-surely-adv-1",
+      "version": 1,
+      "familyId": "surely-adv-f1",
+      "senseIds": [
+        "surely-adv"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word that starts with s: The sky is black, so it will ___ rain before we reach the coast.",
+      "acceptedAnswers": [
+        "surely"
+      ]
+    },
+    {
+      "id": "en-b03-surely-adv-2",
+      "version": 1,
+      "familyId": "surely-adv-f2",
+      "senseIds": [
+        "surely-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Dark clouds are over the harbour. It will ___ rain soon.",
+      "options": [
+        "surely",
+        "hardly",
+        "rarely",
+        "barely"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b03-surely-adv-3",
+      "version": 1,
+      "familyId": "surely-adv-f3",
+      "senseIds": [
+        "surely-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The ferry captain looked at the sky. \"We will surely have a smooth crossing,\" he said. \"The sea has not been so calm for weeks.\"",
+      "prompt": "What does the captain expect?",
+      "options": [
+        "A cancelled crossing",
+        "A smooth crossing",
+        "A very rough sea",
+        "A late arrival"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 37,
+        "end": 128
+      }
+    },
+    {
+      "id": "en-b03-guard-n-1",
+      "version": 1,
+      "familyId": "guard-n-f1",
+      "senseIds": [
+        "guard-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word that starts with g: A ___, whose job was to protect the castle, stood at the gate and checked everyone's tickets.",
+      "acceptedAnswers": [
+        "guard"
+      ]
+    },
+    {
+      "id": "en-b03-guard-n-2",
+      "version": 1,
+      "familyId": "guard-n-f2",
+      "senseIds": [
+        "guard-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "At the castle, a guard asked visitors for their tickets. What is a guard's job?",
+      "options": [
+        "To sell souvenirs",
+        "To tell visitors the history of the castle",
+        "To protect a place and check who goes in",
+        "To repair the walls"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-b03-guard-n-3",
+      "version": 1,
+      "familyId": "guard-n-f3",
+      "senseIds": [
+        "guard-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The night guard at the museum walked the halls every hour. One evening he found a window open. He closed it and wrote a note for the morning staff.",
+      "prompt": "What did the guard do after finding the window open?",
+      "options": [
+        "He called the police at once.",
+        "He went home.",
+        "He locked the door and left.",
+        "He closed it and left a note."
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 59,
+        "end": 147
+      }
+    },
+    {
+      "id": "en-b03-cat-n-1",
+      "version": 1,
+      "familyId": "cat-n-f1",
+      "senseIds": [
+        "cat-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word that starts with c: The grey ___ in the bookshop window washed its paws and purred when I stroked its fur.",
+      "acceptedAnswers": [
+        "cat"
+      ]
+    },
+    {
+      "id": "en-b03-cat-n-2",
+      "version": 1,
+      "familyId": "cat-n-f2",
+      "senseIds": [
+        "cat-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The old inn keeps a ___ to catch the mice in the kitchen.",
+      "options": [
+        "cat",
+        "horse",
+        "cow",
+        "duck"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b03-cat-n-3",
+      "version": 1,
+      "familyId": "cat-n-f3",
+      "senseIds": [
+        "cat-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "A ginger cat slept on the harbour wall. When a fisherman came back with his boat, it jumped down and walked to meet him. He gave it a small fish.",
+      "prompt": "What did the cat do when the fisherman returned?",
+      "options": [
+        "It ran away.",
+        "It walked to meet him.",
+        "It stayed asleep.",
+        "It climbed into the boat."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 40,
+        "end": 120
+      }
+    },
+    {
+      "id": "en-b03-somewhat-adv-1",
+      "version": 1,
+      "familyId": "somewhat-adv-f1",
+      "senseIds": [
+        "somewhat-adv"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word that starts with some: The room was ___ smaller than I expected, but still comfortable.",
+      "acceptedAnswers": [
+        "somewhat"
+      ]
+    },
+    {
+      "id": "en-b03-somewhat-adv-2",
+      "version": 1,
+      "familyId": "somewhat-adv-f2",
+      "senseIds": [
+        "somewhat-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The hotel was ___ more expensive than the hostel, but the difference was small, so we paid a little extra for the sea view.",
+      "options": [
+        "significantly",
+        "far",
+        "somewhat",
+        "considerably"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-b03-somewhat-adv-3",
+      "version": 1,
+      "familyId": "somewhat-adv-f3",
+      "senseIds": [
+        "somewhat-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The hill walk was somewhat harder than Mira expected. She had to stop twice for water, but she reached the top before lunch.",
+      "prompt": "How hard was the walk?",
+      "options": [
+        "Much easier than she expected",
+        "Too hard to finish",
+        "Exactly as she expected",
+        "A little harder than she expected"
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 0,
+        "end": 124
+      }
+    },
+    {
+      "id": "en-b03-kiss-v-1",
+      "version": 1,
+      "familyId": "kiss-v-f1",
+      "senseIds": [
+        "kiss-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word that starts with k: Before the train left, the girl's aunt bent down to ___ her on the cheek and say goodbye.",
+      "acceptedAnswers": [
+        "kiss"
+      ]
+    },
+    {
+      "id": "en-b03-kiss-v-2",
+      "version": 1,
+      "familyId": "kiss-v-f2",
+      "senseIds": [
+        "kiss-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "\"The aunt kissed Mira on both cheeks.\" What did she do?",
+      "options": [
+        "She touched Mira's cheeks with her lips.",
+        "She gently hit Mira's cheeks.",
+        "She washed Mira's cheeks.",
+        "She looked closely at Mira's cheeks."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b03-kiss-v-3",
+      "version": 1,
+      "familyId": "kiss-v-f3",
+      "senseIds": [
+        "kiss-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "At the platform, Mira's cousin ran towards her with open arms. He kissed her on the cheek and picked up her suitcase. \"Welcome to Oxford,\" he said.",
+      "prompt": "What did the cousin do when he reached Mira?",
+      "options": [
+        "He bought her a ticket.",
+        "He kissed her cheek and took her suitcase.",
+        "He asked to see her passport.",
+        "He walked away without speaking."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 63,
+        "end": 117
+      }
+    },
+    {
+      "id": "en-b03-presentation-n-1",
+      "version": 1,
+      "familyId": "presentation-n-f1",
+      "senseIds": [
+        "presentation-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word that starts with p: At the university, each student gave a short ___ about the history of the town, with pictures on a screen.",
+      "acceptedAnswers": [
+        "presentation"
+      ]
+    },
+    {
+      "id": "en-b03-presentation-n-2",
+      "version": 1,
+      "familyId": "presentation-n-f2",
+      "senseIds": [
+        "presentation-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Tomorrow I have to give a ___ to the class, with slides about the harbour.",
+      "options": [
+        "reception",
+        "mixture",
+        "presentation",
+        "direction"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-b03-presentation-n-3",
+      "version": 1,
+      "familyId": "presentation-n-f3",
+      "senseIds": [
+        "presentation-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Mira's friend had to give a presentation on Friday. She prepared twelve slides about the coast and practised in front of the mirror. When the day came, she spoke clearly for ten minutes.",
+      "prompt": "How did the friend prepare?",
+      "options": [
+        "She wrote a long letter.",
+        "She borrowed a camera.",
+        "She practised the talk but made no slides.",
+        "She made slides and practised."
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 52,
+        "end": 132
+      }
+    },
+    {
+      "id": "en-b03-tip-n-4",
+      "version": 1,
+      "familyId": "tip-n-f4",
+      "senseIds": [
+        "tip-n",
+        "discount-n",
+        "peak-n",
+        "chairman-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "a small extra payment for good service",
+          "senseId": "tip-n"
+        },
+        {
+          "english": "a lower price than usual",
+          "senseId": "discount-n"
+        },
+        {
+          "english": "the highest point of a mountain",
+          "senseId": "peak-n"
+        },
+        {
+          "english": "the person who leads a meeting",
+          "senseId": "chairman-n"
+        }
+      ]
+    },
+    {
+      "id": "en-b03-proportion-n-4",
+      "version": 1,
+      "familyId": "proportion-n-f4",
+      "senseIds": [
+        "proportion-n",
+        "ear-n",
+        "disappear-v",
+        "shout-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "a part of a whole, shown as a number",
+          "senseId": "proportion-n"
+        },
+        {
+          "english": "the part of the body you hear with",
+          "senseId": "ear-n"
+        },
+        {
+          "english": "to go out of sight",
+          "senseId": "disappear-v"
+        },
+        {
+          "english": "to speak very loudly",
+          "senseId": "shout-v"
+        }
+      ]
+    },
+    {
+      "id": "en-b03-yard-n-4",
+      "version": 1,
+      "familyId": "yard-n-f4",
+      "senseIds": [
+        "yard-n",
+        "constant-adj",
+        "significantly-adv",
+        "hill-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "an open area beside a building",
+          "senseId": "yard-n"
+        },
+        {
+          "english": "continuing without stopping",
+          "senseId": "constant-adj"
+        },
+        {
+          "english": "by a large amount",
+          "senseId": "significantly-adv"
+        },
+        {
+          "english": "a high area of land, lower than a mountain",
+          "senseId": "hill-n"
+        }
+      ]
+    },
+    {
+      "id": "en-b03-considerable-adj-4",
+      "version": 1,
+      "familyId": "considerable-adj-f4",
+      "senseIds": [
+        "considerable-adj",
+        "instruction-n",
+        "intelligence-n",
+        "ideal-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "large in size or amount",
+          "senseId": "considerable-adj"
+        },
+        {
+          "english": "words that tell you how to do something",
+          "senseId": "instruction-n"
+        },
+        {
+          "english": "the ability to learn and understand",
+          "senseId": "intelligence-n"
+        },
+        {
+          "english": "the best that something could be",
+          "senseId": "ideal-adj"
+        }
+      ]
+    },
+    {
+      "id": "en-b03-folk-adj-4",
+      "version": 1,
+      "familyId": "folk-adj-f4",
+      "senseIds": [
+        "folk-adj",
+        "surely-adv",
+        "guard-n",
+        "cat-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "traditional, belonging to ordinary people in a region",
+          "senseId": "folk-adj"
+        },
+        {
+          "english": "without any doubt",
+          "senseId": "surely-adv"
+        },
+        {
+          "english": "a person who protects a place",
+          "senseId": "guard-n"
+        },
+        {
+          "english": "a small animal that people keep at home",
+          "senseId": "cat-n"
+        }
+      ]
+    },
+    {
+      "id": "en-b03-somewhat-adv-4",
+      "version": 1,
+      "familyId": "somewhat-adv-f4",
+      "senseIds": [
+        "somewhat-adv",
+        "kiss-v",
+        "presentation-n",
+        "tip-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "a little, to some degree",
+          "senseId": "somewhat-adv"
+        },
+        {
+          "english": "to touch someone with your lips",
+          "senseId": "kiss-v"
+        },
+        {
+          "english": "a talk that shows information to a group",
+          "senseId": "presentation-n"
+        },
+        {
+          "english": "a useful piece of advice",
+          "senseId": "tip-n-2"
+        }
+      ]
+    }
+  ]
+}
