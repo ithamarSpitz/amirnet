@@ -2,8 +2,122 @@
 import { act, cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { IDBFactory } from "fake-indexeddb";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import type { CountryPackFiles } from "./content/countryPack.ts";
+import { createMemoryStore } from "./data/memoryStore.ts";
 import App from "./App.tsx";
 import { t } from "./i18n/index.ts";
+
+const { englandOverride, switzerlandHidden, fakeScreens } = vi.hoisted(() => ({
+  englandOverride: { current: null as CountryPackFiles | null },
+  switzerlandHidden: { current: false },
+  fakeScreens: { current: false },
+}));
+
+// Stand-ins for Play and Diagnosis, used only by tests that set fakeScreens: Play records
+// an unlock through the store it gets, and Diagnosis snapshots its exercises on mount the
+// way the real screen does.
+vi.mock("./screens/Play.tsx", async (importOriginal) => {
+  const actual = await importOriginal<typeof import("./screens/Play.tsx")>();
+  return {
+    ...actual,
+    Play: (props: Parameters<typeof actual.Play>[0]) =>
+      fakeScreens.current ? (
+        <button type="button" onClick={() => void props.store.recordUnlock("switzerland")}>
+          fake-unlock
+        </button>
+      ) : (
+        <actual.Play {...props} />
+      ),
+  };
+});
+
+vi.mock("./screens/Diagnosis.tsx", async (importOriginal) => {
+  const { useState } = await import("react");
+  const actual = await importOriginal<typeof import("./screens/Diagnosis.tsx")>();
+  function FakeDiagnosis(props: Parameters<typeof actual.Diagnosis>[0]) {
+    const [ids] = useState(() => props.pack.exercises.map((e) => e.id));
+    return <p data-testid="diagnosis-items">{ids.join(",")}</p>;
+  }
+  return {
+    ...actual,
+    Diagnosis: (props: Parameters<typeof actual.Diagnosis>[0]) =>
+      fakeScreens.current ? <FakeDiagnosis {...props} /> : <actual.Diagnosis {...props} />,
+  };
+});
+
+vi.mock("./content/countryPack.ts", async (importOriginal) => {
+  const actual = await importOriginal<typeof import("./content/countryPack.ts")>();
+  return {
+    ...actual,
+    loadCountryPack: (countryId: string, options: { includePending: boolean }) => {
+      if (countryId === "switzerland" && switzerlandHidden.current) return null;
+      if (countryId === "england" && englandOverride.current) {
+        return actual.loadCountryPackFromFiles(englandOverride.current, "england", options);
+      }
+      return actual.loadCountryPack(countryId, options);
+    },
+  };
+});
+
+function englandFiles(reviewStatus: "passed" | "pending_cross_provider"): CountryPackFiles {
+  return {
+    batches: {
+      "/content/countries/england/batches/en-b01.json": {
+        batchId: "en-b01",
+        countryId: "england",
+        version: 1,
+        review_status: reviewStatus,
+        source: { list: "NGSL 1.2", ranks: [1613, 1613] },
+        coverage: [{ rank: 1613, lemma: "thameswalk", status: "included", senseIds: ["en-thameswalk"] }],
+        senses: [{ id: "en-thameswalk", lemma: "thameswalk", pos: "n", example: "A thameswalk is long." }],
+        rules: [],
+        exercises: [
+          {
+            id: "en-b01-thameswalk-1",
+            familyId: "fam-en-1",
+            senseIds: ["en-thameswalk"],
+            evidenceType: "recall",
+            template: "type_word",
+            prompt: "A ___ is long.",
+            acceptedAnswers: ["thameswalk"],
+          },
+          {
+            id: "en-b01-thameswalk-2",
+            familyId: "fam-en-2",
+            senseIds: ["en-thameswalk"],
+            evidenceType: "comprehension",
+            template: "choice",
+            prompt: "What is thameswalk?",
+            choices: ["a walk", "a car", "a desk", "a lamp"],
+            answerIndex: 0,
+          },
+          {
+            id: "en-b01-thameswalk-3",
+            familyId: "fam-en-3",
+            senseIds: ["en-thameswalk"],
+            evidenceType: "recall",
+            template: "type_word",
+            prompt: "Another ___.",
+            acceptedAnswers: ["thameswalk"],
+          },
+        ],
+      },
+    },
+    hebrew: {
+      "/content/countries/england/he/en-b01.json": {
+        title: "England batch 1",
+        glosses: { "en-thameswalk": "gloss-thameswalk" },
+        rules: {},
+        explanations: {},
+      },
+    },
+    stories: {},
+    sources: {
+      "NGSL 1.2": "Lemma,SFI Rank\nthameswalk,1613\n",
+      "NAWL 1.2": "Word,Rank\n",
+    },
+  };
+}
 
 beforeEach(() => {
   window.location.hash = "";
@@ -11,6 +125,9 @@ beforeEach(() => {
 afterEach(() => {
   cleanup();
   vi.unstubAllGlobals();
+  englandOverride.current = null;
+  switzerlandHidden.current = false;
+  fakeScreens.current = false;
 });
 
 async function setHash(h: string) {
@@ -148,5 +265,125 @@ describe("App", () => {
     fireEvent.click(screen.getByRole("link", { name: t("nav.readiness") }));
     await setHash(window.location.hash);
     expect(await screen.findByRole("heading", { name: t("readiness.title") })).toBeTruthy();
+  });
+
+  it("serves a passed England batch only when England is open, and never a pending one", async () => {
+    const setupSettings = {
+      examDate: null,
+      simulationWeekday: 5,
+      reminderTime: "20:00",
+    };
+
+    // 1. Passed England batch, but Switzerland is not unlocked -> England is not served.
+    englandOverride.current = englandFiles("passed");
+    const lockedStore = createMemoryStore({ now: () => new Date("2027-01-10T10:00:00Z") });
+    await lockedStore.saveSettings(setupSettings);
+    window.location.hash = "#dictionary";
+    render(<App store={lockedStore} />);
+    const search1 = await screen.findByLabelText(t("dictionary.search"));
+    fireEvent.change(search1, { target: { value: "thameswalk" } });
+    expect(await screen.findByText(t("dictionary.notFound"))).toBeTruthy();
+    cleanup();
+
+    // 2. Passed England batch, and Switzerland is unlocked -> England is served.
+    const openStore = createMemoryStore({ now: () => new Date("2027-01-10T10:00:00Z") });
+    await openStore.saveSettings(setupSettings);
+    await openStore.recordUnlock("switzerland");
+    window.location.hash = "#dictionary";
+    render(<App store={openStore} />);
+    const search2 = await screen.findByLabelText(t("dictionary.search"));
+    fireEvent.change(search2, { target: { value: "thameswalk" } });
+    expect(await screen.findByText("thameswalk")).toBeTruthy();
+    cleanup();
+
+    // 3. Pending England batch, even when Switzerland is unlocked -> never served.
+    englandOverride.current = englandFiles("pending_cross_provider");
+    window.location.hash = "#dictionary";
+    render(<App store={openStore} />);
+    const search3 = await screen.findByLabelText(t("dictionary.search"));
+    fireEvent.change(search3, { target: { value: "thameswalk" } });
+    expect(await screen.findByText(t("dictionary.notFound"))).toBeTruthy();
+  });
+  it("serves no sample content when only a locked later country has a pack", async () => {
+    switzerlandHidden.current = true;
+    englandOverride.current = englandFiles("passed");
+    const store = createMemoryStore({ now: () => new Date("2027-01-10T10:00:00Z") });
+    await store.saveSettings({ examDate: null, simulationWeekday: 5, reminderTime: "20:00" });
+    window.location.hash = "#dictionary";
+    render(<App store={store} />);
+    const search = await screen.findByLabelText(t("dictionary.search"));
+    // "remote" is a sample-pack word; the sample must not stand in for a loaded country.
+    fireEvent.change(search, { target: { value: "remote" } });
+    expect(await screen.findByText(t("dictionary.notFound"))).toBeTruthy();
+    fireEvent.change(search, { target: { value: "thameswalk" } });
+    expect(await screen.findByText(t("dictionary.notFound"))).toBeTruthy();
+    cleanup();
+
+    // Once Switzerland is unlocked, England's pack is served.
+    await store.recordUnlock("switzerland");
+    window.location.hash = "#dictionary";
+    render(<App store={store} />);
+    const search2 = await screen.findByLabelText(t("dictionary.search"));
+    fireEvent.change(search2, { target: { value: "thameswalk" } });
+    expect(await screen.findByText("thameswalk")).toBeTruthy();
+  });
+
+  it("gives Diagnosis opened directly the England exercises once the unlocks load", async () => {
+    fakeScreens.current = true;
+    englandOverride.current = englandFiles("passed");
+    const store = createMemoryStore({ now: () => new Date("2027-01-10T10:00:00Z") });
+    await store.saveSettings({ examDate: null, simulationWeekday: 5, reminderTime: "20:00" });
+    await store.recordUnlock("switzerland");
+    const realList = store.listUnlocks.bind(store);
+    let release: () => void = () => {};
+    const gate = new Promise<void>((r) => {
+      release = r;
+    });
+    store.listUnlocks = async () => {
+      await gate;
+      return realList();
+    };
+    window.location.hash = "#diagnosis";
+    render(<App store={store} />);
+    const items = await screen.findByTestId("diagnosis-items");
+    expect(items.textContent).not.toContain("en-b01-thameswalk-1");
+    await act(async () => {
+      release();
+      await gate;
+    });
+    await waitFor(() =>
+      expect(screen.getByTestId("diagnosis-items").textContent).toContain("en-b01-thameswalk-1"),
+    );
+  });
+
+  it("opens England when an unlock write finishes after the learner has left Play", async () => {
+    fakeScreens.current = true;
+    englandOverride.current = englandFiles("passed");
+    const store = createMemoryStore({ now: () => new Date("2027-01-10T10:00:00Z") });
+    await store.saveSettings({ examDate: null, simulationWeekday: 5, reminderTime: "20:00" });
+    const realRecord = store.recordUnlock.bind(store);
+    let release: () => void = () => {};
+    const gate = new Promise<void>((r) => {
+      release = r;
+    });
+    store.recordUnlock = async (countryId) => {
+      await gate;
+      return realRecord(countryId);
+    };
+
+    window.location.hash = "#play/learn%3Aremote";
+    render(<App store={store} />);
+    fireEvent.click(await screen.findByRole("button", { name: "fake-unlock" }));
+
+    await setHash("#dictionary");
+    const search = await screen.findByLabelText(t("dictionary.search"));
+    fireEvent.change(search, { target: { value: "thameswalk" } });
+    expect(await screen.findByText(t("dictionary.notFound"))).toBeTruthy();
+
+    await act(async () => {
+      release();
+      await gate;
+    });
+    expect(await screen.findByText("thameswalk")).toBeTruthy();
   });
 });

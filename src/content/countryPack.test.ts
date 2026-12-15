@@ -1,3 +1,4 @@
+import { readdirSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import {
   applyReviewExclusions,
@@ -191,8 +192,15 @@ describe("country pack validation", () => {
     expect(problems.some((p) => p.includes("positive integer"))).toBe(true);
   });
 
-  it("has no problems in the repository placeholder", () => {
-    expect(countryPackProblems("switzerland")).toEqual([]);
+  it("has no problems in any country directory under content/countries", () => {
+    const countries = readdirSync("content/countries", { withFileTypes: true })
+      .filter((entry) => entry.isDirectory())
+      .map((entry) => entry.name);
+    expect(countries).toContain("switzerland");
+    expect(countries).toContain("england");
+    for (const countryId of countries) {
+      expect(countryPackProblems(countryId)).toEqual([]);
+    }
   });
 });
 
