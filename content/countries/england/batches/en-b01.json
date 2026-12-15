@@ -1,0 +1,2376 @@
+{
+  "batchId": "en-b01",
+  "countryId": "england",
+  "version": 1,
+  "review_status": "pending_cross_provider",
+  "source": {
+    "list": "NGSL 1.2",
+    "ranks": [
+      1613,
+      1635
+    ]
+  },
+  "coverage": [
+    {
+      "rank": 1613,
+      "lemma": "import",
+      "status": "included",
+      "senseIds": [
+        "import-v"
+      ]
+    },
+    {
+      "rank": 1614,
+      "lemma": "bottle",
+      "status": "included",
+      "senseIds": [
+        "bottle-n"
+      ]
+    },
+    {
+      "rank": 1615,
+      "lemma": "ourselves",
+      "status": "included",
+      "senseIds": [
+        "ourselves-pron"
+      ]
+    },
+    {
+      "rank": 1616,
+      "lemma": "sheet",
+      "status": "included",
+      "senseIds": [
+        "sheet-n",
+        "sheet-n-2"
+      ]
+    },
+    {
+      "rank": 1617,
+      "lemma": "engine",
+      "status": "included",
+      "senseIds": [
+        "engine-n"
+      ]
+    },
+    {
+      "rank": 1618,
+      "lemma": "cast",
+      "status": "included",
+      "senseIds": [
+        "cast-v"
+      ]
+    },
+    {
+      "rank": 1619,
+      "lemma": "notion",
+      "status": "included",
+      "senseIds": [
+        "notion-n"
+      ]
+    },
+    {
+      "rank": 1620,
+      "lemma": "conservative",
+      "status": "included",
+      "senseIds": [
+        "conservative-adj"
+      ]
+    },
+    {
+      "rank": 1621,
+      "lemma": "journey",
+      "status": "included",
+      "senseIds": [
+        "journey-n"
+      ]
+    },
+    {
+      "rank": 1622,
+      "lemma": "opposition",
+      "status": "included",
+      "senseIds": [
+        "opposition-n"
+      ]
+    },
+    {
+      "rank": 1623,
+      "lemma": "relief",
+      "status": "included",
+      "senseIds": [
+        "relief-n"
+      ]
+    },
+    {
+      "rank": 1624,
+      "lemma": "debt",
+      "status": "included",
+      "senseIds": [
+        "debt-n"
+      ]
+    },
+    {
+      "rank": 1625,
+      "lemma": "honor",
+      "status": "included",
+      "senseIds": [
+        "honor-n"
+      ]
+    },
+    {
+      "rank": 1626,
+      "lemma": "outcome",
+      "status": "included",
+      "senseIds": [
+        "outcome-n"
+      ]
+    },
+    {
+      "rank": 1627,
+      "lemma": "blame",
+      "status": "included",
+      "senseIds": [
+        "blame-v"
+      ]
+    },
+    {
+      "rank": 1628,
+      "lemma": "explanation",
+      "status": "included",
+      "senseIds": [
+        "explanation-n"
+      ]
+    },
+    {
+      "rank": 1629,
+      "lemma": "arise",
+      "status": "included",
+      "senseIds": [
+        "arise-v"
+      ]
+    },
+    {
+      "rank": 1630,
+      "lemma": "musical",
+      "status": "included",
+      "senseIds": [
+        "musical-adj"
+      ]
+    },
+    {
+      "rank": 1631,
+      "lemma": "recover",
+      "status": "included",
+      "senseIds": [
+        "recover-v"
+      ]
+    },
+    {
+      "rank": 1632,
+      "lemma": "dad",
+      "status": "excluded",
+      "reason": "too_basic"
+    },
+    {
+      "rank": 1633,
+      "lemma": "stretch",
+      "status": "included",
+      "senseIds": [
+        "stretch-v"
+      ]
+    },
+    {
+      "rank": 1634,
+      "lemma": "declare",
+      "status": "included",
+      "senseIds": [
+        "declare-v"
+      ]
+    },
+    {
+      "rank": 1635,
+      "lemma": "retire",
+      "status": "included",
+      "senseIds": [
+        "retire-v"
+      ]
+    }
+  ],
+  "senses": [
+    {
+      "id": "import-v",
+      "lemma": "import",
+      "pos": "verb",
+      "example": "The port of Dover imports wine and cheese from France."
+    },
+    {
+      "id": "bottle-n",
+      "lemma": "bottle",
+      "pos": "noun",
+      "example": "She filled a glass bottle with water at the station tap."
+    },
+    {
+      "id": "ourselves-pron",
+      "lemma": "ourselves",
+      "pos": "pronoun",
+      "example": "Nobody helped us, so we painted the little boat ourselves."
+    },
+    {
+      "id": "sheet-n",
+      "lemma": "sheet",
+      "pos": "noun",
+      "example": "He wrote the train times on a single sheet of paper."
+    },
+    {
+      "id": "sheet-n-2",
+      "lemma": "sheet",
+      "pos": "noun",
+      "example": "The room at the inn had clean white sheets."
+    },
+    {
+      "id": "engine-n",
+      "lemma": "engine",
+      "pos": "noun",
+      "example": "The engine of the old train made a loud noise on the hill."
+    },
+    {
+      "id": "cast-v",
+      "lemma": "cast",
+      "pos": "verb",
+      "example": "The fisherman cast his net into the grey water."
+    },
+    {
+      "id": "notion-n",
+      "lemma": "notion",
+      "pos": "noun",
+      "example": "She laughed at the notion that trains could run without drivers."
+    },
+    {
+      "id": "conservative-adj",
+      "lemma": "conservative",
+      "pos": "adjective",
+      "example": "The village is conservative, and many people dislike new buildings."
+    },
+    {
+      "id": "journey-n",
+      "lemma": "journey",
+      "pos": "noun",
+      "example": "The journey from Dover to London takes about two hours by train."
+    },
+    {
+      "id": "opposition-n",
+      "lemma": "opposition",
+      "pos": "noun",
+      "example": "There was strong opposition to the plan for a new road through the village."
+    },
+    {
+      "id": "relief-n",
+      "lemma": "relief",
+      "pos": "noun",
+      "example": "It was a great relief to see the station lights after a long walk in the rain."
+    },
+    {
+      "id": "debt-n",
+      "lemma": "debt",
+      "pos": "noun",
+      "example": "The old shopkeeper paid his debt to the bank by working extra hours."
+    },
+    {
+      "id": "honor-n",
+      "lemma": "honor",
+      "pos": "noun",
+      "example": "It was a great honor to meet the museum's oldest guide."
+    },
+    {
+      "id": "outcome-n",
+      "lemma": "outcome",
+      "pos": "noun",
+      "example": "The outcome of the match was a surprise to everyone."
+    },
+    {
+      "id": "blame-v",
+      "lemma": "blame",
+      "pos": "verb",
+      "example": "The passengers blamed the rain for the late train."
+    },
+    {
+      "id": "explanation-n",
+      "lemma": "explanation",
+      "pos": "noun",
+      "example": "The guide gave a clear explanation of how the canal lock works."
+    },
+    {
+      "id": "arise-v",
+      "lemma": "arise",
+      "pos": "verb",
+      "example": "If a problem arises on the journey, ask the station staff."
+    },
+    {
+      "id": "musical-adj",
+      "lemma": "musical",
+      "pos": "adjective",
+      "example": "The town holds a musical festival every summer."
+    },
+    {
+      "id": "recover-v",
+      "lemma": "recover",
+      "pos": "verb",
+      "example": "He needed a week in the countryside to recover from his cold."
+    },
+    {
+      "id": "stretch-v",
+      "lemma": "stretch",
+      "pos": "verb",
+      "example": "After the long train ride, she stood up and stretched her arms."
+    },
+    {
+      "id": "declare-v",
+      "lemma": "declare",
+      "pos": "verb",
+      "example": "The mayor declared the new bridge open."
+    },
+    {
+      "id": "retire-v",
+      "lemma": "retire",
+      "pos": "verb",
+      "example": "The old guide retired last year after forty years at the museum."
+    }
+  ],
+  "rules": [],
+  "exercises": [
+    {
+      "id": "en-b01-import-v-1",
+      "version": 1,
+      "familyId": "import-v-f1",
+      "senseIds": [
+        "import-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: to bring goods into a country from another country, as a port does with tea from India. (starts with “im”)",
+      "acceptedAnswers": [
+        "import",
+        "imports",
+        "imported",
+        "importing"
+      ]
+    },
+    {
+      "id": "en-b01-import-v-2",
+      "version": 1,
+      "familyId": "import-v-f2",
+      "senseIds": [
+        "import-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Because no olives grow in England, the shop ___ its oil from Italy.",
+      "options": [
+        "imports",
+        "exports",
+        "produces",
+        "grows"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b01-import-v-3",
+      "version": 1,
+      "familyId": "import-v-f3",
+      "senseIds": [
+        "import-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The ship from Calais reached the port of Dover at dawn. Crates of French wine and cheese were carried onto the quay. The shop owner said that his family had imported goods from France for thirty years.",
+      "prompt": "What has the shop owner's family done for thirty years?",
+      "options": [
+        "They have built ships at Calais.",
+        "They have grown vegetables near Dover.",
+        "They have brought goods in from France.",
+        "They have sent English goods to France."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 117,
+        "end": 201
+      }
+    },
+    {
+      "id": "en-b01-bottle-n-1",
+      "version": 1,
+      "familyId": "bottle-n-f1",
+      "senseIds": [
+        "bottle-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: a glass or plastic container with a narrow neck, used for milk, water or wine. (starts with “bo”)",
+      "acceptedAnswers": [
+        "bottle",
+        "bottles"
+      ]
+    },
+    {
+      "id": "en-b01-bottle-n-2",
+      "version": 1,
+      "familyId": "bottle-n-f2",
+      "senseIds": [
+        "bottle-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Before the long walk, he put a ___ of water in his bag, with the lid screwed on tight.",
+      "options": [
+        "bowl",
+        "bottle",
+        "bucket",
+        "glass"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "en-b01-bottle-n-3",
+      "version": 1,
+      "familyId": "bottle-n-f3",
+      "senseIds": [
+        "bottle-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "On the canal path, Maya stopped to rest. She opened her bag and took out a bottle of lemon water and a small book. After a drink, she read the next page of the old journal by the lock.",
+      "prompt": "What was in the bottle?",
+      "options": [
+        "Hot tea",
+        "Cold milk",
+        "Canal water",
+        "Lemon water"
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 41,
+        "end": 114
+      }
+    },
+    {
+      "id": "en-b01-ourselves-pron-1",
+      "version": 1,
+      "familyId": "ourselves-pron-f1",
+      "senseIds": [
+        "ourselves-pron"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: Nobody helped us, so we painted the boat all by ___. (starts with “our”)",
+      "acceptedAnswers": [
+        "ourselves"
+      ]
+    },
+    {
+      "id": "en-b01-ourselves-pron-2",
+      "version": 1,
+      "familyId": "ourselves-pron-f2",
+      "senseIds": [
+        "ourselves-pron"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The porter was ill, so we carried the cases ___.",
+      "options": [
+        "myself",
+        "yourselves",
+        "ourselves",
+        "themselves"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-b01-ourselves-pron-3",
+      "version": 1,
+      "familyId": "ourselves-pron-f3",
+      "senseIds": [
+        "ourselves-pron"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Tom and I reached the little village just before dark. There was no hotel, so we found a room above the pub. Nobody cooked for us, and we made dinner ourselves in the small kitchen.",
+      "prompt": "How did the travellers get their dinner?",
+      "options": [
+        "They cooked it without help.",
+        "The pub owner served it.",
+        "They ate it in a hotel.",
+        "They bought it at a market."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 109,
+        "end": 181
+      }
+    },
+    {
+      "id": "en-b01-sheet-n-1",
+      "version": 1,
+      "familyId": "sheet-n-f1",
+      "senseIds": [
+        "sheet-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: one flat piece of paper, for example for writing or for a map. (starts with “sh”)",
+      "acceptedAnswers": [
+        "sheet",
+        "sheets"
+      ]
+    },
+    {
+      "id": "en-b01-sheet-n-2",
+      "version": 1,
+      "familyId": "sheet-n-f2",
+      "senseIds": [
+        "sheet-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "She tore a clean ___ of paper from her notebook and wrote down the address.",
+      "options": [
+        "slice",
+        "drop",
+        "grain",
+        "sheet"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "en-b01-sheet-n-3",
+      "version": 1,
+      "familyId": "sheet-n-f3",
+      "senseIds": [
+        "sheet-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Lena found a folded sheet inside the library book. It was an old train timetable, printed in 1920. Someone had written a short note on the back in pencil.",
+      "prompt": "What was the folded sheet?",
+      "options": [
+        "A ticket for the library",
+        "An old train timetable",
+        "A map of the town",
+        "A page from a diary"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 0,
+        "end": 98
+      }
+    },
+    {
+      "id": "en-b01-sheet-n-2-1",
+      "version": 1,
+      "familyId": "sheet-n-2-f1",
+      "senseIds": [
+        "sheet-n-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: the large piece of cloth that you lie on, or under, in a bed. (starts with “sh”)",
+      "acceptedAnswers": [
+        "sheet",
+        "sheets"
+      ]
+    },
+    {
+      "id": "en-b01-sheet-n-2-2",
+      "version": 1,
+      "familyId": "sheet-n-2-f2",
+      "senseIds": [
+        "sheet-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The bed had a thin white ___ between the mattress and the heavy wool blanket.",
+      "options": [
+        "sheet",
+        "pillow",
+        "curtain",
+        "cushion"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b01-sheet-n-2-3",
+      "version": 1,
+      "familyId": "sheet-n-2-f3",
+      "senseIds": [
+        "sheet-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The inn near the harbour was cheap but clean. Ben pulled the sheet up to his chin because the night was cold. In the morning, the owner brought hot tea to his room.",
+      "prompt": "What did Ben pull up to his chin?",
+      "options": [
+        "The collar of his coat",
+        "The hot tea",
+        "The cloth that covered his bed",
+        "A page from his journal"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 46,
+        "end": 109
+      }
+    },
+    {
+      "id": "en-b01-engine-n-1",
+      "version": 1,
+      "familyId": "engine-n-f1",
+      "senseIds": [
+        "engine-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: the machine that gives power to a train, a ship or a car. (starts with “en”)",
+      "acceptedAnswers": [
+        "engine",
+        "engines"
+      ]
+    },
+    {
+      "id": "en-b01-engine-n-2",
+      "version": 1,
+      "familyId": "engine-n-f2",
+      "senseIds": [
+        "engine-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The train stopped because a problem in the ___ made it lose power.",
+      "options": [
+        "brakes",
+        "engine",
+        "whistle",
+        "carriage"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "en-b01-engine-n-3",
+      "version": 1,
+      "familyId": "engine-n-f3",
+      "senseIds": [
+        "engine-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The steam train to Bath left the station slowly. After an hour, the driver stopped it in a field and opened the engine. A small pipe was broken, so everyone waited while he repaired it.",
+      "prompt": "What was wrong with the train?",
+      "options": [
+        "A bridge ahead was closed.",
+        "The driver was ill.",
+        "The station clock was wrong.",
+        "A pipe in the engine was broken."
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 49,
+        "end": 185
+      }
+    },
+    {
+      "id": "en-b01-cast-v-1",
+      "version": 1,
+      "familyId": "cast-v-f1",
+      "senseIds": [
+        "cast-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: to throw something, such as a net or a fishing line, out over the water. (starts with “ca”)",
+      "acceptedAnswers": [
+        "cast",
+        "casts",
+        "casting"
+      ]
+    },
+    {
+      "id": "en-b01-cast-v-2",
+      "version": 1,
+      "familyId": "cast-v-f2",
+      "senseIds": [
+        "cast-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The fisherman stood on the rocks and ___ his line as far as he could, so that the hook landed in deep water.",
+      "options": [
+        "pulled",
+        "cast",
+        "wound",
+        "mended"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "en-b01-cast-v-3",
+      "version": 1,
+      "familyId": "cast-v-f3",
+      "senseIds": [
+        "cast-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "At dawn, Ravi walked along the harbour wall. An old fisherman stood there and cast a long net into the water. When he pulled it back, it was full of small silver fish.",
+      "prompt": "What did the fisherman do with the net?",
+      "options": [
+        "He threw it into the water.",
+        "He mended it.",
+        "He sold it.",
+        "He hung it up to dry."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 45,
+        "end": 109
+      }
+    },
+    {
+      "id": "en-b01-notion-n-1",
+      "version": 1,
+      "familyId": "notion-n-f1",
+      "senseIds": [
+        "notion-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: an idea or belief that someone has, often a vague or unusual one, as in “the ___ that the moon is made of cheese”. (starts with “no”)",
+      "acceptedAnswers": [
+        "notion",
+        "notions"
+      ]
+    },
+    {
+      "id": "en-b01-notion-n-2",
+      "version": 1,
+      "familyId": "notion-n-f2",
+      "senseIds": [
+        "notion-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Many people once held the ___ that the journey from London to Bath was too dangerous for ladies.",
+      "options": [
+        "route",
+        "harvest",
+        "platform",
+        "notion"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "en-b01-notion-n-3",
+      "version": 1,
+      "familyId": "notion-n-f3",
+      "senseIds": [
+        "notion-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The old journal says the writer had no notion of how large London was until the train arrived. The station was full of people, and the noise was far greater than in his village. He wrote that he felt very small.",
+      "prompt": "What does the writer say about London before the train arrived?",
+      "options": [
+        "He had already seen its station.",
+        "He had no clear idea of its size.",
+        "He knew its size from maps.",
+        "He had lived there as a child."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 0,
+        "end": 94
+      }
+    },
+    {
+      "id": "en-b01-conservative-adj-1",
+      "version": 1,
+      "familyId": "conservative-adj-f1",
+      "senseIds": [
+        "conservative-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: preferring old, traditional ways and not liking change, as in “a ___ village”. (starts with “cons”)",
+      "acceptedAnswers": [
+        "conservative"
+      ]
+    },
+    {
+      "id": "en-b01-conservative-adj-2",
+      "version": 1,
+      "familyId": "conservative-adj-f2",
+      "senseIds": [
+        "conservative-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "My grandfather is quite ___: he refuses to use a telephone and writes only letters.",
+      "options": [
+        "conservative",
+        "generous",
+        "cheerful",
+        "talkative"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b01-conservative-adj-3",
+      "version": 1,
+      "familyId": "conservative-adj-f3",
+      "senseIds": [
+        "conservative-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The university town had a very conservative bakery. It sold the same four kinds of bread that it had sold a hundred years ago. When a student asked for a sandwich, the baker shook his head and said that sandwiches were for trains.",
+      "prompt": "Why is the bakery called conservative?",
+      "options": [
+        "It opens earlier than other shops.",
+        "It sells only to students.",
+        "It keeps its old products and ways.",
+        "It is the cheapest in the town."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 0,
+        "end": 126
+      }
+    },
+    {
+      "id": "en-b01-journey-n-1",
+      "version": 1,
+      "familyId": "journey-n-f1",
+      "senseIds": [
+        "journey-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: travelling from one place to another, especially over a long distance. (starts with “jo”)",
+      "acceptedAnswers": [
+        "journey",
+        "journeys"
+      ]
+    },
+    {
+      "id": "en-b01-journey-n-2",
+      "version": 1,
+      "familyId": "journey-n-f2",
+      "senseIds": [
+        "journey-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The travellers were tired after the long ___ from Dover to York.",
+      "options": [
+        "meeting",
+        "lesson",
+        "journey",
+        "concert"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-b01-journey-n-3",
+      "version": 1,
+      "familyId": "journey-n-f3",
+      "senseIds": [
+        "journey-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The journal's author left Dover at six in the morning. The journey to Canterbury took most of the day because the road was muddy. He arrived tired but happy, and went straight to bed.",
+      "prompt": "Why did the journey take most of the day?",
+      "options": [
+        "He missed the first coach.",
+        "He stopped to visit friends.",
+        "The weather was too hot.",
+        "The road was muddy."
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 55,
+        "end": 129
+      }
+    },
+    {
+      "id": "en-b01-opposition-n-1",
+      "version": 1,
+      "familyId": "opposition-n-f1",
+      "senseIds": [
+        "opposition-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: strong disagreement with a plan or an idea. (starts with “op”)",
+      "acceptedAnswers": [
+        "opposition"
+      ]
+    },
+    {
+      "id": "en-b01-opposition-n-2",
+      "version": 1,
+      "familyId": "opposition-n-f2",
+      "senseIds": [
+        "opposition-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The council wanted to close the library, but there was strong ___ from the students.",
+      "options": [
+        "tradition",
+        "permission",
+        "opposition",
+        "ambition"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-b01-opposition-n-3",
+      "version": 1,
+      "familyId": "opposition-n-f3",
+      "senseIds": [
+        "opposition-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The town wanted to build a new bridge over the canal. Many boat owners spoke against the plan at the town hall. In the end, the opposition was so strong that the mayor changed his mind.",
+      "prompt": "What caused the mayor to change his mind?",
+      "options": [
+        "The boat owners' strong disagreement",
+        "A lack of money",
+        "A letter from the king",
+        "A flood on the canal"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 54,
+        "end": 185
+      }
+    },
+    {
+      "id": "en-b01-relief-n-1",
+      "version": 1,
+      "familyId": "relief-n-f1",
+      "senseIds": [
+        "relief-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: the calm, happy feeling you have when something worrying or painful ends. (starts with “re”)",
+      "acceptedAnswers": [
+        "relief"
+      ]
+    },
+    {
+      "id": "en-b01-relief-n-2",
+      "version": 1,
+      "familyId": "relief-n-f2",
+      "senseIds": [
+        "relief-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "When the missing train ticket was found in his coat, Sam felt great ___.",
+      "options": [
+        "anger",
+        "jealousy",
+        "hunger",
+        "relief"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "en-b01-relief-n-3",
+      "version": 1,
+      "familyId": "relief-n-f3",
+      "senseIds": [
+        "relief-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Nadia lost her bag in the busy market. She searched for an hour, and her heart beat fast. At last a stallholder called her name and held up the bag, and she sighed with relief.",
+      "prompt": "How did Nadia feel when she got the bag back?",
+      "options": [
+        "Worried about the price",
+        "Calmer after her worry",
+        "Angry with the stallholder",
+        "Bored by the search"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 90,
+        "end": 176
+      }
+    },
+    {
+      "id": "en-b01-debt-n-1",
+      "version": 1,
+      "familyId": "debt-n-f1",
+      "senseIds": [
+        "debt-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: money that you owe to a person or a bank. (starts with “de”)",
+      "acceptedAnswers": [
+        "debt",
+        "debts"
+      ]
+    },
+    {
+      "id": "en-b01-debt-n-2",
+      "version": 1,
+      "familyId": "debt-n-f2",
+      "senseIds": [
+        "debt-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "He borrowed money for the boat, and it took him five years to pay off the ___.",
+      "options": [
+        "debt",
+        "profit",
+        "salary",
+        "ticket"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b01-debt-n-3",
+      "version": 1,
+      "familyId": "debt-n-f3",
+      "senseIds": [
+        "debt-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Mr Clark owned a small bookshop in the university town. When business was slow, he borrowed money from his brother. Now he works late every evening because he wants to repay the debt before winter.",
+      "prompt": "Why does Mr Clark work late?",
+      "options": [
+        "His brother asked him to.",
+        "The shop has too many customers.",
+        "He wants to pay back money he owes.",
+        "He wants to open a second shop."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 56,
+        "end": 197
+      }
+    },
+    {
+      "id": "en-b01-honor-n-1",
+      "version": 1,
+      "familyId": "honor-n-f1",
+      "senseIds": [
+        "honor-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: something that makes you proud because it shows respect, as in “It is a great ___ to be chosen.” (starts with “ho”)",
+      "acceptedAnswers": [
+        "honor",
+        "honour",
+        "honors",
+        "honours"
+      ]
+    },
+    {
+      "id": "en-b01-honor-n-2",
+      "version": 1,
+      "familyId": "honor-n-f2",
+      "senseIds": [
+        "honor-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The mayor said it was a great ___ to open the new library.",
+      "options": [
+        "distance",
+        "honor",
+        "noise",
+        "danger"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "en-b01-honor-n-3",
+      "version": 1,
+      "familyId": "honor-n-f3",
+      "senseIds": [
+        "honor-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "At the end of the school year, Priya received a prize for her research on canals. The headmaster shook her hand in front of the whole school. She said it was a great honor, and she thanked her teachers.",
+      "prompt": "How did Priya describe the prize?",
+      "options": [
+        "As a duty she disliked",
+        "As a usual part of school life",
+        "As a disappointment",
+        "As a special recognition that made her proud"
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 142,
+        "end": 202
+      }
+    },
+    {
+      "id": "en-b01-outcome-n-1",
+      "version": 1,
+      "familyId": "outcome-n-f1",
+      "senseIds": [
+        "outcome-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: the final result of an event, a meeting or an action. (starts with “ou”)",
+      "acceptedAnswers": [
+        "outcome",
+        "outcomes"
+      ]
+    },
+    {
+      "id": "en-b01-outcome-n-2",
+      "version": 1,
+      "familyId": "outcome-n-f2",
+      "senseIds": [
+        "outcome-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "After weeks of talks between the farmers and the council, the ___ was a new agreement about the canal.",
+      "options": [
+        "cause",
+        "question",
+        "outcome",
+        "beginning"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-b01-outcome-n-3",
+      "version": 1,
+      "familyId": "outcome-n-f3",
+      "senseIds": [
+        "outcome-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The students argued for hours about where to hold the spring picnic. Some wanted the river, and others wanted the castle gardens. In the end, they held a vote. The outcome of the vote was that the river won by three votes.",
+      "prompt": "What was the outcome of the vote?",
+      "options": [
+        "The river was chosen.",
+        "The castle gardens were chosen.",
+        "The picnic was cancelled.",
+        "The picnic was held indoors."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 160,
+        "end": 222
+      }
+    },
+    {
+      "id": "en-b01-blame-v-1",
+      "version": 1,
+      "familyId": "blame-v-f1",
+      "senseIds": [
+        "blame-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: to say that someone or something is responsible for something bad that happened. (starts with “bl”)",
+      "acceptedAnswers": [
+        "blame",
+        "blames",
+        "blamed",
+        "blaming"
+      ]
+    },
+    {
+      "id": "en-b01-blame-v-2",
+      "version": 1,
+      "familyId": "blame-v-f2",
+      "senseIds": [
+        "blame-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Don't ___ the porter for the lost case; he was not even on duty.",
+      "options": [
+        "thank",
+        "praise",
+        "reward",
+        "blame"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "en-b01-blame-v-3",
+      "version": 1,
+      "familyId": "blame-v-f3",
+      "senseIds": [
+        "blame-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The ferry reached Dover two hours late. The captain blamed the strong wind for the delay. One passenger said the engine was too old, but nobody agreed.",
+      "prompt": "What did the captain say caused the delay?",
+      "options": [
+        "The fog",
+        "The strong wind",
+        "The old engine",
+        "A passenger"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 40,
+        "end": 89
+      }
+    },
+    {
+      "id": "en-b01-explanation-n-1",
+      "version": 1,
+      "familyId": "explanation-n-f1",
+      "senseIds": [
+        "explanation-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: the details or reasons you give so that someone understands how or why something happens. (starts with “expl”)",
+      "acceptedAnswers": [
+        "explanation",
+        "explanations"
+      ]
+    },
+    {
+      "id": "en-b01-explanation-n-2",
+      "version": 1,
+      "familyId": "explanation-n-f2",
+      "senseIds": [
+        "explanation-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "I did not understand the map, so the guide gave me a clear ___ of the symbols.",
+      "options": [
+        "explanation",
+        "copy",
+        "photograph",
+        "drawing"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b01-explanation-n-3",
+      "version": 1,
+      "familyId": "explanation-n-f3",
+      "senseIds": [
+        "explanation-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The old man at the lock turned a large wheel, and the water slowly rose. Maya did not understand how it worked. He smiled and gave a simple explanation, using his hands to show the boat going up.",
+      "prompt": "What did the old man give Maya?",
+      "options": [
+        "A small map of the canal",
+        "A ride on the boat",
+        "A simple account of how the lock works",
+        "A ticket for the boat"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 73,
+        "end": 195
+      }
+    },
+    {
+      "id": "en-b01-arise-v-1",
+      "version": 1,
+      "familyId": "arise-v-f1",
+      "senseIds": [
+        "arise-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: to begin to exist or to appear, as when a problem or a difficulty happens. (starts with “ar”)",
+      "acceptedAnswers": [
+        "arise",
+        "arises",
+        "arose",
+        "arisen",
+        "arising"
+      ]
+    },
+    {
+      "id": "en-b01-arise-v-2",
+      "version": 1,
+      "familyId": "arise-v-f2",
+      "senseIds": [
+        "arise-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "If any problems ___ during the trip, call the hotel at once.",
+      "options": [
+        "apply",
+        "arise",
+        "argue",
+        "agree"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "en-b01-arise-v-3",
+      "version": 1,
+      "familyId": "arise-v-f3",
+      "senseIds": [
+        "arise-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The market opened at eight, and by nine the square was crowded. An argument arose between two stallholders about who owned a place near the fountain. A policeman came, listened, and asked them both to move.",
+      "prompt": "What does the passage say about the argument?",
+      "options": [
+        "It began because of the crowd.",
+        "It was started by the policeman.",
+        "It ended with a fight.",
+        "It began over a place near the fountain."
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 64,
+        "end": 149
+      }
+    },
+    {
+      "id": "en-b01-musical-adj-1",
+      "version": 1,
+      "familyId": "musical-adj-f1",
+      "senseIds": [
+        "musical-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: connected with music, or good at music. (starts with “mu”)",
+      "acceptedAnswers": [
+        "musical"
+      ]
+    },
+    {
+      "id": "en-b01-musical-adj-2",
+      "version": 1,
+      "familyId": "musical-adj-f2",
+      "senseIds": [
+        "musical-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Her whole family is very ___: her father plays the violin, and her sister sings in a choir.",
+      "options": [
+        "magical",
+        "practical",
+        "musical",
+        "medical"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-b01-musical-adj-3",
+      "version": 1,
+      "familyId": "musical-adj-f3",
+      "senseIds": [
+        "musical-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Last night, the old theatre in Oxford held a musical evening. A boy played the piano, and three girls sang old folk songs. The audience clapped for a long time and asked for more.",
+      "prompt": "What kind of event was held at the theatre?",
+      "options": [
+        "An evening of music",
+        "A play about history",
+        "A talk about folk traditions",
+        "A show of paintings"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 122
+      }
+    },
+    {
+      "id": "en-b01-recover-v-1",
+      "version": 1,
+      "familyId": "recover-v-f1",
+      "senseIds": [
+        "recover-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: to become well or strong again after an illness or a difficult time. (starts with “rec”)",
+      "acceptedAnswers": [
+        "recover",
+        "recovers",
+        "recovered",
+        "recovering"
+      ]
+    },
+    {
+      "id": "en-b01-recover-v-2",
+      "version": 1,
+      "familyId": "recover-v-f2",
+      "senseIds": [
+        "recover-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "After the long illness, it took her three months to ___ her strength.",
+      "options": [
+        "lose",
+        "recover",
+        "test",
+        "show"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "en-b01-recover-v-3",
+      "version": 1,
+      "familyId": "recover-v-f3",
+      "senseIds": [
+        "recover-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Tom fell ill on the boat to Harwich, and the doctor told him to rest. He spent four quiet days in a seaside inn. By the fifth day he had recovered and was ready to walk along the cliffs again.",
+      "prompt": "How was Tom on the fifth day?",
+      "options": [
+        "He was waiting for the doctor.",
+        "He was well again.",
+        "He was still in bed.",
+        "He was worse than before."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 113,
+        "end": 192
+      }
+    },
+    {
+      "id": "en-b01-stretch-v-1",
+      "version": 1,
+      "familyId": "stretch-v-f1",
+      "senseIds": [
+        "stretch-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: to push out your arms or legs to their full length, for example after sitting for a long time. (starts with “st”)",
+      "acceptedAnswers": [
+        "stretch",
+        "stretches",
+        "stretched",
+        "stretching"
+      ]
+    },
+    {
+      "id": "en-b01-stretch-v-2",
+      "version": 1,
+      "familyId": "stretch-v-f2",
+      "senseIds": [
+        "stretch-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "After eight hours in the carriage, the passengers got off to ___ their legs and walk up and down the platform.",
+      "options": [
+        "stretch",
+        "cross",
+        "fold",
+        "lift"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b01-stretch-v-3",
+      "version": 1,
+      "familyId": "stretch-v-f3",
+      "senseIds": [
+        "stretch-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The cat lay on the warm wall near the harbour. When Lena stopped to look, it opened its eyes and stretched its long back. Then it jumped down and walked slowly away.",
+      "prompt": "What did the cat do before it jumped down?",
+      "options": [
+        "It ran away from Lena.",
+        "It went back to sleep.",
+        "It stretched its body.",
+        "It cleaned its fur."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 47,
+        "end": 121
+      }
+    },
+    {
+      "id": "en-b01-declare-v-1",
+      "version": 1,
+      "familyId": "declare-v-f1",
+      "senseIds": [
+        "declare-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: to say something officially or very clearly in public, as when a mayor says a new bridge is open. (starts with “dec”)",
+      "acceptedAnswers": [
+        "declare",
+        "declares",
+        "declared",
+        "declaring"
+      ]
+    },
+    {
+      "id": "en-b01-declare-v-2",
+      "version": 1,
+      "familyId": "declare-v-f2",
+      "senseIds": [
+        "declare-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The mayor ___ the new bridge open with a short speech.",
+      "options": [
+        "found",
+        "declared",
+        "kept",
+        "left"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "en-b01-declare-v-3",
+      "version": 1,
+      "familyId": "declare-v-f3",
+      "senseIds": [
+        "declare-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "A small crowd waited by the river on Saturday. At noon the mayor stepped onto the bridge and declared it open. Children ran across first, followed by the band.",
+      "prompt": "What did the mayor do at noon?",
+      "options": [
+        "He played music with the band.",
+        "He crossed the bridge before the children.",
+        "He sold tickets for the bridge.",
+        "He announced that the bridge was open."
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 47,
+        "end": 110
+      }
+    },
+    {
+      "id": "en-b01-retire-v-1",
+      "version": 1,
+      "familyId": "retire-v-f1",
+      "senseIds": [
+        "retire-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word: to stop working, usually because you are old. (starts with “ret”)",
+      "acceptedAnswers": [
+        "retire",
+        "retires",
+        "retired",
+        "retiring"
+      ]
+    },
+    {
+      "id": "en-b01-retire-v-2",
+      "version": 1,
+      "familyId": "retire-v-f2",
+      "senseIds": [
+        "retire-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "After forty years at the same bank, he decided to ___ and live on his pension.",
+      "options": [
+        "retire",
+        "continue",
+        "apply",
+        "train"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b01-retire-v-3",
+      "version": 1,
+      "familyId": "retire-v-f3",
+      "senseIds": [
+        "retire-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Mr Evans worked at the Cambridge station for forty-five years. Last Friday was his final day, because he is seventy and has decided to retire. The staff gave him a clock, and he promised to visit them every week.",
+      "prompt": "Why was last Friday Mr Evans's final day?",
+      "options": [
+        "He chose to stop working.",
+        "He moved to another station.",
+        "He lost his job.",
+        "He became ill."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 63,
+        "end": 142
+      }
+    },
+    {
+      "id": "en-b01-import-v-4",
+      "version": 1,
+      "familyId": "import-v-f4",
+      "senseIds": [
+        "import-v",
+        "bottle-n",
+        "sheet-n",
+        "sheet-n-2",
+        "engine-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "to bring goods in from abroad",
+          "senseId": "import-v"
+        },
+        {
+          "english": "a glass container for a drink",
+          "senseId": "bottle-n"
+        },
+        {
+          "english": "a flat piece of paper",
+          "senseId": "sheet-n"
+        },
+        {
+          "english": "cloth that covers a bed",
+          "senseId": "sheet-n-2"
+        },
+        {
+          "english": "the machine that powers a train",
+          "senseId": "engine-n"
+        }
+      ]
+    },
+    {
+      "id": "en-b01-ourselves-pron-4",
+      "version": 1,
+      "familyId": "ourselves-pron-f4",
+      "senseIds": [
+        "ourselves-pron",
+        "cast-v",
+        "notion-n",
+        "conservative-adj",
+        "journey-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "we did it without any help",
+          "senseId": "ourselves-pron"
+        },
+        {
+          "english": "to throw a net into the water",
+          "senseId": "cast-v"
+        },
+        {
+          "english": "a belief or an idea",
+          "senseId": "notion-n"
+        },
+        {
+          "english": "liking old ways, not change",
+          "senseId": "conservative-adj"
+        },
+        {
+          "english": "a long trip from place to place",
+          "senseId": "journey-n"
+        }
+      ]
+    },
+    {
+      "id": "en-b01-opposition-n-4",
+      "version": 1,
+      "familyId": "opposition-n-f4",
+      "senseIds": [
+        "opposition-n",
+        "relief-n",
+        "debt-n",
+        "honor-n",
+        "outcome-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "strong disagreement with a plan",
+          "senseId": "opposition-n"
+        },
+        {
+          "english": "the calm feeling when worry ends",
+          "senseId": "relief-n"
+        },
+        {
+          "english": "money that you owe",
+          "senseId": "debt-n"
+        },
+        {
+          "english": "a special mark of respect that makes you proud",
+          "senseId": "honor-n"
+        },
+        {
+          "english": "the result of an event",
+          "senseId": "outcome-n"
+        }
+      ]
+    },
+    {
+      "id": "en-b01-blame-v-4",
+      "version": 1,
+      "familyId": "blame-v-f4",
+      "senseIds": [
+        "blame-v",
+        "explanation-n",
+        "arise-v",
+        "musical-adj",
+        "recover-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "to say someone caused a problem",
+          "senseId": "blame-v"
+        },
+        {
+          "english": "words that make something clear",
+          "senseId": "explanation-n"
+        },
+        {
+          "english": "to begin to happen",
+          "senseId": "arise-v"
+        },
+        {
+          "english": "connected with music",
+          "senseId": "musical-adj"
+        },
+        {
+          "english": "to get well again",
+          "senseId": "recover-v"
+        }
+      ]
+    },
+    {
+      "id": "en-b01-stretch-v-4",
+      "version": 1,
+      "familyId": "stretch-v-f4",
+      "senseIds": [
+        "stretch-v",
+        "declare-v",
+        "retire-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "to push your arms out to full length",
+          "senseId": "stretch-v"
+        },
+        {
+          "english": "to announce something officially",
+          "senseId": "declare-v"
+        },
+        {
+          "english": "to stop working because of age",
+          "senseId": "retire-v"
+        }
+      ]
+    }
+  ]
+}
