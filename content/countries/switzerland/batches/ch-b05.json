@@ -490,7 +490,7 @@
       "options": [
         "Only one table was free, and all the others were occupied.",
         "There was not a single person inside the café.",
-        "Several customers were waiting for a table.",
+        "A waiter was serving coffee to two customers.",
         "Half the tables were occupied by a large tour group."
       ],
       "correctIndex": 1,
@@ -538,8 +538,8 @@
       "options": [
         "A payment given to the village for the bridge",
         "A small group asked to study the bridge",
-        "A kind of rope used in the bridge",
-        "A guide who walked across the bridge"
+        "A company hired to rebuild the bridge",
+        "A public meeting about whether to close the bridge"
       ],
       "correctIndex": 1,
       "evidence": {
@@ -611,7 +611,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The old bridge is ___: there is no other bridge like it in the world. (adjective, starts with u: the only one of its kind)",
+      "prompt": "The old bridge is ___: there is no other bridge like it in the world. (adjective, starts with uniq: the only one of its kind)",
       "acceptedAnswers": [
         "unique"
       ]
@@ -686,7 +686,7 @@
         "A shop that sells boats",
         "A race across the lake",
         "A group of villagers who share the boats",
-        "A kind of old pier"
+        "A village committee that organizes rowing races"
       ],
       "correctIndex": 2,
       "evidence": {
@@ -734,10 +734,10 @@
       "passage": null,
       "prompt": "The guide read the height from an instrument on the wall. What is an instrument?",
       "options": [
-        "A wall calendar that shows the date",
+        "A written record of earlier height measurements",
         "A device used for measuring or for careful work",
-        "A framed timetable that lists train departures",
-        "A photograph of the mountain"
+        "A standard unit used to express a height",
+        "A method for comparing two reported heights"
       ],
       "correctIndex": 1,
       "evidence": null
@@ -784,7 +784,7 @@
       "options": [
         "a tool for measuring the weather",
         "an object you play to make music",
-        "a room where people meet",
+        "a group of people who perform music together",
         "a book of old songs"
       ],
       "correctIndex": 1,
@@ -814,7 +814,7 @@
       "options": [
         "a device that only plays recorded music",
         "a written piece of music",
-        "a case for carrying music books",
+        "a stand that holds written music",
         "an object you play to make music"
       ],
       "correctIndex": 3,
@@ -867,7 +867,7 @@
       ],
       "correctIndex": 2,
       "evidence": {
-        "start": 58,
+        "start": 0,
         "end": 160
       }
     },
@@ -911,9 +911,9 @@
       "passage": null,
       "prompt": "Which advice is the most practical for a walk in the mountains?",
       "options": [
-        "Wear smooth-soled shoes on the wet rocks.",
-        "Leave your drinking water at the hotel.",
-        "Begin the unfamiliar walk just before dark.",
+        "Choose light city shoes because they take less space in your bag.",
+        "Carry only a small drink because water makes your bag heavier.",
+        "Take an unmarked path if it appears shorter than the mapped route.",
         "Take warm clothes and a map in your bag."
       ],
       "correctIndex": 3,
@@ -983,7 +983,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "We had a ___ evening by the lake. (adjective, starts with l: very pleasant)",
+      "prompt": "We had a ___ evening by the lake. (adjective, starts with lov: very pleasant)",
       "acceptedAnswers": [
         "lovely"
       ]
@@ -1082,7 +1082,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Our seats were in the front ___ of the theatre. (noun, starts with r: a line of seats or things next to each other)",
+      "prompt": "Our seats were in the front ___ of the theatre. (noun, starts with ro: a line of seats or things next to each other)",
       "acceptedAnswers": [
         "row"
       ]
@@ -1229,7 +1229,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The key would not turn in the ___ of the old wooden door. (noun, starts with l: a device that keeps a door shut until a key opens it)",
+      "prompt": "The key would not turn in the ___ of the old wooden door. (noun, starts with l: a device that secures a door against being opened)",
       "acceptedAnswers": [
         "lock"
       ]
@@ -1302,9 +1302,9 @@
       "prompt": "The cabin door was already closed. The guide turned a key and locked it. What did he do?",
       "options": [
         "He secured the door against being opened freely.",
-        "He checked whether the door was made of wood.",
-        "He pushed the closed door farther into the doorway.",
-        "He removed the handle from the door."
+        "He unlocked the door so that anyone could enter.",
+        "He checked that the key fit but left the door unsecured.",
+        "He left the closed door unsecured."
       ],
       "correctIndex": 0,
       "evidence": null
@@ -1352,7 +1352,7 @@
         "The guardian's food",
         "The wood for the stove",
         "The hut's blankets",
-        "The cold winter air"
+        "Oil stored for the guardian's lamp"
       ],
       "correctIndex": 1,
       "evidence": {
@@ -1402,7 +1402,7 @@
       "options": [
         "She was standing in a low place.",
         "She did not think the glacier would be impressive.",
-        "She had little money for the trip.",
+        "She thought the glacier would be easy to reach.",
         "She did not want to take a photograph."
       ],
       "correctIndex": 1,
@@ -1453,7 +1453,7 @@
       "options": [
         "Guests help carry their own bags to their rooms.",
         "Local students volunteer at the hotel's charity event.",
-        "A tour group meets in the hotel lobby each morning.",
+        "A guest pays the hotel to use a conference room.",
         "The hotel pays ten workers to clean rooms this summer."
       ],
       "correctIndex": 3,
@@ -1499,9 +1499,9 @@
       "passage": null,
       "prompt": "When the new railway line opened, the village had music, cake and fireworks to ___ the opening. Which word fits?",
       "options": [
-        "cancel",
+        "criticize",
         "celebrate",
-        "delay",
+        "investigate",
         "mourn"
       ],
       "correctIndex": 1,
@@ -1547,10 +1547,10 @@
       "passage": null,
       "prompt": "Where is your shoulder?",
       "options": [
-        "Between your knee and your foot",
-        "At the end of your finger",
+        "At the joint between your hand and forearm",
+        "At the joint in the middle of your arm",
         "Between your neck and your arm",
-        "Behind your ear"
+        "In the centre of your chest below your neck"
       ],
       "correctIndex": 2,
       "evidence": null
@@ -1648,7 +1648,7 @@
       "options": [
         "It is always the same temperature.",
         "It is getting colder over time.",
-        "It is warm only at night.",
+        "It became warm suddenly and then stayed at that temperature.",
         "It is getting warmer and warmer over time."
       ],
       "correctIndex": 3,
@@ -1731,7 +1731,7 @@
           "senseId": "investor-n"
         },
         {
-          "english": "a tool for delicate work",
+          "english": "a tool for precise measurement or careful work",
           "senseId": "instrument-n"
         },
         {
@@ -1813,7 +1813,7 @@
           "senseId": "row-n"
         },
         {
-          "english": "a fastening that needs a key",
+          "english": "a fastening used to secure something against being opened",
           "senseId": "lock-n"
         },
         {
@@ -1875,7 +1875,7 @@
       "skill": "vocabulary",
       "template": "word_factory",
       "kind": "typed",
-      "prompt": "At the museum, a poster explained ___ reproduction in flowering plants. (adjective, starts with s: involving the joining of a male cell and a female cell)",
+      "prompt": "At the museum, a poster explained ___ reproduction in flowering plants. (adjective, starts with sex: involving the joining of a male cell and a female cell)",
       "acceptedAnswers": [
         "sexual"
       ]
@@ -1900,9 +1900,9 @@
       "prompt": "What does sexual reproduction mean in this display?",
       "options": [
         "making new plants when a male cell and a female cell join",
-        "cleaning old flowers after the rain",
-        "keeping plants warm in winter",
-        "measuring how tall a plant is"
+        "making a new plant from a stem cutting without sex cells",
+        "producing genetically identical new plants from runners",
+        "forming spores that grow without male and female cells joining"
       ],
       "correctIndex": 0,
       "evidence": {
