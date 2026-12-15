@@ -150,6 +150,17 @@ Format: decision — one-line rationale. Spec references in brackets.
   restatement 3→2: 6→4 min), and scoring counts the questions actually allocated. A
   section with two or more excluded questions is held back. An entry naming a section id
   still holds back the whole section.
+- **DEC-34 Reviewer independence, amending DEC-29 and DEC-30 (2026-12-15, user decision
+  via the operator).** The user's rule is a coder plus a separate viewer; "different
+  provider" was the operator's stricter reading. The user's words on the Codex reset
+  credit: "We wont reset codex now. Continue your work". From now on: the reviewer is a
+  different provider whenever one has quota; otherwise the writer's own provider reviews
+  in a separate session (a fresh agent process, never the implementing session or
+  attempt resumed). The run guard stops any review that is the implementer's own
+  session or attempt. `review_status: passed` may follow either kind of review; the
+  field name `pending_cross_provider` stays. Sprint 8 (from S08-T1's Journal fix) and
+  the ch-b02/b06 sweep run Claude-only on this basis while Codex, Cursor and agy are
+  out. A Codex second-opinion re-sweep of the six ch batches follows after 2026-12-20.
 
 ## Technology
 
@@ -248,7 +259,8 @@ Format: decision — one-line rationale. Spec references in brackets.
 ## Deliberate deviations and risks to report
 
 - **RISK-01** Content QA by harness agents (DEC-29) has no human linguist in the loop.
-  Mitigation: a writer and an independent reviewer from different providers, the
+  Mitigation: a writer and an independent reviewer (another provider when one has
+  quota, otherwise a separate session of the same provider, DEC-34), the
   deterministic validators, and the learner's "report a problem" flag, which withdraws an
   item without counting as a learning failure.
 - **RISK-02** 2026-12-26 is very unlikely for a QA-complete four-country route; the

@@ -26,7 +26,7 @@ verification:
 # Goal
 
 Content batch `en-b05` teaches NGSL 1.2 ranks 1705–1725 for the England country, with
-original exercises that pass every validator, and waits for a cross-provider review.
+original exercises that pass every validator, and waits for an independent review (DEC-34).
 
 ## Background
 
