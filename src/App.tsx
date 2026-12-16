@@ -354,7 +354,9 @@ function SignedIn({
   } else {
     switch (route.name) {
       case "journal":
-        body = <Journal store={store} packs={packs} />;
+        // Journal reads unlocks once per mount; remount it when the open countries change
+        // (an unlock write can finish after the learner has left Play).
+        body = <Journal key={open.join("+")} store={store} packs={packs} />;
         break;
       case "dictionary":
         body = (

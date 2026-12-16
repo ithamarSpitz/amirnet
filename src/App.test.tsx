@@ -386,4 +386,36 @@ describe("App", () => {
     });
     expect(await screen.findByText("thameswalk")).toBeTruthy();
   });
+
+  it("shows England open in the Journal when an unlock write finishes there", async () => {
+    fakeScreens.current = true;
+    englandOverride.current = englandFiles("passed");
+    const store = createMemoryStore({ now: () => new Date("2027-01-10T10:00:00Z") });
+    await store.saveSettings({ examDate: null, simulationWeekday: 5, reminderTime: "20:00" });
+    const realRecord = store.recordUnlock.bind(store);
+    let release: () => void = () => {};
+    const gate = new Promise<void>((r) => {
+      release = r;
+    });
+    store.recordUnlock = async (countryId) => {
+      await gate;
+      return realRecord(countryId);
+    };
+
+    window.location.hash = "#play/learn%3Aremote";
+    render(<App store={store} />);
+    fireEvent.click(await screen.findByRole("button", { name: "fake-unlock" }));
+
+    await setHash("#journal");
+    const before = await screen.findByTestId("country-england");
+    expect(before.getAttribute("data-state")).toBe("locked");
+
+    await act(async () => {
+      release();
+      await gate;
+    });
+    await waitFor(() =>
+      expect(screen.getByTestId("country-england").getAttribute("data-state")).toBe("active"),
+    );
+  });
 });
