@@ -1,0 +1,4003 @@
+{
+  "batchId": "en-b06",
+  "countryId": "england",
+  "version": 1,
+  "review_status": "pending_cross_provider",
+  "source": {
+    "list": "NAWL 1.2",
+    "ranks": [
+      61,
+      120
+    ]
+  },
+  "coverage": [
+    {
+      "rank": 61,
+      "lemma": "mortality",
+      "status": "included",
+      "senseIds": [
+        "mortality-n"
+      ]
+    },
+    {
+      "rank": 62,
+      "lemma": "antibody",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 63,
+      "lemma": "temporal",
+      "status": "excluded",
+      "reason": "over_cap"
+    },
+    {
+      "rank": 64,
+      "lemma": "particle",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 65,
+      "lemma": "duration",
+      "status": "included",
+      "senseIds": [
+        "duration-n"
+      ]
+    },
+    {
+      "rank": 66,
+      "lemma": "behavioral",
+      "status": "included",
+      "senseIds": [
+        "behavioral-adj"
+      ]
+    },
+    {
+      "rank": 67,
+      "lemma": "consumption",
+      "status": "included",
+      "senseIds": [
+        "consumption-n"
+      ]
+    },
+    {
+      "rank": 68,
+      "lemma": "bilingual",
+      "status": "excluded",
+      "reason": "over_cap"
+    },
+    {
+      "rank": 69,
+      "lemma": "sensitivity",
+      "status": "included",
+      "senseIds": [
+        "sensitivity-n"
+      ]
+    },
+    {
+      "rank": 70,
+      "lemma": "similarity",
+      "status": "included",
+      "senseIds": [
+        "similarity-n"
+      ]
+    },
+    {
+      "rank": 71,
+      "lemma": "optimal",
+      "status": "included",
+      "senseIds": [
+        "optimal-adj"
+      ]
+    },
+    {
+      "rank": 72,
+      "lemma": "explicit",
+      "status": "included",
+      "senseIds": [
+        "explicit-adj"
+      ]
+    },
+    {
+      "rank": 73,
+      "lemma": "mutation",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 74,
+      "lemma": "colonial",
+      "status": "included",
+      "senseIds": [
+        "colonial-adj"
+      ]
+    },
+    {
+      "rank": 75,
+      "lemma": "spectrum",
+      "status": "included",
+      "senseIds": [
+        "spectrum-n"
+      ]
+    },
+    {
+      "rank": 76,
+      "lemma": "phonological",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 77,
+      "lemma": "nucleus",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 78,
+      "lemma": "onset",
+      "status": "included",
+      "senseIds": [
+        "onset-n"
+      ]
+    },
+    {
+      "rank": 79,
+      "lemma": "integration",
+      "status": "included",
+      "senseIds": [
+        "integration-n"
+      ]
+    },
+    {
+      "rank": 80,
+      "lemma": "dominant",
+      "status": "included",
+      "senseIds": [
+        "dominant-adj"
+      ]
+    },
+    {
+      "rank": 81,
+      "lemma": "pathway",
+      "status": "included",
+      "senseIds": [
+        "pathway-n"
+      ]
+    },
+    {
+      "rank": 82,
+      "lemma": "coordinate",
+      "status": "excluded",
+      "reason": "over_cap"
+    },
+    {
+      "rank": 83,
+      "lemma": "calculation",
+      "status": "included",
+      "senseIds": [
+        "calculation-n"
+      ]
+    },
+    {
+      "rank": 84,
+      "lemma": "precede",
+      "status": "included",
+      "senseIds": [
+        "precede-v"
+      ]
+    },
+    {
+      "rank": 85,
+      "lemma": "subset",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 86,
+      "lemma": "syntactic",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 87,
+      "lemma": "orientation",
+      "status": "included",
+      "senseIds": [
+        "orientation-n"
+      ]
+    },
+    {
+      "rank": 88,
+      "lemma": "proposition",
+      "status": "excluded",
+      "reason": "over_cap"
+    },
+    {
+      "rank": 89,
+      "lemma": "inequality",
+      "status": "included",
+      "senseIds": [
+        "inequality-n"
+      ]
+    },
+    {
+      "rank": 90,
+      "lemma": "identical",
+      "status": "included",
+      "senseIds": [
+        "identical-adj"
+      ]
+    },
+    {
+      "rank": 91,
+      "lemma": "prevalence",
+      "status": "included",
+      "senseIds": [
+        "prevalence-n"
+      ]
+    },
+    {
+      "rank": 92,
+      "lemma": "differential",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 93,
+      "lemma": "generalize",
+      "status": "included",
+      "senseIds": [
+        "generalize-v"
+      ]
+    },
+    {
+      "rank": 94,
+      "lemma": "beam",
+      "status": "excluded",
+      "reason": "over_cap"
+    },
+    {
+      "rank": 95,
+      "lemma": "pulse",
+      "status": "excluded",
+      "reason": "over_cap"
+    },
+    {
+      "rank": 96,
+      "lemma": "norm",
+      "status": "included",
+      "senseIds": [
+        "norm-n"
+      ]
+    },
+    {
+      "rank": 97,
+      "lemma": "trait",
+      "status": "included",
+      "senseIds": [
+        "trait-n"
+      ]
+    },
+    {
+      "rank": 98,
+      "lemma": "prediction",
+      "status": "included",
+      "senseIds": [
+        "prediction-n"
+      ]
+    },
+    {
+      "rank": 99,
+      "lemma": "correspondence",
+      "status": "included",
+      "senseIds": [
+        "correspondence-n"
+      ]
+    },
+    {
+      "rank": 100,
+      "lemma": "essentially",
+      "status": "included",
+      "senseIds": [
+        "essentially-adv"
+      ]
+    },
+    {
+      "rank": 101,
+      "lemma": "syllable",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 102,
+      "lemma": "chromosome",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 103,
+      "lemma": "infect",
+      "status": "excluded",
+      "reason": "over_cap"
+    },
+    {
+      "rank": 104,
+      "lemma": "magnetic",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 105,
+      "lemma": "configuration",
+      "status": "excluded",
+      "reason": "over_cap"
+    },
+    {
+      "rank": 106,
+      "lemma": "numerical",
+      "status": "included",
+      "senseIds": [
+        "numerical-adj"
+      ]
+    },
+    {
+      "rank": 107,
+      "lemma": "namely",
+      "status": "included",
+      "senseIds": [
+        "namely-adv"
+      ]
+    },
+    {
+      "rank": 108,
+      "lemma": "intermediate",
+      "status": "included",
+      "senseIds": [
+        "intermediate-adj"
+      ]
+    },
+    {
+      "rank": 109,
+      "lemma": "transmission",
+      "status": "included",
+      "senseIds": [
+        "transmission-n"
+      ]
+    },
+    {
+      "rank": 110,
+      "lemma": "dose",
+      "status": "included",
+      "senseIds": [
+        "dose-n"
+      ]
+    },
+    {
+      "rank": 111,
+      "lemma": "occurrence",
+      "status": "included",
+      "senseIds": [
+        "occurrence-n"
+      ]
+    },
+    {
+      "rank": 112,
+      "lemma": "maternal",
+      "status": "excluded",
+      "reason": "over_cap"
+    },
+    {
+      "rank": 113,
+      "lemma": "axis",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 114,
+      "lemma": "rational",
+      "status": "included",
+      "senseIds": [
+        "rational-adj"
+      ]
+    },
+    {
+      "rank": 115,
+      "lemma": "locus",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 116,
+      "lemma": "elite",
+      "status": "included",
+      "senseIds": [
+        "elite-n"
+      ]
+    },
+    {
+      "rank": 117,
+      "lemma": "approximation",
+      "status": "included",
+      "senseIds": [
+        "approximation-n"
+      ]
+    },
+    {
+      "rank": 118,
+      "lemma": "thesis",
+      "status": "included",
+      "senseIds": [
+        "thesis-n"
+      ]
+    },
+    {
+      "rank": 119,
+      "lemma": "sin",
+      "status": "included",
+      "senseIds": [
+        "sin-n"
+      ]
+    },
+    {
+      "rank": 120,
+      "lemma": "classification",
+      "status": "included",
+      "senseIds": [
+        "classification-n"
+      ]
+    }
+  ],
+  "senses": [
+    {
+      "id": "mortality-n",
+      "lemma": "mortality",
+      "pos": "noun",
+      "example": "The parish book in the old church shows that infant mortality was high in the nineteenth century."
+    },
+    {
+      "id": "duration-n",
+      "lemma": "duration",
+      "pos": "noun",
+      "example": "The duration of the ferry crossing from Calais to Dover was about ninety minutes."
+    },
+    {
+      "id": "consumption-n",
+      "lemma": "consumption",
+      "pos": "noun",
+      "example": "Tea consumption on the night train was surprisingly high."
+    },
+    {
+      "id": "sensitivity-n",
+      "lemma": "sensitivity",
+      "pos": "noun",
+      "example": "Her sensitivity to bright light made the sunny beach hard to enjoy."
+    },
+    {
+      "id": "similarity-n",
+      "lemma": "similarity",
+      "pos": "noun",
+      "example": "The similarity between the two canal bridges surprised the traveller."
+    },
+    {
+      "id": "optimal-adj",
+      "lemma": "optimal",
+      "pos": "adjective",
+      "example": "The optimal time to visit the coast is early September, when the crowds have gone."
+    },
+    {
+      "id": "explicit-adj",
+      "lemma": "explicit",
+      "pos": "adjective",
+      "example": "The sign gave explicit instructions: keep to the path and close the gate."
+    },
+    {
+      "id": "colonial-adj",
+      "lemma": "colonial",
+      "pos": "adjective",
+      "example": "The museum in Bristol displayed colonial maps of the old trading routes."
+    },
+    {
+      "id": "spectrum-n",
+      "lemma": "spectrum",
+      "pos": "noun",
+      "example": "The market stalls sold a wide spectrum of goods, from fish to second-hand books."
+    },
+    {
+      "id": "integration-n",
+      "lemma": "integration",
+      "pos": "noun",
+      "example": "The integration of bus and train timetables made the journey much easier."
+    },
+    {
+      "id": "dominant-adj",
+      "lemma": "dominant",
+      "pos": "adjective",
+      "example": "The dominant feature of the village is the tall church tower."
+    },
+    {
+      "id": "pathway-n",
+      "lemma": "pathway",
+      "pos": "noun",
+      "example": "A narrow pathway led from the village down to the beach."
+    },
+    {
+      "id": "calculation-n",
+      "lemma": "calculation",
+      "pos": "noun",
+      "example": "After a quick calculation, the traveller knew she had enough money for the train."
+    },
+    {
+      "id": "precede-v",
+      "lemma": "precede",
+      "pos": "verb",
+      "example": "A short speech preceded the launch of the ship."
+    },
+    {
+      "id": "orientation-n",
+      "lemma": "orientation",
+      "pos": "noun",
+      "example": "The orientation of the old church is east to west, with its altar toward the sunrise."
+    },
+    {
+      "id": "inequality-n",
+      "lemma": "inequality",
+      "pos": "noun",
+      "example": "The writer described the inequality between the rich houses and the poor cottages of the town."
+    },
+    {
+      "id": "identical-adj",
+      "lemma": "identical",
+      "pos": "adjective",
+      "example": "The two terraced houses were identical, down to the colour of the doors."
+    },
+    {
+      "id": "prevalence-n",
+      "lemma": "prevalence",
+      "pos": "noun",
+      "example": "The prevalence of fog on the coast in November surprised the traveller."
+    },
+    {
+      "id": "generalize-v",
+      "lemma": "generalize",
+      "pos": "verb",
+      "example": "It is unwise to generalize from one rainy visit and say that England is always wet."
+    },
+    {
+      "id": "norm-n",
+      "lemma": "norm",
+      "pos": "noun",
+      "example": "In English towns, queuing quietly is the norm."
+    },
+    {
+      "id": "prediction-n",
+      "lemma": "prediction",
+      "pos": "noun",
+      "example": "The forecaster's prediction of snow for Saturday proved correct."
+    },
+    {
+      "id": "correspondence-n",
+      "lemma": "correspondence",
+      "pos": "noun",
+      "example": "She kept her correspondence with her aunt in a leather case."
+    },
+    {
+      "id": "essentially-adv",
+      "lemma": "essentially",
+      "pos": "adverb",
+      "example": "The two routes are essentially the same: both follow the canal."
+    },
+    {
+      "id": "numerical-adj",
+      "lemma": "numerical",
+      "pos": "adjective",
+      "example": "The clerk arranged the files in numerical order."
+    },
+    {
+      "id": "namely-adv",
+      "lemma": "namely",
+      "pos": "adverb",
+      "example": "Two things made the journey hard, namely the rain and the crowds."
+    },
+    {
+      "id": "intermediate-adj",
+      "lemma": "intermediate",
+      "pos": "adjective",
+      "example": "The intermediate station between Oxford and London is small."
+    },
+    {
+      "id": "transmission-n",
+      "lemma": "transmission",
+      "pos": "noun",
+      "example": "A radio transmission from the lighthouse warned ships of the fog."
+    },
+    {
+      "id": "occurrence-n",
+      "lemma": "occurrence",
+      "pos": "noun",
+      "example": "Fog is a common occurrence on the coast in autumn."
+    },
+    {
+      "id": "rational-adj",
+      "lemma": "rational",
+      "pos": "adjective",
+      "example": "It was the rational decision to leave early before the tide came in."
+    },
+    {
+      "id": "elite-n",
+      "lemma": "elite",
+      "pos": "noun",
+      "example": "The college was once open only to a small elite."
+    },
+    {
+      "id": "approximation-n",
+      "lemma": "approximation",
+      "pos": "noun",
+      "example": "The guide gave an approximation of the walk: about three miles."
+    },
+    {
+      "id": "classification-n",
+      "lemma": "classification",
+      "pos": "noun",
+      "example": "The library's classification of books by subject makes them easy to find."
+    },
+    {
+      "id": "thesis-n",
+      "lemma": "thesis",
+      "pos": "noun",
+      "example": "A student in the library was finishing her thesis on canal trade."
+    },
+    {
+      "id": "onset-n",
+      "lemma": "onset",
+      "pos": "noun",
+      "example": "The onset of winter came early that year, with frost on the harbour in October."
+    },
+    {
+      "id": "behavioral-adj",
+      "lemma": "behavioral",
+      "pos": "adjective",
+      "example": "The university ran a behavioral study of how travellers queue at the station."
+    },
+    {
+      "id": "trait-n",
+      "lemma": "trait",
+      "pos": "noun",
+      "example": "Patience is a trait the traveller admired in the old fisherman."
+    },
+    {
+      "id": "sin-n",
+      "lemma": "sin",
+      "pos": "noun",
+      "example": "In the village church a window showed the seven deadly sins."
+    },
+    {
+      "id": "dose-n",
+      "lemma": "dose",
+      "pos": "noun",
+      "example": "The pharmacist said one dose each morning would be enough."
+    }
+  ],
+  "rules": [],
+  "exercises": [
+    {
+      "id": "en-b06-mortality-n-1",
+      "version": 1,
+      "senseIds": [
+        "mortality-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "mortality-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "Parish records show that child ___ was high in the 1800s. (the number of deaths in a group of people) Starts with \"mor\" and has 9 letters.",
+      "acceptedAnswers": [
+        "mortality"
+      ]
+    },
+    {
+      "id": "en-b06-mortality-n-2",
+      "version": 1,
+      "senseIds": [
+        "mortality-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "mortality-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the old record book, the vicar noted a sharp rise in infant ___ during the cold winter of 1847: he buried more babies that year than in the five years before.",
+      "options": [
+        "mortality",
+        "survival",
+        "health",
+        "weight"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b06-mortality-n-3",
+      "version": 1,
+      "senseIds": [
+        "mortality-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "mortality-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "In the churchyard the traveller found a long row of small stones. The vicar explained that mortality among babies was high in the 1800s, because of cold, damp houses and little medicine. Nearly one child in four did not reach its fifth birthday. The traveller stood silently for a while.",
+      "prompt": "What does the vicar say about babies in the 1800s?",
+      "options": [
+        "Most of them lived to old age.",
+        "They were rarely buried in churchyards.",
+        "Many of them died young.",
+        "They were cared for by many doctors."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 66,
+        "end": 245
+      }
+    },
+    {
+      "id": "en-b06-duration-n-1",
+      "version": 1,
+      "senseIds": [
+        "duration-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "duration-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The ___ of the ferry crossing, from departure to arrival, was ninety minutes. (the length of time something lasts) Starts with \"dur\" and has 8 letters.",
+      "acceptedAnswers": [
+        "duration"
+      ]
+    },
+    {
+      "id": "en-b06-duration-n-2",
+      "version": 1,
+      "senseIds": [
+        "duration-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "duration-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Passengers were told that the ___ of the delay would be about twenty minutes.",
+      "options": [
+        "cause",
+        "duration",
+        "purpose",
+        "source"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "en-b06-duration-n-3",
+      "version": 1,
+      "senseIds": [
+        "duration-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "duration-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The boat reached Harwich at dawn. The customs queue was slow, and the whole process lasted nearly two hours. The traveller noted that the duration of the wait was longer than the crossing itself. Then a porter carried the bags to the train.",
+      "prompt": "What does the traveller note about the wait at customs?",
+      "options": [
+        "It was shorter than the sea crossing.",
+        "It ended when the boat reached Harwich.",
+        "It was cancelled when a porter arrived.",
+        "It took longer than the sea crossing."
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 109,
+        "end": 195
+      }
+    },
+    {
+      "id": "en-b06-consumption-n-1",
+      "version": 1,
+      "senseIds": [
+        "consumption-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "consumption-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The country's tea ___ is among the highest in Europe. (the amount of something that people drink or use) Starts with \"con\" and has 11 letters.",
+      "acceptedAnswers": [
+        "consumption"
+      ]
+    },
+    {
+      "id": "en-b06-consumption-n-2",
+      "version": 1,
+      "senseIds": [
+        "consumption-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "consumption-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The old steamer's heavy coal ___ meant it had to stop at every port to refuel.",
+      "options": [
+        "smoke",
+        "cargo",
+        "consumption",
+        "reserve"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-b06-consumption-n-3",
+      "version": 1,
+      "senseIds": [
+        "consumption-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "consumption-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "At the market in Norwich, the traveller watched a grocer weigh out apples. He said that the town's apple consumption doubled every autumn. The cider makers bought the most, but families also baked pies all October. By November the barrels were nearly empty.",
+      "prompt": "According to the grocer, what happens to the amount of apples used in autumn?",
+      "options": [
+        "It rises to twice the usual amount.",
+        "It falls because cider makers buy less.",
+        "It stays the same all year.",
+        "It is greater in November than in October."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 75,
+        "end": 138
+      }
+    },
+    {
+      "id": "en-b06-sensitivity-n-1",
+      "version": 1,
+      "senseIds": [
+        "sensitivity-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "sensitivity-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "His ___ to cold meant he wore a scarf even in June. (the quality of reacting strongly or easily to something) Starts with \"sen\" and has 11 letters.",
+      "acceptedAnswers": [
+        "sensitivity"
+      ]
+    },
+    {
+      "id": "en-b06-sensitivity-n-2",
+      "version": 1,
+      "senseIds": [
+        "sensitivity-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "sensitivity-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The photographer's film had great ___ to light, so she kept it in a dark bag.",
+      "options": [
+        "resistance",
+        "tolerance",
+        "immunity",
+        "sensitivity"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "en-b06-sensitivity-n-3",
+      "version": 1,
+      "senseIds": [
+        "sensitivity-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "sensitivity-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "In the coastal village of Whitby, the traveller met a fisherman who could tell the weather from the sky. His sensitivity to small changes in the wind was remarkable. Before a storm he would pull his boat up the slip an hour early. The villagers trusted him more than the newspaper forecast.",
+      "prompt": "What is special about the fisherman?",
+      "options": [
+        "He is afraid of every storm.",
+        "He notices very small changes in the wind.",
+        "He writes the newspaper forecast.",
+        "He sells boats before storms arrive."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 105,
+        "end": 165
+      }
+    },
+    {
+      "id": "en-b06-similarity-n-1",
+      "version": 1,
+      "senseIds": [
+        "similarity-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "similarity-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "There is a strong ___ between the two villages' church towers. (the quality of being alike) Starts with \"sim\" and has 10 letters.",
+      "acceptedAnswers": [
+        "similarity"
+      ]
+    },
+    {
+      "id": "en-b06-similarity-n-2",
+      "version": 1,
+      "senseIds": [
+        "similarity-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "similarity-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The twins looked so alike that the shopkeeper commented on the ___ between them.",
+      "options": [
+        "similarity",
+        "contrast",
+        "rivalry",
+        "distance"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b06-similarity-n-3",
+      "version": 1,
+      "senseIds": [
+        "similarity-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "similarity-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The traveller compared two maps of Cambridge. One was drawn in 1850 and the other in 1920. Their similarity was striking, because almost every street had kept its shape. Only the railway line had been added.",
+      "prompt": "What does the traveller notice about the two maps?",
+      "options": [
+        "They show two different towns.",
+        "They were both drawn in the same year.",
+        "They show nearly the same street pattern.",
+        "Most of the streets had been rebuilt."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 91,
+        "end": 169
+      }
+    },
+    {
+      "id": "en-b06-optimal-adj-1",
+      "version": 1,
+      "senseIds": [
+        "optimal-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "optimal-adj-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "For the best view of the cliffs, the ___ hour is just after sunrise. (best possible; most suitable) Starts with \"opt\" and has 7 letters.",
+      "acceptedAnswers": [
+        "optimal"
+      ]
+    },
+    {
+      "id": "en-b06-optimal-adj-2",
+      "version": 1,
+      "senseIds": [
+        "optimal-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "optimal-adj-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The guide chose the ___ route, the one that gave the best views for the least walking.",
+      "options": [
+        "ordinary",
+        "optimal",
+        "longest",
+        "dullest"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "en-b06-optimal-adj-3",
+      "version": 1,
+      "senseIds": [
+        "optimal-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "optimal-adj-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "Before the walk along the canal, the lock-keeper studied the sky. The optimal moment to leave, he said, was before ten, while the towpath was still dry. After that, rain would turn it to mud. The traveller packed quickly and set off at nine.",
+      "prompt": "Why did the lock-keeper recommend leaving before ten?",
+      "options": [
+        "The locks would be closed after ten.",
+        "The rain would have stopped by ten.",
+        "He wanted to avoid the crowds.",
+        "The path would be in its best condition then."
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 66,
+        "end": 191
+      }
+    },
+    {
+      "id": "en-b06-explicit-adj-1",
+      "version": 1,
+      "senseIds": [
+        "explicit-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "explicit-adj-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The ticket had ___ instructions about where to change trains. (stated clearly and in detail, leaving no doubt) Starts with \"exp\" and has 8 letters.",
+      "acceptedAnswers": [
+        "explicit"
+      ]
+    },
+    {
+      "id": "en-b06-explicit-adj-2",
+      "version": 1,
+      "senseIds": [
+        "explicit-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "explicit-adj-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The letter was ___: it named the exact platform, the time and the carriage, so there could be no mistake.",
+      "options": [
+        "vague",
+        "confusing",
+        "explicit",
+        "ambiguous"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-b06-explicit-adj-3",
+      "version": 1,
+      "senseIds": [
+        "explicit-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "explicit-adj-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "At the station in York, the traveller asked about the late train. The clerk's answer was explicit: it would leave from platform four at six, and no earlier train would run. The traveller was glad of such a clear reply. She bought a sandwich and sat down to wait.",
+      "prompt": "How did the traveller feel about the clerk's answer?",
+      "options": [
+        "Pleased that it was clear.",
+        "Annoyed that it was so long.",
+        "Worried that her train was cancelled.",
+        "Unsure which platform to use."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 66,
+        "end": 218
+      }
+    },
+    {
+      "id": "en-b06-colonial-adj-1",
+      "version": 1,
+      "senseIds": [
+        "colonial-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "colonial-adj-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "In Bristol, the traveller admired a grand ___ house built by a merchant who traded with the empire's overseas lands. (connected with a country's rule over colonies) Starts with \"col\" and has 8 letters.",
+      "acceptedAnswers": [
+        "colonial"
+      ]
+    },
+    {
+      "id": "en-b06-colonial-adj-2",
+      "version": 1,
+      "senseIds": [
+        "colonial-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "colonial-adj-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The museum's ___ gallery showed how Britain once governed overseas territories.",
+      "options": [
+        "industrial",
+        "Roman",
+        "rural",
+        "colonial"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "en-b06-colonial-adj-3",
+      "version": 1,
+      "senseIds": [
+        "colonial-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "colonial-adj-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "In the port of Bristol, the traveller visited a small museum. Its colonial section displayed ships' logs from the days when Britain ruled overseas territories. One log listed sugar, tobacco and cotton. The traveller copied the list into her notebook.",
+      "prompt": "What was in the colonial section?",
+      "options": [
+        "Paintings of the Bristol countryside.",
+        "Ships' records from the time of overseas rule.",
+        "Tools used by local farmers.",
+        "Letters from modern traders."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 62,
+        "end": 159
+      }
+    },
+    {
+      "id": "en-b06-spectrum-n-1",
+      "version": 1,
+      "senseIds": [
+        "spectrum-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "spectrum-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The festival attracted a broad ___ of visitors, from schoolchildren to pensioners. (a wide and varied range of things) Starts with \"spe\" and has 8 letters.",
+      "acceptedAnswers": [
+        "spectrum"
+      ]
+    },
+    {
+      "id": "en-b06-spectrum-n-2",
+      "version": 1,
+      "senseIds": [
+        "spectrum-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "spectrum-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Opinions in the village about the new railway line covered the whole ___, from delight to fury.",
+      "options": [
+        "spectrum",
+        "agreement",
+        "consensus",
+        "middle"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b06-spectrum-n-3",
+      "version": 1,
+      "senseIds": [
+        "spectrum-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "spectrum-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The Saturday market in Oxford was crowded. Stalls offered a spectrum of food, from Cornish pasties to Indian curries. The traveller tried a little of everything. By noon she had spent her whole weekly budget.",
+      "prompt": "What does the second sentence say about the food?",
+      "options": [
+        "It was all from Cornwall.",
+        "It was very expensive.",
+        "There were many different kinds.",
+        "There was only one type of dish."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 43,
+        "end": 117
+      }
+    },
+    {
+      "id": "en-b06-integration-n-1",
+      "version": 1,
+      "senseIds": [
+        "integration-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "integration-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The ___ of newcomers into village life took patience from everyone. (the process of combining separate parts into one whole) Starts with \"int\" and has 11 letters.",
+      "acceptedAnswers": [
+        "integration"
+      ]
+    },
+    {
+      "id": "en-b06-integration-n-2",
+      "version": 1,
+      "senseIds": [
+        "integration-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "integration-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The plan called for the ___ of bus and rail services into a single network, so passengers could change easily.",
+      "options": [
+        "cancellation",
+        "integration",
+        "separation",
+        "division"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "en-b06-integration-n-3",
+      "version": 1,
+      "senseIds": [
+        "integration-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "integration-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The traveller took a bus from Cambridge to the station. A new ticket let her use the bus and the train together. The company called this the integration of its services. It saved her time and money.",
+      "prompt": "What did the integration mean for the traveller?",
+      "options": [
+        "She had to buy a separate ticket for each.",
+        "The bus took the place of the train.",
+        "The company closed its station.",
+        "She could use one ticket for both bus and train."
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 56,
+        "end": 169
+      }
+    },
+    {
+      "id": "en-b06-dominant-adj-1",
+      "version": 1,
+      "senseIds": [
+        "dominant-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "dominant-adj-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The cathedral is the ___ building in the city, visible from every street. (more noticeable or powerful than the others) Starts with \"dom\" and has 8 letters.",
+      "acceptedAnswers": [
+        "dominant"
+      ]
+    },
+    {
+      "id": "en-b06-dominant-adj-2",
+      "version": 1,
+      "senseIds": [
+        "dominant-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "dominant-adj-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "From the harbour, the ___ feature of the landscape is the great lighthouse, which towers over everything else.",
+      "options": [
+        "minor",
+        "hidden",
+        "dominant",
+        "modest"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-b06-dominant-adj-3",
+      "version": 1,
+      "senseIds": [
+        "dominant-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "dominant-adj-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "Whitby is a small town on a hill. The ruined abbey is its dominant landmark, because it can be seen from the sea and from every street. Smaller buildings crowd the slopes below it. The traveller sketched the abbey first.",
+      "prompt": "Why is the abbey called the dominant landmark?",
+      "options": [
+        "It is the most noticeable thing in the town.",
+        "It is the oldest house in the town.",
+        "It is the only building near the sea.",
+        "It was sketched by many travellers."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 34,
+        "end": 135
+      }
+    },
+    {
+      "id": "en-b06-pathway-n-1",
+      "version": 1,
+      "senseIds": [
+        "pathway-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "pathway-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "A narrow ___ of white stones led from the gate to the cottage door. (a path for walking along) Starts with \"pat\" and has 7 letters.",
+      "acceptedAnswers": [
+        "pathway"
+      ]
+    },
+    {
+      "id": "en-b06-pathway-n-2",
+      "version": 1,
+      "senseIds": [
+        "pathway-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "pathway-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Walkers followed a narrow ___ across the field to the old mill, worn into the grass by many feet.",
+      "options": [
+        "canal",
+        "railway",
+        "tunnel",
+        "pathway"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "en-b06-pathway-n-3",
+      "version": 1,
+      "senseIds": [
+        "pathway-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "pathway-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The coastal village had no proper road. Visitors followed a pathway along the cliff, where the grass was worn thin by many feet. It took twenty minutes to reach the first houses. The traveller's boots were soon covered in dust.",
+      "prompt": "How did visitors reach the village?",
+      "options": [
+        "By taking a bus along the road.",
+        "By walking along a path on the cliff.",
+        "By crossing the bay by boat.",
+        "By following the railway line."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 0,
+        "end": 128
+      }
+    },
+    {
+      "id": "en-b06-calculation-n-1",
+      "version": 1,
+      "senseIds": [
+        "calculation-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "calculation-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "A quick ___ showed that the ticket would cost less than ten pounds. (the process of working out an amount using numbers) Starts with \"cal\" and has 11 letters.",
+      "acceptedAnswers": [
+        "calculation"
+      ]
+    },
+    {
+      "id": "en-b06-calculation-n-2",
+      "version": 1,
+      "senseIds": [
+        "calculation-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "calculation-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The stallholder added the three prices together in his head; the ___ took him only a second, and the total was six pounds.",
+      "options": [
+        "calculation",
+        "weighing",
+        "packing",
+        "delivery"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b06-calculation-n-3",
+      "version": 1,
+      "senseIds": [
+        "calculation-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "calculation-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "On the platform at Crewe, the traveller counted her coins. Her calculation showed she was two pounds short for the ticket to Chester. She asked a porter for help. He lent her the missing pounds.",
+      "prompt": "What did her calculation show?",
+      "options": [
+        "She had too many coins to carry.",
+        "The train to Chester was late.",
+        "She did not have enough money for the ticket.",
+        "The porter owed her two pounds."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 59,
+        "end": 133
+      }
+    },
+    {
+      "id": "en-b06-precede-v-1",
+      "version": 1,
+      "senseIds": [
+        "precede-v"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "precede-v-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "A short speech ___ the launch of the ship, and then the band began to play. (came before something in time (past tense)) Starts with \"pre\" and has 8 letters.",
+      "acceptedAnswers": [
+        "preceded"
+      ]
+    },
+    {
+      "id": "en-b06-precede-v-2",
+      "version": 1,
+      "senseIds": [
+        "precede-v"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "precede-v-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The fireworks came first and the speeches came after, so the fireworks ___ the speeches.",
+      "options": [
+        "followed",
+        "preceded",
+        "accompanied",
+        "replaced"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "en-b06-precede-v-3",
+      "version": 1,
+      "senseIds": [
+        "precede-v"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "precede-v-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The village fête began with a parade. A brass band preceded the children, playing a loud march down the high street. The children carried flags and paper boats. Last of all came the mayor in a small cart.",
+      "prompt": "Who came first in the parade?",
+      "options": [
+        "The children.",
+        "The mayor.",
+        "The children and the band, side by side.",
+        "The brass band."
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 38,
+        "end": 204
+      }
+    },
+    {
+      "id": "en-b06-orientation-n-1",
+      "version": 1,
+      "senseIds": [
+        "orientation-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "orientation-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The ___ of the map was wrong, so north appeared at the bottom. (the direction something faces or is placed in) Starts with \"ori\" and has 11 letters.",
+      "acceptedAnswers": [
+        "orientation"
+      ]
+    },
+    {
+      "id": "en-b06-orientation-n-2",
+      "version": 1,
+      "senseIds": [
+        "orientation-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "orientation-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The cottage faced due south; this ___ meant that its rooms were full of sunshine all day.",
+      "options": [
+        "boundary",
+        "extension",
+        "orientation",
+        "foundation"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-b06-orientation-n-3",
+      "version": 1,
+      "senseIds": [
+        "orientation-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "orientation-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The traveller turned the map until it matched the street. Its orientation had been wrong, with north pointing at the cinema instead of the river. Once she turned it, the museum appeared on her left. She walked on with more confidence.",
+      "prompt": "What was the problem at first?",
+      "options": [
+        "The map was facing the wrong way.",
+        "The map showed the wrong town.",
+        "The map was too old to use.",
+        "The map did not mark the museum."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 58,
+        "end": 145
+      }
+    },
+    {
+      "id": "en-b06-inequality-n-1",
+      "version": 1,
+      "senseIds": [
+        "inequality-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "inequality-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The report described the growing ___ between rich and poor in the town. (an unfair difference in wealth or opportunities) Starts with \"ine\" and has 10 letters.",
+      "acceptedAnswers": [
+        "inequality",
+        "inequalities"
+      ]
+    },
+    {
+      "id": "en-b06-inequality-n-2",
+      "version": 1,
+      "senseIds": [
+        "inequality-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "inequality-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the old mill town, the ___ between the owner's mansion and the workers' cramped cottages was shocking.",
+      "options": [
+        "resemblance",
+        "equality",
+        "balance",
+        "inequality"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "en-b06-inequality-n-3",
+      "version": 1,
+      "senseIds": [
+        "inequality-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "inequality-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The traveller walked through two parts of Manchester in one afternoon. In one, children played in wide parks and ate at fine restaurants. In the other, families shared small rooms with no garden. The inequality between the two districts struck her deeply.",
+      "prompt": "What did the traveller notice about the two districts?",
+      "options": [
+        "They were almost the same.",
+        "They offered very different living conditions.",
+        "Both had wide parks.",
+        "Both were poor."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 71,
+        "end": 255
+      }
+    },
+    {
+      "id": "en-b06-identical-adj-1",
+      "version": 1,
+      "senseIds": [
+        "identical-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "identical-adj-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The two lighthouses looked ___, with the same height, shape and colour. (exactly the same) Starts with \"ide\" and has 9 letters.",
+      "acceptedAnswers": [
+        "identical"
+      ]
+    },
+    {
+      "id": "en-b06-identical-adj-2",
+      "version": 1,
+      "senseIds": [
+        "identical-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "identical-adj-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Only the numbers on the doors showed which was which, because all the houses in the row were ___.",
+      "options": [
+        "identical",
+        "different",
+        "unique",
+        "colourful"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b06-identical-adj-3",
+      "version": 1,
+      "senseIds": [
+        "identical-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "identical-adj-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "Two tickets arrived in the post. They were identical, with the same train, the same carriage and the same price. The traveller kept one and gave the other to a friend. They would travel together on the morning train.",
+      "prompt": "What does the passage say about the tickets?",
+      "options": [
+        "They were for different trains.",
+        "One was more expensive.",
+        "They were exactly alike.",
+        "They were sent to different people."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 33,
+        "end": 112
+      }
+    },
+    {
+      "id": "en-b06-prevalence-n-1",
+      "version": 1,
+      "senseIds": [
+        "prevalence-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "prevalence-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The ___ of rain in the north makes umbrellas a common sight. (the fact of being common or widespread) Starts with \"pre\" and has 10 letters.",
+      "acceptedAnswers": [
+        "prevalence"
+      ]
+    },
+    {
+      "id": "en-b06-prevalence-n-2",
+      "version": 1,
+      "senseIds": [
+        "prevalence-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "prevalence-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Because of the ___ of mist on the moors, local drivers always keep their lights on.",
+      "options": [
+        "rarity",
+        "prevalence",
+        "absence",
+        "disappearance"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "en-b06-prevalence-n-3",
+      "version": 1,
+      "senseIds": [
+        "prevalence-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "prevalence-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "In the Lake District the traveller counted umbrellas. Almost every walker carried one. A shopkeeper explained that the prevalence of rain, which fell on more than half the days of the year, made umbrellas a necessity. The traveller bought one.",
+      "prompt": "Why do so many people carry umbrellas?",
+      "options": [
+        "Umbrellas are cheap in the shops.",
+        "The weather is usually sunny.",
+        "Walkers must carry one by law.",
+        "Rain is very common there."
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 87,
+        "end": 217
+      }
+    },
+    {
+      "id": "en-b06-generalize-v-1",
+      "version": 1,
+      "senseIds": [
+        "generalize-v"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "generalize-v-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The guide told her not to ___ after one rainy day and decide that England was always wet. (to make a broad statement based on only a few cases) Starts with \"gen\" and has 10 letters.",
+      "acceptedAnswers": [
+        "generalize",
+        "generalise"
+      ]
+    },
+    {
+      "id": "en-b06-generalize-v-2",
+      "version": 1,
+      "senseIds": [
+        "generalize-v"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "generalize-v-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "After seeing foxes in one London park, the traveller wrote that every park in England has foxes. Her friend warned her not to ___ about all English parks after visiting only one.",
+      "options": [
+        "complain",
+        "worry",
+        "generalize",
+        "forget"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-b06-generalize-v-3",
+      "version": 1,
+      "senseIds": [
+        "generalize-v"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "generalize-v-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The innkeeper in Whitby warned the traveller against hasty conclusions. 'One foggy morning does not make a foggy year,' he said. 'Do not generalize from a single day.' The traveller smiled and promised to wait for the next sunrise.",
+      "prompt": "What is the innkeeper's advice?",
+      "options": [
+        "Do not draw broad conclusions from one day.",
+        "Do not travel when the weather is foggy.",
+        "Always rise before the sun.",
+        "Ask other guests about the weather."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 72,
+        "end": 167
+      }
+    },
+    {
+      "id": "en-b06-norm-n-1",
+      "version": 1,
+      "senseIds": [
+        "norm-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "norm-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "Queuing politely is the ___ at most English bus stops. (what is usual and expected in a society) Starts with \"nor\" and has 4 letters.",
+      "acceptedAnswers": [
+        "norm"
+      ]
+    },
+    {
+      "id": "en-b06-norm-n-2",
+      "version": 1,
+      "senseIds": [
+        "norm-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "norm-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In English tea rooms, speaking quietly is the ___, and loud talk draws stares.",
+      "options": [
+        "exception",
+        "mistake",
+        "novelty",
+        "norm"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "en-b06-norm-n-3",
+      "version": 1,
+      "senseIds": [
+        "norm-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "norm-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The traveller noticed how people behaved at the bus stop in Bath. Everyone formed a line without being asked. When she tried to step in front, an old man cleared his throat. She soon understood that waiting in order was the norm and pushing forward was rude.",
+      "prompt": "What did the traveller learn?",
+      "options": [
+        "Old men get the first seats on the bus.",
+        "Waiting in line is the expected behaviour.",
+        "Buses never come on time.",
+        "Pushing forward is polite."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 174,
+        "end": 258
+      }
+    },
+    {
+      "id": "en-b06-prediction-n-1",
+      "version": 1,
+      "senseIds": [
+        "prediction-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "prediction-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "Her ___ that the train would be late turned out to be right. (a statement about what will happen in the future) Starts with \"pre\" and has 10 letters.",
+      "acceptedAnswers": [
+        "prediction"
+      ]
+    },
+    {
+      "id": "en-b06-prediction-n-2",
+      "version": 1,
+      "senseIds": [
+        "prediction-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "prediction-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The captain's ___ of a storm before midnight came true: at eleven the first big waves hit the harbour.",
+      "options": [
+        "prediction",
+        "memory",
+        "description",
+        "record"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b06-prediction-n-3",
+      "version": 1,
+      "senseIds": [
+        "prediction-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "prediction-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The old fisherman looked at the red sunrise. 'Rain before noon,' he said. This prediction worried the traveller, who had planned a long walk. By eleven the first drops fell, and she turned back.",
+      "prompt": "What happened after the fisherman's prediction?",
+      "options": [
+        "The sky stayed clear.",
+        "The fisherman cancelled the walk.",
+        "Rain began before noon.",
+        "The traveller walked on all day."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 45,
+        "end": 194
+      }
+    },
+    {
+      "id": "en-b06-correspondence-n-1",
+      "version": 1,
+      "senseIds": [
+        "correspondence-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "correspondence-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "She kept all her ___ with the museum, every letter and reply, in one folder. (letters sent and received) Starts with \"cor\" and has 14 letters.",
+      "acceptedAnswers": [
+        "correspondence"
+      ]
+    },
+    {
+      "id": "en-b06-correspondence-n-2",
+      "version": 1,
+      "senseIds": [
+        "correspondence-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "correspondence-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The archive holds the writer's private ___, including more than two hundred letters to friends.",
+      "options": [
+        "diaries",
+        "correspondence",
+        "photographs",
+        "drawings"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "en-b06-correspondence-n-3",
+      "version": 1,
+      "senseIds": [
+        "correspondence-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "correspondence-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "In the university library the traveller asked to see the poet's papers. The librarian brought a box of correspondence, mostly letters to the poet's brother. Some were only a line long; others ran to ten pages. The traveller read them until the library closed.",
+      "prompt": "What did the box mostly contain?",
+      "options": [
+        "Printed copies of the poet's poems.",
+        "Maps of the poet's journeys.",
+        "Photographs of the poet's family.",
+        "Letters sent to the poet's brother."
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 72,
+        "end": 156
+      }
+    },
+    {
+      "id": "en-b06-essentially-adv-1",
+      "version": 1,
+      "senseIds": [
+        "essentially-adv"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "essentially-adv-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The two tickets are ___ the same; only the colour of the paper differs. (in all the important ways; basically) Starts with \"ess\" and has 11 letters.",
+      "acceptedAnswers": [
+        "essentially"
+      ]
+    },
+    {
+      "id": "en-b06-essentially-adv-2",
+      "version": 1,
+      "senseIds": [
+        "essentially-adv"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "essentially-adv-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The shop's two rival maps are ___ the same, except for a few street names.",
+      "options": [
+        "hardly",
+        "completely",
+        "essentially",
+        "never"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-b06-essentially-adv-3",
+      "version": 1,
+      "senseIds": [
+        "essentially-adv"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "essentially-adv-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The innkeeper described two paths to the beach. The upper path is longer but has better views. The lower path is shorter. Both are essentially safe, he said, so the traveller could choose freely.",
+      "prompt": "What does the innkeeper say about the two paths?",
+      "options": [
+        "Both are basically safe.",
+        "Only the upper path is safe.",
+        "Both are dangerous after rain.",
+        "The lower path has better views."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 122,
+        "end": 195
+      }
+    },
+    {
+      "id": "en-b06-numerical-adj-1",
+      "version": 1,
+      "senseIds": [
+        "numerical-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "numerical-adj-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The library shelves are arranged in ___ order, from 1 to 500. (expressed in or related to numbers) Starts with \"num\" and has 9 letters.",
+      "acceptedAnswers": [
+        "numerical"
+      ]
+    },
+    {
+      "id": "en-b06-numerical-adj-2",
+      "version": 1,
+      "senseIds": [
+        "numerical-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "numerical-adj-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The task was simple: put the volumes in ___ order, starting from number one.",
+      "options": [
+        "alphabetical",
+        "chronological",
+        "random",
+        "numerical"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "en-b06-numerical-adj-3",
+      "version": 1,
+      "senseIds": [
+        "numerical-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "numerical-adj-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "At the university library the traveller could not find a book. The shelves were not arranged by author. They followed numerical order, and each volume had a number on its spine. A helpful student showed her how to read the catalogue.",
+      "prompt": "How are the books arranged?",
+      "options": [
+        "By the authors' names.",
+        "By the numbers on their spines.",
+        "By the colour of the covers.",
+        "By the year of publication."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 104,
+        "end": 177
+      }
+    },
+    {
+      "id": "en-b06-namely-adv-1",
+      "version": 1,
+      "senseIds": [
+        "namely-adv"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "namely-adv-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "Two cities were on her list, ___ Bath and York. (that is to say; used to introduce exact details) Starts with \"nam\" and has 6 letters.",
+      "acceptedAnswers": [
+        "namely"
+      ]
+    },
+    {
+      "id": "en-b06-namely-adv-2",
+      "version": 1,
+      "senseIds": [
+        "namely-adv"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "namely-adv-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The journal names three ports in all, ___ Dover, Harwich and Hull.",
+      "options": [
+        "namely",
+        "besides",
+        "except",
+        "instead of"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b06-namely-adv-3",
+      "version": 1,
+      "senseIds": [
+        "namely-adv"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "namely-adv-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The old journal listed the town's chief attractions, namely the abbey, the baths and the market. The traveller visited the abbey first. It was closed for repairs, so she went to the baths. The market she saved for last.",
+      "prompt": "Which three attractions does the journal list?",
+      "options": [
+        "The abbey, the harbour and the market.",
+        "The baths, the library and the abbey.",
+        "The abbey, the baths and the market.",
+        "The market, the castle and the baths."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 0,
+        "end": 96
+      }
+    },
+    {
+      "id": "en-b06-intermediate-adj-1",
+      "version": 1,
+      "senseIds": [
+        "intermediate-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "intermediate-adj-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The train stops at an ___ station between Oxford and London. (between two points, stages or levels) Starts with \"int\" and has 12 letters.",
+      "acceptedAnswers": [
+        "intermediate"
+      ]
+    },
+    {
+      "id": "en-b06-intermediate-adj-2",
+      "version": 1,
+      "senseIds": [
+        "intermediate-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "intermediate-adj-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "There is no direct service, so passengers must change trains at the ___ station halfway along the line.",
+      "options": [
+        "final",
+        "intermediate",
+        "starting",
+        "terminal"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "en-b06-intermediate-adj-3",
+      "version": 1,
+      "senseIds": [
+        "intermediate-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "intermediate-adj-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The traveller's ticket to Penzance took her through Exeter. At the intermediate stop she had forty minutes to wait. She bought tea and watched the platform fill with schoolchildren. Then the Penzance train rolled in.",
+      "prompt": "Where did she wait for forty minutes?",
+      "options": [
+        "At the station where her journey began.",
+        "At Penzance station.",
+        "On the Penzance train.",
+        "At a stop between her start and her destination."
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 0,
+        "end": 115
+      }
+    },
+    {
+      "id": "en-b06-transmission-n-1",
+      "version": 1,
+      "senseIds": [
+        "transmission-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "transmission-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "A radio ___ from the lighthouse warned ships about the fog. (a signal or message sent out by radio) Starts with \"tra\" and has 12 letters.",
+      "acceptedAnswers": [
+        "transmission"
+      ]
+    },
+    {
+      "id": "en-b06-transmission-n-2",
+      "version": 1,
+      "senseIds": [
+        "transmission-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "transmission-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Storms cut the telegraph cable to the island, so for two days no messages could be sent; the ___ of news simply stopped.",
+      "options": [
+        "translation",
+        "correction",
+        "transmission",
+        "interpretation"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-b06-transmission-n-3",
+      "version": 1,
+      "senseIds": [
+        "transmission-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "transmission-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The village on the coast received its news by wire. During the great storm, the transmission of messages stopped for a whole day. Fishermen's wives waited anxiously at the post office. At last the line crackled and the first message came through.",
+      "prompt": "What happened to the messages during the storm?",
+      "options": [
+        "They could not be sent for a day.",
+        "They were sent to the wrong village.",
+        "They were delivered by boat.",
+        "They were carried by the fishermen's wives."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 52,
+        "end": 129
+      }
+    },
+    {
+      "id": "en-b06-occurrence-n-1",
+      "version": 1,
+      "senseIds": [
+        "occurrence-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "occurrence-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "Thunder in the morning is a rare ___ in this valley. (something that happens) Starts with \"occ\" and has 10 letters.",
+      "acceptedAnswers": [
+        "occurrence"
+      ]
+    },
+    {
+      "id": "en-b06-occurrence-n-2",
+      "version": 1,
+      "senseIds": [
+        "occurrence-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "occurrence-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "A snowfall in April is a rare ___ in the south of England, and people talk about it for weeks.",
+      "options": [
+        "custom",
+        "tradition",
+        "habit",
+        "occurrence"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "en-b06-occurrence-n-3",
+      "version": 1,
+      "senseIds": [
+        "occurrence-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "occurrence-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "In the old journal, a page described a cloudless week in Devon. The writer called it a rare occurrence, because the county was usually grey and wet. The traveller read the page on a rainy morning and smiled. She did not expect a week like that herself.",
+      "prompt": "What does the journal say about the cloudless week?",
+      "options": [
+        "It happened every year.",
+        "It did not happen often.",
+        "It lasted all summer.",
+        "The locals predicted it."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 64,
+        "end": 148
+      }
+    },
+    {
+      "id": "en-b06-rational-adj-1",
+      "version": 1,
+      "senseIds": [
+        "rational-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "rational-adj-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "Staying indoors during the storm was the ___ choice. (based on good reasons and clear thinking) Starts with \"rat\" and has 8 letters.",
+      "acceptedAnswers": [
+        "rational"
+      ]
+    },
+    {
+      "id": "en-b06-rational-adj-2",
+      "version": 1,
+      "senseIds": [
+        "rational-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "rational-adj-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Booking a seat in advance was the most ___ choice, since the train was sure to be full.",
+      "options": [
+        "rational",
+        "careless",
+        "risky",
+        "pointless"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b06-rational-adj-3",
+      "version": 1,
+      "senseIds": [
+        "rational-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "rational-adj-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The ferry was delayed by fog. Some passengers shouted at the staff. The traveller instead made a rational plan: she had a sandwich, wrote in her journal and caught the next sailing. By evening she was in her room at the harbour inn.",
+      "prompt": "What did the traveller do about the delay?",
+      "options": [
+        "She shouted at the staff.",
+        "She took a different train at once.",
+        "She made a sensible plan and waited.",
+        "She cancelled her whole journey."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 68,
+        "end": 181
+      }
+    },
+    {
+      "id": "en-b06-elite-n-1",
+      "version": 1,
+      "senseIds": [
+        "elite-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "elite-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "Only a small ___ could afford to travel abroad in those days. (a small group with the most power, wealth or privilege) Starts with \"eli\" and has 5 letters.",
+      "acceptedAnswers": [
+        "elite"
+      ]
+    },
+    {
+      "id": "en-b06-elite-n-2",
+      "version": 1,
+      "senseIds": [
+        "elite-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "elite-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the nineteenth century, most of the land around the village belonged to a small ___, a handful of rich and powerful families.",
+      "options": [
+        "peasantry",
+        "elite",
+        "workforce",
+        "congregation"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "en-b06-elite-n-3",
+      "version": 1,
+      "senseIds": [
+        "elite-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "elite-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "Oxford's oldest college was once open only to the sons of rich families. A small elite studied there, and almost everyone else was kept out. Today students come from every part of the country. The traveller walked through the old gate with a sense of history.",
+      "prompt": "Who could study at the college long ago?",
+      "options": [
+        "Anyone who could pay a small fee.",
+        "Students from every part of the country.",
+        "Mostly the sons of farmers.",
+        "Only a small, privileged group."
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 0,
+        "end": 140
+      }
+    },
+    {
+      "id": "en-b06-approximation-n-1",
+      "version": 1,
+      "senseIds": [
+        "approximation-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "approximation-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "Her ___ of the cost was close: she guessed ten pounds and it was eleven. (a rough estimate that is nearly correct) Starts with \"app\" and has 13 letters.",
+      "acceptedAnswers": [
+        "approximation"
+      ]
+    },
+    {
+      "id": "en-b06-approximation-n-2",
+      "version": 1,
+      "senseIds": [
+        "approximation-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "approximation-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The signpost rounds 11.6 miles up to 'twelve miles', which is a convenient ___, not the true distance.",
+      "options": [
+        "measurement",
+        "correction",
+        "approximation",
+        "invention"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-b06-approximation-n-3",
+      "version": 1,
+      "senseIds": [
+        "approximation-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "approximation-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The signpost said the village was three miles away. The traveller's map gave a more careful figure of 3.4 miles. The shopkeeper laughed. 'Three is an approximation,' he said, 'but you will get there before dark.'",
+      "prompt": "Why did the shopkeeper say that three is an approximation?",
+      "options": [
+        "The real distance is a little different from three.",
+        "The signpost was put up by mistake.",
+        "The village was exactly three miles away.",
+        "The road would close after dark."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 52,
+        "end": 212
+      }
+    },
+    {
+      "id": "en-b06-classification-n-1",
+      "version": 1,
+      "senseIds": [
+        "classification-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "classification-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The library uses a ___ system that sorts books into groups by subject. (the arrangement of things into groups by type) Starts with \"cla\" and has 14 letters.",
+      "acceptedAnswers": [
+        "classification"
+      ]
+    },
+    {
+      "id": "en-b06-classification-n-2",
+      "version": 1,
+      "senseIds": [
+        "classification-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "classification-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The librarian explained the ___ of the shelves: history on the left, science in the middle and novels on the right.",
+      "options": [
+        "renovation",
+        "construction",
+        "ownership",
+        "classification"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "en-b06-classification-n-3",
+      "version": 1,
+      "senseIds": [
+        "classification-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "classification-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "At the university library, the traveller asked why novels were not mixed with poetry. The librarian explained the classification. Every book belonged to a subject group, and each group had its own room. This made it easy to find books quickly.",
+      "prompt": "What does the classification do?",
+      "options": [
+        "It lists the books by their price.",
+        "It sorts the books into subject groups.",
+        "It keeps old books apart from new ones.",
+        "It lets readers take books home."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 86,
+        "end": 202
+      }
+    },
+    {
+      "id": "en-b06-thesis-n-1",
+      "version": 1,
+      "senseIds": [
+        "thesis-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "thesis-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "He spent a year writing his ___ on medieval trade before he received his degree. (a long piece of writing submitted for a university degree) Starts with \"the\" and has 6 letters.",
+      "acceptedAnswers": [
+        "thesis"
+      ]
+    },
+    {
+      "id": "en-b06-thesis-n-2",
+      "version": 1,
+      "senseIds": [
+        "thesis-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "thesis-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "To earn her doctorate, she had to submit a long ___ based on three years of research.",
+      "options": [
+        "diary",
+        "novel",
+        "thesis",
+        "letter"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-b06-thesis-n-3",
+      "version": 1,
+      "senseIds": [
+        "thesis-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "thesis-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "In the library at Cambridge, a young woman sat surrounded by books. She was writing a thesis for her degree, and her pile of notes was nearly as high as the table. She told the traveller that it was due in June. The traveller wished her luck.",
+      "prompt": "What was the young woman doing?",
+      "options": [
+        "Preparing for a train journey.",
+        "Teaching a class at the college.",
+        "Writing a long paper for her degree.",
+        "Selling old books."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 68,
+        "end": 163
+      }
+    },
+    {
+      "id": "en-b06-onset-n-1",
+      "version": 1,
+      "senseIds": [
+        "onset-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "onset-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "With the ___ of winter, the ferries ran less often. (the beginning of something, usually unpleasant) Starts with \"ons\" and has 5 letters.",
+      "acceptedAnswers": [
+        "onset"
+      ]
+    },
+    {
+      "id": "en-b06-onset-n-2",
+      "version": 1,
+      "senseIds": [
+        "onset-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "onset-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "At the ___ of the storm, the fishermen pulled their boats ashore before the waves grew high.",
+      "options": [
+        "peak",
+        "aftermath",
+        "onset",
+        "end"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-b06-onset-n-3",
+      "version": 1,
+      "senseIds": [
+        "onset-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "onset-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The weather on the coast changes quickly. The onset of the fog was so sudden that the traveller lost sight of the pier. She stood still until a ferry horn sounded nearby. Slowly she walked toward the sound.",
+      "prompt": "What was sudden about the fog?",
+      "options": [
+        "The way it ended.",
+        "The sound it made.",
+        "How long it lasted.",
+        "The way it began."
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 42,
+        "end": 119
+      }
+    },
+    {
+      "id": "en-b06-behavioral-adj-1",
+      "version": 1,
+      "senseIds": [
+        "behavioral-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "behavioral-adj-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The school ran a ___ study to see how children act on a long train journey. (relating to the way people or animals behave) Starts with \"beh\" and has 10 letters.",
+      "acceptedAnswers": [
+        "behavioral",
+        "behavioural"
+      ]
+    },
+    {
+      "id": "en-b06-behavioral-adj-2",
+      "version": 1,
+      "senseIds": [
+        "behavioral-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "behavioral-adj-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "A ___ study of seagulls at the harbour recorded how they act around fishing boats.",
+      "options": [
+        "historical",
+        "geographical",
+        "behavioral",
+        "medical"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-b06-behavioral-adj-3",
+      "version": 1,
+      "senseIds": [
+        "behavioral-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "behavioral-adj-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "At the university the traveller joined a tour of a psychology lab. A researcher explained a behavioral experiment on how people queue. Volunteers were watched as they waited for tea. The results would be published next spring.",
+      "prompt": "What did the experiment look at?",
+      "options": [
+        "How people act when they queue.",
+        "How tea is made.",
+        "How fast people walk.",
+        "Which teas people like best."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 67,
+        "end": 182
+      }
+    },
+    {
+      "id": "en-b06-trait-n-1",
+      "version": 1,
+      "senseIds": [
+        "trait-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "trait-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "Patience is the most useful ___ for anyone who travels by rail in England. (a particular quality in someone's character) Starts with \"tra\" and has 5 letters.",
+      "acceptedAnswers": [
+        "trait"
+      ]
+    },
+    {
+      "id": "en-b06-trait-n-2",
+      "version": 1,
+      "senseIds": [
+        "trait-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "trait-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Honesty was the shopkeeper's most admired ___: customers trusted him with their money.",
+      "options": [
+        "skill",
+        "reputation",
+        "trait",
+        "possession"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-b06-trait-n-3",
+      "version": 1,
+      "senseIds": [
+        "trait-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "trait-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The innkeeper in the village was known for one trait: she never forgot a face. Guests returned after ten years to find that she remembered their names. She said it was a family gift. The traveller tested it by signing the book twice.",
+      "prompt": "What was the innkeeper known for?",
+      "options": [
+        "Cooking for large groups.",
+        "Remembering the faces of guests.",
+        "Keeping a book of old recipes.",
+        "Giving gifts to families."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 0,
+        "end": 78
+      }
+    },
+    {
+      "id": "en-b06-sin-n-1",
+      "version": 1,
+      "senseIds": [
+        "sin-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "sin-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The preacher spoke about greed, which he called a great ___. (an act that is wrong by moral or religious law) Starts with \"sin\" and has 3 letters.",
+      "acceptedAnswers": [
+        "sin"
+      ]
+    },
+    {
+      "id": "en-b06-sin-n-2",
+      "version": 1,
+      "senseIds": [
+        "sin-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "sin-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the old church, a painting warned people against each of the seven deadly ___, from pride to greed.",
+      "options": [
+        "sins",
+        "virtues",
+        "miracles",
+        "prayers"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b06-sin-n-3",
+      "version": 1,
+      "senseIds": [
+        "sin-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "sin-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The traveller visited a small chapel on the coast. A guide pointed to a carving of a man in chains. 'He is paying for his sin,' she said, 'which was greed.' Beside him, an angel held a set of scales.",
+      "prompt": "Why is the man in the carving shown in chains?",
+      "options": [
+        "He was a prisoner of the sea.",
+        "He is guarding the angel.",
+        "He is being punished for greed.",
+        "He is being punished for pride."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 51,
+        "end": 156
+      }
+    },
+    {
+      "id": "en-b06-dose-n-1",
+      "version": 1,
+      "senseIds": [
+        "dose-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "dose-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The pharmacist said to take one ___ every morning. (the amount of medicine taken at one time) Starts with \"dos\" and has 4 letters.",
+      "acceptedAnswers": [
+        "dose"
+      ]
+    },
+    {
+      "id": "en-b06-dose-n-2",
+      "version": 1,
+      "senseIds": [
+        "dose-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "dose-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The label said the correct ___ was one teaspoon after each meal.",
+      "options": [
+        "symptom",
+        "dose",
+        "ingredient",
+        "diagnosis"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "en-b06-dose-n-3",
+      "version": 1,
+      "senseIds": [
+        "dose-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "dose-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The traveller caught a cold on the ferry. At the village chemist, an old pharmacist counted tablets into a paper bag. 'One dose each night,' he said, 'and two if the cough is bad.' By the third night she felt much better.",
+      "prompt": "How often should she take the medicine?",
+      "options": [
+        "Only in the morning.",
+        "Every hour until the cough stops.",
+        "Three times a day.",
+        "Once a night, or twice if the cough is bad."
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 118,
+        "end": 180
+      }
+    },
+    {
+      "id": "en-b06-mortality-n-4",
+      "version": 1,
+      "familyId": "mortality-n-f4",
+      "senseIds": [
+        "mortality-n",
+        "duration-n",
+        "consumption-n",
+        "sensitivity-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "the number of deaths in a group of people",
+          "senseId": "mortality-n"
+        },
+        {
+          "english": "the length of time something lasts",
+          "senseId": "duration-n"
+        },
+        {
+          "english": "the amount of something that is eaten, drunk or used",
+          "senseId": "consumption-n"
+        },
+        {
+          "english": "the quality of reacting strongly or easily to something",
+          "senseId": "sensitivity-n"
+        }
+      ]
+    },
+    {
+      "id": "en-b06-similarity-n-4",
+      "version": 1,
+      "familyId": "similarity-n-f4",
+      "senseIds": [
+        "similarity-n",
+        "optimal-adj",
+        "explicit-adj",
+        "colonial-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "the quality of being alike",
+          "senseId": "similarity-n"
+        },
+        {
+          "english": "best possible; most suitable",
+          "senseId": "optimal-adj"
+        },
+        {
+          "english": "stated clearly and in detail, leaving no doubt",
+          "senseId": "explicit-adj"
+        },
+        {
+          "english": "connected with a country's rule over colonies",
+          "senseId": "colonial-adj"
+        }
+      ]
+    },
+    {
+      "id": "en-b06-spectrum-n-4",
+      "version": 1,
+      "familyId": "spectrum-n-f4",
+      "senseIds": [
+        "spectrum-n",
+        "integration-n",
+        "dominant-adj",
+        "pathway-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "a wide and varied range of things",
+          "senseId": "spectrum-n"
+        },
+        {
+          "english": "the process of combining separate parts into one system",
+          "senseId": "integration-n"
+        },
+        {
+          "english": "more important, powerful or noticeable than others",
+          "senseId": "dominant-adj"
+        },
+        {
+          "english": "a path for walking along",
+          "senseId": "pathway-n"
+        }
+      ]
+    },
+    {
+      "id": "en-b06-calculation-n-4",
+      "version": 1,
+      "familyId": "calculation-n-f4",
+      "senseIds": [
+        "calculation-n",
+        "precede-v",
+        "orientation-n",
+        "inequality-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "the process of working out an amount using numbers",
+          "senseId": "calculation-n"
+        },
+        {
+          "english": "to come before something in time or order",
+          "senseId": "precede-v"
+        },
+        {
+          "english": "the direction something faces or is placed in",
+          "senseId": "orientation-n"
+        },
+        {
+          "english": "an unfair difference in wealth, rights or opportunities",
+          "senseId": "inequality-n"
+        }
+      ]
+    },
+    {
+      "id": "en-b06-identical-adj-4",
+      "version": 1,
+      "familyId": "identical-adj-f4",
+      "senseIds": [
+        "identical-adj",
+        "prevalence-n",
+        "generalize-v",
+        "norm-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "exactly the same",
+          "senseId": "identical-adj"
+        },
+        {
+          "english": "the fact of being common or widespread",
+          "senseId": "prevalence-n"
+        },
+        {
+          "english": "to make a broad statement based on only a few cases",
+          "senseId": "generalize-v"
+        },
+        {
+          "english": "what is usual and expected in a society",
+          "senseId": "norm-n"
+        }
+      ]
+    },
+    {
+      "id": "en-b06-prediction-n-4",
+      "version": 1,
+      "familyId": "prediction-n-f4",
+      "senseIds": [
+        "prediction-n",
+        "correspondence-n",
+        "essentially-adv",
+        "numerical-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "a statement about what will happen in the future",
+          "senseId": "prediction-n"
+        },
+        {
+          "english": "letters sent and received",
+          "senseId": "correspondence-n"
+        },
+        {
+          "english": "in all the important ways; basically",
+          "senseId": "essentially-adv"
+        },
+        {
+          "english": "expressed in or related to numbers",
+          "senseId": "numerical-adj"
+        }
+      ]
+    },
+    {
+      "id": "en-b06-namely-adv-4",
+      "version": 1,
+      "familyId": "namely-adv-f4",
+      "senseIds": [
+        "namely-adv",
+        "intermediate-adj",
+        "transmission-n",
+        "occurrence-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "that is to say; used to introduce exact details",
+          "senseId": "namely-adv"
+        },
+        {
+          "english": "between two points, stages or levels",
+          "senseId": "intermediate-adj"
+        },
+        {
+          "english": "the sending of a signal or message",
+          "senseId": "transmission-n"
+        },
+        {
+          "english": "something that happens",
+          "senseId": "occurrence-n"
+        }
+      ]
+    },
+    {
+      "id": "en-b06-rational-adj-4",
+      "version": 1,
+      "familyId": "rational-adj-f4",
+      "senseIds": [
+        "rational-adj",
+        "elite-n",
+        "approximation-n",
+        "classification-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "based on good reasons and clear thinking",
+          "senseId": "rational-adj"
+        },
+        {
+          "english": "a small group with the most power, wealth or privilege",
+          "senseId": "elite-n"
+        },
+        {
+          "english": "a rough estimate that is nearly correct",
+          "senseId": "approximation-n"
+        },
+        {
+          "english": "the arrangement of things into groups by type",
+          "senseId": "classification-n"
+        }
+      ]
+    },
+    {
+      "id": "en-b06-thesis-n-4",
+      "version": 1,
+      "familyId": "thesis-n-f4",
+      "senseIds": [
+        "thesis-n",
+        "onset-n",
+        "behavioral-adj",
+        "trait-n",
+        "sin-n",
+        "dose-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "a long piece of writing submitted for a university degree",
+          "senseId": "thesis-n"
+        },
+        {
+          "english": "the beginning of something, usually unpleasant",
+          "senseId": "onset-n"
+        },
+        {
+          "english": "relating to the way people or animals behave",
+          "senseId": "behavioral-adj"
+        },
+        {
+          "english": "a particular quality in someone's character",
+          "senseId": "trait-n"
+        },
+        {
+          "english": "an act that is wrong by moral or religious law",
+          "senseId": "sin-n"
+        },
+        {
+          "english": "the amount of medicine taken at one time",
+          "senseId": "dose-n"
+        }
+      ]
+    }
+  ]
+}
