@@ -107,6 +107,15 @@ these recurring faults. Check every item against each before finishing:
    that points to a different answer.
 5. English is natural and grammatical in the stem and in every option once inserted.
 
+## Retry rule (added 2026-12-16 after six failed reviews)
+
+When `content/countries/england/batches/en-b04.json` and `he/en-b04.json` already exist in
+the worktree, do not regenerate or rewrite the batch: earlier attempts that rebuilt it
+from a script introduced new faults each time. Edit only the items named in the previous
+review's findings, fix each one exactly as described, and change any other item only if
+it has the same fault. Then check every item in the batch against the five lessons above
+and list, in the final report, each flagged id with the change made.
+
 ## Rules
 
 - Change only the files in `allowed_paths`. If work or a required fix falls outside
