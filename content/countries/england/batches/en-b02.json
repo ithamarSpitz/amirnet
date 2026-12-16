@@ -1,0 +1,1818 @@
+{
+  "batchId": "en-b02",
+  "countryId": "england",
+  "version": 1,
+  "review_status": "pending_cross_provider",
+  "source": {
+    "list": "NGSL 1.2",
+    "ranks": [
+      1636,
+      1658
+    ]
+  },
+  "coverage": [
+    {
+      "rank": 1636,
+      "lemma": "tiny",
+      "status": "included",
+      "senseIds": [
+        "tiny-adj"
+      ]
+    },
+    {
+      "rank": 1637,
+      "lemma": "careful",
+      "status": "included",
+      "senseIds": [
+        "careful-adj"
+      ]
+    },
+    {
+      "rank": 1638,
+      "lemma": "suitable",
+      "status": "included",
+      "senseIds": [
+        "suitable-adj"
+      ]
+    },
+    {
+      "rank": 1639,
+      "lemma": "native",
+      "status": "included",
+      "senseIds": [
+        "native-adj"
+      ]
+    },
+    {
+      "rank": 1640,
+      "lemma": "fruit",
+      "status": "included",
+      "senseIds": [
+        "fruit-n"
+      ]
+    },
+    {
+      "rank": 1641,
+      "lemma": "analyze",
+      "status": "included",
+      "senseIds": [
+        "analyze-v"
+      ]
+    },
+    {
+      "rank": 1642,
+      "lemma": "witness",
+      "status": "included",
+      "senseIds": [
+        "witness-n"
+      ]
+    },
+    {
+      "rank": 1643,
+      "lemma": "mail",
+      "status": "included",
+      "senseIds": [
+        "mail-n"
+      ]
+    },
+    {
+      "rank": 1644,
+      "lemma": "terrible",
+      "status": "included",
+      "senseIds": [
+        "terrible-adj"
+      ]
+    },
+    {
+      "rank": 1645,
+      "lemma": "researcher",
+      "status": "included",
+      "senseIds": [
+        "researcher-n"
+      ]
+    },
+    {
+      "rank": 1646,
+      "lemma": "ordinary",
+      "status": "included",
+      "senseIds": [
+        "ordinary-adj"
+      ]
+    },
+    {
+      "rank": 1647,
+      "lemma": "selection",
+      "status": "included",
+      "senseIds": [
+        "selection-n"
+      ]
+    },
+    {
+      "rank": 1648,
+      "lemma": "anywhere",
+      "status": "included",
+      "senseIds": [
+        "anywhere-adv"
+      ]
+    },
+    {
+      "rank": 1649,
+      "lemma": "mental",
+      "status": "included",
+      "senseIds": [
+        "mental-adj"
+      ]
+    },
+    {
+      "rank": 1650,
+      "lemma": "participant",
+      "status": "included",
+      "senseIds": [
+        "participant-n"
+      ]
+    },
+    {
+      "rank": 1651,
+      "lemma": "vision",
+      "status": "included",
+      "senseIds": [
+        "vision-n"
+      ]
+    },
+    {
+      "rank": 1652,
+      "lemma": "personality",
+      "status": "included",
+      "senseIds": [
+        "personality-n"
+      ]
+    },
+    {
+      "rank": 1653,
+      "lemma": "specifically",
+      "status": "included",
+      "senseIds": [
+        "specifically-adv"
+      ]
+    },
+    {
+      "rank": 1654,
+      "lemma": "fat",
+      "status": "included",
+      "senseIds": [
+        "fat-n"
+      ]
+    },
+    {
+      "rank": 1655,
+      "lemma": "entry",
+      "status": "included",
+      "senseIds": [
+        "entry-n",
+        "entry-n-2"
+      ]
+    },
+    {
+      "rank": 1656,
+      "lemma": "fellow",
+      "status": "included",
+      "senseIds": [
+        "fellow-adj"
+      ]
+    },
+    {
+      "rank": 1657,
+      "lemma": "chemical",
+      "status": "included",
+      "senseIds": [
+        "chemical-n"
+      ]
+    },
+    {
+      "rank": 1658,
+      "lemma": "capture",
+      "status": "included",
+      "senseIds": [
+        "capture-v",
+        "capture-v-2"
+      ]
+    }
+  ],
+  "senses": [
+    {
+      "id": "tiny-adj",
+      "lemma": "tiny",
+      "pos": "adjective",
+      "example": "A tiny boat waited beside the huge ferry in the harbour."
+    },
+    {
+      "id": "careful-adj",
+      "lemma": "careful",
+      "pos": "adjective",
+      "example": "The porter was careful with the old trunk."
+    },
+    {
+      "id": "suitable-adj",
+      "lemma": "suitable",
+      "pos": "adjective",
+      "example": "A long coat is suitable for a wet day on the coast."
+    },
+    {
+      "id": "native-adj",
+      "lemma": "native",
+      "pos": "adjective",
+      "example": "The guide at the bookshop is a native English speaker."
+    },
+    {
+      "id": "fruit-n",
+      "lemma": "fruit",
+      "pos": "noun",
+      "example": "The market stall was full of ripe fruit."
+    },
+    {
+      "id": "analyze-v",
+      "lemma": "analyze",
+      "pos": "verb",
+      "example": "The scientist took a sample of canal water to analyze it."
+    },
+    {
+      "id": "witness-n",
+      "lemma": "witness",
+      "pos": "noun",
+      "example": "A witness saw the bicycle fall from the bridge."
+    },
+    {
+      "id": "mail-n",
+      "lemma": "mail",
+      "pos": "noun",
+      "example": "The mail arrives at the village post office at nine."
+    },
+    {
+      "id": "terrible-adj",
+      "lemma": "terrible",
+      "pos": "adjective",
+      "example": "The storm was terrible, and every ferry stayed in the harbour."
+    },
+    {
+      "id": "researcher-n",
+      "lemma": "researcher",
+      "pos": "noun",
+      "example": "The researcher spent a week in the university library."
+    },
+    {
+      "id": "ordinary-adj",
+      "lemma": "ordinary",
+      "pos": "adjective",
+      "example": "It was an ordinary morning until the train stopped in a field."
+    },
+    {
+      "id": "selection-n",
+      "lemma": "selection",
+      "pos": "noun",
+      "example": "The bookshop has a wide selection of maps."
+    },
+    {
+      "id": "anywhere-adv",
+      "lemma": "anywhere",
+      "pos": "adverb",
+      "example": "You can buy a ticket almost anywhere in the station."
+    },
+    {
+      "id": "mental-adj",
+      "lemma": "mental",
+      "pos": "adjective",
+      "example": "A long walk by the canal is good for your mental health."
+    },
+    {
+      "id": "participant-n",
+      "lemma": "participant",
+      "pos": "noun",
+      "example": "Every participant in the race received a small medal."
+    },
+    {
+      "id": "vision-n",
+      "lemma": "vision",
+      "pos": "noun",
+      "example": "Fog reduced the pilot's vision to a few metres."
+    },
+    {
+      "id": "personality-n",
+      "lemma": "personality",
+      "pos": "noun",
+      "example": "The guide has a warm personality, and everyone likes her."
+    },
+    {
+      "id": "specifically-adv",
+      "lemma": "specifically",
+      "pos": "adverb",
+      "example": "The sign specifically says that bicycles are not allowed on the platform."
+    },
+    {
+      "id": "fat-n",
+      "lemma": "fat",
+      "pos": "noun",
+      "example": "The cook fried the fish in a little fat."
+    },
+    {
+      "id": "entry-n",
+      "lemma": "entry",
+      "pos": "noun",
+      "example": "Entry to the old castle is free on Sundays."
+    },
+    {
+      "id": "entry-n-2",
+      "lemma": "entry",
+      "pos": "noun",
+      "example": "The last entry in the journal describes a storm at sea."
+    },
+    {
+      "id": "fellow-adj",
+      "lemma": "fellow",
+      "pos": "adjective",
+      "example": "At the station, the traveller shared a table with a fellow passenger."
+    },
+    {
+      "id": "chemical-n",
+      "lemma": "chemical",
+      "pos": "noun",
+      "example": "The museum keeps old chemicals in a locked room."
+    },
+    {
+      "id": "capture-v",
+      "lemma": "capture",
+      "pos": "verb",
+      "example": "The guards tried to capture the thief near the harbour."
+    },
+    {
+      "id": "capture-v-2",
+      "lemma": "capture",
+      "pos": "verb",
+      "example": "The painter wanted to capture the colour of the sky."
+    }
+  ],
+  "rules": [],
+  "exercises": [
+    {
+      "id": "en-b02-tiny-adj-1",
+      "version": 1,
+      "familyId": "tiny-adj-f1",
+      "senseIds": [
+        "tiny-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with ti): The fisherman's cottage was so ___ that only two chairs fitted inside.",
+      "acceptedAnswers": [
+        "tiny"
+      ]
+    },
+    {
+      "id": "en-b02-tiny-adj-2",
+      "version": 1,
+      "familyId": "tiny-adj-f2",
+      "senseIds": [
+        "tiny-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The journal says: \"A tiny crab ran across my shoe.\" What does tiny tell us about the crab?",
+      "options": [
+        "It was very small.",
+        "It was very old.",
+        "It was very colourful.",
+        "It was very dangerous."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b02-careful-adj-1",
+      "version": 1,
+      "familyId": "careful-adj-f1",
+      "senseIds": [
+        "careful-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with care): Please be ___ with the old map, because the paper tears easily.",
+      "acceptedAnswers": [
+        "careful"
+      ]
+    },
+    {
+      "id": "en-b02-careful-adj-2",
+      "version": 1,
+      "familyId": "careful-adj-f2",
+      "senseIds": [
+        "careful-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The porter at the port lifted the old trunk onto his cart. He was careful: he checked every strap twice and set the trunk down gently at the railway station. Nothing inside it was broken.",
+      "prompt": "What does the writer mean by saying the porter was careful?",
+      "options": [
+        "He worked as fast as he could.",
+        "He worked with close attention so nothing would be damaged.",
+        "He asked the travellers for help.",
+        "He was afraid of the heavy trunk."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 59,
+        "end": 157
+      }
+    },
+    {
+      "id": "en-b02-suitable-adj-1",
+      "version": 1,
+      "familyId": "suitable-adj-f1",
+      "senseIds": [
+        "suitable-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with su): Thin sandals are not ___ for walking along a frozen canal path.",
+      "acceptedAnswers": [
+        "suitable"
+      ]
+    },
+    {
+      "id": "en-b02-suitable-adj-2",
+      "version": 1,
+      "familyId": "suitable-adj-f2",
+      "senseIds": [
+        "suitable-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Complete: \"The old hall is ___ for a concert because it has room for two hundred people.\"",
+      "options": [
+        "tiny",
+        "terrible",
+        "suitable",
+        "ordinary"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-b02-native-adj-1",
+      "version": 1,
+      "familyId": "native-adj-f1",
+      "senseIds": [
+        "native-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with na): She grew up in Italy and Italian is her ___ language.",
+      "acceptedAnswers": [
+        "native"
+      ]
+    },
+    {
+      "id": "en-b02-native-adj-2",
+      "version": 1,
+      "familyId": "native-adj-f2",
+      "senseIds": [
+        "native-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "In the bookshop, the owner spoke to me in perfect English. \"I am a native English speaker,\" she said, \"but my mother is Italian, so I learned both languages as a child.\" I had thought she was a visitor like me.",
+      "prompt": "What does \"a native English speaker\" mean here?",
+      "options": [
+        "Someone who teaches English in a school.",
+        "Someone who learned English at university.",
+        "Someone who speaks only English.",
+        "Someone who has spoken English since early childhood."
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 59,
+        "end": 169
+      }
+    },
+    {
+      "id": "en-b02-fruit-n-1",
+      "version": 1,
+      "familyId": "fruit-n-f1",
+      "senseIds": [
+        "fruit-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with fr): Apples, pears and plums are all kinds of ___.",
+      "acceptedAnswers": [
+        "fruit",
+        "fruits"
+      ]
+    },
+    {
+      "id": "en-b02-fruit-n-2",
+      "version": 1,
+      "familyId": "fruit-n-f2",
+      "senseIds": [
+        "fruit-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which of these is a kind of fruit?",
+      "options": [
+        "A pear",
+        "A potato",
+        "A loaf of bread",
+        "A fish"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b02-analyze-v-1",
+      "version": 1,
+      "familyId": "analyze-v-f1",
+      "senseIds": [
+        "analyze-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with an): The students will ___ the old map to find out how the canal was built.",
+      "acceptedAnswers": [
+        "analyze",
+        "analyse"
+      ]
+    },
+    {
+      "id": "en-b02-analyze-v-2",
+      "version": 1,
+      "familyId": "analyze-v-f2",
+      "senseIds": [
+        "analyze-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "A researcher wants to analyze a sample of water from the canal. What will she do?",
+      "options": [
+        "Clean it so that it looks clear.",
+        "Study it carefully to find out what is in it.",
+        "Pour it back into the canal.",
+        "Carry it to the museum."
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "en-b02-witness-n-1",
+      "version": 1,
+      "familyId": "witness-n-f1",
+      "senseIds": [
+        "witness-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with wi): The police asked the ___ to describe the accident she saw from her window.",
+      "acceptedAnswers": [
+        "witness"
+      ]
+    },
+    {
+      "id": "en-b02-witness-n-2",
+      "version": 1,
+      "familyId": "witness-n-f2",
+      "senseIds": [
+        "witness-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "A bicycle fell from the old bridge into the canal on Tuesday. There was only one witness: a woman who was walking her dog along the towpath. She told the police that two boys had pushed it.",
+      "prompt": "Who was the witness?",
+      "options": [
+        "One of the two boys",
+        "The owner of the bicycle",
+        "A woman walking her dog",
+        "A police officer"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 62,
+        "end": 140
+      }
+    },
+    {
+      "id": "en-b02-mail-n-1",
+      "version": 1,
+      "familyId": "mail-n-f1",
+      "senseIds": [
+        "mail-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with ma): The postman brings the ___ to every house in the village before nine o'clock.",
+      "acceptedAnswers": [
+        "mail"
+      ]
+    },
+    {
+      "id": "en-b02-mail-n-2",
+      "version": 1,
+      "familyId": "mail-n-f2",
+      "senseIds": [
+        "mail-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The traveller went to the little post office to collect her mail. The clerk said that the mail van had not arrived because the road was flooded. She would have to return in the morning for her letters.",
+      "prompt": "What did the traveller want from the post office?",
+      "options": [
+        "A train ticket",
+        "A map of the village",
+        "Her letters",
+        "A room for the night"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 0,
+        "end": 201
+      }
+    },
+    {
+      "id": "en-b02-terrible-adj-1",
+      "version": 1,
+      "familyId": "terrible-adj-f1",
+      "senseIds": [
+        "terrible-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with te): The weather was so ___ that nobody left the guesthouse all day.",
+      "acceptedAnswers": [
+        "terrible"
+      ]
+    },
+    {
+      "id": "en-b02-terrible-adj-2",
+      "version": 1,
+      "familyId": "terrible-adj-f2",
+      "senseIds": [
+        "terrible-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The journal says: \"The soup at the station was terrible.\" What did the writer think of the soup?",
+      "options": [
+        "It was too hot.",
+        "It was very bad.",
+        "It was too small.",
+        "It was very cheap."
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "en-b02-researcher-n-1",
+      "version": 1,
+      "familyId": "researcher-n-f1",
+      "senseIds": [
+        "researcher-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with re): A ___ at the university studies one question for years and writes a report about what she finds.",
+      "acceptedAnswers": [
+        "researcher"
+      ]
+    },
+    {
+      "id": "en-b02-researcher-n-2",
+      "version": 1,
+      "familyId": "researcher-n-f2",
+      "senseIds": [
+        "researcher-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "In the old library of the university town, a researcher sat at the long table with a pile of letters from the 1920s. She was reading them to learn how people travelled by train a hundred years ago. Every hour she wrote new notes in a thick book.",
+      "prompt": "What was the researcher doing?",
+      "options": [
+        "Waiting for a train to the coast",
+        "Reading old letters to learn about past train journeys",
+        "Selling books to tourists",
+        "Repairing old books"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 0,
+        "end": 197
+      }
+    },
+    {
+      "id": "en-b02-ordinary-adj-1",
+      "version": 1,
+      "familyId": "ordinary-adj-f1",
+      "senseIds": [
+        "ordinary-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with or): It looked like an ___ stone, but the museum said it was two thousand years old.",
+      "acceptedAnswers": [
+        "ordinary"
+      ]
+    },
+    {
+      "id": "en-b02-ordinary-adj-2",
+      "version": 1,
+      "familyId": "ordinary-adj-f2",
+      "senseIds": [
+        "ordinary-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The journal says: \"It was an ordinary day, with the usual crowd at the station.\" What was the day like?",
+      "options": [
+        "Very exciting",
+        "Normal, with nothing special",
+        "Cold and wet",
+        "Longer than usual"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "en-b02-selection-n-1",
+      "version": 1,
+      "familyId": "selection-n-f1",
+      "senseIds": [
+        "selection-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with se): The cheese shop has a large ___ of local cheeses, so customers can choose from forty kinds.",
+      "acceptedAnswers": [
+        "selection"
+      ]
+    },
+    {
+      "id": "en-b02-selection-n-2",
+      "version": 1,
+      "familyId": "selection-n-f2",
+      "senseIds": [
+        "selection-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The bookshop near the harbour had a wide selection of maps. There were maps of every county, old and new, on three long shelves. The traveller needed an hour to look at them all before she chose one of the coast.",
+      "prompt": "What does \"a wide selection of maps\" tell us?",
+      "options": [
+        "There were only maps of the coast.",
+        "There were many different maps to choose from.",
+        "The maps were very large.",
+        "The maps were all the same."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 0,
+        "end": 128
+      }
+    },
+    {
+      "id": "en-b02-anywhere-adv-1",
+      "version": 1,
+      "familyId": "anywhere-adv-f1",
+      "senseIds": [
+        "anywhere-adv"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with any): The fog was so thick that we could not see the sea ___.",
+      "acceptedAnswers": [
+        "anywhere"
+      ]
+    },
+    {
+      "id": "en-b02-anywhere-adv-2",
+      "version": 1,
+      "familyId": "anywhere-adv-f2",
+      "senseIds": [
+        "anywhere-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Complete: \"The ticket office was closed, and I could not find a taxi ___.\"",
+      "options": [
+        "somewhere",
+        "everywhere",
+        "nowhere",
+        "anywhere"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "en-b02-mental-adj-1",
+      "version": 1,
+      "familyId": "mental-adj-f1",
+      "senseIds": [
+        "mental-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with me): Doing a puzzle every morning is a kind of ___ exercise for the brain.",
+      "acceptedAnswers": [
+        "mental"
+      ]
+    },
+    {
+      "id": "en-b02-mental-adj-2",
+      "version": 1,
+      "familyId": "mental-adj-f2",
+      "senseIds": [
+        "mental-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The guide said: \"Walking in the quiet hills helps my mental health.\" What does mental health mean?",
+      "options": [
+        "The strength of the legs",
+        "The state of the mind and feelings",
+        "The health of the heart",
+        "The amount of fresh air"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "en-b02-participant-n-1",
+      "version": 1,
+      "familyId": "participant-n-f1",
+      "senseIds": [
+        "participant-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with pa): Each ___ in the quiz received a small prize for taking part.",
+      "acceptedAnswers": [
+        "participant"
+      ]
+    },
+    {
+      "id": "en-b02-participant-n-2",
+      "version": 1,
+      "familyId": "participant-n-f2",
+      "senseIds": [
+        "participant-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The university held a small race along the river on Saturday. Twelve participants started, but only nine finished because of the rain. The oldest participant was a woman of seventy, and she came fourth.",
+      "prompt": "What do we learn about the participants?",
+      "options": [
+        "All of them were students.",
+        "Some of them did not finish the race.",
+        "They were all older than seventy.",
+        "They came from other countries."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 62,
+        "end": 134
+      }
+    },
+    {
+      "id": "en-b02-vision-n-1",
+      "version": 1,
+      "familyId": "vision-n-f1",
+      "senseIds": [
+        "vision-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with vi): She wore glasses because her ___ was weak and the print looked blurred.",
+      "acceptedAnswers": [
+        "vision"
+      ]
+    },
+    {
+      "id": "en-b02-vision-n-2",
+      "version": 1,
+      "familyId": "vision-n-f2",
+      "senseIds": [
+        "vision-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The ferry captain said, \"My vision is not as good as it was, so I need glasses to read the map.\" What is his problem?",
+      "options": [
+        "He cannot hear well.",
+        "He cannot see clearly.",
+        "He cannot remember the routes.",
+        "He cannot walk far."
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "en-b02-personality-n-1",
+      "version": 1,
+      "familyId": "personality-n-f1",
+      "senseIds": [
+        "personality-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with pe): Her kind and cheerful ___ made her popular in the village.",
+      "acceptedAnswers": [
+        "personality"
+      ]
+    },
+    {
+      "id": "en-b02-personality-n-2",
+      "version": 1,
+      "familyId": "personality-n-f2",
+      "senseIds": [
+        "personality-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The journal says: \"The innkeeper has a friendly personality.\" What does this tell us?",
+      "options": [
+        "He looks young and strong.",
+        "He owns the biggest inn in town.",
+        "He is pleasant and easy to talk to.",
+        "He has lived there for many years."
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-b02-specifically-adv-1",
+      "version": 1,
+      "familyId": "specifically-adv-f1",
+      "senseIds": [
+        "specifically-adv"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with specif): I did not want just any ticket; I asked ___ for a seat by the window.",
+      "acceptedAnswers": [
+        "specifically"
+      ]
+    },
+    {
+      "id": "en-b02-specifically-adv-2",
+      "version": 1,
+      "familyId": "specifically-adv-f2",
+      "senseIds": [
+        "specifically-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The traveller said, \"I asked specifically for a room with a view of the sea.\" What did she do?",
+      "options": [
+        "She asked for any room at all.",
+        "She asked to move to another hotel.",
+        "She asked the price of every room.",
+        "She asked for exactly that kind of room."
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "en-b02-fat-n-1",
+      "version": 1,
+      "familyId": "fat-n-f1",
+      "senseIds": [
+        "fat-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with fa): Butter and cream contain a lot of ___, so doctors say we should not eat too much of them.",
+      "acceptedAnswers": [
+        "fat"
+      ]
+    },
+    {
+      "id": "en-b02-fat-n-2",
+      "version": 1,
+      "familyId": "fat-n-f2",
+      "senseIds": [
+        "fat-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The label on the cheese says: \"High in fat.\" What does this tell the shopper?",
+      "options": [
+        "The cheese is very old.",
+        "The cheese is very salty.",
+        "The cheese is sold only in small pieces.",
+        "The cheese has a lot of the rich, oily part of milk."
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "en-b02-entry-n-1",
+      "version": 1,
+      "familyId": "entry-n-f1",
+      "senseIds": [
+        "entry-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with en, five letters): ___ to the museum is free for children under twelve.",
+      "acceptedAnswers": [
+        "entry"
+      ]
+    },
+    {
+      "id": "en-b02-entry-n-2",
+      "version": 1,
+      "familyId": "entry-n-f2",
+      "senseIds": [
+        "entry-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The sign on the gate says: \"No entry after six o'clock.\" What does it mean?",
+      "options": [
+        "People may not go in after six.",
+        "Tickets cost more after six.",
+        "The gate opens at six.",
+        "People must leave the garden at six."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b02-entry-n-2-1",
+      "version": 1,
+      "familyId": "entry-n-2-f1",
+      "senseIds": [
+        "entry-n-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with en): She wrote a short ___ in her diary every evening before she slept.",
+      "acceptedAnswers": [
+        "entry"
+      ]
+    },
+    {
+      "id": "en-b02-entry-n-2-2",
+      "version": 1,
+      "familyId": "entry-n-2-f2",
+      "senseIds": [
+        "entry-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The old journal lay open on the library table. The last entry was dated 4 June, and it described a storm at sea. After that, the pages were empty.",
+      "prompt": "What does the word \"entry\" mean in this passage?",
+      "options": [
+        "A short piece of writing for one day",
+        "A door that people go in through",
+        "A ticket for a show",
+        "A prize in a race"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 47,
+        "end": 112
+      }
+    },
+    {
+      "id": "en-b02-fellow-adj-1",
+      "version": 1,
+      "familyId": "fellow-adj-f1",
+      "senseIds": [
+        "fellow-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with fe): She spoke to a ___ traveller who was also waiting for the late train.",
+      "acceptedAnswers": [
+        "fellow"
+      ]
+    },
+    {
+      "id": "en-b02-fellow-adj-2",
+      "version": 1,
+      "familyId": "fellow-adj-f2",
+      "senseIds": [
+        "fellow-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The traveller wrote: \"I shared a carriage with a fellow student.\" What does fellow student mean?",
+      "options": [
+        "A teacher at the university",
+        "A guard who checked tickets",
+        "A stranger who was not a student",
+        "Another student, like her"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "en-b02-chemical-n-1",
+      "version": 1,
+      "familyId": "chemical-n-f1",
+      "senseIds": [
+        "chemical-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with ch): The farmer sprayed a ___ on the field to kill the insects.",
+      "acceptedAnswers": [
+        "chemical"
+      ]
+    },
+    {
+      "id": "en-b02-chemical-n-2",
+      "version": 1,
+      "familyId": "chemical-n-f2",
+      "senseIds": [
+        "chemical-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "A sign in the laboratory says: \"Do not touch the chemicals.\" What are chemicals?",
+      "options": [
+        "Books describing experiments",
+        "Instruments for measuring weight",
+        "Substances made or used in chemistry",
+        "Glasses that protect the eyes"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-b02-capture-v-1",
+      "version": 1,
+      "familyId": "capture-v-f1",
+      "senseIds": [
+        "capture-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with cap): The police hope to ___ the thief before the last ferry leaves.",
+      "acceptedAnswers": [
+        "capture"
+      ]
+    },
+    {
+      "id": "en-b02-capture-v-2",
+      "version": 1,
+      "familyId": "capture-v-f2",
+      "senseIds": [
+        "capture-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The newspaper says: \"The police captured the escaped horse near the canal.\" What happened to the horse?",
+      "options": [
+        "The police chased it away from the canal.",
+        "The police lost it in the fog.",
+        "The police caught and held it.",
+        "The police gave it water."
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-b02-capture-v-2-1",
+      "version": 1,
+      "familyId": "capture-v-2-f1",
+      "senseIds": [
+        "capture-v-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (starts with cap): The photographer waited all day to ___ the exact moment when the sun touched the sea.",
+      "acceptedAnswers": [
+        "capture"
+      ]
+    },
+    {
+      "id": "en-b02-capture-v-2-2",
+      "version": 1,
+      "familyId": "capture-v-2-f2",
+      "senseIds": [
+        "capture-v-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "A painter sat on the beach in the coastal village at sunrise. She wanted to capture the colour of the sky before it changed. Her small painting, finished in twenty minutes, showed pink light over grey water.",
+      "prompt": "What did the painter want to do?",
+      "options": [
+        "Sell her painting in the village",
+        "Find a quiet place to sleep",
+        "Show the colour of the sky in a picture",
+        "Finish a painting of the harbour boats"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 62,
+        "end": 207
+      }
+    },
+    {
+      "id": "en-b02-tiny-adj-3",
+      "version": 1,
+      "familyId": "tiny-adj-f3",
+      "senseIds": [
+        "tiny-adj",
+        "careful-adj",
+        "suitable-adj",
+        "native-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "very small in size",
+          "senseId": "tiny-adj"
+        },
+        {
+          "english": "paying close attention to avoid mistakes or damage",
+          "senseId": "careful-adj"
+        },
+        {
+          "english": "right or acceptable for a purpose or an occasion",
+          "senseId": "suitable-adj"
+        },
+        {
+          "english": "known or spoken from birth, as a first language",
+          "senseId": "native-adj"
+        }
+      ]
+    },
+    {
+      "id": "en-b02-fruit-n-3",
+      "version": 1,
+      "familyId": "fruit-n-f3",
+      "senseIds": [
+        "fruit-n",
+        "analyze-v",
+        "witness-n",
+        "mail-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "sweet food that grows on trees and bushes",
+          "senseId": "fruit-n"
+        },
+        {
+          "english": "to study something in detail to understand it",
+          "senseId": "analyze-v"
+        },
+        {
+          "english": "a person who sees an event happen",
+          "senseId": "witness-n"
+        },
+        {
+          "english": "letters and parcels carried by the post",
+          "senseId": "mail-n"
+        }
+      ]
+    },
+    {
+      "id": "en-b02-terrible-adj-3",
+      "version": 1,
+      "familyId": "terrible-adj-f3",
+      "senseIds": [
+        "terrible-adj",
+        "researcher-n",
+        "ordinary-adj",
+        "selection-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "very bad or unpleasant",
+          "senseId": "terrible-adj"
+        },
+        {
+          "english": "someone who studies a subject to discover new facts",
+          "senseId": "researcher-n"
+        },
+        {
+          "english": "normal, with nothing special about it",
+          "senseId": "ordinary-adj"
+        },
+        {
+          "english": "a range of things to choose from",
+          "senseId": "selection-n"
+        }
+      ]
+    },
+    {
+      "id": "en-b02-anywhere-adv-3",
+      "version": 1,
+      "familyId": "anywhere-adv-f3",
+      "senseIds": [
+        "anywhere-adv",
+        "mental-adj",
+        "participant-n",
+        "vision-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "in any place at all",
+          "senseId": "anywhere-adv"
+        },
+        {
+          "english": "connected with the mind",
+          "senseId": "mental-adj"
+        },
+        {
+          "english": "a person who takes part in an activity",
+          "senseId": "participant-n"
+        },
+        {
+          "english": "the ability to see",
+          "senseId": "vision-n"
+        }
+      ]
+    },
+    {
+      "id": "en-b02-personality-n-3",
+      "version": 1,
+      "familyId": "personality-n-f3",
+      "senseIds": [
+        "personality-n",
+        "specifically-adv",
+        "fat-n",
+        "entry-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "the qualities that make up a person's character",
+          "senseId": "personality-n"
+        },
+        {
+          "english": "in a clear and exact way, not in general",
+          "senseId": "specifically-adv"
+        },
+        {
+          "english": "the rich, oily substance in butter and meat",
+          "senseId": "fat-n"
+        },
+        {
+          "english": "the right or the chance to go into a place",
+          "senseId": "entry-n"
+        }
+      ]
+    },
+    {
+      "id": "en-b02-entry-n-2-3",
+      "version": 1,
+      "familyId": "entry-n-2-f3",
+      "senseIds": [
+        "entry-n-2",
+        "fellow-adj",
+        "chemical-n",
+        "capture-v",
+        "capture-v-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "a short note written in a diary or journal",
+          "senseId": "entry-n-2"
+        },
+        {
+          "english": "sharing the same activity or situation as you",
+          "senseId": "fellow-adj"
+        },
+        {
+          "english": "a substance used in or made by chemistry",
+          "senseId": "chemical-n"
+        },
+        {
+          "english": "to catch a person or an animal and hold them",
+          "senseId": "capture-v"
+        },
+        {
+          "english": "to record a scene or a feeling in a picture or in words",
+          "senseId": "capture-v-2"
+        }
+      ]
+    }
+  ]
+}
