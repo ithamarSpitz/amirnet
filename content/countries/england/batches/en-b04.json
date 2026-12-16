@@ -1,0 +1,2450 @@
+{
+  "batchId": "en-b04",
+  "countryId": "england",
+  "version": 1,
+  "review_status": "pending_cross_provider",
+  "source": {
+    "list": "NGSL 1.2",
+    "ranks": [
+      1682,
+      1704
+    ]
+  },
+  "coverage": [
+    {
+      "rank": 1682,
+      "lemma": "joint",
+      "status": "included",
+      "senseIds": [
+        "joint-adj",
+        "joint-n"
+      ]
+    },
+    {
+      "rank": 1683,
+      "lemma": "compete",
+      "status": "included",
+      "senseIds": [
+        "compete-v"
+      ]
+    },
+    {
+      "rank": 1684,
+      "lemma": "poll",
+      "status": "included",
+      "senseIds": [
+        "poll-n"
+      ]
+    },
+    {
+      "rank": 1685,
+      "lemma": "weak",
+      "status": "included",
+      "senseIds": [
+        "weak-adj"
+      ]
+    },
+    {
+      "rank": 1686,
+      "lemma": "faith",
+      "status": "included",
+      "senseIds": [
+        "faith-n"
+      ]
+    },
+    {
+      "rank": 1687,
+      "lemma": "reduction",
+      "status": "included",
+      "senseIds": [
+        "reduction-n"
+      ]
+    },
+    {
+      "rank": 1688,
+      "lemma": "reserve",
+      "status": "included",
+      "senseIds": [
+        "reserve-v"
+      ]
+    },
+    {
+      "rank": 1689,
+      "lemma": "complaint",
+      "status": "included",
+      "senseIds": [
+        "complaint-n"
+      ]
+    },
+    {
+      "rank": 1690,
+      "lemma": "bore",
+      "status": "included",
+      "senseIds": [
+        "bore-v"
+      ]
+    },
+    {
+      "rank": 1691,
+      "lemma": "mission",
+      "status": "included",
+      "senseIds": [
+        "mission-n"
+      ]
+    },
+    {
+      "rank": 1692,
+      "lemma": "somehow",
+      "status": "included",
+      "senseIds": [
+        "somehow-adv"
+      ]
+    },
+    {
+      "rank": 1693,
+      "lemma": "tone",
+      "status": "included",
+      "senseIds": [
+        "tone-n"
+      ]
+    },
+    {
+      "rank": 1694,
+      "lemma": "neighborhood",
+      "status": "included",
+      "senseIds": [
+        "neighborhood-n"
+      ]
+    },
+    {
+      "rank": 1695,
+      "lemma": "passenger",
+      "status": "included",
+      "senseIds": [
+        "passenger-n"
+      ]
+    },
+    {
+      "rank": 1696,
+      "lemma": "justice",
+      "status": "included",
+      "senseIds": [
+        "justice-n"
+      ]
+    },
+    {
+      "rank": 1697,
+      "lemma": "phase",
+      "status": "included",
+      "senseIds": [
+        "phase-n"
+      ]
+    },
+    {
+      "rank": 1698,
+      "lemma": "thin",
+      "status": "included",
+      "senseIds": [
+        "thin-adj"
+      ]
+    },
+    {
+      "rank": 1699,
+      "lemma": "rush",
+      "status": "included",
+      "senseIds": [
+        "rush-v"
+      ]
+    },
+    {
+      "rank": 1700,
+      "lemma": "formal",
+      "status": "included",
+      "senseIds": [
+        "formal-adj"
+      ]
+    },
+    {
+      "rank": 1701,
+      "lemma": "religion",
+      "status": "included",
+      "senseIds": [
+        "religion-n"
+      ]
+    },
+    {
+      "rank": 1702,
+      "lemma": "employer",
+      "status": "included",
+      "senseIds": [
+        "employer-n"
+      ]
+    },
+    {
+      "rank": 1703,
+      "lemma": "reject",
+      "status": "included",
+      "senseIds": [
+        "reject-v"
+      ]
+    },
+    {
+      "rank": 1704,
+      "lemma": "latter",
+      "status": "included",
+      "senseIds": [
+        "latter-adj"
+      ]
+    }
+  ],
+  "senses": [
+    {
+      "id": "joint-adj",
+      "lemma": "joint",
+      "pos": "adjective",
+      "example": "The two cousins made a joint plan to reach the coast by Friday."
+    },
+    {
+      "id": "joint-n",
+      "lemma": "joint",
+      "pos": "noun",
+      "example": "After the long climb, the old guide's knee joint ached."
+    },
+    {
+      "id": "compete-v",
+      "lemma": "compete",
+      "pos": "verb",
+      "example": "Three small boats compete in the harbour race every August."
+    },
+    {
+      "id": "poll-n",
+      "lemma": "poll",
+      "pos": "noun",
+      "example": "A poll in the station café showed that most passengers wanted later trains."
+    },
+    {
+      "id": "weak-adj",
+      "lemma": "weak",
+      "pos": "adjective",
+      "example": "The old rope bridge was too weak to carry the heavy cart."
+    },
+    {
+      "id": "faith-n",
+      "lemma": "faith",
+      "pos": "noun",
+      "example": "The captain had great faith in his old compass."
+    },
+    {
+      "id": "reduction-n",
+      "lemma": "reduction",
+      "pos": "noun",
+      "example": "There was a big reduction in the price of rail tickets after six o'clock."
+    },
+    {
+      "id": "reserve-v",
+      "lemma": "reserve",
+      "pos": "verb",
+      "example": "Mira called the inn to reserve a room for two nights."
+    },
+    {
+      "id": "complaint-n",
+      "lemma": "complaint",
+      "pos": "noun",
+      "example": "The landlady listened to every complaint about the noisy trains."
+    },
+    {
+      "id": "bore-v",
+      "lemma": "bore",
+      "pos": "verb",
+      "example": "The long speech about tax began to bore the whole audience."
+    },
+    {
+      "id": "mission-n",
+      "lemma": "mission",
+      "pos": "noun",
+      "example": "The old journal described a secret mission to carry letters across the moor."
+    },
+    {
+      "id": "somehow-adv",
+      "lemma": "somehow",
+      "pos": "adverb",
+      "example": "The bus was full, but somehow Mira found a seat."
+    },
+    {
+      "id": "tone-n",
+      "lemma": "tone",
+      "pos": "noun",
+      "example": "Her polite tone made the guard smile."
+    },
+    {
+      "id": "neighborhood-n",
+      "lemma": "neighborhood",
+      "pos": "noun",
+      "example": "Mira rented a room in a quiet neighborhood near the university."
+    },
+    {
+      "id": "passenger-n",
+      "lemma": "passenger",
+      "pos": "noun",
+      "example": "Every passenger on the ferry had to show a ticket."
+    },
+    {
+      "id": "justice-n",
+      "lemma": "justice",
+      "pos": "noun",
+      "example": "The old judge was known for his sense of justice."
+    },
+    {
+      "id": "phase-n",
+      "lemma": "phase",
+      "pos": "noun",
+      "example": "The first phase of the harbour project took two years."
+    },
+    {
+      "id": "thin-adj",
+      "lemma": "thin",
+      "pos": "adjective",
+      "example": "The thin wall let Mira hear her neighbours."
+    },
+    {
+      "id": "rush-v",
+      "lemma": "rush",
+      "pos": "verb",
+      "example": "Passengers rush along the platform when the train arrives."
+    },
+    {
+      "id": "formal-adj",
+      "lemma": "formal",
+      "pos": "adjective",
+      "example": "A formal dinner at the college requires a jacket and tie."
+    },
+    {
+      "id": "religion-n",
+      "lemma": "religion",
+      "pos": "noun",
+      "example": "The old cathedral shows how important religion was in the city."
+    },
+    {
+      "id": "employer-n",
+      "lemma": "employer",
+      "pos": "noun",
+      "example": "Her employer gave all the staff a day off for the festival."
+    },
+    {
+      "id": "reject-v",
+      "lemma": "reject",
+      "pos": "verb",
+      "example": "The college will reject any application that arrives after the deadline."
+    },
+    {
+      "id": "latter-adj",
+      "lemma": "latter",
+      "pos": "adjective",
+      "example": "Mira could travel by bus or by train, and she chose the latter option."
+    }
+  ],
+  "rules": [],
+  "exercises": [
+    {
+      "id": "en-b04-joint-adj-1",
+      "version": 1,
+      "senseIds": [
+        "joint-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "joint-adj-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The brothers made a ___ decision to take the night train. (shared by two or more people) Starts with \"jo\" and has five letters.",
+      "acceptedAnswers": [
+        "joint"
+      ]
+    },
+    {
+      "id": "en-b04-joint-adj-2",
+      "version": 1,
+      "senseIds": [
+        "joint-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "joint-adj-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The museum and the university shared the work and the cost, so it was a ___ exhibition.",
+      "options": [
+        "solo",
+        "rival",
+        "joint",
+        "separate"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-b04-joint-adj-3",
+      "version": 1,
+      "senseIds": [
+        "joint-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "joint-adj-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "Mira and her cousin met at the harbour in Dover. They had bought one ticket together and planned to share the cost of the rail journey. Their joint budget was only forty pounds. The cousin hoped it would be enough.",
+      "prompt": "What does \"joint budget\" mean in the passage?",
+      "options": [
+        "Money that belonged to both of them",
+        "Money that Mira had saved alone",
+        "Money borrowed from the ticket office",
+        "Money that the cousin refused to spend"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 49,
+        "end": 177
+      }
+    },
+    {
+      "id": "en-b04-joint-n-1",
+      "version": 1,
+      "senseIds": [
+        "joint-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "joint-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The doctor in the village said her ankle ___ was not broken, only swollen. (the place where two bones meet) Starts with \"jo\" and has five letters.",
+      "acceptedAnswers": [
+        "joint"
+      ]
+    },
+    {
+      "id": "en-b04-joint-n-2",
+      "version": 1,
+      "senseIds": [
+        "joint-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "joint-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The old man's elbow was the stiffest ___ in his body, and it clicked whenever he bent his arm.",
+      "options": [
+        "muscle",
+        "vein",
+        "skin",
+        "joint"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "en-b04-joint-n-3",
+      "version": 1,
+      "senseIds": [
+        "joint-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "joint-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The tram driver in Bath stopped to rub his shoulder. A cold wind blew down the hill each morning. He said the damp made every joint in his body ache. His wife gave him a warm scarf.",
+      "prompt": "What does the driver say the damp does?",
+      "options": [
+        "It makes his scarf wet.",
+        "It makes the places where his bones meet ache.",
+        "It stops the tram on the hill.",
+        "It hurts only his shoulder."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 98,
+        "end": 149
+      }
+    },
+    {
+      "id": "en-b04-compete-v-1",
+      "version": 1,
+      "senseIds": [
+        "compete-v"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "compete-v-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "Dozens of rowers ___ for the silver cup each summer in Henley. (to try to win against others) Starts with \"com\" and has seven letters.",
+      "acceptedAnswers": [
+        "compete"
+      ]
+    },
+    {
+      "id": "en-b04-compete-v-2",
+      "version": 1,
+      "senseIds": [
+        "compete-v"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "compete-v-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The two bakeries ___ with each other, each trying to win the most customers.",
+      "options": [
+        "collaborate",
+        "agree",
+        "argue",
+        "compete"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "en-b04-compete-v-3",
+      "version": 1,
+      "senseIds": [
+        "compete-v"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "compete-v-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The village of Little Marlow held a boat race on the river. Teams from three towns came to compete for a wooden trophy. The winners would also receive a free dinner at the inn. Mira watched from the bridge.",
+      "prompt": "Why did the teams come to Little Marlow?",
+      "options": [
+        "To repair the old bridge",
+        "To sell boats to the villagers",
+        "To try to win the trophy",
+        "To meet the people from the inn"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 60,
+        "end": 119
+      }
+    },
+    {
+      "id": "en-b04-poll-n-1",
+      "version": 1,
+      "senseIds": [
+        "poll-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "poll-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "A ___ of local people found that most of them wanted a new bus route. (a survey in which people are asked their opinion) Starts with \"po\" and has four letters.",
+      "acceptedAnswers": [
+        "poll"
+      ]
+    },
+    {
+      "id": "en-b04-poll-n-2",
+      "version": 1,
+      "senseIds": [
+        "poll-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "poll-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The newspaper published the results of a ___ in which readers were asked whether the museum should stay free.",
+      "options": [
+        "speech",
+        "poll",
+        "advertisement",
+        "competition"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "en-b04-poll-n-3",
+      "version": 1,
+      "senseIds": [
+        "poll-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "poll-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "Before the market opened, a young reporter stood by the clock tower. She asked every shopper one question about the new car park. By noon her poll showed that sixty people were against it and twenty were in favour. She wrote the numbers in her notebook.",
+      "prompt": "What did the reporter's poll show?",
+      "options": [
+        "More shoppers were against the car park than for it.",
+        "Most shoppers were in favour of the car park.",
+        "Only twenty shoppers answered her question.",
+        "The clock tower should be moved."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 130,
+        "end": 214
+      }
+    },
+    {
+      "id": "en-b04-weak-adj-1",
+      "version": 1,
+      "senseIds": [
+        "weak-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "weak-adj-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "After three days of fever, the traveller felt too ___ to walk to the station. (not strong) Starts with \"we\" and has four letters.",
+      "acceptedAnswers": [
+        "weak"
+      ]
+    },
+    {
+      "id": "en-b04-weak-adj-2",
+      "version": 1,
+      "senseIds": [
+        "weak-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "weak-adj-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The old bridge was so ___ that it could break under the weight of two people.",
+      "options": [
+        "narrow",
+        "short",
+        "weak",
+        "steep"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-b04-weak-adj-3",
+      "version": 1,
+      "senseIds": [
+        "weak-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "weak-adj-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "Mira's tea at the guest house was very weak. The landlady laughed and said she had used the same leaves three times. Next morning she made a fresh pot, which was dark and strong. Mira drank two cups.",
+      "prompt": "Why was the first tea weak?",
+      "options": [
+        "The leaves had been used several times.",
+        "The landlady used too much milk.",
+        "It was served too cold.",
+        "The water was too hot."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 45,
+        "end": 116
+      }
+    },
+    {
+      "id": "en-b04-faith-n-1",
+      "version": 1,
+      "senseIds": [
+        "faith-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "faith-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "Mira had complete ___ in her guide, so she followed him into the fog. (strong trust in someone or something) Starts with \"fa\" and has five letters.",
+      "acceptedAnswers": [
+        "faith"
+      ]
+    },
+    {
+      "id": "en-b04-faith-n-2",
+      "version": 1,
+      "senseIds": [
+        "faith-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "faith-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the storm, the crew followed every order without question, because they had great ___ in their captain's judgement.",
+      "options": [
+        "interest",
+        "pride",
+        "delight",
+        "faith"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "en-b04-faith-n-3",
+      "version": 1,
+      "senseIds": [
+        "faith-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "faith-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The ferry crossed the Channel in a storm. Many passengers were frightened, but Mira had faith in the old captain. He had sailed the route for thirty years. She stayed on deck and watched the waves.",
+      "prompt": "What does the passage say about Mira's feeling toward the captain?",
+      "options": [
+        "She doubted that he knew the route.",
+        "She trusted him.",
+        "She wanted to ask him to turn back.",
+        "She was angry that he sailed in a storm."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 42,
+        "end": 155
+      }
+    },
+    {
+      "id": "en-b04-reduction-n-1",
+      "version": 1,
+      "senseIds": [
+        "reduction-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "reduction-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The railway announced a ___ in ticket prices for students. (the act of making something smaller or less) Starts with \"red\" and has nine letters.",
+      "acceptedAnswers": [
+        "reduction"
+      ]
+    },
+    {
+      "id": "en-b04-reduction-n-2",
+      "version": 1,
+      "senseIds": [
+        "reduction-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "reduction-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Because fewer people travelled in winter, there was a sharp ___ in the number of trains.",
+      "options": [
+        "increase",
+        "addition",
+        "extension",
+        "reduction"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "en-b04-reduction-n-3",
+      "version": 1,
+      "senseIds": [
+        "reduction-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "reduction-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The café by the canal used to sell twenty kinds of cake. After the flood, the owner announced a reduction in the number of cakes. Now she offers only five kinds, all baked that morning. Regular customers say the cakes are still excellent.",
+      "prompt": "What changed at the café after the flood?",
+      "options": [
+        "It began to sell fewer kinds of cake.",
+        "It began to sell more kinds of cake.",
+        "It moved to a different street.",
+        "It stopped baking in the morning."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 57,
+        "end": 185
+      }
+    },
+    {
+      "id": "en-b04-reserve-v-1",
+      "version": 1,
+      "senseIds": [
+        "reserve-v"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "reserve-v-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "It is wise to ___ a seat on the Friday train because it is always full. (to arrange to keep something for your use) Starts with \"res\" and has seven letters.",
+      "acceptedAnswers": [
+        "reserve"
+      ]
+    },
+    {
+      "id": "en-b04-reserve-v-2",
+      "version": 1,
+      "senseIds": [
+        "reserve-v"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "reserve-v-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Mira phoned the hotel in Bath to ___ a room, so that it would be kept for her arrival on Saturday.",
+      "options": [
+        "cancel",
+        "reserve",
+        "inspect",
+        "clean"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "en-b04-reserve-v-3",
+      "version": 1,
+      "senseIds": [
+        "reserve-v"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "reserve-v-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The tea room at the station was always crowded on Saturdays. Mira wanted a quiet table near the window, so she asked the waiter to reserve one for her. He wrote her name on a small card and put it on the table. When she returned at four, the table was waiting.",
+      "prompt": "What did the waiter do after Mira's request?",
+      "options": [
+        "He kept a table for her.",
+        "He gave her a different table by the door.",
+        "He asked her to come back on Sunday.",
+        "He moved the card to another customer."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 61,
+        "end": 210
+      }
+    },
+    {
+      "id": "en-b04-complaint-n-1",
+      "version": 1,
+      "senseIds": [
+        "complaint-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "complaint-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The guest made a ___ about the cold room, and the owner promised to help. (a statement that something is wrong) Starts with \"com\" and has nine letters.",
+      "acceptedAnswers": [
+        "complaint"
+      ]
+    },
+    {
+      "id": "en-b04-complaint-n-2",
+      "version": 1,
+      "senseIds": [
+        "complaint-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "complaint-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Because the soup arrived cold, Mira made a polite ___ to the waiter.",
+      "options": [
+        "compliment",
+        "apology",
+        "complaint",
+        "promise"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-b04-complaint-n-3",
+      "version": 1,
+      "senseIds": [
+        "complaint-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "complaint-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "Passengers waited forty minutes at the platform in Reading. An elderly man wrote a letter of complaint to the railway company. He said the trains were late every week. Two weeks later he received an apology and a free ticket.",
+      "prompt": "Why did the man write to the railway company?",
+      "options": [
+        "To say he was unhappy with the service",
+        "To ask for a job at the station",
+        "To thank the staff for a free ticket",
+        "To report a lost bag"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 60,
+        "end": 167
+      }
+    },
+    {
+      "id": "en-b04-bore-v-1",
+      "version": 1,
+      "senseIds": [
+        "bore-v"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "bore-v-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "I hope this long story does not ___ you, but it is the only one I know. (to make someone feel tired and uninterested) Starts with \"bo\" and has four letters.",
+      "acceptedAnswers": [
+        "bore"
+      ]
+    },
+    {
+      "id": "en-b04-bore-v-2",
+      "version": 1,
+      "senseIds": [
+        "bore-v"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "bore-v-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The guide read out long lists of dates, and the children yawned because the lists ___ them.",
+      "options": [
+        "excited",
+        "amazed",
+        "surprised",
+        "bored"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "en-b04-bore-v-3",
+      "version": 1,
+      "senseIds": [
+        "bore-v"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "bore-v-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The museum in Oxford had a long room full of old coins. Mira's brother hated it. \"Rows of coins bore me,\" he said, and he sat down on a bench. She laughed and went on alone.",
+      "prompt": "How did Mira's brother feel about the coins?",
+      "options": [
+        "He wanted to buy some.",
+        "He found them uninteresting.",
+        "He was afraid of them.",
+        "He knew all about them."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 56,
+        "end": 142
+      }
+    },
+    {
+      "id": "en-b04-mission-n-1",
+      "version": 1,
+      "senseIds": [
+        "mission-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "mission-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The young pilot flew on a rescue ___ over the sea. (an important task that people are sent to do) Starts with \"mi\" and has seven letters.",
+      "acceptedAnswers": [
+        "mission"
+      ]
+    },
+    {
+      "id": "en-b04-mission-n-2",
+      "version": 1,
+      "senseIds": [
+        "mission-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "mission-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The two students were given an important ___: they had to find the last copy of the old map in the library before it closed for good.",
+      "options": [
+        "visit",
+        "outing",
+        "tour",
+        "mission"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "en-b04-mission-n-3",
+      "version": 1,
+      "senseIds": [
+        "mission-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "mission-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "Mira's grandfather kept a journal during a mission to Cornwall. His job was to deliver a box of books to a lighthouse keeper. The boat was late and the weather was bad. He completed the task and returned to London a week later.",
+      "prompt": "What was the purpose of the mission?",
+      "options": [
+        "To take a holiday",
+        "To repair the boat",
+        "To deliver books",
+        "To paint the lighthouse"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 0,
+        "end": 125
+      }
+    },
+    {
+      "id": "en-b04-somehow-adv-1",
+      "version": 1,
+      "senseIds": [
+        "somehow-adv"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "somehow-adv-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The bag was heavy, but ___ she carried it up all the stairs. (in a way that is not clear or not known) Starts with \"som\" and has seven letters.",
+      "acceptedAnswers": [
+        "somehow"
+      ]
+    },
+    {
+      "id": "en-b04-somehow-adv-2",
+      "version": 1,
+      "senseIds": [
+        "somehow-adv"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "somehow-adv-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The letter had been lost for a year, but ___ it reached the right house in the end, and nobody knew how.",
+      "options": [
+        "obviously",
+        "somehow",
+        "unfortunately",
+        "normally"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "en-b04-somehow-adv-3",
+      "version": 1,
+      "senseIds": [
+        "somehow-adv"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "somehow-adv-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "Mira lost her map near the cathedral. She searched the square twice. Somehow the map was lying on her chair at the tea room, and she could not explain how it got there. The waiter said he had not touched it.",
+      "prompt": "What is true about the map?",
+      "options": [
+        "Mira could not explain how it got to the chair.",
+        "The waiter put it on the chair.",
+        "Mira left it on the chair on purpose.",
+        "A stranger gave it to her."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 69,
+        "end": 207
+      }
+    },
+    {
+      "id": "en-b04-tone-n-1",
+      "version": 1,
+      "senseIds": [
+        "tone-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "tone-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "He spoke in a kind ___, so the child was not afraid. (the way a voice sounds that shows feeling) Starts with \"to\" and has four letters.",
+      "acceptedAnswers": [
+        "tone"
+      ]
+    },
+    {
+      "id": "en-b04-tone-n-2",
+      "version": 1,
+      "senseIds": [
+        "tone-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "tone-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The words in the letter were polite, but the ___ of it was cold and unfriendly.",
+      "options": [
+        "length",
+        "tone",
+        "date",
+        "address"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "en-b04-tone-n-3",
+      "version": 1,
+      "senseIds": [
+        "tone-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "tone-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The waiter at the old inn was always polite. When a guest complained about the soup, he answered in a calm tone. Mira noticed that the guest soon stopped shouting. \"A quiet voice can end an argument,\" she wrote.",
+      "prompt": "Which part of the waiter's answer was calm?",
+      "options": [
+        "The sound of his voice",
+        "The length of his answer",
+        "The place where he stood",
+        "The speed of his walking"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 45,
+        "end": 112
+      }
+    },
+    {
+      "id": "en-b04-neighborhood-n-1",
+      "version": 1,
+      "senseIds": [
+        "neighborhood-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "neighborhood-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The bakery is the only shop in our ___. (an area of a town where people live; US spelling has twelve letters) Starts with \"nei\".",
+      "acceptedAnswers": [
+        "neighborhood",
+        "neighbourhood"
+      ]
+    },
+    {
+      "id": "en-b04-neighborhood-n-2",
+      "version": 1,
+      "senseIds": [
+        "neighborhood-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "neighborhood-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Everyone in the ___ knew the baker, because the families on the street had lived there for years.",
+      "options": [
+        "neighborhood",
+        "bakery",
+        "queue",
+        "station"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b04-neighborhood-n-3",
+      "version": 1,
+      "senseIds": [
+        "neighborhood-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "neighborhood-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "Mira's room was in a busy neighborhood behind the market. The streets were full of small shops and families. Children played football by the church every evening. She felt at home within a week.",
+      "prompt": "What was the neighborhood like?",
+      "options": [
+        "It was empty and silent.",
+        "It had only offices.",
+        "It had small shops and many families.",
+        "It was a quiet area with no children."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 0,
+        "end": 108
+      }
+    },
+    {
+      "id": "en-b04-passenger-n-1",
+      "version": 1,
+      "senseIds": [
+        "passenger-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "passenger-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "Each ___ on the night train received a blanket. (a person who travels in a vehicle but does not drive it) Starts with \"pas\" and has nine letters.",
+      "acceptedAnswers": [
+        "passenger"
+      ]
+    },
+    {
+      "id": "en-b04-passenger-n-2",
+      "version": 1,
+      "senseIds": [
+        "passenger-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "passenger-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The driver and conductor were at their posts and the mechanic had stayed at the garage, so the bus left once every ___ was seated.",
+      "options": [
+        "passenger",
+        "driver",
+        "conductor",
+        "mechanic"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b04-passenger-n-3",
+      "version": 1,
+      "senseIds": [
+        "passenger-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "passenger-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The night train to Leeds was almost empty. Only three other passengers sat in Mira's carriage: a sleeping student, a nurse and an old man with a violin. The conductor checked each ticket quietly. Mira opened her journal.",
+      "prompt": "Which other passengers sat in Mira's carriage?",
+      "options": [
+        "A student, a nurse and a woman with a violin",
+        "A student, a nurse and an old man with a violin",
+        "Three nurses and a student",
+        "Only Mira's brother and a student"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 43,
+        "end": 152
+      }
+    },
+    {
+      "id": "en-b04-justice-n-1",
+      "version": 1,
+      "senseIds": [
+        "justice-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "justice-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The villagers wanted ___ for the man who had stolen the church bell. (fair treatment, especially by the law) Starts with \"ju\" and has seven letters.",
+      "acceptedAnswers": [
+        "justice"
+      ]
+    },
+    {
+      "id": "en-b04-justice-n-2",
+      "version": 1,
+      "senseIds": [
+        "justice-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "justice-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The court's duty is to deliver ___ by treating the rich and the poor in the same fair way.",
+      "options": [
+        "silence",
+        "profit",
+        "justice",
+        "comfort"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-b04-justice-n-3",
+      "version": 1,
+      "senseIds": [
+        "justice-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "justice-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "In the old town hall, Mira found a statue of a woman holding scales. A guide explained that the statue stood for justice. The scales show that every person must be judged in the same way. Mira copied the words under it into her journal.",
+      "prompt": "What does the guide mean by the word \"justice\"?",
+      "options": [
+        "Treating every person fairly and equally",
+        "Punishing guilty people as harshly as possible",
+        "Giving rich people more rights than others",
+        "Showing how old the town hall is"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 69,
+        "end": 187
+      }
+    },
+    {
+      "id": "en-b04-phase-n-1",
+      "version": 1,
+      "senseIds": [
+        "phase-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "phase-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The first ___ of the journey was a train to Bristol and the second was a ferry. (one stage in a longer process) Starts with \"ph\" and has five letters.",
+      "acceptedAnswers": [
+        "phase"
+      ]
+    },
+    {
+      "id": "en-b04-phase-n-2",
+      "version": 1,
+      "senseIds": [
+        "phase-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "phase-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The rebuilding of the bridge is planned in three ___: first the east side, then the middle, then the west side.",
+      "options": [
+        "surveys",
+        "phases",
+        "permits",
+        "payments"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "en-b04-phase-n-3",
+      "version": 1,
+      "senseIds": [
+        "phase-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "phase-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The new library in Cambridge opened in stages. In the first phase, only the reading room was ready. The second phase added a café and a map room. By spring, the whole building was open.",
+      "prompt": "What opened in the first phase?",
+      "options": [
+        "The café",
+        "The map room",
+        "The whole building",
+        "The reading room"
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 47,
+        "end": 99
+      }
+    },
+    {
+      "id": "en-b04-thin-adj-1",
+      "version": 1,
+      "senseIds": [
+        "thin-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "thin-adj-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "She cut the bread into ___ slices for the tea. (not thick) Starts with \"th\" and has four letters.",
+      "acceptedAnswers": [
+        "thin"
+      ]
+    },
+    {
+      "id": "en-b04-thin-adj-2",
+      "version": 1,
+      "senseIds": [
+        "thin-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "thin-adj-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The walls of the old cottage were so ___ that Mira could hear her neighbour's radio.",
+      "options": [
+        "thin",
+        "thick",
+        "solid",
+        "heavy"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b04-thin-adj-3",
+      "version": 1,
+      "senseIds": [
+        "thin-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "thin-adj-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "Mira bought a thin coat at the market in Norwich. It was light and easy to pack. But on the coast, the wind went straight through it. She wore two jumpers underneath.",
+      "prompt": "What does \"thin\" tell us about the coat?",
+      "options": [
+        "It was too short.",
+        "It was too expensive.",
+        "It was not thick, so the wind passed through it.",
+        "It was too heavy to pack."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 0,
+        "end": 133
+      }
+    },
+    {
+      "id": "en-b04-rush-v-1",
+      "version": 1,
+      "senseIds": [
+        "rush-v"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "rush-v-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "We must ___ if we want to catch the last train. (to move or act very quickly) Starts with \"ru\" and has four letters.",
+      "acceptedAnswers": [
+        "rush"
+      ]
+    },
+    {
+      "id": "en-b04-rush-v-2",
+      "version": 1,
+      "senseIds": [
+        "rush-v"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "rush-v-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The whistle blew, and everyone began to ___ toward the platform because the train was about to leave.",
+      "options": [
+        "rush",
+        "wander",
+        "rest",
+        "stroll"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b04-rush-v-3",
+      "version": 1,
+      "senseIds": [
+        "rush-v"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "rush-v-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The ticket office in York closes at five. At ten to five Mira was still in the museum. She had to rush down the hill to buy her ticket. She arrived with two minutes to spare.",
+      "prompt": "Why did Mira rush?",
+      "options": [
+        "She wanted to see the museum again.",
+        "She had little time before the office closed.",
+        "She was late for dinner.",
+        "She had forgotten her journal."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 0,
+        "end": 135
+      }
+    },
+    {
+      "id": "en-b04-formal-adj-1",
+      "version": 1,
+      "senseIds": [
+        "formal-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "formal-adj-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The guests wore ___ clothes for the dinner at the college. (suitable for serious or official occasions) Starts with \"for\" and has six letters.",
+      "acceptedAnswers": [
+        "formal"
+      ]
+    },
+    {
+      "id": "en-b04-formal-adj-2",
+      "version": 1,
+      "senseIds": [
+        "formal-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "formal-adj-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Mira wrote a ___ letter to the college office, using polite words and her full title.",
+      "options": [
+        "casual",
+        "careless",
+        "formal",
+        "playful"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-b04-formal-adj-3",
+      "version": 1,
+      "senseIds": [
+        "formal-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "formal-adj-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "Mira was invited to tea with the college master. The invitation said the meal was formal, so she wore her best dress. A servant poured the tea and everyone spoke quietly. She felt shy but enjoyed it.",
+      "prompt": "Why did Mira wear her best dress?",
+      "options": [
+        "She wanted to be photographed.",
+        "Her other clothes were wet.",
+        "The servant told her to.",
+        "She was told the tea was a smart, dressy occasion."
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 49,
+        "end": 117
+      }
+    },
+    {
+      "id": "en-b04-religion-n-1",
+      "version": 1,
+      "senseIds": [
+        "religion-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "religion-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "In the history museum there is a room about the role of ___ in village life. (a system of belief in God or gods) Starts with \"rel\" and has eight letters.",
+      "acceptedAnswers": [
+        "religion"
+      ]
+    },
+    {
+      "id": "en-b04-religion-n-2",
+      "version": 1,
+      "senseIds": [
+        "religion-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "religion-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The old stone building in the village was used for prayer, so it was connected with ___.",
+      "options": [
+        "education",
+        "religion",
+        "trade",
+        "government"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "en-b04-religion-n-3",
+      "version": 1,
+      "senseIds": [
+        "religion-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "religion-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "The town of Canterbury is famous for its cathedral. For centuries pilgrims walked there to pray. A guide told Mira that religion shaped the life of the whole town. She saw the pilgrims' old road still marked on the map.",
+      "prompt": "What did the guide say about religion in Canterbury?",
+      "options": [
+        "It was banned long ago.",
+        "It mattered only to the guide.",
+        "It mattered only to visitors.",
+        "It shaped the life of the town."
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 97,
+        "end": 163
+      }
+    },
+    {
+      "id": "en-b04-employer-n-1",
+      "version": 1,
+      "senseIds": [
+        "employer-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "employer-n-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "A good ___ pays workers on time and treats them well. (a person or company that gives people jobs) Starts with \"emp\" and has eight letters.",
+      "acceptedAnswers": [
+        "employer"
+      ]
+    },
+    {
+      "id": "en-b04-employer-n-2",
+      "version": 1,
+      "senseIds": [
+        "employer-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "employer-n-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The factory is the largest ___ in the town; half of the families have someone working there.",
+      "options": [
+        "employer",
+        "customer",
+        "neighbour",
+        "landlord"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b04-employer-n-3",
+      "version": 1,
+      "senseIds": [
+        "employer-n"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "employer-n-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "Tom worked at the railway station in Derby. His employer, the railway company, paid him every Friday. One week the money was late. Tom wrote politely to ask why.",
+      "prompt": "Which organisation gave Tom his wages?",
+      "options": [
+        "The station café",
+        "The town council",
+        "The railway company",
+        "The Derby bank"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 44,
+        "end": 101
+      }
+    },
+    {
+      "id": "en-b04-reject-v-1",
+      "version": 1,
+      "senseIds": [
+        "reject-v"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "reject-v-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "The council decided to ___ the plan for a new car park. (to refuse to accept something) Starts with \"rej\" and has six letters.",
+      "acceptedAnswers": [
+        "reject"
+      ]
+    },
+    {
+      "id": "en-b04-reject-v-2",
+      "version": 1,
+      "senseIds": [
+        "reject-v"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "reject-v-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Mira's essay was so careless that the editor had to ___ it.",
+      "options": [
+        "reject",
+        "accept",
+        "praise",
+        "print"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b04-reject-v-3",
+      "version": 1,
+      "senseIds": [
+        "reject-v"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "reject-v-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "Mira sent a short article about her journey to a London magazine. A week later, a letter arrived. The editor wrote that he had to reject it because it was too long. He asked her to send a shorter version.",
+      "prompt": "What did the editor do with the article?",
+      "options": [
+        "He printed it at once.",
+        "He refused to accept it.",
+        "He shortened it himself.",
+        "He lost it."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 98,
+        "end": 164
+      }
+    },
+    {
+      "id": "en-b04-latter-adj-1",
+      "version": 1,
+      "senseIds": [
+        "latter-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "latter-adj-f1",
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "kind": "typed",
+      "prompt": "Mira could take the bus or the ferry, and she chose the ___ because it was cheaper. (the second of two things just mentioned) Starts with \"lat\" and has six letters.",
+      "acceptedAnswers": [
+        "latter"
+      ]
+    },
+    {
+      "id": "en-b04-latter-adj-2",
+      "version": 1,
+      "senseIds": [
+        "latter-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "latter-adj-f2",
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The inn offered a room with a sea view or a room with a garden. Mira chose the ___ because she loved flowers.",
+      "options": [
+        "former",
+        "cheaper",
+        "latter",
+        "larger"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-b04-latter-adj-3",
+      "version": 1,
+      "senseIds": [
+        "latter-adj"
+      ],
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "familyId": "latter-adj-f3",
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "kind": "choice",
+      "passage": "Mira could choose between two inns in Whitby: one by the harbour and one on the cliff. The former was noisy at night, but the latter was quiet and had a view of the abbey. She booked a room at the latter.",
+      "prompt": "Which inn did Mira book?",
+      "options": [
+        "The one by the harbour",
+        "Both inns",
+        "Neither inn",
+        "The one on the cliff"
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 0,
+        "end": 204
+      }
+    },
+    {
+      "id": "en-b04-compete-v-4",
+      "version": 1,
+      "familyId": "compete-v-f4",
+      "senseIds": [
+        "compete-v",
+        "poll-n",
+        "weak-adj",
+        "faith-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "to try to win against others",
+          "senseId": "compete-v"
+        },
+        {
+          "english": "a survey asking people for their opinions",
+          "senseId": "poll-n"
+        },
+        {
+          "english": "not strong",
+          "senseId": "weak-adj"
+        },
+        {
+          "english": "strong trust in someone",
+          "senseId": "faith-n"
+        }
+      ]
+    },
+    {
+      "id": "en-b04-joint-adj-4",
+      "version": 1,
+      "familyId": "joint-adj-f4",
+      "senseIds": [
+        "joint-adj",
+        "reduction-n",
+        "reserve-v",
+        "complaint-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "shared by two or more people",
+          "senseId": "joint-adj"
+        },
+        {
+          "english": "the act of making something less",
+          "senseId": "reduction-n"
+        },
+        {
+          "english": "to arrange for something to be kept for you",
+          "senseId": "reserve-v"
+        },
+        {
+          "english": "a statement that something is wrong",
+          "senseId": "complaint-n"
+        }
+      ]
+    },
+    {
+      "id": "en-b04-bore-v-4",
+      "version": 1,
+      "familyId": "bore-v-f4",
+      "senseIds": [
+        "bore-v",
+        "mission-n",
+        "somehow-adv",
+        "tone-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "to make someone feel tired and uninterested",
+          "senseId": "bore-v"
+        },
+        {
+          "english": "an important task someone is sent to do",
+          "senseId": "mission-n"
+        },
+        {
+          "english": "in a way that is not known",
+          "senseId": "somehow-adv"
+        },
+        {
+          "english": "the feeling shown in a voice",
+          "senseId": "tone-n"
+        }
+      ]
+    },
+    {
+      "id": "en-b04-neighborhood-n-4",
+      "version": 1,
+      "familyId": "neighborhood-n-f4",
+      "senseIds": [
+        "neighborhood-n",
+        "passenger-n",
+        "justice-n",
+        "phase-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "an area of a town where people live",
+          "senseId": "neighborhood-n"
+        },
+        {
+          "english": "a person who travels but does not drive",
+          "senseId": "passenger-n"
+        },
+        {
+          "english": "fair treatment under the law",
+          "senseId": "justice-n"
+        },
+        {
+          "english": "one stage in a longer process",
+          "senseId": "phase-n"
+        }
+      ]
+    },
+    {
+      "id": "en-b04-thin-adj-4",
+      "version": 1,
+      "familyId": "thin-adj-f4",
+      "senseIds": [
+        "thin-adj",
+        "rush-v",
+        "formal-adj",
+        "religion-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "not thick",
+          "senseId": "thin-adj"
+        },
+        {
+          "english": "to move or act very quickly",
+          "senseId": "rush-v"
+        },
+        {
+          "english": "suitable for serious or official occasions",
+          "senseId": "formal-adj"
+        },
+        {
+          "english": "belief in God or gods",
+          "senseId": "religion-n"
+        }
+      ]
+    },
+    {
+      "id": "en-b04-employer-n-4",
+      "version": 1,
+      "familyId": "employer-n-f4",
+      "senseIds": [
+        "employer-n",
+        "reject-v",
+        "latter-adj",
+        "joint-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "a person or company that gives people jobs",
+          "senseId": "employer-n"
+        },
+        {
+          "english": "to refuse to accept something",
+          "senseId": "reject-v"
+        },
+        {
+          "english": "the second of two things just mentioned",
+          "senseId": "latter-adj"
+        },
+        {
+          "english": "a place where two bones meet",
+          "senseId": "joint-n"
+        }
+      ]
+    }
+  ]
+}
