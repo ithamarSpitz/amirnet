@@ -1,0 +1,1618 @@
+{
+  "batchId": "en-b05",
+  "countryId": "england",
+  "version": 1,
+  "review_status": "pending_cross_provider",
+  "excluded_by_review": [],
+  "source": {
+    "list": "NGSL 1.2",
+    "ranks": [
+      1705,
+      1725
+    ]
+  },
+  "coverage": [
+    {
+      "rank": 1705,
+      "lemma": "plate",
+      "status": "included",
+      "senseIds": [
+        "plate-n"
+      ]
+    },
+    {
+      "rank": 1706,
+      "lemma": "ban",
+      "status": "included",
+      "senseIds": [
+        "ban-v"
+      ]
+    },
+    {
+      "rank": 1707,
+      "lemma": "steal",
+      "status": "included",
+      "senseIds": [
+        "steal-v"
+      ]
+    },
+    {
+      "rank": 1708,
+      "lemma": "protest",
+      "status": "included",
+      "senseIds": [
+        "protest-n"
+      ]
+    },
+    {
+      "rank": 1709,
+      "lemma": "index",
+      "status": "included",
+      "senseIds": [
+        "index-n"
+      ]
+    },
+    {
+      "rank": 1710,
+      "lemma": "sad",
+      "status": "included",
+      "senseIds": [
+        "sad-adj"
+      ]
+    },
+    {
+      "rank": 1711,
+      "lemma": "frequently",
+      "status": "included",
+      "senseIds": [
+        "frequently-adv"
+      ]
+    },
+    {
+      "rank": 1712,
+      "lemma": "circle",
+      "status": "included",
+      "senseIds": [
+        "circle-n"
+      ]
+    },
+    {
+      "rank": 1713,
+      "lemma": "helpful",
+      "status": "included",
+      "senseIds": [
+        "helpful-adj"
+      ]
+    },
+    {
+      "rank": 1714,
+      "lemma": "command",
+      "status": "included",
+      "senseIds": [
+        "command-n"
+      ]
+    },
+    {
+      "rank": 1715,
+      "lemma": "attractive",
+      "status": "included",
+      "senseIds": [
+        "attractive-adj"
+      ]
+    },
+    {
+      "rank": 1716,
+      "lemma": "sick",
+      "status": "included",
+      "senseIds": [
+        "sick-adj"
+      ]
+    },
+    {
+      "rank": 1717,
+      "lemma": "impression",
+      "status": "included",
+      "senseIds": [
+        "impression-n"
+      ]
+    },
+    {
+      "rank": 1718,
+      "lemma": "unable",
+      "status": "included",
+      "senseIds": [
+        "unable-adj"
+      ]
+    },
+    {
+      "rank": 1719,
+      "lemma": "joke",
+      "status": "included",
+      "senseIds": [
+        "joke-n"
+      ]
+    },
+    {
+      "rank": 1720,
+      "lemma": "sky",
+      "status": "included",
+      "senseIds": [
+        "sky-n"
+      ]
+    },
+    {
+      "rank": 1721,
+      "lemma": "column",
+      "status": "included",
+      "senseIds": [
+        "column-n",
+        "column-n-2"
+      ]
+    },
+    {
+      "rank": 1722,
+      "lemma": "electronic",
+      "status": "included",
+      "senseIds": [
+        "electronic-adj"
+      ]
+    },
+    {
+      "rank": 1723,
+      "lemma": "impose",
+      "status": "included",
+      "senseIds": [
+        "impose-v"
+      ]
+    },
+    {
+      "rank": 1724,
+      "lemma": "criminal",
+      "status": "included",
+      "senseIds": [
+        "criminal-adj"
+      ]
+    },
+    {
+      "rank": 1725,
+      "lemma": "besides",
+      "status": "included",
+      "senseIds": [
+        "besides-adv"
+      ]
+    }
+  ],
+  "senses": [
+    {
+      "id": "plate-n",
+      "lemma": "plate",
+      "pos": "noun",
+      "example": "At the harbour café I ate fish and chips from a hot plate."
+    },
+    {
+      "id": "ban-v",
+      "lemma": "ban",
+      "pos": "verb",
+      "example": "The council voted to ban cars from the narrow streets of the old town."
+    },
+    {
+      "id": "steal-v",
+      "lemma": "steal",
+      "pos": "verb",
+      "example": "A seagull tried to steal a chip from my plate."
+    },
+    {
+      "id": "protest-n",
+      "lemma": "protest",
+      "pos": "noun",
+      "example": "A small protest outside the station asked for cheaper train tickets."
+    },
+    {
+      "id": "index-n",
+      "lemma": "index",
+      "pos": "noun",
+      "example": "I found the page about the canal by looking in the index at the back."
+    },
+    {
+      "id": "sad-adj",
+      "lemma": "sad",
+      "pos": "adjective",
+      "example": "The traveller felt sad when the coastal village disappeared behind the hills."
+    },
+    {
+      "id": "frequently-adv",
+      "lemma": "frequently",
+      "pos": "adverb",
+      "example": "Trains to Cambridge leave frequently, so I never wait long."
+    },
+    {
+      "id": "circle-n",
+      "lemma": "circle",
+      "pos": "noun",
+      "example": "The stones on the hill stand in a wide circle."
+    },
+    {
+      "id": "helpful-adj",
+      "lemma": "helpful",
+      "pos": "adjective",
+      "example": "A helpful guard told me which platform to use."
+    },
+    {
+      "id": "command-n",
+      "lemma": "command",
+      "pos": "noun",
+      "example": "The captain gave a short command, and the ropes were pulled in."
+    },
+    {
+      "id": "attractive-adj",
+      "lemma": "attractive",
+      "pos": "adjective",
+      "example": "The small harbour is attractive, with its painted boats."
+    },
+    {
+      "id": "sick-adj",
+      "lemma": "sick",
+      "pos": "adjective",
+      "example": "Ben was sick for a week and stayed in bed at the hostel."
+    },
+    {
+      "id": "impression-n",
+      "lemma": "impression",
+      "pos": "noun",
+      "example": "The old colleges made a strong impression on me."
+    },
+    {
+      "id": "unable-adj",
+      "lemma": "unable",
+      "pos": "adjective",
+      "example": "I was unable to buy a ticket because the machine was broken."
+    },
+    {
+      "id": "joke-n",
+      "lemma": "joke",
+      "pos": "noun",
+      "example": "The bus driver told a joke about the English weather."
+    },
+    {
+      "id": "sky-n",
+      "lemma": "sky",
+      "pos": "noun",
+      "example": "The sky over the canal turned pink in the evening."
+    },
+    {
+      "id": "column-n",
+      "lemma": "column",
+      "pos": "noun",
+      "example": "A stone column stands in the middle of the market square."
+    },
+    {
+      "id": "column-n-2",
+      "lemma": "column",
+      "pos": "noun",
+      "example": "My aunt writes a weekly column about walking holidays."
+    },
+    {
+      "id": "electronic-adj",
+      "lemma": "electronic",
+      "pos": "adjective",
+      "example": "The library has an electronic catalogue as well as paper cards."
+    },
+    {
+      "id": "impose-v",
+      "lemma": "impose",
+      "pos": "verb",
+      "example": "The city decided to impose a charge on cars entering the centre."
+    },
+    {
+      "id": "criminal-adj",
+      "lemma": "criminal",
+      "pos": "adjective",
+      "example": "Selling fake tickets is a criminal offence."
+    },
+    {
+      "id": "besides-adv",
+      "lemma": "besides",
+      "pos": "adverb",
+      "example": "The museum is free; besides, it is warm inside."
+    }
+  ],
+  "rules": [],
+  "exercises": [
+    {
+      "id": "en-b05-plate-n-1",
+      "version": 1,
+      "familyId": "plate-n-f1",
+      "senseIds": [
+        "plate-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "She put a warm pie on a ___ and carried it to the window table. (noun, starts with p: a flat dish for food)",
+      "acceptedAnswers": [
+        "plate",
+        "plates"
+      ]
+    },
+    {
+      "id": "en-b05-plate-n-2",
+      "version": 1,
+      "familyId": "plate-n-f2",
+      "senseIds": [
+        "plate-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The waiter put a warm ___ of fish and chips in front of me.",
+      "options": [
+        "plate",
+        "cup",
+        "jug",
+        "bottle"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b05-ban-v-1",
+      "version": 1,
+      "familyId": "ban-v-f1",
+      "senseIds": [
+        "ban-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The city plans to ___ smoking in all its parks, so nobody will be allowed to smoke there. (verb, starts with b: make illegal by an official rule)",
+      "acceptedAnswers": [
+        "ban",
+        "bans",
+        "banned",
+        "banning"
+      ]
+    },
+    {
+      "id": "en-b05-ban-v-2",
+      "version": 1,
+      "familyId": "ban-v-f2",
+      "senseIds": [
+        "ban-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The harbour town had a problem with noisy boats. In 1923 the council decided to ban engines in the old harbour. Fishermen could still use sails and oars. The water became quiet again.",
+      "prompt": "What did the council do in 1923?",
+      "options": [
+        "It forbade engines in the old harbour",
+        "It built a new harbour for fishing boats",
+        "It asked fishermen to buy quieter engines",
+        "It sold the old boats to visitors"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 49,
+        "end": 153
+      }
+    },
+    {
+      "id": "en-b05-steal-v-1",
+      "version": 1,
+      "familyId": "steal-v-f1",
+      "senseIds": [
+        "steal-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Thieves came at night to ___ money from the ticket office. (verb, starts with s: take something that is not yours, secretly)",
+      "acceptedAnswers": [
+        "steal",
+        "steals",
+        "stole",
+        "stolen",
+        "stealing"
+      ]
+    },
+    {
+      "id": "en-b05-steal-v-2",
+      "version": 1,
+      "familyId": "steal-v-f2",
+      "senseIds": [
+        "steal-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "My journal said to watch my bag in the busy market. Last week a man tried to steal a woman's purse near the fruit stall. A stallholder shouted, and the man ran away. The woman got her purse back.",
+      "prompt": "What did the man try to do?",
+      "options": [
+        "Take the woman's purse without permission",
+        "Sell the woman some fruit",
+        "Ask the woman for directions",
+        "Carry the woman's bag to the station"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 52,
+        "end": 165
+      }
+    },
+    {
+      "id": "en-b05-protest-n-1",
+      "version": 1,
+      "familyId": "protest-n-f1",
+      "senseIds": [
+        "protest-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Hundreds of students joined a ___ against the higher bus fares. (noun, starts with p: a public event to show disagreement)",
+      "acceptedAnswers": [
+        "protest",
+        "protests"
+      ]
+    },
+    {
+      "id": "en-b05-protest-n-2",
+      "version": 1,
+      "familyId": "protest-n-f2",
+      "senseIds": [
+        "protest-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "On Saturday the students of the university town held a protest in the main square. They carried signs and asked the council to keep the old library open. Many shoppers stopped to listen. By evening the crowd had gone home.",
+      "prompt": "Why did the students gather in the square?",
+      "options": [
+        "To show that they disagreed with a plan",
+        "To celebrate the end of the exams",
+        "To welcome visitors to the town",
+        "To sell old books to shoppers"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 153
+      }
+    },
+    {
+      "id": "en-b05-index-n-1",
+      "version": 1,
+      "familyId": "index-n-f1",
+      "senseIds": [
+        "index-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "To find the page about canals, I looked in the ___ at the back of the book. (noun, starts with i: an alphabetical list of topics with page numbers)",
+      "acceptedAnswers": [
+        "index",
+        "indexes",
+        "indices"
+      ]
+    },
+    {
+      "id": "en-b05-index-n-2",
+      "version": 1,
+      "familyId": "index-n-f2",
+      "senseIds": [
+        "index-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The old travel journal had a short index at the back. It listed places and people in alphabetical order, with page numbers beside them. I looked up the word Canal and found it on page 42. Then I turned to that page and read about the boat journey.",
+      "prompt": "How did the traveller find the page about the canal?",
+      "options": [
+        "By using the list at the back of the journal",
+        "By asking the librarian for help",
+        "By reading the journal from the first page",
+        "By looking at a map of the canal"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 187
+      }
+    },
+    {
+      "id": "en-b05-sad-adj-1",
+      "version": 1,
+      "familyId": "sad-adj-f1",
+      "senseIds": [
+        "sad-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The children felt ___ when the holiday ended and they had to leave the coast. (adjective, starts with s: unhappy)",
+      "acceptedAnswers": [
+        "sad",
+        "sadder",
+        "saddest"
+      ]
+    },
+    {
+      "id": "en-b05-sad-adj-2",
+      "version": 1,
+      "familyId": "sad-adj-f2",
+      "senseIds": [
+        "sad-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence shows that Tom was sad?",
+      "options": [
+        "Tom waved goodbye with tears in his eyes, because his friend was leaving.",
+        "Tom laughed loudly when he saw his friend arrive.",
+        "Tom was too tired to carry his suitcase.",
+        "Tom was angry that the train was late."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b05-frequently-adv-1",
+      "version": 1,
+      "familyId": "frequently-adv-f1",
+      "senseIds": [
+        "frequently-adv"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Trains to the city run ___: there is one every ten minutes. (adverb, starts with f: very often)",
+      "acceptedAnswers": [
+        "frequently"
+      ]
+    },
+    {
+      "id": "en-b05-frequently-adv-2",
+      "version": 1,
+      "familyId": "frequently-adv-f2",
+      "senseIds": [
+        "frequently-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence means that buses run frequently?",
+      "options": [
+        "A bus leaves the village every fifteen minutes.",
+        "A bus leaves the village once a week.",
+        "A bus leaves the village only in summer.",
+        "A bus never stops in the village."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b05-circle-n-1",
+      "version": 1,
+      "familyId": "circle-n-f1",
+      "senseIds": [
+        "circle-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The children sat in a ___ on the grass and passed the ball around. (noun, starts with c: a perfectly round shape)",
+      "acceptedAnswers": [
+        "circle",
+        "circles"
+      ]
+    },
+    {
+      "id": "en-b05-circle-n-2",
+      "version": 1,
+      "familyId": "circle-n-f2",
+      "senseIds": [
+        "circle-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The children held hands and formed a ___ around the fountain, so nobody could get close to it.",
+      "options": [
+        "circle",
+        "queue",
+        "pile",
+        "shelf"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b05-helpful-adj-1",
+      "version": 1,
+      "familyId": "helpful-adj-f1",
+      "senseIds": [
+        "helpful-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The woman at the ticket office was very ___ and showed me the right platform. (adjective, starts with h: ready to give useful help)",
+      "acceptedAnswers": [
+        "helpful"
+      ]
+    },
+    {
+      "id": "en-b05-helpful-adj-2",
+      "version": 1,
+      "familyId": "helpful-adj-f2",
+      "senseIds": [
+        "helpful-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence describes a helpful person?",
+      "options": [
+        "The guard showed us the way and carried our bags.",
+        "The guard shouted at us to leave the platform.",
+        "The guard did not answer our questions.",
+        "The guard fell asleep on a bench."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b05-command-n-1",
+      "version": 1,
+      "familyId": "command-n-f1",
+      "senseIds": [
+        "command-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The captain gave a ___ and the sailors pulled in the ropes. (noun, starts with c: an order from someone in charge)",
+      "acceptedAnswers": [
+        "command",
+        "commands"
+      ]
+    },
+    {
+      "id": "en-b05-command-n-2",
+      "version": 1,
+      "familyId": "command-n-f2",
+      "senseIds": [
+        "command-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The captain of the ferry stood at the front of the deck. At his command, the sailors lowered the sails. No one spoke until the next order came. Then the boat turned slowly toward the shore.",
+      "prompt": "Why did the sailors lower the sails?",
+      "options": [
+        "The captain ordered them to",
+        "They wanted to rest",
+        "A passenger asked them to",
+        "The wind had suddenly stopped"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 143
+      }
+    },
+    {
+      "id": "en-b05-attractive-adj-1",
+      "version": 1,
+      "familyId": "attractive-adj-f1",
+      "senseIds": [
+        "attractive-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The painted boats made the harbour look very ___ to visitors. (adjective, starts with at: pleasing to look at)",
+      "acceptedAnswers": [
+        "attractive"
+      ]
+    },
+    {
+      "id": "en-b05-attractive-adj-2",
+      "version": 1,
+      "familyId": "attractive-adj-f2",
+      "senseIds": [
+        "attractive-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence says that the village looked attractive?",
+      "options": [
+        "Painted houses and flowers made the village lovely to look at.",
+        "The village was far from the nearest station.",
+        "The village had only one small shop.",
+        "The village was cold and wet all week."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b05-sick-adj-1",
+      "version": 1,
+      "familyId": "sick-adj-f1",
+      "senseIds": [
+        "sick-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "He stayed in bed all week because he was ___ with a cold. (adjective, starts with s: ill)",
+      "acceptedAnswers": [
+        "sick",
+        "sicker",
+        "sickest"
+      ]
+    },
+    {
+      "id": "en-b05-sick-adj-2",
+      "version": 1,
+      "familyId": "sick-adj-f2",
+      "senseIds": [
+        "sick-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "On the second day of the trip, Ben felt sick. He had a high temperature and could not eat. The hostel owner called a doctor, and Ben stayed in bed for two days. He was well enough to travel again by Friday.",
+      "prompt": "What was wrong with Ben?",
+      "options": [
+        "He was ill and needed rest",
+        "He had lost his ticket and his money",
+        "He was tired after a long walk",
+        "He had missed an important train"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 160
+      }
+    },
+    {
+      "id": "en-b05-impression-n-1",
+      "version": 1,
+      "familyId": "impression-n-f1",
+      "senseIds": [
+        "impression-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Her friendly smile made a good ___ on everyone at the meeting. (noun, starts with i: the feeling or opinion you get about someone)",
+      "acceptedAnswers": [
+        "impression",
+        "impressions"
+      ]
+    },
+    {
+      "id": "en-b05-impression-n-2",
+      "version": 1,
+      "familyId": "impression-n-f2",
+      "senseIds": [
+        "impression-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Maya arrived in the university town in the rain. At first the grey streets gave her a poor impression of the place. But the next morning the sun came out, and the old colleges looked golden. By lunch her impression had changed completely.",
+      "prompt": "What changed during Maya's visit?",
+      "options": [
+        "Her opinion of the town became better",
+        "The town became much bigger",
+        "She decided to leave on an early train",
+        "Her lessons became harder"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 238
+      }
+    },
+    {
+      "id": "en-b05-unable-adj-1",
+      "version": 1,
+      "familyId": "unable-adj-f1",
+      "senseIds": [
+        "unable-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "After the storm, the ferry was ___ to leave the harbour. (adjective, starts with u: not able to do something)",
+      "acceptedAnswers": [
+        "unable"
+      ]
+    },
+    {
+      "id": "en-b05-unable-adj-2",
+      "version": 1,
+      "familyId": "unable-adj-f2",
+      "senseIds": [
+        "unable-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "A storm hit the coast on Tuesday night. The next morning the ferry was unable to leave the harbour because the waves were too high. Passengers waited in the café. By afternoon the wind had dropped and the ferry sailed.",
+      "prompt": "Why did the passengers wait in the café?",
+      "options": [
+        "The waves were too high for the ferry to leave",
+        "The ferry was already full",
+        "The captain was late for work",
+        "The café was serving breakfast"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 40,
+        "end": 131
+      }
+    },
+    {
+      "id": "en-b05-joke-n-1",
+      "version": 1,
+      "familyId": "joke-n-f1",
+      "senseIds": [
+        "joke-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The guide told a funny ___ and the whole bus laughed. (noun, starts with j: something said to make people laugh)",
+      "acceptedAnswers": [
+        "joke",
+        "jokes"
+      ]
+    },
+    {
+      "id": "en-b05-joke-n-2",
+      "version": 1,
+      "familyId": "joke-n-f2",
+      "senseIds": [
+        "joke-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence shows that the driver made a joke?",
+      "options": [
+        "The driver said the bus was so slow that it would arrive next year, and everybody laughed.",
+        "The driver said the bus would arrive at six o'clock.",
+        "The driver said the road was closed after the bridge.",
+        "The driver asked everyone to show their tickets."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b05-sky-n-1",
+      "version": 1,
+      "familyId": "sky-n-f1",
+      "senseIds": [
+        "sky-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "At night the ___ above the hills was full of stars. (noun, starts with s: the space above the Earth where clouds and stars appear)",
+      "acceptedAnswers": [
+        "sky",
+        "skies"
+      ]
+    },
+    {
+      "id": "en-b05-sky-n-2",
+      "version": 1,
+      "familyId": "sky-n-f2",
+      "senseIds": [
+        "sky-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The pilot said it was a clear day, with no clouds anywhere in the ___.",
+      "options": [
+        "sky",
+        "sea",
+        "field",
+        "street"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b05-column-n-1",
+      "version": 1,
+      "familyId": "column-n-f1",
+      "senseIds": [
+        "column-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "A tall stone ___ stood in the middle of the town square. (noun, starts with c: a tall upright pillar)",
+      "acceptedAnswers": [
+        "column",
+        "columns"
+      ]
+    },
+    {
+      "id": "en-b05-column-n-2",
+      "version": 1,
+      "familyId": "column-n-f2",
+      "senseIds": [
+        "column-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the middle of the square stood a tall stone ___ with a statue on top.",
+      "options": [
+        "column",
+        "bench",
+        "doorway",
+        "window"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b05-column-n-2-1",
+      "version": 1,
+      "familyId": "column-n-2-f1",
+      "senseIds": [
+        "column-n-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "My uncle writes a weekly ___ about trains for the local newspaper. (noun, starts with c: a regular article by the same writer)",
+      "acceptedAnswers": [
+        "column",
+        "columns"
+      ]
+    },
+    {
+      "id": "en-b05-column-n-2-2",
+      "version": 1,
+      "familyId": "column-n-2-f2",
+      "senseIds": [
+        "column-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Every Sunday my aunt reads the travel column in the local newspaper. The writer describes a different village each week. Last Sunday's column was about a canal boat holiday. My aunt cut it out and kept it.",
+      "prompt": "What is the travel column?",
+      "options": [
+        "A regular newspaper article about travel",
+        "A tall pillar outside the newspaper office",
+        "A list of train times",
+        "A map of the canal"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 120
+      }
+    },
+    {
+      "id": "en-b05-electronic-adj-1",
+      "version": 1,
+      "familyId": "electronic-adj-f1",
+      "senseIds": [
+        "electronic-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Many travellers now read ___ books on a small screen instead of paper ones. (adjective, starts with e: using computer chips and screens)",
+      "acceptedAnswers": [
+        "electronic"
+      ]
+    },
+    {
+      "id": "en-b05-electronic-adj-2",
+      "version": 1,
+      "familyId": "electronic-adj-f2",
+      "senseIds": [
+        "electronic-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which of these is an electronic ticket?",
+      "options": [
+        "A ticket stored on a phone and scanned at the gate",
+        "A ticket printed on card and stamped by hand",
+        "A ticket written by hand in a notebook",
+        "A ticket posted to your home address"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b05-impose-v-1",
+      "version": 1,
+      "familyId": "impose-v-f1",
+      "senseIds": [
+        "impose-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The government decided to ___ a new tax on cars entering the city. (verb, starts with im: force a rule or tax on people)",
+      "acceptedAnswers": [
+        "impose",
+        "imposes",
+        "imposed",
+        "imposing"
+      ]
+    },
+    {
+      "id": "en-b05-impose-v-2",
+      "version": 1,
+      "familyId": "impose-v-f2",
+      "senseIds": [
+        "impose-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The little coastal village was becoming too crowded in summer. So the council decided to impose a small charge on visitors who came by car. The money paid for new paths and signs. Many residents welcomed the rule.",
+      "prompt": "What did the council do?",
+      "options": [
+        "It made visitors in cars pay a small charge",
+        "It gave visitors free parking",
+        "It asked visitors to come by train",
+        "It stopped all visitors from entering"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 63,
+        "end": 139
+      }
+    },
+    {
+      "id": "en-b05-criminal-adj-1",
+      "version": 1,
+      "familyId": "criminal-adj-f1",
+      "senseIds": [
+        "criminal-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Selling stolen tickets is a ___ offence in England. (adjective, starts with cr: connected with crime or breaking the law)",
+      "acceptedAnswers": [
+        "criminal"
+      ]
+    },
+    {
+      "id": "en-b05-criminal-adj-2",
+      "version": 1,
+      "familyId": "criminal-adj-f2",
+      "senseIds": [
+        "criminal-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The museum's old guidebook told the story of a stolen painting. The guide said that taking it was a criminal act, because it broke the law. The police found the painting a week later.",
+      "prompt": "Why did the guide call the act criminal?",
+      "options": [
+        "It broke the law",
+        "It was very surprising",
+        "It happened in the museum",
+        "It damaged the painting"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 64,
+        "end": 139
+      }
+    },
+    {
+      "id": "en-b05-besides-adv-1",
+      "version": 1,
+      "familyId": "besides-adv-f1",
+      "senseIds": [
+        "besides-adv"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The room is too small, and ___, it is very expensive. (adverb, starts with b: also, and what is more)",
+      "acceptedAnswers": [
+        "besides"
+      ]
+    },
+    {
+      "id": "en-b05-besides-adv-2",
+      "version": 1,
+      "familyId": "besides-adv-f2",
+      "senseIds": [
+        "besides-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "We cannot go out in this storm. ___, the last bus has already left.",
+      "options": [
+        "Besides",
+        "However",
+        "Instead",
+        "Nevertheless"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-b05-plate-n-3",
+      "version": 1,
+      "familyId": "plate-n-f3",
+      "senseIds": [
+        "plate-n",
+        "ban-v",
+        "steal-v",
+        "protest-n",
+        "index-n",
+        "sad-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "a flat dish you eat from",
+          "senseId": "plate-n"
+        },
+        {
+          "english": "to forbid officially",
+          "senseId": "ban-v"
+        },
+        {
+          "english": "to take something that is not yours",
+          "senseId": "steal-v"
+        },
+        {
+          "english": "a public show of disagreement",
+          "senseId": "protest-n"
+        },
+        {
+          "english": "an alphabetical list at the back of a book",
+          "senseId": "index-n"
+        },
+        {
+          "english": "unhappy",
+          "senseId": "sad-adj"
+        }
+      ]
+    },
+    {
+      "id": "en-b05-frequently-adv-3",
+      "version": 1,
+      "familyId": "frequently-adv-f3",
+      "senseIds": [
+        "frequently-adv",
+        "circle-n",
+        "helpful-adj",
+        "command-n",
+        "attractive-adj",
+        "sick-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "often",
+          "senseId": "frequently-adv"
+        },
+        {
+          "english": "a perfectly round shape",
+          "senseId": "circle-n"
+        },
+        {
+          "english": "ready to give useful help",
+          "senseId": "helpful-adj"
+        },
+        {
+          "english": "an order from someone in authority",
+          "senseId": "command-n"
+        },
+        {
+          "english": "pleasing to look at",
+          "senseId": "attractive-adj"
+        },
+        {
+          "english": "not well, with a fever or a cold",
+          "senseId": "sick-adj"
+        }
+      ]
+    },
+    {
+      "id": "en-b05-impression-n-3",
+      "version": 1,
+      "familyId": "impression-n-f3",
+      "senseIds": [
+        "impression-n",
+        "unable-adj",
+        "joke-n",
+        "sky-n",
+        "column-n",
+        "column-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "the feeling you get about a person or place",
+          "senseId": "impression-n"
+        },
+        {
+          "english": "not able to do something",
+          "senseId": "unable-adj"
+        },
+        {
+          "english": "something said to make people laugh",
+          "senseId": "joke-n"
+        },
+        {
+          "english": "the space above us where clouds float",
+          "senseId": "sky-n"
+        },
+        {
+          "english": "a tall upright pillar",
+          "senseId": "column-n"
+        },
+        {
+          "english": "a regular article by the same writer in a newspaper",
+          "senseId": "column-n-2"
+        }
+      ]
+    },
+    {
+      "id": "en-b05-electronic-adj-3",
+      "version": 1,
+      "familyId": "electronic-adj-f3",
+      "senseIds": [
+        "electronic-adj",
+        "impose-v",
+        "criminal-adj",
+        "besides-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "working with chips and screens",
+          "senseId": "electronic-adj"
+        },
+        {
+          "english": "to force a rule or charge on people",
+          "senseId": "impose-v"
+        },
+        {
+          "english": "connected with breaking the law",
+          "senseId": "criminal-adj"
+        },
+        {
+          "english": "in addition, what is more",
+          "senseId": "besides-adv"
+        }
+      ]
+    }
+  ]
+}
