@@ -2,7 +2,878 @@
   "countryId": "england",
   "version": 1,
   "review_status": "pending_cross_provider",
-  "opening": "",
-  "chapters": [],
-  "summary": ""
+  "opening": "The cover of this old journal is stained with tea, and its pages smell of salt and smoke. Someone wrote it long ago, travelling through England by train, boat, and foot. As you read, you follow that same journey, one short station at a time. Each page holds ordinary things: a tiny harbour, a careful clerk, a suitable coat for the rain. Be patient, and do not rush. Some words may seem strange at first, but they will return, and each time they will feel more familiar. Turn the page, and begin.",
+  "chapters": [
+    {
+      "id": "en-c1",
+      "batchIds": [
+        "en-b01",
+        "en-b02"
+      ],
+      "passage": "My journey began at a grey port, where cranes lifted crates of tea and fruit from the ships. A clerk checked each entry in a thick book, then stamped my papers with a careful hand. I felt great relief when he waved me through. The train was waiting beside the quay, its engine breathing steam into the cold air. I found a seat by the window, opened my bag, and wrote my first lines on a clean sheet of paper. Outside, tiny fishing boats rocked in the harbour, and the first mail van rattled away toward the town.",
+      "stations": [
+        {
+          "id": "en-c1-s1",
+          "exerciseIds": [
+            "en-b01-import-v-1",
+            "en-b01-bottle-n-1",
+            "en-b01-ourselves-pron-1",
+            "en-b01-sheet-n-1",
+            "en-b01-sheet-n-2-1",
+            "en-b01-engine-n-1"
+          ]
+        },
+        {
+          "id": "en-c1-s2",
+          "exerciseIds": [
+            "en-b01-cast-v-1",
+            "en-b01-notion-n-1",
+            "en-b01-conservative-adj-1",
+            "en-b01-journey-n-1",
+            "en-b01-opposition-n-1"
+          ]
+        },
+        {
+          "id": "en-c1-s3",
+          "exerciseIds": [
+            "en-b01-relief-n-1",
+            "en-b01-debt-n-1",
+            "en-b01-honor-n-1",
+            "en-b01-outcome-n-1",
+            "en-b01-blame-v-1",
+            "en-b01-explanation-n-1",
+            "en-b01-arise-v-1"
+          ]
+        },
+        {
+          "id": "en-c1-s4",
+          "exerciseIds": [
+            "en-b01-musical-adj-1",
+            "en-b01-recover-v-1",
+            "en-b01-stretch-v-1",
+            "en-b01-declare-v-1",
+            "en-b01-retire-v-1",
+            "en-b01-import-v-2"
+          ]
+        },
+        {
+          "id": "en-c1-s5",
+          "exerciseIds": [
+            "en-b01-bottle-n-2",
+            "en-b01-ourselves-pron-2",
+            "en-b01-sheet-n-2",
+            "en-b01-sheet-n-2-2",
+            "en-b01-engine-n-2",
+            "en-b01-cast-v-2",
+            "en-b01-notion-n-2",
+            "en-b01-conservative-adj-2"
+          ]
+        },
+        {
+          "id": "en-c1-s6",
+          "exerciseIds": [
+            "en-b01-journey-n-2",
+            "en-b01-opposition-n-2",
+            "en-b01-relief-n-2",
+            "en-b01-debt-n-2",
+            "en-b01-honor-n-2"
+          ]
+        },
+        {
+          "id": "en-c1-s7",
+          "exerciseIds": [
+            "en-b01-outcome-n-2",
+            "en-b01-blame-v-2",
+            "en-b01-explanation-n-2",
+            "en-b01-arise-v-2",
+            "en-b01-musical-adj-2",
+            "en-b01-recover-v-2"
+          ]
+        },
+        {
+          "id": "en-c1-s8",
+          "exerciseIds": [
+            "en-b01-stretch-v-2",
+            "en-b01-declare-v-2",
+            "en-b01-retire-v-2",
+            "en-b02-tiny-adj-1",
+            "en-b02-careful-adj-1",
+            "en-b02-suitable-adj-1",
+            "en-b02-native-adj-1"
+          ]
+        },
+        {
+          "id": "en-c1-s9",
+          "exerciseIds": [
+            "en-b02-fruit-n-1",
+            "en-b02-analyze-v-1",
+            "en-b02-witness-n-1",
+            "en-b02-mail-n-1",
+            "en-b02-terrible-adj-1",
+            "en-b02-researcher-n-1"
+          ]
+        },
+        {
+          "id": "en-c1-s10",
+          "exerciseIds": [
+            "en-b02-ordinary-adj-1",
+            "en-b02-selection-n-1",
+            "en-b02-anywhere-adv-1",
+            "en-b02-mental-adj-1",
+            "en-b02-participant-n-1"
+          ]
+        },
+        {
+          "id": "en-c1-s11",
+          "exerciseIds": [
+            "en-b02-vision-n-1",
+            "en-b02-personality-n-1",
+            "en-b02-specifically-adv-1",
+            "en-b02-fat-n-1",
+            "en-b02-entry-n-1",
+            "en-b02-entry-n-2-1",
+            "en-b02-fellow-adj-1"
+          ]
+        },
+        {
+          "id": "en-c1-s12",
+          "exerciseIds": [
+            "en-b02-chemical-n-1",
+            "en-b02-capture-v-1",
+            "en-b02-capture-v-2-1",
+            "en-b01-import-v-3",
+            "en-b01-bottle-n-3",
+            "en-b01-ourselves-pron-3"
+          ]
+        },
+        {
+          "id": "en-c1-s13",
+          "exerciseIds": [
+            "en-b01-sheet-n-3",
+            "en-b01-sheet-n-2-3",
+            "en-b01-engine-n-3",
+            "en-b01-cast-v-3",
+            "en-b01-notion-n-3",
+            "en-b01-conservative-adj-3",
+            "en-b01-journey-n-3",
+            "en-b01-opposition-n-3"
+          ]
+        },
+        {
+          "id": "en-c1-s14",
+          "exerciseIds": [
+            "en-b01-relief-n-3",
+            "en-b01-debt-n-3",
+            "en-b01-honor-n-3",
+            "en-b01-outcome-n-3",
+            "en-b01-blame-v-3"
+          ]
+        },
+        {
+          "id": "en-c1-s15",
+          "exerciseIds": [
+            "en-b01-explanation-n-3",
+            "en-b01-arise-v-3",
+            "en-b01-musical-adj-3",
+            "en-b01-recover-v-3",
+            "en-b01-stretch-v-3",
+            "en-b01-declare-v-3"
+          ]
+        },
+        {
+          "id": "en-c1-s16",
+          "exerciseIds": [
+            "en-b01-retire-v-3",
+            "en-b02-tiny-adj-2",
+            "en-b02-careful-adj-2",
+            "en-b02-suitable-adj-2",
+            "en-b02-native-adj-2",
+            "en-b02-fruit-n-2",
+            "en-b02-analyze-v-2"
+          ]
+        },
+        {
+          "id": "en-c1-s17",
+          "exerciseIds": [
+            "en-b02-witness-n-2",
+            "en-b02-mail-n-2",
+            "en-b02-terrible-adj-2",
+            "en-b02-researcher-n-2",
+            "en-b02-ordinary-adj-2",
+            "en-b02-selection-n-2"
+          ]
+        },
+        {
+          "id": "en-c1-s18",
+          "exerciseIds": [
+            "en-b02-anywhere-adv-2",
+            "en-b02-mental-adj-2",
+            "en-b02-participant-n-2",
+            "en-b02-vision-n-2",
+            "en-b02-personality-n-2"
+          ]
+        },
+        {
+          "id": "en-c1-s19",
+          "exerciseIds": [
+            "en-b02-specifically-adv-2",
+            "en-b02-fat-n-2",
+            "en-b02-entry-n-2",
+            "en-b02-entry-n-2-2",
+            "en-b02-fellow-adj-2",
+            "en-b02-chemical-n-2",
+            "en-b02-capture-v-2"
+          ]
+        },
+        {
+          "id": "en-c1-s20",
+          "exerciseIds": [
+            "en-b02-capture-v-2-2",
+            "en-b01-import-v-4",
+            "en-b01-ourselves-pron-4",
+            "en-b01-opposition-n-4",
+            "en-b01-blame-v-4",
+            "en-b01-stretch-v-4"
+          ]
+        },
+        {
+          "id": "en-c1-s21",
+          "exerciseIds": [
+            "en-b02-tiny-adj-3",
+            "en-b02-fruit-n-3",
+            "en-b02-terrible-adj-3",
+            "en-b02-anywhere-adv-3",
+            "en-b02-personality-n-3",
+            "en-b02-entry-n-2-3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-c2",
+      "batchIds": [
+        "en-b03"
+      ],
+      "passage": "The university town lay in a quiet valley below a green hill. At the library gate, an old guard gave me clear instruction: silence was the ideal, and even a whisper might disturb the readers. I walked past a sleeping cat in the yard and climbed the stairs. The chairman of the reading society was waiting with a presentation of rare maps. His intelligence was obvious, and his voice was constant and calm. By evening the mist made the towers disappear, and I surely felt that I had found the right place for study.",
+      "stations": [
+        {
+          "id": "en-c2-s1",
+          "exerciseIds": [
+            "en-b03-tip-n-1",
+            "en-b03-tip-n-2-1",
+            "en-b03-discount-n-1",
+            "en-b03-peak-n-1",
+            "en-b03-chairman-n-1",
+            "en-b03-proportion-n-1"
+          ]
+        },
+        {
+          "id": "en-c2-s2",
+          "exerciseIds": [
+            "en-b03-ear-n-1",
+            "en-b03-disappear-v-1",
+            "en-b03-shout-v-1",
+            "en-b03-yard-n-1",
+            "en-b03-constant-adj-1"
+          ]
+        },
+        {
+          "id": "en-c2-s3",
+          "exerciseIds": [
+            "en-b03-significantly-adv-1",
+            "en-b03-hill-n-1",
+            "en-b03-considerable-adj-1",
+            "en-b03-instruction-n-1",
+            "en-b03-intelligence-n-1",
+            "en-b03-ideal-adj-1",
+            "en-b03-folk-adj-1"
+          ]
+        },
+        {
+          "id": "en-c2-s4",
+          "exerciseIds": [
+            "en-b03-surely-adv-1",
+            "en-b03-guard-n-1",
+            "en-b03-cat-n-1",
+            "en-b03-somewhat-adv-1",
+            "en-b03-kiss-v-1",
+            "en-b03-presentation-n-1"
+          ]
+        },
+        {
+          "id": "en-c2-s5",
+          "exerciseIds": [
+            "en-b03-tip-n-2",
+            "en-b03-tip-n-2-2",
+            "en-b03-discount-n-2",
+            "en-b03-peak-n-2",
+            "en-b03-chairman-n-2",
+            "en-b03-proportion-n-2",
+            "en-b03-ear-n-2",
+            "en-b03-disappear-v-2"
+          ]
+        },
+        {
+          "id": "en-c2-s6",
+          "exerciseIds": [
+            "en-b03-shout-v-2",
+            "en-b03-yard-n-2",
+            "en-b03-constant-adj-2",
+            "en-b03-significantly-adv-2",
+            "en-b03-hill-n-2"
+          ]
+        },
+        {
+          "id": "en-c2-s7",
+          "exerciseIds": [
+            "en-b03-considerable-adj-2",
+            "en-b03-instruction-n-2",
+            "en-b03-intelligence-n-2",
+            "en-b03-ideal-adj-2",
+            "en-b03-folk-adj-2",
+            "en-b03-surely-adv-2"
+          ]
+        },
+        {
+          "id": "en-c2-s8",
+          "exerciseIds": [
+            "en-b03-guard-n-2",
+            "en-b03-cat-n-2",
+            "en-b03-somewhat-adv-2",
+            "en-b03-kiss-v-2",
+            "en-b03-presentation-n-2",
+            "en-b03-tip-n-3",
+            "en-b03-tip-n-2-3"
+          ]
+        },
+        {
+          "id": "en-c2-s9",
+          "exerciseIds": [
+            "en-b03-discount-n-3",
+            "en-b03-peak-n-3",
+            "en-b03-chairman-n-3",
+            "en-b03-proportion-n-3",
+            "en-b03-ear-n-3",
+            "en-b03-disappear-v-3"
+          ]
+        },
+        {
+          "id": "en-c2-s10",
+          "exerciseIds": [
+            "en-b03-shout-v-3",
+            "en-b03-yard-n-3",
+            "en-b03-constant-adj-3",
+            "en-b03-significantly-adv-3",
+            "en-b03-hill-n-3"
+          ]
+        },
+        {
+          "id": "en-c2-s11",
+          "exerciseIds": [
+            "en-b03-considerable-adj-3",
+            "en-b03-instruction-n-3",
+            "en-b03-intelligence-n-3",
+            "en-b03-ideal-adj-3",
+            "en-b03-folk-adj-3",
+            "en-b03-surely-adv-3",
+            "en-b03-guard-n-3"
+          ]
+        },
+        {
+          "id": "en-c2-s12",
+          "exerciseIds": [
+            "en-b03-cat-n-3",
+            "en-b03-somewhat-adv-3",
+            "en-b03-kiss-v-3",
+            "en-b03-presentation-n-3",
+            "en-b03-tip-n-4",
+            "en-b03-proportion-n-4"
+          ]
+        },
+        {
+          "id": "en-c2-s13",
+          "exerciseIds": [
+            "en-b03-yard-n-4",
+            "en-b03-considerable-adj-4",
+            "en-b03-folk-adj-4",
+            "en-b03-somewhat-adv-4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-c3",
+      "batchIds": [
+        "en-b04",
+        "en-b05"
+      ],
+      "passage": "A canal led me out of town, and a narrow boat carried each passenger slowly past fields and locks. The boatman was helpful and made a joke about the weather, though the sky stayed grey. At the coast I reached a small fishing village. Gulls would frequently circle above the harbour, and a woman set a plate of hot bread on my table. I had no complaint. The neighborhood was poor, yet the people showed faith in their work and made a strong impression on me. When the tide turned, I did not rush, but wrote until dark.",
+      "stations": [
+        {
+          "id": "en-c3-s1",
+          "exerciseIds": [
+            "en-b04-joint-adj-1",
+            "en-b04-joint-n-1",
+            "en-b04-compete-v-1",
+            "en-b04-poll-n-1",
+            "en-b04-weak-adj-1",
+            "en-b04-faith-n-1"
+          ]
+        },
+        {
+          "id": "en-c3-s2",
+          "exerciseIds": [
+            "en-b04-reduction-n-1",
+            "en-b04-reserve-v-1",
+            "en-b04-complaint-n-1",
+            "en-b04-bore-v-1",
+            "en-b04-mission-n-1"
+          ]
+        },
+        {
+          "id": "en-c3-s3",
+          "exerciseIds": [
+            "en-b04-somehow-adv-1",
+            "en-b04-tone-n-1",
+            "en-b04-neighborhood-n-1",
+            "en-b04-passenger-n-1",
+            "en-b04-justice-n-1",
+            "en-b04-phase-n-1",
+            "en-b04-thin-adj-1"
+          ]
+        },
+        {
+          "id": "en-c3-s4",
+          "exerciseIds": [
+            "en-b04-rush-v-1",
+            "en-b04-formal-adj-1",
+            "en-b04-religion-n-1",
+            "en-b04-employer-n-1",
+            "en-b04-reject-v-1",
+            "en-b04-latter-adj-1"
+          ]
+        },
+        {
+          "id": "en-c3-s5",
+          "exerciseIds": [
+            "en-b04-joint-adj-2",
+            "en-b04-joint-n-2",
+            "en-b04-compete-v-2",
+            "en-b04-poll-n-2",
+            "en-b04-weak-adj-2",
+            "en-b04-faith-n-2",
+            "en-b04-reduction-n-2",
+            "en-b04-reserve-v-2"
+          ]
+        },
+        {
+          "id": "en-c3-s6",
+          "exerciseIds": [
+            "en-b04-complaint-n-2",
+            "en-b04-bore-v-2",
+            "en-b04-mission-n-2",
+            "en-b04-somehow-adv-2",
+            "en-b04-tone-n-2"
+          ]
+        },
+        {
+          "id": "en-c3-s7",
+          "exerciseIds": [
+            "en-b04-neighborhood-n-2",
+            "en-b04-passenger-n-2",
+            "en-b04-justice-n-2",
+            "en-b04-phase-n-2",
+            "en-b04-thin-adj-2",
+            "en-b04-rush-v-2"
+          ]
+        },
+        {
+          "id": "en-c3-s8",
+          "exerciseIds": [
+            "en-b04-formal-adj-2",
+            "en-b04-religion-n-2",
+            "en-b04-employer-n-2",
+            "en-b04-reject-v-2",
+            "en-b04-latter-adj-2",
+            "en-b05-plate-n-1",
+            "en-b05-ban-v-1"
+          ]
+        },
+        {
+          "id": "en-c3-s9",
+          "exerciseIds": [
+            "en-b05-steal-v-1",
+            "en-b05-protest-n-1",
+            "en-b05-index-n-1",
+            "en-b05-sad-adj-1",
+            "en-b05-frequently-adv-1",
+            "en-b05-circle-n-1"
+          ]
+        },
+        {
+          "id": "en-c3-s10",
+          "exerciseIds": [
+            "en-b05-helpful-adj-1",
+            "en-b05-command-n-1",
+            "en-b05-attractive-adj-1",
+            "en-b05-sick-adj-1",
+            "en-b05-impression-n-1"
+          ]
+        },
+        {
+          "id": "en-c3-s11",
+          "exerciseIds": [
+            "en-b05-unable-adj-1",
+            "en-b05-joke-n-1",
+            "en-b05-sky-n-1",
+            "en-b05-column-n-1",
+            "en-b05-column-n-2-1",
+            "en-b05-electronic-adj-1",
+            "en-b05-impose-v-1"
+          ]
+        },
+        {
+          "id": "en-c3-s12",
+          "exerciseIds": [
+            "en-b05-criminal-adj-1",
+            "en-b05-besides-adv-1",
+            "en-b04-joint-adj-3",
+            "en-b04-joint-n-3",
+            "en-b04-compete-v-3",
+            "en-b04-poll-n-3"
+          ]
+        },
+        {
+          "id": "en-c3-s13",
+          "exerciseIds": [
+            "en-b04-weak-adj-3",
+            "en-b04-faith-n-3",
+            "en-b04-reduction-n-3",
+            "en-b04-reserve-v-3",
+            "en-b04-complaint-n-3",
+            "en-b04-bore-v-3",
+            "en-b04-mission-n-3",
+            "en-b04-somehow-adv-3"
+          ]
+        },
+        {
+          "id": "en-c3-s14",
+          "exerciseIds": [
+            "en-b04-tone-n-3",
+            "en-b04-neighborhood-n-3",
+            "en-b04-passenger-n-3",
+            "en-b04-justice-n-3",
+            "en-b04-phase-n-3"
+          ]
+        },
+        {
+          "id": "en-c3-s15",
+          "exerciseIds": [
+            "en-b04-thin-adj-3",
+            "en-b04-rush-v-3",
+            "en-b04-formal-adj-3",
+            "en-b04-religion-n-3",
+            "en-b04-employer-n-3",
+            "en-b04-reject-v-3"
+          ]
+        },
+        {
+          "id": "en-c3-s16",
+          "exerciseIds": [
+            "en-b04-latter-adj-3",
+            "en-b05-plate-n-2",
+            "en-b05-ban-v-2",
+            "en-b05-steal-v-2",
+            "en-b05-protest-n-2",
+            "en-b05-index-n-2",
+            "en-b05-sad-adj-2"
+          ]
+        },
+        {
+          "id": "en-c3-s17",
+          "exerciseIds": [
+            "en-b05-frequently-adv-2",
+            "en-b05-circle-n-2",
+            "en-b05-helpful-adj-2",
+            "en-b05-command-n-2",
+            "en-b05-attractive-adj-2",
+            "en-b05-sick-adj-2"
+          ]
+        },
+        {
+          "id": "en-c3-s18",
+          "exerciseIds": [
+            "en-b05-impression-n-2",
+            "en-b05-unable-adj-2",
+            "en-b05-joke-n-2",
+            "en-b05-sky-n-2",
+            "en-b05-column-n-2"
+          ]
+        },
+        {
+          "id": "en-c3-s19",
+          "exerciseIds": [
+            "en-b05-column-n-2-2",
+            "en-b05-electronic-adj-2",
+            "en-b05-impose-v-2",
+            "en-b05-criminal-adj-2",
+            "en-b05-besides-adv-2",
+            "en-b04-compete-v-4",
+            "en-b04-joint-adj-4"
+          ]
+        },
+        {
+          "id": "en-c3-s20",
+          "exerciseIds": [
+            "en-b04-bore-v-4",
+            "en-b04-neighborhood-n-4",
+            "en-b04-thin-adj-4",
+            "en-b04-employer-n-4"
+          ]
+        },
+        {
+          "id": "en-c3-s21",
+          "exerciseIds": [
+            "en-b05-plate-n-3",
+            "en-b05-frequently-adv-3",
+            "en-b05-impression-n-3",
+            "en-b05-electronic-adj-3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-c4",
+      "batchIds": [
+        "en-b06"
+      ],
+      "passage": "In the city museum, a long gallery told the colonial story of the port. Glass cases held maps, coins, and letters, and a guide gave an explicit account of how trade made the city rich. I noticed a similarity between two old portraits: the faces were nearly identical, though a century apart. A curator showed me a classification of objects by age and origin, and a paper by a student whose thesis traced one pathway of goods across the sea. I copied the notes carefully, for they were the best summary of the whole journey.",
+      "stations": [
+        {
+          "id": "en-c4-s1",
+          "exerciseIds": [
+            "en-b06-mortality-n-1",
+            "en-b06-duration-n-1",
+            "en-b06-consumption-n-1",
+            "en-b06-sensitivity-n-1",
+            "en-b06-similarity-n-1",
+            "en-b06-optimal-adj-1"
+          ]
+        },
+        {
+          "id": "en-c4-s2",
+          "exerciseIds": [
+            "en-b06-explicit-adj-1",
+            "en-b06-colonial-adj-1",
+            "en-b06-spectrum-n-1",
+            "en-b06-integration-n-1",
+            "en-b06-dominant-adj-1"
+          ]
+        },
+        {
+          "id": "en-c4-s3",
+          "exerciseIds": [
+            "en-b06-pathway-n-1",
+            "en-b06-calculation-n-1",
+            "en-b06-precede-v-1",
+            "en-b06-orientation-n-1",
+            "en-b06-inequality-n-1",
+            "en-b06-identical-adj-1",
+            "en-b06-prevalence-n-1"
+          ]
+        },
+        {
+          "id": "en-c4-s4",
+          "exerciseIds": [
+            "en-b06-generalize-v-1",
+            "en-b06-norm-n-1",
+            "en-b06-prediction-n-1",
+            "en-b06-correspondence-n-1",
+            "en-b06-essentially-adv-1",
+            "en-b06-numerical-adj-1"
+          ]
+        },
+        {
+          "id": "en-c4-s5",
+          "exerciseIds": [
+            "en-b06-namely-adv-1",
+            "en-b06-intermediate-adj-1",
+            "en-b06-transmission-n-1",
+            "en-b06-occurrence-n-1",
+            "en-b06-rational-adj-1",
+            "en-b06-elite-n-1",
+            "en-b06-approximation-n-1",
+            "en-b06-classification-n-1"
+          ]
+        },
+        {
+          "id": "en-c4-s6",
+          "exerciseIds": [
+            "en-b06-thesis-n-1",
+            "en-b06-onset-n-1",
+            "en-b06-behavioral-adj-1",
+            "en-b06-trait-n-1",
+            "en-b06-sin-n-1"
+          ]
+        },
+        {
+          "id": "en-c4-s7",
+          "exerciseIds": [
+            "en-b06-dose-n-1",
+            "en-b06-mortality-n-2",
+            "en-b06-duration-n-2",
+            "en-b06-consumption-n-2",
+            "en-b06-sensitivity-n-2",
+            "en-b06-similarity-n-2"
+          ]
+        },
+        {
+          "id": "en-c4-s8",
+          "exerciseIds": [
+            "en-b06-optimal-adj-2",
+            "en-b06-explicit-adj-2",
+            "en-b06-colonial-adj-2",
+            "en-b06-spectrum-n-2",
+            "en-b06-integration-n-2",
+            "en-b06-dominant-adj-2",
+            "en-b06-pathway-n-2"
+          ]
+        },
+        {
+          "id": "en-c4-s9",
+          "exerciseIds": [
+            "en-b06-calculation-n-2",
+            "en-b06-precede-v-2",
+            "en-b06-orientation-n-2",
+            "en-b06-inequality-n-2",
+            "en-b06-identical-adj-2",
+            "en-b06-prevalence-n-2"
+          ]
+        },
+        {
+          "id": "en-c4-s10",
+          "exerciseIds": [
+            "en-b06-generalize-v-2",
+            "en-b06-norm-n-2",
+            "en-b06-prediction-n-2",
+            "en-b06-correspondence-n-2",
+            "en-b06-essentially-adv-2"
+          ]
+        },
+        {
+          "id": "en-c4-s11",
+          "exerciseIds": [
+            "en-b06-numerical-adj-2",
+            "en-b06-namely-adv-2",
+            "en-b06-intermediate-adj-2",
+            "en-b06-transmission-n-2",
+            "en-b06-occurrence-n-2",
+            "en-b06-rational-adj-2",
+            "en-b06-elite-n-2"
+          ]
+        },
+        {
+          "id": "en-c4-s12",
+          "exerciseIds": [
+            "en-b06-approximation-n-2",
+            "en-b06-classification-n-2",
+            "en-b06-thesis-n-2",
+            "en-b06-onset-n-2",
+            "en-b06-behavioral-adj-2",
+            "en-b06-trait-n-2"
+          ]
+        },
+        {
+          "id": "en-c4-s13",
+          "exerciseIds": [
+            "en-b06-sin-n-2",
+            "en-b06-dose-n-2",
+            "en-b06-mortality-n-3",
+            "en-b06-duration-n-3",
+            "en-b06-consumption-n-3",
+            "en-b06-sensitivity-n-3",
+            "en-b06-similarity-n-3",
+            "en-b06-optimal-adj-3"
+          ]
+        },
+        {
+          "id": "en-c4-s14",
+          "exerciseIds": [
+            "en-b06-explicit-adj-3",
+            "en-b06-colonial-adj-3",
+            "en-b06-spectrum-n-3",
+            "en-b06-integration-n-3",
+            "en-b06-dominant-adj-3"
+          ]
+        },
+        {
+          "id": "en-c4-s15",
+          "exerciseIds": [
+            "en-b06-pathway-n-3",
+            "en-b06-calculation-n-3",
+            "en-b06-precede-v-3",
+            "en-b06-orientation-n-3",
+            "en-b06-inequality-n-3",
+            "en-b06-identical-adj-3"
+          ]
+        },
+        {
+          "id": "en-c4-s16",
+          "exerciseIds": [
+            "en-b06-prevalence-n-3",
+            "en-b06-generalize-v-3",
+            "en-b06-norm-n-3",
+            "en-b06-prediction-n-3",
+            "en-b06-correspondence-n-3",
+            "en-b06-essentially-adv-3",
+            "en-b06-numerical-adj-3"
+          ]
+        },
+        {
+          "id": "en-c4-s17",
+          "exerciseIds": [
+            "en-b06-namely-adv-3",
+            "en-b06-intermediate-adj-3",
+            "en-b06-transmission-n-3",
+            "en-b06-occurrence-n-3",
+            "en-b06-rational-adj-3",
+            "en-b06-elite-n-3"
+          ]
+        },
+        {
+          "id": "en-c4-s18",
+          "exerciseIds": [
+            "en-b06-approximation-n-3",
+            "en-b06-classification-n-3",
+            "en-b06-thesis-n-3",
+            "en-b06-onset-n-3",
+            "en-b06-behavioral-adj-3"
+          ]
+        },
+        {
+          "id": "en-c4-s19",
+          "exerciseIds": [
+            "en-b06-trait-n-3",
+            "en-b06-sin-n-3",
+            "en-b06-dose-n-3",
+            "en-b06-mortality-n-4",
+            "en-b06-similarity-n-4",
+            "en-b06-spectrum-n-4",
+            "en-b06-calculation-n-4"
+          ]
+        },
+        {
+          "id": "en-c4-s20",
+          "exerciseIds": [
+            "en-b06-identical-adj-4",
+            "en-b06-prediction-n-4",
+            "en-b06-namely-adv-4",
+            "en-b06-rational-adj-4",
+            "en-b06-thesis-n-4"
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": "You have reached the last line of the English chapters of this journal. The writer arrived at a grey port, studied in a library town, sailed along a canal, and ended in a city museum. Along the way, you met a native fisherman, a helpful boatman, and a careful clerk, and you collected many new words. Some were tiny and ordinary; others were formal and rare. Read the closing note slowly, then look back at the pages you have filled. Everything you learned here is kept on your saved journal page, ready to be read again whenever you wish. The journey continues elsewhere, but this page is yours."
 }
