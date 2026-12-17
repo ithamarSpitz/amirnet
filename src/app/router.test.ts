@@ -5,6 +5,7 @@ describe("parseHash", () => {
   it("handles known and unknown hashes", () => {
     expect(parseHash("")).toEqual({ name: "today" });
     expect(parseHash("#journal")).toEqual({ name: "journal" });
+    expect(parseHash("#progress")).toEqual({ name: "progress" });
     expect(parseHash("#play/abc%2F1")).toEqual({ name: "play", taskId: "abc/1" });
     expect(parseHash("#dictionary?q=rail%20way")).toEqual({ name: "dictionary", query: "rail way" });
     expect(parseHash("#signup")).toEqual({ name: "signup" });
@@ -31,6 +32,7 @@ describe("routeToHash", () => {
   const all: Route[] = [
     { name: "today" },
     { name: "journal" },
+    { name: "progress" },
     { name: "dictionary", query: "rail way & co" },
     { name: "dictionary", query: "" },
     { name: "notebook" },

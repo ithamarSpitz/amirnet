@@ -1,0 +1,149 @@
+import { useEffect, useState } from "react";
+import type { SamplePack } from "../content/samplePack";
+import type { LearningStore } from "../data/learningStore";
+import { t } from "../i18n/index.ts";
+import { buildDailyReport } from "../learning/dailyReport.ts";
+import { buildProgress, type Progress as Data } from "../learning/progress.ts";
+
+type Props = {
+  store: LearningStore;
+  pack: SamplePack;
+  fallbackPacks?: SamplePack[];
+};
+
+type Load = { status: "loading" } | { status: "error"; offline: boolean } | { status: "ready"; data: Data };
+
+const NO_FALLBACK: SamplePack[] = [];
+
+export function Progress({ store, pack, fallbackPacks = NO_FALLBACK }: Props) {
+  const [load, setLoad] = useState<Load>({ status: "loading" });
+  const [attempt, setAttempt] = useState(0);
+
+  useEffect(() => {
+    let cancelled = false;
+    setLoad({ status: "loading" });
+    (async () => {
+      const skills = new Map([pack, ...fallbackPacks].flatMap((p) => p.exercises).map((e) => [e.id, e.skill as string]));
+      const [summaries, events, now] = await Promise.all([
+        store.listLearningDays(),
+        store.listEvidenceEvents(),
+        store.serverNow(),
+      ]);
+      const days = await Promise.all(
+        summaries.map(async (s) => {
+          const plan = await store.getPlanBySeq(s.seq);
+          const attempts = await store.listPlanAttempts(s.id);
+          const report = plan
+            ? buildDailyReport({
+                planId: s.id,
+                taskIds: [...plan.tasks].sort((a, b) => a.position - b.position).map((x) => x.taskId),
+                attempts,
+                events,
+                now,
+                skillOf: (id) => skills.get(id) ?? (id.startsWith("gen:") ? "vocabulary" : null),
+              })
+            : null;
+          return { seq: s.seq, localDay: s.localDay, assessed: s.assessedAt !== null, report };
+        }),
+      );
+      return buildProgress({ days, events, now });
+    })().then(
+      (data) => {
+        if (!cancelled) setLoad({ status: "ready", data });
+      },
+      (e: unknown) => {
+        if (!cancelled) setLoad({ status: "error", offline: (e as { code?: string } | null)?.code === "offline" });
+      },
+    );
+    return () => {
+      cancelled = true;
+    };
+  }, [store, pack, fallbackPacks, attempt]);
+
+  if (load.status === "loading") return <p role="status">{t("progress.loading")}</p>;
+  if (load.status === "error") {
+    return (
+      <div role="alert">
+        <p>{load.offline ? t("app.offline") : t("progress.error")}</p>
+        <button type="button" onClick={() => setAttempt((n) => n + 1)}>
+          {t("progress.retry")}
+        </button>
+      </div>
+    );
+  }
+
+  const d = load.data;
+  const lemma = new Map([pack, ...fallbackPacks].flatMap((p) => p.senses).map((s) => [s.id, s.lemma]));
+  const word = (id: string): string => lemma.get(id) ?? id;
+  const words = (ids: string[]): string => (ids.length === 0 ? t("progress.none") : ids.map(word).join(", "));
+  const skillName = (id: string): string => {
+    const label = t(`report.skill.${id}`);
+    return label.startsWith("[[") ? id : label;
+  };
+  const recurring = (list: { id: string; days: number }[], name: (id: string) => string): string =>
+    list.length === 0
+      ? t("progress.none")
+      : list.map((r) => `${name(r.id)} (${r.days} ${t("progress.recurring.days")})`).join(", ");
+
+  return (
+    <section>
+      <h1>{t("progress.title")}</h1>
+      {d.days.length === 0 ? (
+        <p>{t("progress.empty")}</p>
+      ) : (
+        <>
+          <p>
+            {t("progress.completedDays")}: {d.completedDays}
+          </p>
+          <p>
+            {t("progress.studied")}: {d.studied.length}
+          </p>
+          <p>
+            {t("progress.confirmed")}: {d.confirmed.length}
+          </p>
+          <p role="note">{t("progress.confirmedNote")}</p>
+          <p>
+            {t("progress.needReview")}: {words(d.needReview)}
+          </p>
+          <h2>{t("progress.scores")}</h2>
+          {d.trend.length === 0 ? (
+            <p>{t("progress.noScores")}</p>
+          ) : (
+            <ul>
+              {d.trend.map((s) => (
+                <li key={s.seq}>
+                  {t("progress.day")} {s.seq}: {s.correct} {t("progress.of")} {s.total} ({s.percent}%){" "}
+                  <progress value={s.percent} max={100} aria-hidden="true" />
+                </li>
+              ))}
+            </ul>
+          )}
+          {d.improvement !== null && (
+            <p>
+              {t("progress.improvement")}: <span dir="ltr">{d.improvement > 0 ? `+${d.improvement}` : d.improvement}</span>
+            </p>
+          )}
+          <p>
+            {t("progress.recurring.senses")}: {recurring(d.recurring.senses, word)}
+          </p>
+          <p>
+            {t("progress.recurring.skills")}: {recurring(d.recurring.skills, skillName)}
+          </p>
+          <h2>{t("progress.pastDays")}</h2>
+          <ul>
+            {d.days.map((day) => (
+              <li key={day.seq}>
+                <a href={`#report/${day.seq}`}>
+                  {t("progress.day")} {day.seq} ({day.localDay})
+                </a>
+                {!day.assessed && <> {t("progress.notAssessed")}</>}
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+    </section>
+  );
+}
+
+export default Progress;
