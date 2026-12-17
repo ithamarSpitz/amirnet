@@ -1,0 +1,16 @@
+{
+  "assessment.title": "הערכת סוף היום",
+  "assessment.cloze.prompt": "הקלידו באנגלית את המילה החסרה במשפט:",
+  "assessment.gloss.prompt": "איזו מילה באנגלית פירושה למעלה?",
+  "assessment.loading": "מכינים את ההערכה…",
+  "assessment.missing": "אין הערכה ליום הלימוד הזה.",
+  "assessment.early": "ההערכה נפתחת אחרי שמסיימים את כל המשימות של היום.",
+  "assessment.error": "משהו השתבש. נסו שוב.",
+  "assessment.retry": "ניסיון חוזר",
+  "assessment.finishing": "מסיימים ושומרים…",
+  "assessment.elsewhere": "חלק מהשאלות נענו במכשיר אחר ולא נספרו.",
+  "assessment.complete": "ההערכה הושלמה. יום הלימוד הושלם!",
+  "assessment.score": "התוצאה שלכם:",
+  "assessment.of": "מתוך",
+  "assessment.backToday": "חזרה להיום"
+}

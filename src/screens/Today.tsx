@@ -42,7 +42,7 @@ let contentShowsCache: ShowsWord | null = null;
  * lemmas are matched across all packs. Reading more packs than are open only makes the
  * recall placement more cautious.
  */
-function contentShows(): ShowsWord {
+export function contentShows(): ShowsWord {
   if (contentShowsCache) return contentShowsCache;
   const includePending = import.meta.env.VITE_SHOW_PENDING_CONTENT === "true";
   const packs: SamplePack[] = [loadSamplePack()];
@@ -79,7 +79,17 @@ export function Today({ store, senseIds, playable, shows, fatigue, onFatigue }: 
     if (fatigue === null) return;
     let cancelled = false;
     setLoad({ status: "loading" });
-    planCurrent(store, senseIds, playable, shows ?? contentShows()).then(
+    planCurrent(store, senseIds, playable, shows ?? contentShows())
+      .then(async (plan) => {
+        // A finished day with no study work has nothing to assess: it counts as assessed.
+        const done = plan.tasks.length > 0 && plan.tasks.every((x) => x.status === "done");
+        if (done && plan.assessedAt === null && !plan.tasks.some((x) => x.kind === "day_assessment")) {
+          await store.markDayAssessed(plan.id);
+          return (await store.getCurrentPlan()) ?? plan;
+        }
+        return plan;
+      })
+      .then(
       (plan) => {
         if (!cancelled) setLoad({ status: "ready", plan });
       },
@@ -165,6 +175,9 @@ function PlanView({
   const pending = tasks.filter((x) => x.status === "pending");
   const remaining = pending.reduce((sum, x) => sum + x.minutes, 0);
   const next = pending[0];
+  // The assessment is finished only when its task is done and the day is marked assessed.
+  const assessmentOpen =
+    tasks.some((x) => x.kind === "day_assessment") && (next?.kind === "day_assessment" || (!next && load.plan.assessedAt === null));
   return (
     <div>
       <h2>
@@ -179,7 +192,14 @@ function PlanView({
           </li>
         ))}
       </ol>
-      {next ? (
+      {assessmentOpen ? (
+        <>
+          <p>
+            {t("today.remaining")} {remaining}
+          </p>
+          <a href={routeToHash({ name: "assessment" })}>{t("today.assessment.start")}</a>
+        </>
+      ) : next ? (
         <>
           <p>
             {t("today.remaining")} {remaining}

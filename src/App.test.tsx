@@ -437,4 +437,35 @@ describe("App", () => {
       expect(screen.getByTestId("country-england").getAttribute("data-state")).toBe("active"),
     );
   });
+
+  it("goes straight from the last task into the assessment, with no completion message", async () => {
+    const store = createMemoryStore({ now: () => new Date("2027-01-10T10:00:00Z") });
+    await store.saveSettings({ examDate: null, simulationWeekday: 5, reminderTime: "20:00" });
+    await store.savePlan([
+      { id: "learn:remote", kind: "unassigned_new_sense", minutes: 6 },
+      { id: "assess", kind: "day_assessment", minutes: 4 },
+    ]);
+    const seen: string[] = [];
+    const observer = new MutationObserver(() => {
+      const text = document.body.textContent ?? "";
+      if (text.includes(t("play.complete"))) seen.push("done message");
+    });
+    observer.observe(document.body, { childList: true, subtree: true, characterData: true });
+    window.location.hash = "#play/learn%3Aremote";
+    render(<App store={store} />);
+    fireEvent.click(await screen.findByText(t("games.start")));
+    fireEvent.click(await screen.findByText("far away and hard to reach"));
+    fireEvent.click(await screen.findByText(t("games.confidence.knew")));
+    fireEvent.click(await screen.findByText(t("games.continue")));
+    fireEvent.click(await screen.findByText(t("games.start")));
+    fireEvent.change(await screen.findByLabelText(t("games.typed.label")), { target: { value: "remote" } });
+    fireEvent.click(screen.getByText(t("games.typed.submit")));
+    fireEvent.click(await screen.findByText(t("games.confidence.knew")));
+    fireEvent.click(await screen.findByText(t("games.continue")));
+    await screen.findByRole("heading", { name: t("assessment.title") });
+    observer.disconnect();
+    expect(window.location.hash).toBe("#assessment");
+    expect(seen).toEqual([]);
+    expect((await store.getCurrentPlan())!.assessedAt).toBeNull();
+  });
 });

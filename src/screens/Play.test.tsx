@@ -277,3 +277,72 @@ describe("Play same-day recall", () => {
     expect(next.getAttribute("href")).toContain("check%3Aother");
   });
 });
+
+describe("Play before the day's assessment", () => {
+  async function withAssess(tasks: string[]) {
+    const store = createMemoryStore({ now: () => NOW });
+    await store.saveSettings({ examDate: null, simulationWeekday: 5, reminderTime: "20:00" });
+    await store.savePlan([
+      ...tasks.map((id) => ({ id, kind: "unassigned_new_sense" as const, minutes: 6 })),
+      { id: "assess", kind: "day_assessment" as const, minutes: 4 },
+    ]);
+    return store;
+  }
+
+  it("goes straight to the assessment after the last task, never rendering a done message", async () => {
+    const store = await withAssess([TASK]);
+    const onAssessment = vi.fn();
+    const onDone = vi.fn();
+    const seen: string[] = [];
+    const observer = new MutationObserver(() => {
+      if (document.body.textContent?.includes(t("play.complete"))) seen.push("complete");
+    });
+    observer.observe(document.body, { childList: true, subtree: true, characterData: true });
+    render(<Play store={store} pack={pack} taskId={TASK} onDone={onDone} onAssessment={onAssessment} />);
+    await answerChoice();
+    fireEvent.click(await screen.findByText(t("games.continue")));
+    await answerTyped();
+    fireEvent.click(await screen.findByText(t("games.continue")));
+    await waitFor(() => expect(onAssessment).toHaveBeenCalledTimes(1));
+    observer.disconnect();
+    expect(seen).toEqual([]);
+    expect(screen.queryByText(t("play.complete"))).toBeNull();
+    expect(onDone).not.toHaveBeenCalled();
+    expect(await taskStatus(store)).toBe("done");
+    expect((await store.getCurrentPlan())!.tasks.find((x) => x.taskId === "assess")?.status).toBe("pending");
+  });
+
+  it("still shows the completion when another task is pending before the assessment", async () => {
+    const store = await withAssess([TASK, "learn:despite"]);
+    const onAssessment = vi.fn();
+    render(<Play store={store} pack={pack} taskId={TASK} onDone={() => {}} onAssessment={onAssessment} />);
+    await answerChoice();
+    fireEvent.click(await screen.findByText(t("games.continue")));
+    await answerTyped();
+    fireEvent.click(await screen.findByText(t("games.continue")));
+    await screen.findByText(t("play.complete"));
+    expect(onAssessment).not.toHaveBeenCalled();
+  });
+
+  it("never offers the assessment as the next task while a blocked recall is pending", async () => {
+    const store = await withAssess([TASK, "recall:remote"]);
+    const onAssessment = vi.fn();
+    render(<Play store={store} pack={pack} taskId={TASK} onDone={() => {}} onAssessment={onAssessment} />);
+    await answerChoice();
+    fireEvent.click(await screen.findByText(t("games.continue")));
+    await answerTyped();
+    fireEvent.click(await screen.findByText(t("games.continue")));
+    await screen.findByText(t("play.complete"));
+    expect(screen.queryByText(t("games.nextTask"))).toBeNull();
+    expect(onAssessment).not.toHaveBeenCalled();
+  });
+
+  it("records the sentences it shows for the learning day", async () => {
+    const store = await withAssess([TASK]);
+    render(<Play store={store} pack={pack} taskId={TASK} onDone={() => {}} />);
+    await screen.findByText(t("games.start"));
+    const { listShown } = await import("../learning/shownSentences.ts");
+    const plan = (await store.getCurrentPlan())!;
+    await waitFor(() => expect(listShown(plan.id).some((x) => x.includes("What does remote mean here?"))).toBe(true));
+  });
+});

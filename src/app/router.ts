@@ -7,6 +7,7 @@ export type Route =
   | { name: "diagnosis" }
   | { name: "writing" }
   | { name: "play"; taskId: string }
+  | { name: "assessment" }
   | { name: "simulation" }
   | { name: "readiness" }
   | { name: "signup" };
@@ -27,6 +28,7 @@ function parse(hash: string): Route {
     case "simulation":
     case "readiness":
     case "signup":
+    case "assessment":
       return { name: path };
     case "dictionary": {
       const m = /(?:^|&)q=([^&]*)/.exec(search);
@@ -37,6 +39,8 @@ function parse(hash: string): Route {
   }
   if (path.startsWith("play/")) {
     const taskId = decodeURIComponent(path.slice("play/".length));
+    // The day's assessment is not a Play task; its own screen takes over.
+    if (taskId === "assess") return { name: "assessment" };
     return taskId === "" ? TODAY : { name: "play", taskId };
   }
   return TODAY;

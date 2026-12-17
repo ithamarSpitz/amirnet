@@ -1,15 +1,49 @@
-import type { Exercise, TypedExercise } from "../content/exercise";
+import type { ChoiceExercise, Exercise, MatchExercise, TypedExercise } from "../content/exercise";
 import type { Cued } from "../games/templates.tsx";
 import { t } from "../i18n/index.ts";
 
 /** The sense data a generated exercise needs (the pack's sense with its Hebrew gloss). */
 export type GenSense = { id: string; lemma: string; pos: string; gloss: string };
 
+/** A sense with its example sentence, the source of a cloze. */
+export type ClozeSense = GenSense & { example: string };
+
 const GEN_RECALL_SUFFIX = "-gen-recall";
+const GEN_FAMILY = /-gen-(recall|cloze|gloss|match)$/;
 
 /** Generated families are runtime-only; they never count as "seen" for the delayed-check rule. */
 export function isGeneratedFamily(familyId: string): boolean {
-  return familyId.endsWith(GEN_RECALL_SUFFIX);
+  return GEN_FAMILY.test(familyId);
+}
+
+const LICENCE = { source: "generated", licence: "generated", attribution: "generated at run time" };
+
+/** The lemma and the batch recall answers of the same letter count. */
+function acceptedAnswers(sense: GenSense, senseExercises: Exercise[]): string[] {
+  const length = [...sense.lemma].length;
+  const accepted = new Set<string>([sense.lemma]);
+  for (const e of senseExercises) {
+    if (e.kind !== "typed" || e.evidenceType !== "recall" || !e.senseIds.includes(sense.id)) continue;
+    for (const a of e.acceptedAnswers) if ([...a].length === length) accepted.add(a);
+  }
+  return [...accepted];
+}
+
+function escapeRegExp(s: string): string {
+  return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+
+const BLANK = "_____";
+
+/**
+ * The sentence with the lemma (whole word, any case) replaced by a blank; a sentence that
+ * already holds a blank keeps it. null when the sentence has neither.
+ */
+export function blankSentence(sentence: string, lemma: string): string | null {
+  if (/_{2,}/.test(sentence)) return sentence.replace(/_{2,}/g, BLANK);
+  const re = new RegExp(`(^|[^A-Za-z])${escapeRegExp(lemma)}(?![A-Za-z])`, "i");
+  if (!re.test(sentence)) return null;
+  return sentence.replace(re, (_m, pre: string) => `${pre}${BLANK}`);
 }
 
 /**
@@ -19,11 +53,6 @@ export function isGeneratedFamily(familyId: string): boolean {
  */
 export function genRecall(sense: GenSense, senseExercises: Exercise[]): TypedExercise & Cued {
   const length = [...sense.lemma].length;
-  const accepted = new Set<string>([sense.lemma]);
-  for (const e of senseExercises) {
-    if (e.kind !== "typed" || e.evidenceType !== "recall" || !e.senseIds.includes(sense.id)) continue;
-    for (const a of e.acceptedAnswers) if ([...a].length === length) accepted.add(a);
-  }
   const first = [...sense.lemma][0] ?? "";
   const prompt = [
     t("games.recall.prompt"),
@@ -39,11 +68,94 @@ export function genRecall(sense: GenSense, senseExercises: Exercise[]): TypedExe
     evidenceType: "recall",
     skill: "vocabulary",
     template: "word_factory",
-    licence: { source: "generated", licence: "generated", attribution: "generated at run time" },
+    licence: LICENCE,
     kind: "typed",
     prompt,
     promptLang: "he",
     cue: sense.gloss,
-    acceptedAnswers: [...accepted],
+    acceptedAnswers: acceptedAnswers(sense, senseExercises),
+  };
+}
+
+/**
+ * A typed recall from a sentence with the target word blanked (the sense's example unless
+ * another sentence is given), plus part of speech, first letter and letter count. The
+ * sentence is shown left-to-right inside the Hebrew prompt.
+ */
+export function genCloze(
+  sense: ClozeSense,
+  options: { sentence?: string; senseExercises?: Exercise[] } = {},
+): TypedExercise & Cued {
+  const sentence = options.sentence ?? sense.example;
+  const blanked = blankSentence(sentence, sense.lemma) ?? sentence;
+  const length = [...sense.lemma].length;
+  const first = [...sense.lemma][0] ?? "";
+  const prompt = [
+    t("assessment.cloze.prompt"),
+    `\u2066${blanked}\u2069`,
+    `${t("games.recall.pos")} ${sense.pos}.`,
+    `${t("games.recall.first")} "${first}".`,
+    `${t("games.recall.count")} ${length}.`,
+  ].join(" ");
+  return {
+    id: `gen:cloze:${sense.id}`,
+    version: 1,
+    familyId: `${sense.id}-gen-cloze`,
+    senseIds: [sense.id],
+    evidenceType: "recall",
+    skill: "vocabulary",
+    template: "word_factory",
+    licence: LICENCE,
+    kind: "typed",
+    prompt,
+    promptLang: "he",
+    acceptedAnswers: acceptedAnswers(sense, options.senseExercises ?? []),
+  };
+}
+
+/**
+ * "Which English word means <Hebrew gloss>": the target lemma and up to three other lemmas.
+ * The target is listed first; the shell shuffles the displayed order per attempt.
+ */
+export function genGlossChoice(sense: GenSense, others: GenSense[]): ChoiceExercise & Cued {
+  const options = [sense.lemma];
+  for (const o of others) {
+    if (options.length >= 4) break;
+    if (o.id !== sense.id && !options.includes(o.lemma)) options.push(o.lemma);
+  }
+  return {
+    id: `gen:gloss:${sense.id}`,
+    version: 1,
+    familyId: `${sense.id}-gen-gloss`,
+    senseIds: [sense.id],
+    evidenceType: "comprehension",
+    skill: "vocabulary",
+    template: "cafe",
+    licence: LICENCE,
+    kind: "choice",
+    passage: null,
+    prompt: t("assessment.gloss.prompt"),
+    promptLang: "he",
+    cue: sense.gloss,
+    options,
+    correctIndex: 0,
+    evidence: null,
+  };
+}
+
+/** A match of up to four of the senses' lemmas with their Hebrew glosses (shown by the shell). */
+export function genGlossMatch(senses: GenSense[], planId: string): MatchExercise {
+  const picked = senses.slice(0, 4);
+  return {
+    id: `gen:match:${planId}`,
+    version: 1,
+    familyId: `${picked[0]?.id ?? "none"}-gen-match`,
+    senseIds: picked.map((s) => s.id),
+    evidenceType: "comprehension",
+    skill: "vocabulary",
+    template: "suitcase",
+    licence: LICENCE,
+    kind: "match",
+    pairs: picked.map((s) => ({ english: s.lemma, senseId: s.id })),
   };
 }

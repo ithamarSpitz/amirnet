@@ -24,6 +24,9 @@ import type { SimStore } from "./sim/simStore.ts";
 import { t } from "./i18n/index.ts";
 import { Dictionary } from "./screens/Dictionary.tsx";
 import { clearAssessmentSessions } from "./learning/assessmentSession.ts";
+import { startNextLearningDay } from "./learning/planToday.ts";
+import { clearShown } from "./learning/shownSentences.ts";
+import { DayAssessment } from "./screens/DayAssessment.tsx";
 import { Diagnosis } from "./screens/Diagnosis.tsx";
 import { Journal } from "./screens/Journal.tsx";
 import { Notebook } from "./screens/Notebook.tsx";
@@ -33,7 +36,7 @@ import { Simulation } from "./screens/Simulation.tsx";
 import { Setup } from "./screens/Setup.tsx";
 import { SignIn } from "./screens/SignIn.tsx";
 import { SignUp } from "./screens/SignUp.tsx";
-import { Today } from "./screens/Today.tsx";
+import { Today, contentShows } from "./screens/Today.tsx";
 import { Writing } from "./screens/Writing.tsx";
 
 export type AuthProps = {
@@ -43,7 +46,7 @@ export type AuthProps = {
   signUp?: SignUpPort;
 };
 
-const NAV: { name: Exclude<Route["name"], "play" | "signup">; key: string }[] =
+const NAV: { name: Exclude<Route["name"], "play" | "signup" | "assessment">; key: string }[] =
   [
     { name: "today", key: "nav.today" },
     { name: "journal", key: "nav.journal" },
@@ -329,6 +332,10 @@ function SignedIn({
     window.location.hash = "#today";
   }, []);
 
+  const goAssessment = useCallback(() => {
+    window.location.hash = routeToHash({ name: "assessment" });
+  }, []);
+
   let body;
   if (state.status === "loading") {
     body = <p role="status">{t("app.loading")}</p>;
@@ -404,6 +411,22 @@ function SignedIn({
             fallbackPacks={fallbackPacks}
             taskId={route.taskId}
             onDone={goToday}
+            onAssessment={goAssessment}
+          />
+        );
+        break;
+      case "assessment":
+        body = (
+          <DayAssessment
+            store={playStore}
+            pack={pack}
+            fallbackPacks={fallbackPacks}
+            scope={demo ? "demo" : "account"}
+            onDone={goToday}
+            onNextDay={async () => {
+              await startNextLearningDay(store, senseIds, playable, contentShows());
+              goToday();
+            }}
           />
         );
         break;
@@ -532,6 +555,7 @@ export function App({
       onFatigue={setFatigue}
       onSignedOut={() => {
         clearAssessmentSessions();
+        clearShown();
         setFatigue(null);
         setSignedIn(false);
       }}
