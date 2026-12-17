@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import type {
   ChoiceExercise,
   Exercise,
@@ -7,12 +7,15 @@ import type {
   TypedExercise,
 } from "../content/exercise";
 import { t } from "../i18n/index.ts";
+import { shuffledOrder } from "./shuffle.ts";
 
 export type TemplateProps<E extends Exercise = Exercise> = {
   exercise: E;
   disabled: boolean;
   onAnswer(response: Response): void;
   glossFor(senseId: string): string;
+  /** Identifies the attempt; shuffles the displayed option order. Absent: original order. */
+  shuffleSeed?: string;
 };
 
 export function Suitcase({ exercise, disabled, onAnswer, glossFor }: TemplateProps<MatchExercise>) {
@@ -75,15 +78,24 @@ export function Suitcase({ exercise, disabled, onAnswer, glossFor }: TemplatePro
   );
 }
 
-function ChoiceBody({ exercise, disabled, onAnswer }: TemplateProps<ChoiceExercise>) {
+function ChoiceBody({ exercise, disabled, onAnswer, shuffleSeed }: TemplateProps<ChoiceExercise>) {
+  const order = useMemo(
+    () =>
+      shuffleSeed === undefined
+        ? exercise.options.map((_, i) => i)
+        : shuffledOrder(exercise.options.length, shuffleSeed),
+    [exercise.options, shuffleSeed],
+  );
   return (
     <div>
       <p lang="en" dir="ltr">
         {exercise.prompt}
       </p>
       <ul>
-        {exercise.options.map((option, index) => (
-          <li key={option}>
+        {order.map((index) => {
+          const option = exercise.options[index] as string;
+          return (
+          <li key={index}>
             <button
               type="button"
               lang="en"
@@ -94,7 +106,8 @@ function ChoiceBody({ exercise, disabled, onAnswer }: TemplateProps<ChoiceExerci
               {option}
             </button>
           </li>
-        ))}
+          );
+        })}
       </ul>
     </div>
   );

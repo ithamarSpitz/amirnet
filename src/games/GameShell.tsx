@@ -22,6 +22,8 @@ export type GameShellProps = {
   onExit(): void;
   /** Start by saving this already-given answer (resume after a reload); shows retry on failure. */
   resume?: GameResult;
+  /** Identifies the attempt; choice options are shown shuffled by it. Absent: original order. */
+  shuffleSeed?: string;
 };
 
 type Step = "instructions" | "answer" | "confidence" | "saving" | "error" | "feedback";
@@ -40,7 +42,7 @@ function Passage({ text, span }: { text: string; span: { start: number; end: num
 }
 
 export function GameShell(props: GameShellProps) {
-  const { exercise, askConfidence, glossFor, explanations, onResult, onFinish, onExit, resume } = props;
+  const { exercise, askConfidence, glossFor, explanations, onResult, onFinish, onExit, resume, shuffleSeed } = props;
   const [step, setStep] = useState<Step>(resume ? "saving" : "instructions");
   const [hint, setHint] = useState<string | null>(null);
   const [result, setResult] = useState<GameResult | null>(resume ?? null);
@@ -87,7 +89,7 @@ export function GameShell(props: GameShellProps) {
     setHint(glossFor(exercise.senseIds[0] ?? ""));
   }
 
-  const viewProps = { disabled: false, onAnswer, glossFor };
+  const viewProps = { disabled: false, onAnswer, glossFor, shuffleSeed };
   const { template } = exercise;
   let view = <p role="alert">{t("games.unsupported")}</p>;
   if (template === "suitcase" && exercise.kind === "match") view = <Suitcase exercise={exercise} {...viewProps} />;
