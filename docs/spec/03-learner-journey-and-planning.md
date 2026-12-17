@@ -41,10 +41,10 @@ practice-exam data alone.
 - If the learner stops, the remaining plan is saved exactly; next day it is completed
   first, including new words already allocated. Then accumulated reviews, before
   allocating additional new words.
-- Finishing the plan shows a short completion message, not a daily report. Reports are
-  weekly.
-- Extra practice after the plan: only material already allocated/learned, not new
-  mandatory units.
+- (Superseded by DEC-35, items 06, 08 and 09.) Finishing the plan shows a short
+  completion message, not a daily report. Reports are weekly.
+- (Superseded by DEC-35, item 09.) Extra practice after the plan: only material already
+  allocated/learned, not new mandatory units.
 - During a memory wait, additional tasks in the same country may be allocated as part
   of the next plan. **Never unlock a country on time alone.**
 

@@ -161,6 +161,36 @@ Format: decision — one-line rationale. Spec references in brackets.
   field name `pending_cross_provider` stays. Sprint 8 (from S08-T1's Journal fix) and
   the ch-b02/b06 sweep run Claude-only on this basis while Codex, Cursor and agy are
   out. A Codex second-opinion re-sweep of the six ch batches follows after 2026-12-20.
+- **DEC-35 Learner feedback v10 (2026-12-17, spec owner's change request via the
+  operator).** The learner, who also wrote the spec, sent ten items
+  (`amirnet-source/feedback-v10/feedback-v10.md`, outside this repository; her
+  screenshots stay out of the public repository). They are adopted as requirements:
+  01 a variety of creative games (memory, matching, sorting, story missions) in every
+  daily plan, part of the journey theme; 02 the visual design follows the colourful v0.2
+  references and the approved v0.3 prototype (spec v0.11, Appendix C) as the baseline,
+  country colour palettes, illustrated guide, progress displays, desktop and mobile;
+  03 choice options shuffled per attempt, stable within the attempt (also after refresh
+  or resume), graded by option id; 04 a second written recall of each new word later
+  the same day, not immediately after any exposure of the word, in addition to the
+  delayed checks; 05 recurring spelling-error patterns across sessions, treated as
+  hypotheses until repeated, with rule explanations and targeted practice, keeping only
+  non-reconstructive error categories (the retention of original written answers is
+  unchanged); 06 an end-of-day assessment as the last required activity, with fresh
+  items on the day's words and independent written recall; the plan is complete only
+  after it; 07 assessments (the short diagnostic and the end-of-day assessment) save
+  progress and resume at the same question after navigation, refresh or reopening;
+  retry is safe and never double-records or reports a failed save as saved; 08 a daily
+  report right after the assessment, separating same-day results from long-term
+  mastery; 09 after the report, "practise this day again" (new questions, weak areas
+  first) or "start the next learning day" at once; learning days are separate from
+  calendar dates, several may be done in one calendar day, and no required review,
+  memory-check interval or country gate is shortened or skipped. This replaces the
+  rule "extra practice after the plan: only material already allocated, not new
+  mandatory units" and "finishing the plan shows a completion message, not a daily
+  report" (`docs/spec/03-learner-journey-and-planning.md`); 10 a Progress tab with
+  cumulative progress, assessment results, improvement over time, error patterns and
+  past daily reports; Readiness and weekly reports stay. Order of work: 07, 03, the
+  daily flow (04, 06, 08, 09, 10), 05, 01, 02; then Italy.
 
 ## Technology
 
