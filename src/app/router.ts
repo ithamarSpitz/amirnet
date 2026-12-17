@@ -8,6 +8,8 @@ export type Route =
   | { name: "writing" }
   | { name: "play"; taskId: string }
   | { name: "assessment" }
+  | { name: "practice" }
+  | { name: "report"; seq: number | null }
   | { name: "simulation" }
   | { name: "readiness" }
   | { name: "signup" };
@@ -29,13 +31,21 @@ function parse(hash: string): Route {
     case "readiness":
     case "signup":
     case "assessment":
+    case "practice":
       return { name: path };
+    case "report":
+      return { name: "report", seq: null };
     case "dictionary": {
       const m = /(?:^|&)q=([^&]*)/.exec(search);
       return { name: "dictionary", query: m?.[1] === undefined ? "" : decodeURIComponent(m[1]) };
     }
     default:
       break;
+  }
+  if (path.startsWith("report/")) {
+    const raw = path.slice("report/".length);
+    const seq = /^[1-9][0-9]{0,8}$/.test(raw) ? Number(raw) : null;
+    return seq === null ? TODAY : { name: "report", seq };
   }
   if (path.startsWith("play/")) {
     const taskId = decodeURIComponent(path.slice("play/".length));
@@ -62,6 +72,8 @@ export function routeToHash(r: Route): string {
       return r.query === "" ? "#dictionary" : `#dictionary?q=${encodeURIComponent(r.query)}`;
     case "play":
       return `#play/${encodeURIComponent(r.taskId)}`;
+    case "report":
+      return r.seq === null ? "#report" : `#report/${r.seq}`;
     default:
       return `#${r.name}`;
   }

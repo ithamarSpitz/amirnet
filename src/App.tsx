@@ -26,6 +26,7 @@ import { Dictionary } from "./screens/Dictionary.tsx";
 import { clearAssessmentSessions } from "./learning/assessmentSession.ts";
 import { startNextLearningDay } from "./learning/planToday.ts";
 import { clearShown } from "./learning/shownSentences.ts";
+import { DailyReport } from "./screens/DailyReport.tsx";
 import { DayAssessment } from "./screens/DayAssessment.tsx";
 import { Diagnosis } from "./screens/Diagnosis.tsx";
 import { Journal } from "./screens/Journal.tsx";
@@ -46,7 +47,7 @@ export type AuthProps = {
   signUp?: SignUpPort;
 };
 
-const NAV: { name: Exclude<Route["name"], "play" | "signup" | "assessment">; key: string }[] =
+const NAV: { name: Exclude<Route["name"], "play" | "signup" | "assessment" | "practice" | "report">; key: string }[] =
   [
     { name: "today", key: "nav.today" },
     { name: "journal", key: "nav.journal" },
@@ -336,6 +337,10 @@ function SignedIn({
     window.location.hash = routeToHash({ name: "assessment" });
   }, []);
 
+  const goReport = useCallback(() => {
+    window.location.hash = routeToHash({ name: "report", seq: null });
+  }, []);
+
   let body;
   if (state.status === "loading") {
     body = <p role="status">{t("app.loading")}</p>;
@@ -423,10 +428,39 @@ function SignedIn({
             fallbackPacks={fallbackPacks}
             scope={demo ? "demo" : "account"}
             onDone={goToday}
+            onReport={goReport}
+          />
+        );
+        break;
+      case "practice":
+        body = (
+          <DayAssessment
+            key="practice"
+            mode="practice"
+            store={playStore}
+            pack={pack}
+            fallbackPacks={fallbackPacks}
+            scope={demo ? "demo" : "account"}
+            onDone={goReport}
+          />
+        );
+        break;
+      case "report":
+        body = (
+          <DailyReport
+            key={route.seq ?? "current"}
+            store={store}
+            pack={pack}
+            fallbackPacks={fallbackPacks}
+            seq={route.seq}
+            onPractice={() => {
+              window.location.hash = routeToHash({ name: "practice" });
+            }}
             onNextDay={async () => {
               await startNextLearningDay(store, senseIds, playable, contentShows());
               goToday();
             }}
+            onDone={goToday}
           />
         );
         break;

@@ -1,0 +1,186 @@
+// @vitest-environment jsdom
+import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
+import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import { loadSamplePack } from "../content/samplePack.ts";
+import { createMemoryStore } from "../data/memoryStore.ts";
+import type { LearningStore } from "../data/learningStore.ts";
+import App from "../App.tsx";
+import { t } from "../i18n/index.ts";
+import { genCloze } from "../learning/generatedItems.ts";
+import { recordAnswer } from "../learning/attempt.ts";
+import { clearAssessmentSessions, readSession, sessionKey } from "../learning/assessmentSession.ts";
+import { practiceAssessmentId } from "../learning/practiceAgain.ts";
+import { clearShown } from "../learning/shownSentences.ts";
+import { DailyReport } from "./DailyReport.tsx";
+import { DayAssessment } from "./DayAssessment.tsx";
+
+const pack = loadSamplePack();
+const NOW = new Date("2027-01-10T10:00:00Z");
+
+beforeEach(() => {
+  localStorage.clear();
+  clearAssessmentSessions();
+  clearShown();
+  window.location.hash = "";
+});
+afterEach(cleanup);
+
+function exercise(id: string) {
+  return pack.exercises.find((e) => e.id === id)!;
+}
+
+async function answer(store: LearningStore, planId: string, task: string, id: string, response: Parameters<typeof recordAnswer>[1]["response"], phase: "initial" | "practice") {
+  const ex = exercise(id);
+  await recordAnswer(store, {
+    taskId: `${planId}:${task}`,
+    attemptOrdinal: 1,
+    exercise: ex,
+    phase,
+    response,
+    confidence: "knew",
+    aided: false,
+    operationId: crypto.randomUUID(),
+  });
+}
+
+/** An assessed learning day: remote went well, despite had a wrong typed answer. */
+async function assessedDay() {
+  const store = createMemoryStore({ now: () => new Date(NOW) });
+  await store.saveSettings({ examDate: null, simulationWeekday: 5, reminderTime: "20:00" });
+  await store.startLearningDay(0, [
+    { id: "learn:remote", kind: "unassigned_new_sense", minutes: 6 },
+    { id: "learn:despite", kind: "unassigned_new_sense", minutes: 6 },
+    { id: "assess", kind: "day_assessment", minutes: 4 },
+  ]);
+  const plan = (await store.getCurrentPlan())!;
+  await answer(store, plan.id, "learn:remote", "ex-remote-choice", { kind: "choice", index: (exercise("ex-remote-choice") as { correctIndex: number }).correctIndex }, "initial");
+  await answer(store, plan.id, "learn:remote", "ex-remote-t1", { kind: "typed", text: "remote" }, "practice");
+  await answer(store, plan.id, "learn:despite", "ex-despite-choice", { kind: "choice", index: (exercise("ex-despite-choice") as { correctIndex: number }).correctIndex }, "initial");
+  await answer(store, plan.id, "learn:despite", "ex-despite-t1", { kind: "typed", text: "wrong" }, "practice");
+  // The assessment: remote right, despite wrong.
+  for (const [id, text] of [["remote", "remote"], ["despite", "wrong"]] as const) {
+    const sense = pack.senses.find((x) => x.id === id)!;
+    await recordAnswer(store, {
+      taskId: `${plan.id}:assess`,
+      attemptOrdinal: 1,
+      exercise: genCloze(sense),
+      phase: "practice",
+      response: { kind: "typed", text },
+      confidence: "knew",
+      aided: false,
+      operationId: crypto.randomUUID(),
+    });
+  }
+  for (const x of plan.tasks) await store.completeTask(plan.id, x.taskId);
+  await store.markDayAssessed(plan.id);
+  return { store, plan: (await store.getCurrentPlan())! };
+}
+
+describe("DailyReport", () => {
+  it("shows the day's words, same-day results and a not-yet-confirmed long-term status", async () => {
+    const { store } = await assessedDay();
+    render(<DailyReport store={store} pack={pack} seq={null} onPractice={() => {}} onNextDay={async () => {}} onDone={() => {}} />);
+    await screen.findByText(t("report.title"));
+    expect(screen.getByText(/remote, despite/)).toBeTruthy();
+    expect(screen.getByText(t("report.sameDay.heading"))).toBeTruthy();
+    expect(screen.getAllByText(new RegExp(t("report.longTerm.notYet"))).length).toBe(2);
+    expect(screen.getByRole("button", { name: t("report.practice.again") })).toBeTruthy();
+    expect(screen.getByRole("button", { name: t("report.nextDay") })).toBeTruthy();
+  });
+
+  it("says no detail was recorded for a day without attempts", async () => {
+    const store = createMemoryStore({ now: () => new Date(NOW) });
+    await store.saveSettings({ examDate: null, simulationWeekday: 5, reminderTime: "20:00" });
+    await store.startLearningDay(0, [{ id: "learn:remote", kind: "unassigned_new_sense", minutes: 6 }]);
+    const plan = (await store.getCurrentPlan())!;
+    await store.completeTask(plan.id, "learn:remote");
+    await store.markDayAssessed(plan.id);
+    render(<DailyReport store={store} pack={pack} seq={1} onPractice={() => {}} onNextDay={async () => {}} onDone={() => {}} />);
+    await screen.findByText(t("report.noDetail"));
+  });
+
+  it("practise again: a weak-first round that leaves the day, its assessment and assessed_at unchanged", async () => {
+    const { store, plan } = await assessedDay();
+    const before = await store.listPlanAttempts(plan.id);
+    render(<DayAssessment store={store} pack={pack} mode="practice" onDone={() => {}} />);
+    fireEvent.click(await screen.findByText(t("games.start")));
+    const key = sessionKey("account", practiceAssessmentId(plan.id, 1), plan.localDay);
+    await waitFor(() => expect(readSession(key)).not.toBeNull());
+    const order = readSession(key)!.order;
+    // despite was wrong, so it comes first.
+    expect(order[0]).toMatch(/despite/);
+    expect(order.length).toBe(2);
+    for (const id of order) {
+      const ex = readSession(key)!.exercises!.find((e) => e.id === id)!;
+      if (ex.kind === "typed") {
+        fireEvent.change(await screen.findByLabelText(t("games.typed.label")), { target: { value: ex.senseIds[0] } });
+        fireEvent.click(screen.getByText(t("games.typed.submit")));
+      } else {
+        fireEvent.click(await screen.findByRole("button", { name: ex.senseIds[0]! }));
+      }
+      fireEvent.click(await screen.findByText(t("games.confidence.knew")));
+      fireEvent.click(await screen.findByText(t("games.continue")));
+      if (id !== order[order.length - 1]) fireEvent.click(await screen.findByText(t("games.start")));
+    }
+    await waitFor(async () => expect((await store.listPlanAttempts(plan.id)).length).toBe(before.length + 2));
+    const after = await store.listPlanAttempts(plan.id);
+    const added = after.slice(before.length);
+    for (const a of added) {
+      expect(a.phase).toBe("practice");
+      expect(a.taskSlotId.startsWith(`${plan.id}:practice1|`)).toBe(true);
+    }
+    expect(after.slice(0, before.length)).toEqual(before);
+    const now = (await store.getCurrentPlan())!;
+    expect(now.assessedAt).toEqual(plan.assessedAt);
+    expect(now.tasks).toEqual(plan.tasks);
+  });
+
+  it("resumes an open practice round after a refresh instead of starting the next one", async () => {
+    const { store, plan } = await assessedDay();
+    const first = render(<DayAssessment store={store} pack={pack} mode="practice" onDone={() => {}} />);
+    fireEvent.click(await screen.findByText(t("games.start")));
+    const key = sessionKey("account", practiceAssessmentId(plan.id, 1), plan.localDay);
+    await waitFor(() => expect(readSession(key)).not.toBeNull());
+    const order = readSession(key)!.order;
+    first.unmount();
+    render(<DayAssessment store={store} pack={pack} mode="practice" onDone={() => {}} />);
+    await screen.findByText(t("games.start"));
+    expect(readSession(key)!.order).toEqual(order);
+    expect(readSession(sessionKey("account", practiceAssessmentId(plan.id, 2), plan.localDay))).toBeNull();
+  });
+});
+
+describe("report routes in the app", () => {
+  it("starts the next learning day from the report on the same date and opens Today on it", async () => {
+    const { store } = await assessedDay();
+    window.location.hash = "#report";
+    render(<App store={store} />);
+    fireEvent.click(await screen.findByRole("button", { name: t("report.nextDay") }));
+    await screen.findByText(t("today.fatigue.question"));
+    fireEvent.click(screen.getByText(t("today.fatigue.normal")));
+    await waitFor(() => expect(screen.getByText(`${t("today.day")} 2`)).toBeTruthy());
+    expect((await store.getCurrentPlan())!.seq).toBe(2);
+    expect(window.location.hash).toBe("#today");
+  });
+
+  it("shows a past day's report at report/<seq> without the next-day actions", async () => {
+    const { store } = await assessedDay();
+    await store.startLearningDay(1, [{ id: "learn:cancel", kind: "unassigned_new_sense", minutes: 6 }]);
+    window.location.hash = "#report/1";
+    render(<App store={store} />);
+    await screen.findByText(`${t("report.day")} 1`);
+    expect(screen.getByText(/remote, despite/)).toBeTruthy();
+    expect(screen.queryByRole("button", { name: t("report.nextDay") })).toBeNull();
+    expect(screen.queryByRole("button", { name: t("report.practice.again") })).toBeNull();
+  });
+
+  it("links to the report from an assessed day on Today", async () => {
+    const { store } = await assessedDay();
+    window.location.hash = "#today";
+    render(<App store={store} />);
+    fireEvent.click(await screen.findByText(t("today.fatigue.normal")));
+    const link = await screen.findByRole("link", { name: t("today.report") });
+    expect(link.getAttribute("href")).toBe("#report");
+    expect(screen.queryByText(t("today.nextDay"))).toBeNull();
+  });
+});

@@ -188,7 +188,7 @@ describe("Today", () => {
     await screen.findByText(t("today.plan.explain"));
   });
 
-  it("shows the completion message and no link when all tasks are done", async () => {
+  it("shows the completion message and only the report link when all tasks are done", async () => {
     const store = mk();
     const { planToday } = await import("../learning/planToday.ts");
     const plan = await planToday(store, SENSES);
@@ -199,7 +199,8 @@ describe("Today", () => {
     );
     await screen.findByText(t("today.plan.explain"));
     expect(screen.getByText(t("today.complete"))).toBeTruthy();
-    expect(screen.queryByRole("link")).toBeNull();
+    expect(screen.getAllByRole("link").map((l) => l.getAttribute("href"))).toEqual(["#report"]);
+    expect(screen.queryByText(t("today.nextDay"))).toBeNull();
   });
 });
 

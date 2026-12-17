@@ -4,7 +4,7 @@ import {
   type LearningStore,
   type StoredPlan,
 } from "../data/learningStore.ts";
-import { planCurrent, startNextLearningDay, type Playable, type ShowsWord } from "../learning/planToday.ts";
+import { planCurrent, type Playable, type ShowsWord } from "../learning/planToday.ts";
 import { sensesShownBy } from "../learning/taskExercises.ts";
 import { loadCountryPack } from "../content/countryPack.ts";
 import { ROUTE } from "../content/route.ts";
@@ -132,18 +132,6 @@ export function Today({ store, senseIds, playable, shows, fatigue, onFatigue }: 
       <PlanView
         load={load}
         onRetry={() => setAttempt((n) => n + 1)}
-        onNextDay={async () => {
-          setLoad({ status: "loading" });
-          try {
-            const plan = await startNextLearningDay(store, senseIds, playable, shows ?? contentShows());
-            setLoad({ status: "ready", plan });
-          } catch (err: unknown) {
-            setLoad({
-              status: "error",
-              offline: err instanceof StoreError && err.code === "offline",
-            });
-          }
-        }}
       />
     </section>
   );
@@ -152,11 +140,9 @@ export function Today({ store, senseIds, playable, shows, fatigue, onFatigue }: 
 function PlanView({
   load,
   onRetry,
-  onNextDay,
 }: {
   load: Load;
   onRetry(): void;
-  onNextDay(): void;
 }) {
   if (load.status === "loading")
     return <p role="status">{t("today.loading")}</p>;
@@ -211,10 +197,7 @@ function PlanView({
       ) : (
         <>
           <p role="status">{t("today.complete")}</p>
-          {/* Temporary: the report (S10-T4) takes over starting the next learning day. */}
-          <button type="button" onClick={onNextDay}>
-            {t("today.nextDay")}
-          </button>
+          <a href={routeToHash({ name: "report", seq: null })}>{t("today.report")}</a>
         </>
       )}
     </div>
