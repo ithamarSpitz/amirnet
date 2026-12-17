@@ -10,5 +10,6 @@
   "diagnosis.known": "ידעת באופן עצמאי",
   "diagnosis.of": "מתוך",
   "diagnosis.not_measured": "עדיין לא נמדד",
-  "diagnosis.finish": "סיום"
+  "diagnosis.finish": "סיום",
+  "diagnosis.elsewhere": "שאלות שנענו במקום אחר דולגו ולא נספרו בדוח"
 }

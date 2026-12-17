@@ -23,6 +23,7 @@ import { createMemorySimStore } from "./sim/memorySimStore.ts";
 import type { SimStore } from "./sim/simStore.ts";
 import { t } from "./i18n/index.ts";
 import { Dictionary } from "./screens/Dictionary.tsx";
+import { clearAssessmentSessions } from "./learning/assessmentSession.ts";
 import { Diagnosis } from "./screens/Diagnosis.tsx";
 import { Journal } from "./screens/Journal.tsx";
 import { Notebook } from "./screens/Notebook.tsx";
@@ -373,6 +374,7 @@ function SignedIn({
             key={pack.packId}
             store={store}
             pack={pack}
+            scope={demo ? "demo" : "account"}
             onDone={goToday}
           />
         );
@@ -529,6 +531,7 @@ export function App({
       fatigue={fatigue}
       onFatigue={setFatigue}
       onSignedOut={() => {
+        clearAssessmentSessions();
         setFatigue(null);
         setSignedIn(false);
       }}

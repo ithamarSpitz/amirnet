@@ -1,4 +1,4 @@
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { Confidence } from "../core/fsrs";
 import { grade } from "../core/grading.ts";
 import type { Exercise, Response } from "../content/exercise";
@@ -20,6 +20,8 @@ export type GameShellProps = {
   onResult(r: GameResult): Promise<void>;
   onFinish(): void;
   onExit(): void;
+  /** Start by saving this already-given answer (resume after a reload); shows retry on failure. */
+  resume?: GameResult;
 };
 
 type Step = "instructions" | "answer" | "confidence" | "saving" | "error" | "feedback";
@@ -38,14 +40,19 @@ function Passage({ text, span }: { text: string; span: { start: number; end: num
 }
 
 export function GameShell(props: GameShellProps) {
-  const { exercise, askConfidence, glossFor, explanations, onResult, onFinish, onExit } = props;
-  const [step, setStep] = useState<Step>("instructions");
+  const { exercise, askConfidence, glossFor, explanations, onResult, onFinish, onExit, resume } = props;
+  const [step, setStep] = useState<Step>(resume ? "saving" : "instructions");
   const [hint, setHint] = useState<string | null>(null);
-  const [result, setResult] = useState<GameResult | null>(null);
+  const [result, setResult] = useState<GameResult | null>(resume ?? null);
   const aided = useRef(false);
   const pending = useRef<{ response: Response; outcome: "correct" | "incorrect" } | null>(null);
 
+  const inFlight = useRef(false);
+  const resumed = useRef(false);
+
   async function save(r: GameResult) {
+    if (inFlight.current) return;
+    inFlight.current = true;
     setResult(r);
     setStep("saving");
     try {
@@ -53,8 +60,17 @@ export function GameShell(props: GameShellProps) {
       setStep("feedback");
     } catch {
       setStep("error");
+    } finally {
+      inFlight.current = false;
     }
   }
+
+  useEffect(() => {
+    if (resume && !resumed.current) {
+      resumed.current = true;
+      void save(resume);
+    }
+  }, []);
 
   function onAnswer(response: Response) {
     const graded = { response, outcome: grade(exercise, response) };
