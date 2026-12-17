@@ -13,6 +13,11 @@ describe("parseHash", () => {
     expect(parseHash("#readiness")).toEqual({ name: "readiness" });
     expect(parseHash("#assessment")).toEqual({ name: "assessment" });
     expect(parseHash("#play/assess")).toEqual({ name: "assessment" });
+    expect(parseHash("#practice")).toEqual({ name: "practice" });
+    expect(parseHash("#report")).toEqual({ name: "report", seq: null });
+    expect(parseHash("#report/3")).toEqual({ name: "report", seq: 3 });
+    expect(parseHash("#report/0")).toEqual({ name: "today" });
+    expect(parseHash("#report/x")).toEqual({ name: "today" });
     expect(parseHash("#nope")).toEqual({ name: "today" });
   });
   it("falls back to today on malformed input", () => {
@@ -37,6 +42,9 @@ describe("routeToHash", () => {
     { name: "simulation" },
     { name: "readiness" },
     { name: "signup" },
+    { name: "practice" },
+    { name: "report", seq: null },
+    { name: "report", seq: 12 },
   ];
   it("round-trips every route", () => {
     for (const r of all) expect(parseHash(routeToHash(r))).toEqual(r);

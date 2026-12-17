@@ -16,6 +16,13 @@ import {
   type AssessmentSession,
 } from "../learning/assessmentSession.ts";
 import { ASSESSMENT_TASK_ID, buildDayAssessment } from "../learning/dayAssessment.ts";
+import { buildDailyReport } from "../learning/dailyReport.ts";
+import {
+  buildPracticeRound,
+  highestRound,
+  practiceAssessmentId,
+  practiceSlotTask,
+} from "../learning/practiceAgain.ts";
 import { exerciseTexts, listShown } from "../learning/shownSentences.ts";
 
 type Props = {
@@ -24,8 +31,13 @@ type Props = {
   /** Older packs (the sample pack) for words planned before the current pack existed. */
   fallbackPacks?: SamplePack[];
   scope?: AssessmentScope;
+  /** "assessment" (default): the end-of-day assessment; "practice": one more practice round. */
+  mode?: "assessment" | "practice";
+  /** Leaves the screen (Today after the assessment, the report after a practice round). */
   onDone(): void;
-  /** Temporary (until the daily report, S10-T4): start the next learning day. */
+  /** Opens the day's report once the assessment is complete; without it a short summary shows. */
+  onReport?(): void;
+  /** Legacy summary only (no onReport): start the next learning day. */
   onNextDay?(): Promise<void>;
 };
 
@@ -34,7 +46,7 @@ type Load =
   | { status: "missing" }
   | { status: "early" }
   | { status: "error" }
-  | { status: "ready"; plan: StoredPlan; session: AssessmentSession | null; unlocked: boolean };
+  | { status: "ready"; plan: StoredPlan; session: AssessmentSession | null; unlocked: boolean; round: number };
 
 const NO_FALLBACK: SamplePack[] = [];
 
@@ -56,7 +68,8 @@ export function assessmentIdFor(planId: string): string {
   return `day:${planId}`;
 }
 
-export function DayAssessment({ store, pack, fallbackPacks = NO_FALLBACK, scope = "account", onDone, onNextDay }: Props) {
+export function DayAssessment({ store, pack, fallbackPacks = NO_FALLBACK, scope = "account", mode = "assessment", onDone, onReport, onNextDay }: Props) {
+  const practice = mode === "practice";
   const [load, setLoad] = useState<Load>({ status: "loading" });
   const [attempt, setAttempt] = useState(0);
   const [session, setSession] = useState<AssessmentSession | null>(null);
@@ -84,21 +97,41 @@ export function DayAssessment({ store, pack, fallbackPacks = NO_FALLBACK, scope 
     (async () => {
       const plan = await store.getCurrentPlan();
       if (!plan || !plan.tasks.some((x) => x.taskId === ASSESSMENT_TASK_ID)) return { status: "missing" } as const;
+      // A practice round needs a finished assessment; it never changes the day itself.
+      if (practice && plan.assessedAt === null) return { status: "early" } as const;
       // The assessment is always last: while any study task of the day is pending (e.g. a
       // direct #assessment link), build nothing and never finish the day.
-      if (plan.assessedAt === null && plan.tasks.some((x) => x.kind !== "day_assessment" && x.status === "pending")) {
+      if (!practice && plan.assessedAt === null && plan.tasks.some((x) => x.kind !== "day_assessment" && x.status === "pending")) {
         return { status: "early" } as const;
       }
       // Keyed by the learning day's own date, never today's: it resumes after midnight too.
-      const assessmentId = assessmentIdFor(plan.id);
-      const key = sessionKey(scope, assessmentId, plan.localDay);
-      keyRef.current = key;
-      removeStaleSessions(scope, assessmentId, plan.localDay);
       const [attempts, seen, unlocks] = await Promise.all([
         store.listPlanAttempts(plan.id),
         store.listSeenFamilies(),
         store.listUnlocks(),
       ]);
+      const usableSession = (k: string): AssessmentSession | null => {
+        const c = readSession(k);
+        return c !== null && c.exercises !== undefined && (scope !== "demo" || c.page === PAGE_ID) ? c : null;
+      };
+      // A practice round resumes after a refresh: the open round (one with a stored,
+      // unfinished session) wins over starting the next one.
+      let round = 0;
+      if (practice) {
+        const top = highestRound(plan.id, attempts);
+        round = top + 1;
+        for (const c of top === 0 ? [1] : [top + 1, top]) {
+          const open = usableSession(sessionKey(scope, practiceAssessmentId(plan.id, c), plan.localDay));
+          if (open !== null && !open.finished) {
+            round = c;
+            break;
+          }
+        }
+      }
+      const assessmentId = practice ? practiceAssessmentId(plan.id, round) : assessmentIdFor(plan.id);
+      const key = sessionKey(scope, assessmentId, plan.localDay);
+      keyRef.current = key;
+      removeStaleSessions(scope, assessmentId, plan.localDay);
       const first = attempts.reduce<number | null>(
         (m, a) => (m === null || a.submittedAt.getTime() < m ? a.submittedAt.getTime() : m),
         null,
@@ -106,14 +139,67 @@ export function DayAssessment({ store, pack, fallbackPacks = NO_FALLBACK, scope 
       const unlocked = first !== null && unlocks.some((u) => u.unlockedAt.getTime() >= first);
       const cur = readSession(key);
       const usable = cur !== null && cur.exercises !== undefined && (scope !== "demo" || cur.page === PAGE_ID);
-      if (!usable && plan.assessedAt !== null) return { status: "ready", plan, session: null, unlocked } as const;
+      if (!practice && !usable && plan.assessedAt !== null) {
+        return { status: "ready", plan, session: null, unlocked, round } as const;
+      }
+      // A finished practice round is replaced by a new one only when it has no answers left.
+      const reuse = usable && !(practice && cur.finished);
+      const events = practice ? await store.listEvidenceEvents() : [];
+      const now = practice ? await store.serverNow() : new Date(0);
 
       const s = updateSession(key, (existing) => {
-        if (existing !== null && existing.exercises !== undefined && (scope !== "demo" || existing.page === PAGE_ID)) {
-          return existing;
-        }
+        if (reuse && existing !== null) return existing;
         const allExercises = packs.flatMap((p) => p.exercises);
         const byId = new Map(allExercises.map((e) => [e.id, e]));
+        if (practice) {
+          const taskIds = [...plan.tasks].sort((a, b) => a.position - b.position).map((x) => x.taskId);
+          const skills = new Map(allExercises.map((e) => [e.id, e.skill as string]));
+          const report = buildDailyReport({
+            planId: plan.id,
+            taskIds,
+            attempts,
+            events,
+            now,
+            skillOf: (id) => skills.get(id) ?? (id.startsWith("gen:") ? "vocabulary" : null),
+          });
+          // Everything shown today: the day's own record, answered batch exercises, and the
+          // questions of the assessment and of earlier rounds.
+          const earlier = [assessmentIdFor(plan.id), ...Array.from({ length: round - 1 }, (_, i) => practiceAssessmentId(plan.id, i + 1))]
+            .flatMap((id) => readSession(sessionKey(scope, id, plan.localDay))?.exercises ?? [])
+            .flatMap(exerciseTexts);
+          const shown = [
+            ...listShown(plan.id),
+            ...attempts.flatMap((a) => {
+              const ex = byId.get(a.itemId);
+              return ex ? exerciseTexts(ex) : [];
+            }),
+            ...earlier,
+          ];
+          const senses = packs.flatMap((p) => p.senses);
+          const items = buildPracticeRound({
+            report,
+            senses: senses.filter((x, i) => senses.findIndex((y) => y.id === x.id) === i),
+            exercises: allExercises,
+            seen,
+            usedItemIds: attempts.map((a) => a.itemId),
+            shown,
+          });
+          return {
+            v: 1,
+            scope,
+            assessmentId,
+            day: plan.localDay,
+            page: PAGE_ID,
+            order: items.map((e) => e.id),
+            index: 0,
+            operationIds: {},
+            results: {},
+            pending: {},
+            elsewhere: [],
+            finished: items.length === 0,
+            exercises: items,
+          } satisfies AssessmentSession;
+        }
         const own = attempts.filter((a) => !a.taskSlotId.startsWith(`${plan.id}:${ASSESSMENT_TASK_ID}|`));
         const shown = [
           ...listShown(plan.id),
@@ -150,7 +236,7 @@ export function DayAssessment({ store, pack, fallbackPacks = NO_FALLBACK, scope 
       });
       const i = firstOpen(s, 0);
       const next = updateSession(key, (c) => ({ ...(c ?? s), index: i, finished: (c ?? s).finished || allDone(c ?? s) }));
-      return { status: "ready", plan, session: next, unlocked } as const;
+      return { status: "ready", plan, session: next, unlocked, round } as const;
     })().then(
       (l) => {
         if (cancelled) return;
@@ -158,7 +244,7 @@ export function DayAssessment({ store, pack, fallbackPacks = NO_FALLBACK, scope 
           latest.current = l.session;
           setSession(l.session);
           setIndex(l.session?.index ?? 0);
-          setFin(l.plan.assessedAt !== null ? "done" : "idle");
+          setFin(l.plan.assessedAt !== null || practice ? "done" : "idle");
           finalizing.current = false;
         }
         setLoad(l);
@@ -170,7 +256,7 @@ export function DayAssessment({ store, pack, fallbackPacks = NO_FALLBACK, scope 
     return () => {
       cancelled = true;
     };
-  }, [store, pack, fallbackPacks, scope, attempt]);
+  }, [store, pack, fallbackPacks, scope, attempt, practice]);
 
   function mutate(fn: (s: AssessmentSession) => AssessmentSession): AssessmentSession {
     if (!alive.current) return fn(latest.current as AssessmentSession);
@@ -181,6 +267,7 @@ export function DayAssessment({ store, pack, fallbackPacks = NO_FALLBACK, scope 
   }
 
   const planId = load.status === "ready" ? load.plan.id : "";
+  const slotTask = load.status === "ready" && practice ? practiceSlotTask(planId, load.round) : `${planId}:${ASSESSMENT_TASK_ID}`;
   async function finalize() {
     if (finalizing.current || planId === "") return;
     finalizing.current = true;
@@ -197,8 +284,17 @@ export function DayAssessment({ store, pack, fallbackPacks = NO_FALLBACK, scope 
 
   const finished = session?.finished === true;
   useEffect(() => {
-    if (load.status === "ready" && finished && fin === "idle") void finalize();
+    if (!practice && load.status === "ready" && finished && fin === "idle") void finalize();
   }, [load.status, finished, fin]);
+
+  // The report takes over from the summary; a finished practice round returns to it too.
+  const leaving =
+    load.status === "ready" && fin === "done" && (session === null || session.finished) && (practice || !!onReport);
+  useEffect(() => {
+    if (!leaving) return;
+    if (practice) onDone();
+    else onReport?.();
+  }, [leaving]);
 
   if (load.status === "loading") return <p role="status">{t("assessment.loading")}</p>;
   if (load.status === "missing") return <p role="alert">{t("assessment.missing")}</p>;
@@ -222,6 +318,8 @@ export function DayAssessment({ store, pack, fallbackPacks = NO_FALLBACK, scope 
       </div>
     );
   }
+
+  if (leaving) return <p role="status">{t("assessment.finishing")}</p>;
 
   if (session === null || session.finished) {
     if (fin === "error") {
@@ -303,7 +401,7 @@ export function DayAssessment({ store, pack, fallbackPacks = NO_FALLBACK, scope 
     const opId = latest.current?.operationIds[ex.id] ?? operationId;
     try {
       await recordAnswer(store, {
-        taskId: `${planId}:${ASSESSMENT_TASK_ID}`,
+        taskId: slotTask,
         attemptOrdinal: 1,
         exercise: ex,
         // Practice: the assessment never replaces the delayed checks.
@@ -351,14 +449,14 @@ export function DayAssessment({ store, pack, fallbackPacks = NO_FALLBACK, scope 
 
   return (
     <div>
-      <h1>{t("assessment.title")}</h1>
+      <h1>{t(practice ? "report.practice.title" : "assessment.title")}</h1>
       {session.elsewhere.length > 0 && <p role="note">{t("assessment.elsewhere")}</p>}
       <GameShell
         key={ex.id}
         exercise={ex}
         askConfidence
         glossFor={(id) => glosses.get(id) ?? ""}
-        shuffleSeed={attemptSeed(`${planId}:${ASSESSMENT_TASK_ID}`, ex.id, 1, session.day)}
+        shuffleSeed={attemptSeed(slotTask, ex.id, 1, session.day)}
         explanations={null}
         onResult={onResult}
         onFinish={advance}
