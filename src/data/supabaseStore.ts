@@ -6,6 +6,7 @@ import type { UnlockEntry } from "../core/gate";
 import {
   StoreError,
   type LearningStore,
+  type StoredPlan,
   type StoreErrorCode,
 } from "./learningStore";
 
@@ -56,6 +57,25 @@ export function mapError(e: unknown): StoreError {
 }
 
 type Row = Record<string, unknown>;
+
+function toPlan(d: unknown): StoredPlan | null {
+  if (d === null || d === undefined) return null;
+  const p = asRow(d);
+  return {
+    id: String(p.id),
+    seq: Number(p.seq),
+    localDay: String(p.local_day),
+    assessedAt: p.assessed_at === null || p.assessed_at === undefined ? null : toDate(p.assessed_at),
+    tasks: asRows(p.tasks).map((t) => ({
+      taskId: String(t.task_id),
+      position: Number(t.position),
+      kind: t.kind as never,
+      minutes: Number(t.minutes),
+      status: t.status as "pending" | "done",
+      completedAt: t.completed_at === null || t.completed_at === undefined ? null : toDate(t.completed_at),
+    })),
+  };
+}
 
 function toDate(v: unknown): Date {
   const d = v instanceof Date ? new Date(v) : new Date(String(v));
@@ -130,23 +150,50 @@ export function createSupabaseStore(client: DbClient): LearningStore {
         (d) => toSettings(asRow(d)),
       ),
 
-    getPlan: (localDay) =>
-      rpc("get_plan", { p_local_day: localDay }, (d) => {
-        if (d === null || d === undefined) return null;
-        const p = asRow(d);
-        return {
-          id: String(p.id),
-          localDay: String(p.local_day),
-          tasks: asRows(p.tasks).map((t) => ({
-            taskId: String(t.task_id),
-            position: Number(t.position),
-            kind: t.kind as never,
-            minutes: Number(t.minutes),
-            status: t.status as "pending" | "done",
-            completedAt: t.completed_at === null || t.completed_at === undefined ? null : toDate(t.completed_at),
-          })),
-        };
-      }),
+    getPlan: (localDay) => rpc("get_plan", { p_local_day: localDay }, toPlan),
+
+    getCurrentPlan: () => rpc("get_current_plan", undefined, toPlan),
+
+    startLearningDay: (afterSeq, tasks) =>
+      rpc("start_learning_day", { p_after_seq: afterSeq, p_tasks: tasks }, String),
+
+    getPlanBySeq: (seq) => rpc("get_plan_by_seq", { p_seq: seq }, toPlan),
+
+    listLearningDays: () =>
+      rpc("list_learning_days", undefined, (d) =>
+        asRows(d).map((r) => ({
+          seq: Number(r.seq),
+          id: String(r.id),
+          localDay: String(r.local_day),
+          createdAt: toDate(r.created_at),
+          assessedAt: r.assessed_at === null || r.assessed_at === undefined ? null : toDate(r.assessed_at),
+          pending: Number(r.pending),
+          done: Number(r.done),
+        })),
+      ),
+
+    markDayAssessed: (planId) => rpc("mark_day_assessed", { p_plan_id: planId }, () => undefined),
+
+    listPlanAttempts: (planId) =>
+      rpc("list_plan_attempts", { p_plan_id: planId }, (d) =>
+        asRows(d).map((r) => ({
+          taskSlotId: String(r.task_slot_id),
+          itemId: String(r.item_id),
+          familyId: String(r.family_id),
+          senseIds: Array.isArray(r.sense_ids) ? r.sense_ids.map(String) : [],
+          evidenceType: r.evidence_type as "recall" | "comprehension",
+          phase: r.phase as "initial" | "delayed" | "practice",
+          outcome: r.outcome as never,
+          confidence: (r.confidence ?? null) as never,
+          aided: Boolean(r.aided),
+          submittedAt: toDate(r.submitted_at),
+        })),
+      ),
+
+    listSeenFamilies: () =>
+      rpc("list_seen_families", undefined, (d) =>
+        asRows(d).map((r) => ({ senseId: String(r.sense_id), familyId: String(r.family_id) })),
+      ),
 
     savePlan: (tasks) => rpc("save_daily_plan", { p_tasks: tasks }, String),
 

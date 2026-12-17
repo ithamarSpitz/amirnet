@@ -237,3 +237,71 @@ describe("unlocks", () => {
     expect(list).toEqual([{ countryId: "italy", unlockedAt: new Date("2027-01-10T10:00:00Z") }]);
   });
 });
+
+describe("learning days", () => {
+  const tasks = [{ id: "a", kind: "due_review" as const, minutes: 1 }];
+
+  it("numbers days, allows several per date, and is idempotent", async () => {
+    const { store } = setup();
+    expect(await store.getCurrentPlan()).toBeNull();
+    const d1 = await store.startLearningDay(0, tasks);
+    expect(await store.startLearningDay(0, [])).toBe(d1);
+    const d2 = await store.startLearningDay(1, tasks);
+    expect(d2).not.toBe(d1);
+    const cur = await store.getCurrentPlan();
+    expect([cur?.id, cur?.seq, cur?.localDay]).toEqual([d2, 2, "2027-01-10"]);
+    expect((await store.getPlanBySeq(1))?.id).toBe(d1);
+    expect(await store.getPlanBySeq(3)).toBeNull();
+    expect((await store.getPlan("2027-01-10"))?.id).toBe(d2);
+    expect(await store.savePlan([])).toBe(d2);
+    expect((await store.listLearningDays()).map((d) => [d.seq, d.pending, d.done])).toEqual([
+      [1, 1, 0],
+      [2, 1, 0],
+    ]);
+  });
+
+  it("rejects a stale or skipping afterSeq", async () => {
+    const { store } = setup();
+    await store.startLearningDay(0, tasks);
+    expect(await code(store.startLearningDay(2, tasks))).toBe("out_of_order");
+    expect(await code(store.startLearningDay(-1, tasks))).toBe("invalid_input");
+    expect(await code(store.startLearningDay(1, [{ id: "", kind: "due_review", minutes: 1 }]))).toBe(
+      "invalid_tasks",
+    );
+  });
+
+  it("marks a day assessed once", async () => {
+    const { store, set } = setup();
+    const id = await store.startLearningDay(0, tasks);
+    await store.markDayAssessed(id);
+    const first = (await store.getCurrentPlan())!.assessedAt;
+    expect(first).not.toBeNull();
+    set("2027-01-10T12:00:00Z");
+    await store.markDayAssessed(id);
+    expect((await store.getCurrentPlan())!.assessedAt).toEqual(first);
+    expect(await code(store.markDayAssessed(MISSING))).toBe("not_found");
+  });
+
+  it("lists a plan's attempts by slot prefix and seen families in any phase", async () => {
+    const { store } = setup();
+    const p1 = await store.startLearningDay(0, tasks);
+    const p2 = await store.startLearningDay(1, tasks);
+    for (const [slot, phase, fam] of [
+      [`${p1}:a|e1`, "initial", "f1"],
+      [`${p2}:a|e1`, "practice", "f2"],
+    ] as const) {
+      const o = await store.allocateOpportunity({ ...opp, taskSlotId: slot, phase, familyId: fam });
+      await store.submitAttempt(answer(o, crypto.randomUUID()));
+    }
+    expect((await store.listPlanAttempts(p1)).map((a) => a.taskSlotId)).toEqual([`${p1}:a|e1`]);
+    expect((await store.listPlanAttempts(p2)).map((a) => a.phase)).toEqual(["practice"]);
+    expect(await code(store.listPlanAttempts(MISSING))).toBe("not_found");
+    const seen = await store.listSeenFamilies();
+    expect(seen.map((s) => `${s.senseId}/${s.familyId}`).sort()).toEqual([
+      "s1/f1",
+      "s1/f2",
+      "s2/f1",
+      "s2/f2",
+    ]);
+  });
+});

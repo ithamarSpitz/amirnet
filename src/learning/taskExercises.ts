@@ -1,5 +1,5 @@
 import type { Exercise } from "../content/exercise";
-import type { EvidenceEvent } from "../core/mastery";
+import type { SeenFamily } from "../data/learningStore";
 
 export type TaskExercise = { exercise: Exercise; phase: "initial" | "delayed" };
 
@@ -7,7 +7,7 @@ export type TaskExercise = { exercise: Exercise; phase: "initial" | "delayed" };
 export function exercisesForTask(
   taskId: string,
   exercises: Exercise[],
-  events: EvidenceEvent[],
+  seenFamilies: SeenFamily[],
 ): TaskExercise[] {
   if (taskId.startsWith("learn:")) {
     const senseId = taskId.slice("learn:".length);
@@ -25,8 +25,11 @@ export function exercisesForTask(
   }
   if (taskId.startsWith("check:")) {
     const senseId = taskId.slice("check:".length);
-    // A check uses only families the learner has never seen (a hinted answer exposes one too).
-    const seen = new Set(events.filter((e) => e.senseId === senseId).map((e) => e.itemFamilyId));
+    // A check uses only families the learner has never seen, in any phase (a practice
+    // answer or a hinted answer exposes one too).
+    const seen = new Set(
+      seenFamilies.filter((f) => f.senseId === senseId).map((f) => f.familyId),
+    );
     const fresh = exercises.filter((e) => e.senseIds.includes(senseId) && !seen.has(e.familyId));
     const pick = fresh.find((e) => e.evidenceType === "recall") ?? fresh[0];
     return pick ? [{ exercise: pick, phase: "delayed" }] : [];

@@ -41,10 +41,12 @@ export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, onDone 
     setLoad({ status: "loading" });
     (async () => {
       const day = localDay(await store.serverNow());
-      const plan = await store.getPlan(day);
+      const plan = await store.getCurrentPlan();
       const task = plan?.tasks.find((x) => x.taskId === taskId);
       if (!plan || !task) return { status: "missing" } as const;
       const events = await store.listEvidenceEvents();
+      const seen = await store.listSeenFamilies();
+      const planAttempts = await store.listPlanAttempts(plan.id);
       const now = await store.serverNow();
       const none: TaskExercise[] = [];
       // A delayed check is playable only while it is due. Answered already (after a reload,
@@ -77,21 +79,16 @@ export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, onDone 
         if (!due) return { status: "ready", day, planId: plan.id, items: none, source: pack } as const;
       }
       for (const source of [pack, ...fallbackPacks]) {
-        let items = exercisesForTask(taskId, source.exercises, events);
+        let items = exercisesForTask(taskId, source.exercises, seen);
         if (items.length === 0) continue;
-        // After a reload, exercises of a learning task answered today are not offered again:
-        // their first answer stands.
-        if (taskId.startsWith("learn:")) {
-          items = items.filter(
-            (it) =>
-              !events.some(
-                (e) =>
-                  e.phase === "initial" &&
-                  e.itemFamilyId === it.exercise.familyId &&
-                  it.exercise.senseIds.includes(e.senseId) &&
-                  localDay(e.submittedAt) === day,
-              ),
-          );
+        // After a reload, exercises already answered in this plan (any phase) are not offered
+        // again: their first answer stands. A check answered in this plan is complete.
+        const slotPrefix = `${plan.id}:${taskId}|`;
+        const answeredHere = planAttempts.filter((a) => a.taskSlotId.startsWith(slotPrefix));
+        if (taskId.startsWith("check:") && answeredHere.length > 0) items = [];
+        else {
+          const answeredItems = new Set(answeredHere.map((a) => a.itemId));
+          items = items.filter((it) => !answeredItems.has(it.exercise.id));
         }
         return { status: "ready", day, planId: plan.id, items, source } as const;
       }
@@ -166,6 +163,8 @@ export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, onDone 
   }
 
   const { planId, items, day: loadDay } = load;
+  // Slots include the plan, so the same task in two learning days never collides.
+  const slotTask = `${planId}:${taskId}`;
   const current = items[index];
 
   if (current === undefined || finishing !== "idle") {
@@ -205,7 +204,7 @@ export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, onDone 
     }
     try {
       await recordAnswer(store, {
-        taskId,
+        taskId: slotTask,
         attemptOrdinal: 1,
         exercise: current.exercise,
         phase: current.phase,
@@ -232,7 +231,7 @@ export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, onDone 
       exercise={current.exercise}
       askConfidence
       glossFor={(id) => glosses.get(id) ?? ""}
-      shuffleSeed={attemptSeed(taskId, current.exercise.id, 1, loadDay)}
+      shuffleSeed={attemptSeed(slotTask, current.exercise.id, 1, loadDay)}
       explanations={source.explanations[current.exercise.id] ?? null}
       onResult={onResult}
       onFinish={() => setIndex((i) => i + 1)}

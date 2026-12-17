@@ -4,16 +4,15 @@ import {
   type LearningStore,
   type StoredPlan,
 } from "../data/learningStore.ts";
-import type { EvidenceEvent } from "../core/mastery.ts";
-import { planToday } from "../learning/planToday.ts";
+import { planCurrent, startNextLearningDay, type Playable } from "../learning/planToday.ts";
 import { routeToHash } from "../app/router.ts";
 import { t } from "../i18n/index.ts";
 
 type Props = {
   store: LearningStore;
   senseIds: string[];
-  /** Whether a task can be played with the content shown now (see planToday). */
-  playable?: (taskId: string, events: EvidenceEvent[]) => boolean;
+  /** Whether a task can be played with the content shown now (see planCurrent). */
+  playable?: Playable;
   fatigue: string | null;
   onFatigue(id: string): void;
 };
@@ -38,7 +37,7 @@ export function Today({ store, senseIds, playable, fatigue, onFatigue }: Props) 
     if (fatigue === null) return;
     let cancelled = false;
     setLoad({ status: "loading" });
-    planToday(store, senseIds, playable).then(
+    planCurrent(store, senseIds, playable).then(
       (plan) => {
         if (!cancelled) setLoad({ status: "ready", plan });
       },
@@ -78,12 +77,35 @@ export function Today({ store, senseIds, playable, fatigue, onFatigue }: Props) 
           {t("today.fatigue.shown")} {t(chosen.key)}
         </p>
       )}
-      <PlanView load={load} onRetry={() => setAttempt((n) => n + 1)} />
+      <PlanView
+        load={load}
+        onRetry={() => setAttempt((n) => n + 1)}
+        onNextDay={async () => {
+          setLoad({ status: "loading" });
+          try {
+            const plan = await startNextLearningDay(store, senseIds, playable);
+            setLoad({ status: "ready", plan });
+          } catch (err: unknown) {
+            setLoad({
+              status: "error",
+              offline: err instanceof StoreError && err.code === "offline",
+            });
+          }
+        }}
+      />
     </section>
   );
 }
 
-function PlanView({ load, onRetry }: { load: Load; onRetry(): void }) {
+function PlanView({
+  load,
+  onRetry,
+  onNextDay,
+}: {
+  load: Load;
+  onRetry(): void;
+  onNextDay(): void;
+}) {
   if (load.status === "loading")
     return <p role="status">{t("today.loading")}</p>;
   if (load.status === "error") {
@@ -103,6 +125,9 @@ function PlanView({ load, onRetry }: { load: Load; onRetry(): void }) {
   const next = pending[0];
   return (
     <div>
+      <h2>
+        {t("today.day")} {load.plan.seq}
+      </h2>
       <p>{t("today.plan.explain")}</p>
       <ol>
         {tasks.map((x) => (
@@ -122,7 +147,13 @@ function PlanView({ load, onRetry }: { load: Load; onRetry(): void }) {
           </a>
         </>
       ) : (
-        <p role="status">{t("today.complete")}</p>
+        <>
+          <p role="status">{t("today.complete")}</p>
+          {/* Temporary: the report (S10-T4) takes over starting the next learning day. */}
+          <button type="button" onClick={onNextDay}>
+            {t("today.nextDay")}
+          </button>
+        </>
       )}
     </div>
   );

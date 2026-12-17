@@ -152,8 +152,9 @@ describe("Play when another tab answered first", () => {
     render(<Play store={store} pack={pack} taskId={TASK} onDone={() => {}} />);
     await screen.findByText(t("games.start"));
     const first = exercisesForTask(TASK, pack.exercises, [])[0]!;
+    const planId = (await store.getCurrentPlan())!.id;
     await recordAnswer(store, {
-      taskId: TASK,
+      taskId: `${planId}:${TASK}`,
       attemptOrdinal: 1,
       exercise: first.exercise,
       phase: "initial",
@@ -168,5 +169,64 @@ describe("Play when another tab answered first", () => {
       await screen.findByLabelText(t("games.typed.label"));
     });
     expect(screen.queryByText(t("games.continue"))).toBeNull();
+  });
+});
+
+describe("Play across learning days", () => {
+  it("records separate opportunities for the same task in two learning days", async () => {
+    const store = await makeStore();
+    const alloc = vi.spyOn(store, "allocateOpportunity");
+    render(<Play store={store} pack={pack} taskId={TASK} onDone={() => {}} />);
+    await answerChoice();
+    fireEvent.click(await screen.findByText(t("games.continue")));
+    await answerTyped();
+    fireEvent.click(await screen.findByText(t("games.continue")));
+    await screen.findByText(t("play.complete"));
+    cleanup();
+    const day1 = (await store.getCurrentPlan())!;
+    await store.startLearningDay(day1.seq, [{ id: TASK, kind: "unassigned_new_sense", minutes: 6 }]);
+    const day2 = (await store.getCurrentPlan())!;
+    expect(day2.id).not.toBe(day1.id);
+    render(<Play store={store} pack={pack} taskId={TASK} onDone={() => {}} />);
+    await answerChoice();
+    await waitFor(() => expect(alloc).toHaveBeenCalledTimes(3));
+    const slots = alloc.mock.calls.map((c) => c[0].taskSlotId);
+    expect(new Set(slots).size).toBe(3);
+    expect(slots.filter((x) => x.startsWith(`${day1.id}:`))).toHaveLength(2);
+    expect(slots.filter((x) => x.startsWith(`${day2.id}:`))).toHaveLength(1);
+    expect(await store.listPlanAttempts(day1.id)).toHaveLength(2);
+    expect(await store.listPlanAttempts(day2.id)).toHaveLength(1);
+  });
+
+  it("does not offer an exercise again after a reload when its answer was a practice answer", async () => {
+    const store = await makeStore();
+    const plan = (await store.getCurrentPlan())!;
+    const [first] = exercisesForTask(TASK, pack.exercises, []);
+    const ex = first!.exercise;
+    const opportunityId = await store.allocateOpportunity({
+      taskSlotId: `${plan.id}:${TASK}|${ex.id}`,
+      attemptOrdinal: 1,
+      itemId: ex.id,
+      itemVersion: ex.version,
+      evidenceType: ex.evidenceType,
+      phase: "practice",
+      familyId: ex.familyId,
+      senseIds: ex.senseIds,
+    });
+    await store.submitAttempt({
+      opportunityId,
+      operationId: crypto.randomUUID(),
+      outcome: "correct",
+      confidence: null,
+      aided: false,
+    });
+    const alloc = vi.spyOn(store, "allocateOpportunity");
+    render(<Play store={store} pack={pack} taskId={TASK} onDone={() => {}} />);
+    // Only the second exercise (typed) is offered; the practiced one is skipped.
+    await answerTyped();
+    fireEvent.click(await screen.findByText(t("games.continue")));
+    await screen.findByText(t("play.complete"));
+    expect(alloc).toHaveBeenCalledTimes(1);
+    expect(alloc.mock.calls[0]![0].itemId).not.toBe(ex.id);
   });
 });
