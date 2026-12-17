@@ -13,6 +13,7 @@ import {
   type AssessmentScope,
   type AssessmentSession,
 } from "../learning/assessmentSession.ts";
+import { attemptSeed } from "../games/shuffle.ts";
 import { recordAnswer } from "../learning/attempt.ts";
 import {
   DIAGNOSIS_SKILLS,
@@ -260,6 +261,7 @@ export function Diagnosis({ store, pack, scope = "account", onDone }: Props) {
         exercise={ex}
         askConfidence
         glossFor={(id) => glosses.get(id) ?? ""}
+        shuffleSeed={attemptSeed("diagnosis", ex.id, 1, session.day)}
         explanations={pack.explanations[ex.id] ?? null}
         onResult={onResult}
         onFinish={advance}

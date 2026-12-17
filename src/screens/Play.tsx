@@ -6,6 +6,7 @@ import { localDay } from "../core/time.ts";
 import { StoreError, type LearningStore } from "../data/learningStore.ts";
 import { GameShell, type GameResult } from "../games/GameShell.tsx";
 import { t } from "../i18n/index.ts";
+import { attemptSeed } from "../games/shuffle.ts";
 import { finishTask, recordAnswer } from "../learning/attempt.ts";
 import { exercisesForTask, type TaskExercise } from "../learning/taskExercises.ts";
 
@@ -22,7 +23,7 @@ type Load =
   | { status: "loading" }
   | { status: "missing" }
   | { status: "error" }
-  | { status: "ready"; planId: string; items: TaskExercise[]; source: SamplePack };
+  | { status: "ready"; day: string; planId: string; items: TaskExercise[]; source: SamplePack };
 
 const NO_FALLBACK: SamplePack[] = [];
 
@@ -73,7 +74,7 @@ export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, onDone 
           dueAt !== null &&
           now.getTime() >= dueAt.getTime() &&
           !answered;
-        if (!due) return { status: "ready", planId: plan.id, items: none, source: pack } as const;
+        if (!due) return { status: "ready", day, planId: plan.id, items: none, source: pack } as const;
       }
       for (const source of [pack, ...fallbackPacks]) {
         let items = exercisesForTask(taskId, source.exercises, events);
@@ -92,7 +93,7 @@ export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, onDone 
               ),
           );
         }
-        return { status: "ready", planId: plan.id, items, source } as const;
+        return { status: "ready", day, planId: plan.id, items, source } as const;
       }
       return { status: "missing" } as const;
     })().then(
@@ -164,7 +165,7 @@ export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, onDone 
     );
   }
 
-  const { planId, items } = load;
+  const { planId, items, day: loadDay } = load;
   const current = items[index];
 
   if (current === undefined || finishing !== "idle") {
@@ -231,6 +232,7 @@ export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, onDone 
       exercise={current.exercise}
       askConfidence
       glossFor={(id) => glosses.get(id) ?? ""}
+      shuffleSeed={attemptSeed(taskId, current.exercise.id, 1, loadDay)}
       explanations={source.explanations[current.exercise.id] ?? null}
       onResult={onResult}
       onFinish={() => setIndex((i) => i + 1)}

@@ -4,6 +4,7 @@ import { afterEach, describe, expect, it, vi } from "vitest";
 import type { ChoiceExercise, MatchExercise, TypedExercise } from "../content/exercise";
 import { t } from "../i18n/index.ts";
 import { GameShell, type GameResult } from "./GameShell.tsx";
+import { shuffledOrder } from "./shuffle.ts";
 
 afterEach(cleanup);
 
@@ -153,5 +154,51 @@ describe("GameShell", () => {
   it("renders English text as LTR", () => {
     const { container } = setup(cafe);
     expect(container.querySelector('[lang="en"][dir="ltr"]')?.textContent).toBe("Pick brave");
+  });
+});
+
+describe("GameShell shuffled options", () => {
+  const four: ChoiceExercise = {
+    ...cafe, id: "c4", options: ["w0", "w1", "w2", "w3"], correctIndex: 2,
+  };
+  const explanations = ["e0", "e1", "e2", "e3"];
+  const shown = () => screen.getAllByRole("button").map((b) => b.textContent).filter((x) => /^w\d$/.test(x ?? ""));
+
+  function findSeed(): string {
+    for (let i = 0; i < 50; i++) {
+      const seed = `s${i}`;
+      if (shuffledOrder(4, seed).join() !== "0,1,2,3") return seed;
+    }
+    throw new Error("no shuffled seed");
+  }
+
+  it("reports the original index and shows the matching explanation for every option", async () => {
+    const seed = findSeed();
+    for (let k = 0; k < 4; k++) {
+      const { props } = setup(four, { shuffleSeed: seed, explanations });
+      fireEvent.click(screen.getByText(`w${k}`));
+      await waitFor(() => expect(props.onResult).toHaveBeenCalled());
+      const r = props.onResult.mock.calls[0]![0];
+      expect(r.response).toEqual({ kind: "choice", index: k });
+      expect(r.outcome).toBe(k === 2 ? "correct" : "incorrect");
+      await screen.findByText(`e${k}`);
+      cleanup();
+    }
+  });
+
+  it("displays a permuted order, the same on remount", () => {
+    const seed = findSeed();
+    setup(four, { shuffleSeed: seed });
+    const first = shown();
+    expect(first.join()).not.toBe("w0,w1,w2,w3");
+    expect([...first].sort()).toEqual(["w0", "w1", "w2", "w3"]);
+    cleanup();
+    setup(four, { shuffleSeed: seed });
+    expect(shown()).toEqual(first);
+  });
+
+  it("keeps the original order without a seed", () => {
+    setup(four);
+    expect(shown()).toEqual(["w0", "w1", "w2", "w3"]);
   });
 });
