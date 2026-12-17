@@ -1,48 +1,50 @@
 import { buildDailyPlan, type PlanTask } from "../core/planner";
-import { evaluateSense, type EvidenceEvent } from "../core/mastery";
+import { evaluateSense } from "../core/mastery";
 import { isServicePeriod, localDay } from "../core/time";
-import type { LearningStore, StoredPlan } from "../data/learningStore";
+import {
+  StoreError,
+  type LearningStore,
+  type SeenFamily,
+  type StoredPlan,
+  type StoredTask,
+} from "../data/learningStore";
 
 const CHECK_MINUTES = 3;
 const LEARN_MINUTES = 6;
 const SERVICE_REQUEST_MINUTES = 60;
 const POST_SERVICE_REQUEST_MINUTES = 360;
-const HOUR_MS = 3_600_000;
 
-/** The local day before `day`, found by stepping back until the date changes. */
-function previousDay(now: Date, day: string): string {
-  for (let h = 1; h <= 30; h++) {
-    const d = localDay(new Date(now.getTime() - h * HOUR_MS));
-    if (d !== day) return d;
-  }
-  throw new Error("could not find the previous local day");
+/** Says whether a task can be played with the content shown now. */
+export type Playable = (taskId: string, seen: SeenFamily[]) => boolean;
+
+/** Tasks that belong to their own learning day and are never carried forward. */
+const OWN_DAY_KINDS: readonly string[] = ["same_day_recall", "day_assessment"];
+
+function isFinished(plan: StoredPlan): boolean {
+  return plan.tasks.every((t) => t.status === "done");
 }
 
 /**
- * Return today's saved plan, building and saving it first when it does not exist.
- * `playable` says whether a task can be played with the content shown now; a task that
- * cannot (a check with no unseen exercise left) is neither planned nor carried forward,
- * so it never blocks later work.
+ * Build the task list for the next learning day: unfinished tasks first, then due
+ * reviews (real time), then new material. A task that cannot be played (a check with
+ * no unseen exercise left) is neither planned nor carried forward.
  */
-export async function planToday(
+async function buildNextTasks(
   store: LearningStore,
   senseIds: string[],
-  playable: (taskId: string, events: EvidenceEvent[]) => boolean = () => true,
-): Promise<StoredPlan> {
+  playable: Playable,
+  carried: StoredTask[],
+): Promise<{ id: string; kind: PlanTask["kind"]; minutes: number }[]> {
   const now = await store.serverNow();
   const day = localDay(now);
-  const existing = await store.getPlan(day);
-  if (existing) return existing;
-
-  const yesterday = await store.getPlan(previousDay(now, day));
   const tasks: PlanTask[] = [];
   const taken = new Set<string>();
   const events = await store.listEvidenceEvents();
-  if (yesterday) {
-    const pending = yesterday.tasks.filter(
-      (t) => t.status === "pending" && playable(t.taskId, events),
-    );
-    pending.forEach((t) => {
+  const seen = await store.listSeenFamilies();
+
+  carried
+    .filter((t) => t.status === "pending" && !OWN_DAY_KINDS.includes(t.kind) && playable(t.taskId, seen))
+    .forEach((t) => {
       tasks.push({
         id: t.taskId,
         kind: "prior_learner_action",
@@ -52,7 +54,6 @@ export async function planToday(
       });
       taken.add(t.taskId);
     });
-  }
 
   senseIds.forEach((senseId, index) => {
     const evaluation = evaluateSense(
@@ -65,7 +66,7 @@ export async function planToday(
       evaluation.nextCheckEarliest.getTime() <= now.getTime()
     ) {
       const id = `check:${senseId}`;
-      if (taken.has(id) || !playable(id, events)) return;
+      if (taken.has(id) || !playable(id, seen)) return;
       tasks.push({
         id,
         kind: "matured_assigned_check",
@@ -92,8 +93,55 @@ export async function planToday(
     requestedMinutes: isServicePeriod(day) ? SERVICE_REQUEST_MINUTES : POST_SERVICE_REQUEST_MINUTES,
     tasks,
   });
-  await store.savePlan(plan.tasks.map((t) => ({ id: t.id, kind: t.kind, minutes: t.minutes })));
-  const saved = await store.getPlan(day);
+  return plan.tasks.map((t) => ({ id: t.id, kind: t.kind, minutes: t.minutes }));
+}
+
+async function startAfter(
+  store: LearningStore,
+  afterSeq: number,
+  senseIds: string[],
+  playable: Playable,
+  carried: StoredTask[],
+): Promise<StoredPlan> {
+  const tasks = await buildNextTasks(store, senseIds, playable, carried);
+  await store.startLearningDay(afterSeq, tasks);
+  const saved = await store.getPlanBySeq(afterSeq + 1);
   if (!saved) throw new Error("saved plan could not be read back");
   return saved;
+}
+
+/**
+ * Return the current learning day (the plan with the highest seq), creating day 1 when
+ * there is none. On a new calendar day the next learning day starts: with the unfinished
+ * tasks first when the current day is unfinished, or fresh when it is finished.
+ */
+export async function planCurrent(
+  store: LearningStore,
+  senseIds: string[],
+  playable: Playable = () => true,
+): Promise<StoredPlan> {
+  const now = await store.serverNow();
+  const current = await store.getCurrentPlan();
+  if (!current) return startAfter(store, 0, senseIds, playable, []);
+  if (current.localDay === localDay(now)) return current;
+  return startAfter(store, current.seq, senseIds, playable, current.tasks);
+}
+
+/** Alias kept for callers that still use the old name. */
+export const planToday = planCurrent;
+
+/**
+ * Start the next learning day on request, even on the same calendar date. Refuses
+ * (`out_of_order`) while a task of the current day is still pending. Due reviews use
+ * real time, so no interval is shortened.
+ */
+export async function startNextLearningDay(
+  store: LearningStore,
+  senseIds: string[],
+  playable: Playable = () => true,
+): Promise<StoredPlan> {
+  const current = await store.getCurrentPlan();
+  if (!current) return startAfter(store, 0, senseIds, playable, []);
+  if (!isFinished(current)) throw new StoreError("out_of_order", "current learning day is unfinished");
+  return startAfter(store, current.seq, senseIds, playable, []);
 }

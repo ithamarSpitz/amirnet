@@ -3,7 +3,7 @@ import type { Exercise } from "../content/exercise";
 import { createMemoryStore } from "../data/memoryStore";
 import { StoreError, type LearningStore } from "../data/learningStore";
 import { finishTask, recordAnswer } from "./attempt";
-import { planToday } from "./planToday";
+import { planToday, startNextLearningDay } from "./planToday";
 import { exercisesForTask } from "./taskExercises";
 
 const HOUR = 3_600_000;
@@ -83,8 +83,7 @@ describe("planToday", () => {
     advance(25 * HOUR);
     const b = await planToday(store, ["s1"]);
     expect(b.tasks.map((x) => [x.taskId, x.kind])).toEqual([["check:s1", "matured_assigned_check"]]);
-    const events = await store.listEvidenceEvents();
-    const check = exercisesForTask("check:s1", bank, events);
+    const check = exercisesForTask("check:s1", bank, await store.listSeenFamilies());
     expect(check).toHaveLength(1);
     expect(check[0]?.phase).toBe("delayed");
     expect(check[0]?.exercise.familyId).toBe("fam-r2");
@@ -92,8 +91,8 @@ describe("planToday", () => {
 });
 
 describe("planToday with a playable rule", () => {
-  const playable = (taskId: string, events: Parameters<typeof exercisesForTask>[2]) =>
-    exercisesForTask(taskId, bank, events).length > 0;
+  const playable = (taskId: string, seen: Parameters<typeof exercisesForTask>[2]) =>
+    exercisesForTask(taskId, bank, seen).length > 0;
 
   it("does not plan a check with no unseen exercise, nor carry one forward", async () => {
     const { store, advance } = setup();
@@ -106,7 +105,7 @@ describe("planToday with a playable rule", () => {
     expect(b.tasks.map((x) => x.taskId)).toEqual(["check:s1"]);
     // The last unseen family is answered with a hint (mastery ignores it): the check stays
     // due, but nothing unseen is left, so tomorrow neither carries nor plans it.
-    const check = exercisesForTask("check:s1", bank, await store.listEvidenceEvents());
+    const check = exercisesForTask("check:s1", bank, await store.listSeenFamilies());
     await recordAnswer(store, {
       taskId: "check:s1",
       attemptOrdinal: 1,
@@ -222,5 +221,71 @@ describe("planToday carry-over order", () => {
     };
     const next = await planToday(shuffled, senses);
     expect(next.tasks.map((t) => t.taskId)).toEqual(["learn:s1", "learn:s2", "learn:s3"]);
+  });
+});
+
+describe("learning days", () => {
+  it("refuses to start the next learning day while a task is pending", async () => {
+    const { store } = setup();
+    const a = await planToday(store, senses);
+    await finishTask(store, a.id, "learn:s1");
+    await expect(startNextLearningDay(store, senses)).rejects.toMatchObject({ code: "out_of_order" });
+    expect((await store.getCurrentPlan())?.seq).toBe(1);
+  });
+
+  it("starts day 2 on the same date with only checks due by real time", async () => {
+    const { store, advance } = setup();
+    const a = await planToday(store, ["s1", "s2"]);
+    expect(a.seq).toBe(1);
+    const initial = exercisesForTask("learn:s1", bank, []);
+    await answerAll(store, `${a.id}:learn:s1`, "initial", initial.map((x) => x.exercise));
+    await finishTask(store, a.id, "learn:s1");
+    await finishTask(store, a.id, "learn:s2");
+    advance(HOUR);
+    const b = await startNextLearningDay(store, ["s1", "s2"]);
+    expect(b.seq).toBe(2);
+    expect(b.localDay).toBe(a.localDay);
+    expect(b.id).not.toBe(a.id);
+    // s1 was learned an hour ago: no check yet, and s2 is already learned or planned.
+    expect(b.tasks.map((x) => x.taskId)).not.toContain("check:s1");
+    // planCurrent keeps day 2 for the rest of the date.
+    expect((await planToday(store, ["s1", "s2"])).id).toBe(b.id);
+    // Real time later, the check is due in the unfinished day 2 carried forward.
+    advance(25 * HOUR);
+    const c = await planToday(store, ["s1", "s2"]);
+    expect(c.seq).toBe(3);
+    expect(c.tasks.map((x) => x.taskId)).toContain("check:s1");
+  });
+
+  it("limits new material in the next day to the senses it is given", async () => {
+    const { store } = setup();
+    const a = await planToday(store, ["s1"]);
+    await answerAll(store, `${a.id}:learn:s1`, "initial", exercisesForTask("learn:s1", bank, []).map((x) => x.exercise));
+    await finishTask(store, a.id, "learn:s1");
+    const b = await startNextLearningDay(store, ["s1", "s2"]);
+    expect(b.tasks.map((x) => x.taskId)).toEqual(["learn:s2"]);
+  });
+
+  it("starts the next day automatically on a new date when the current one is finished", async () => {
+    const { store, advance } = setup();
+    const a = await planToday(store, ["s1"]);
+    await answerAll(store, `${a.id}:learn:s1`, "initial", exercisesForTask("learn:s1", bank, []).map((x) => x.exercise));
+    await finishTask(store, a.id, "learn:s1");
+    advance(24 * HOUR);
+    const b = await planToday(store, ["s1", "s2"]);
+    expect(b.seq).toBe(2);
+    expect(b.tasks.map((x) => x.taskId)).toEqual(["check:s1", "learn:s2"]);
+  });
+
+  it("never carries same-day recall or assessment tasks", async () => {
+    const { store, advance } = setup();
+    await store.startLearningDay(0, [
+      { id: "learn:s1", kind: "unassigned_new_sense", minutes: 6 },
+      { id: "recall:1", kind: "same_day_recall", minutes: 2 },
+      { id: "assess", kind: "day_assessment", minutes: 5 },
+    ]);
+    advance(24 * HOUR);
+    const b = await planToday(store, ["s1"]);
+    expect(b.tasks.map((x) => x.taskId)).toEqual(["learn:s1"]);
   });
 });

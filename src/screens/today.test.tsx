@@ -61,6 +61,8 @@ describe("task kind labels", () => {
       server_only_pending: true,
       simulation_obligation: true,
       optional_existing_practice: true,
+      same_day_recall: true,
+      day_assessment: true,
     };
     for (const k of Object.keys(kinds)) {
       const label = t(`today.kind.${k}`);

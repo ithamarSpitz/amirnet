@@ -9,7 +9,10 @@ import {
   StoreError,
   type AttemptInput,
   type LearningStore,
+  type LearningDaySummary,
   type OpportunityInput,
+  type PlanAttempt,
+  type SeenFamily,
   type Settings,
   type StoredPlan,
   type StoredTask,
@@ -23,6 +26,8 @@ const PLAN_KINDS: readonly string[] = [
   "unassigned_new_skill",
   "unassigned_new_sense",
   "simulation_obligation",
+  "same_day_recall",
+  "day_assessment",
 ] satisfies TaskKind[];
 const OUTCOMES = ["correct", "incorrect", "uncertain", "pending", "invalid_item", "assisted"];
 const CONFIDENCES = ["knew", "hesitated", "guessed"];
@@ -39,7 +44,14 @@ type Attempt = {
   aided: boolean;
   submittedAt: Date;
 };
-type PlanRecord = { id: string; localDay: string; tasks: StoredTask[] };
+type PlanRecord = {
+  id: string;
+  seq: number;
+  localDay: string;
+  createdAt: Date;
+  assessedAt: Date | null;
+  tasks: StoredTask[];
+};
 
 function bad(message: string): StoreError {
   return new StoreError("invalid_input", message);
@@ -71,7 +83,36 @@ function copyTask(t: StoredTask): StoredTask {
 }
 
 function copyPlan(p: PlanRecord): StoredPlan {
-  return { id: p.id, localDay: p.localDay, tasks: p.tasks.map(copyTask) };
+  return {
+    id: p.id,
+    seq: p.seq,
+    localDay: p.localDay,
+    assessedAt: p.assessedAt ? new Date(p.assessedAt) : null,
+    tasks: p.tasks.map(copyTask),
+  };
+}
+
+type TaskIn = { id: string; kind: string; minutes: number };
+
+function validateTasks(tasks: unknown): asserts tasks is TaskIn[] {
+  if (!Array.isArray(tasks)) throw new StoreError("invalid_tasks");
+  const ids = new Set<string>();
+  for (const t of tasks as TaskIn[]) {
+    const structurallyValid =
+      typeof t === "object" &&
+      t !== null &&
+      typeof t.id === "string" &&
+      t.id.trim() !== "" &&
+      typeof t.kind === "string" &&
+      typeof t.minutes === "number" &&
+      Number.isInteger(t.minutes) &&
+      Math.abs(t.minutes) <= MAX_INT;
+    if (!structurallyValid) throw new StoreError("invalid_tasks");
+    if (!PLAN_KINDS.includes(t.kind) || t.minutes < 0 || ids.has(t.id)) {
+      throw new StoreError("invalid_input");
+    }
+    ids.add(t.id);
+  }
 }
 
 function copySettings(s: Settings): Settings {
@@ -96,6 +137,33 @@ export function createMemoryStore(options: { now: () => Date }): LearningStore {
   const unlocks: UnlockEntry[] = [];
 
   const today = (): string => localDay(now());
+
+  const latestOfDay = (day: string): PlanRecord | null =>
+    plans.reduce<PlanRecord | null>(
+      (best, x) => (x.localDay === day && (!best || x.seq > best.seq) ? x : best),
+      null,
+    );
+
+  function createPlan(tasks: TaskIn[]): PlanRecord {
+    const createdAt = now();
+    const plan: PlanRecord = {
+      id: crypto.randomUUID(),
+      seq: plans.length + 1,
+      localDay: localDay(createdAt),
+      createdAt,
+      assessedAt: null,
+      tasks: tasks.map((t, i) => ({
+        taskId: t.id,
+        position: i + 1,
+        kind: t.kind as StoredTask["kind"],
+        minutes: t.minutes,
+        status: "pending",
+        completedAt: null,
+      })),
+    };
+    plans.push(plan);
+    return plan;
+  }
 
   return {
     async serverNow() {
@@ -133,46 +201,94 @@ export function createMemoryStore(options: { now: () => Date }): LearningStore {
     },
 
     async getPlan(day) {
-      const p = plans.find((x) => x.localDay === day);
+      const p = latestOfDay(day);
       return p ? copyPlan(p) : null;
     },
 
     async savePlan(tasks) {
-      if (!Array.isArray(tasks)) throw new StoreError("invalid_tasks");
-      const ids = new Set<string>();
-      for (const t of tasks) {
-        const structurallyValid =
-          typeof t === "object" &&
-          t !== null &&
-          typeof t.id === "string" &&
-          t.id.trim() !== "" &&
-          typeof t.kind === "string" &&
-          typeof t.minutes === "number" &&
-          Number.isInteger(t.minutes) &&
-          Math.abs(t.minutes) <= MAX_INT;
-        if (!structurallyValid) throw new StoreError("invalid_tasks");
-        if (!PLAN_KINDS.includes(t.kind) || t.minutes < 0 || ids.has(t.id)) {
-          throw new StoreError("invalid_input");
-        }
-        ids.add(t.id);
-      }
+      validateTasks(tasks);
       const day = today();
-      const existing = plans.find((p) => p.localDay === day);
+      const existing = latestOfDay(day);
       if (existing) return existing.id;
-      const plan: PlanRecord = {
-        id: crypto.randomUUID(),
-        localDay: day,
-        tasks: tasks.map((t, i) => ({
-          taskId: t.id,
-          position: i + 1,
-          kind: t.kind,
-          minutes: t.minutes,
-          status: "pending",
-          completedAt: null,
-        })),
-      };
-      plans.push(plan);
-      return plan.id;
+      return createPlan(tasks).id;
+    },
+
+    async getCurrentPlan() {
+      const p = plans.reduce<PlanRecord | null>((best, x) => (!best || x.seq > best.seq ? x : best), null);
+      return p ? copyPlan(p) : null;
+    },
+
+    async startLearningDay(afterSeq, tasks) {
+      validateTasks(tasks);
+      if (!Number.isInteger(afterSeq) || afterSeq < 0) throw bad("afterSeq must be an integer >= 0");
+      const next = plans.find((p) => p.seq === afterSeq + 1);
+      if (next) return next.id;
+      if (plans.length !== afterSeq) throw new StoreError("out_of_order");
+      return createPlan(tasks).id;
+    },
+
+    async getPlanBySeq(seq) {
+      const p = plans.find((x) => x.seq === seq);
+      return p ? copyPlan(p) : null;
+    },
+
+    async listLearningDays(): Promise<LearningDaySummary[]> {
+      return [...plans]
+        .sort((x, y) => x.seq - y.seq)
+        .map((p) => ({
+          seq: p.seq,
+          id: p.id,
+          localDay: p.localDay,
+          createdAt: new Date(p.createdAt),
+          assessedAt: p.assessedAt ? new Date(p.assessedAt) : null,
+          pending: p.tasks.filter((t) => t.status === "pending").length,
+          done: p.tasks.filter((t) => t.status === "done").length,
+        }));
+    },
+
+    async markDayAssessed(planId) {
+      const id = parseUuid(planId);
+      if (id === null) throw bad("planId must be a uuid");
+      const plan = plans.find((p) => p.id === id);
+      if (!plan) throw new StoreError("not_found");
+      if (plan.assessedAt === null) plan.assessedAt = now();
+    },
+
+    async listPlanAttempts(planId): Promise<PlanAttempt[]> {
+      const id = parseUuid(planId);
+      if (id === null) throw bad("planId must be a uuid");
+      if (!plans.some((p) => p.id === id)) throw new StoreError("not_found");
+      const prefix = `${id}:`;
+      const out: PlanAttempt[] = [];
+      for (const a of attempts) {
+        const o = opportunities.find((x) => x.id === a.opportunityId);
+        if (!o || !o.taskSlotId.startsWith(prefix)) continue;
+        out.push({
+          taskSlotId: o.taskSlotId,
+          itemId: o.itemId,
+          familyId: o.familyId,
+          senseIds: [...o.senseIds],
+          evidenceType: o.evidenceType,
+          phase: o.phase,
+          outcome: a.outcome,
+          confidence: a.confidence,
+          aided: a.aided,
+          submittedAt: new Date(a.submittedAt),
+        });
+      }
+      return out;
+    },
+
+    async listSeenFamilies(): Promise<SeenFamily[]> {
+      const seen = new Map<string, SeenFamily>();
+      for (const a of attempts) {
+        const o = opportunities.find((x) => x.id === a.opportunityId);
+        if (!o) continue;
+        for (const senseId of o.senseIds) {
+          seen.set(`${senseId}\u0000${o.familyId}`, { senseId, familyId: o.familyId });
+        }
+      }
+      return [...seen.values()];
     },
 
     async completeTask(planId, taskId) {

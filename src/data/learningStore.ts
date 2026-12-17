@@ -24,9 +24,37 @@ export type StoredTask = {
 
 export type StoredPlan = {
   id: string;
+  /** Learning-day number for this learner: 1, 2, 3... */
+  seq: number;
   localDay: string;
+  assessedAt: Date | null;
   tasks: StoredTask[];
 };
+
+export type LearningDaySummary = {
+  seq: number;
+  id: string;
+  localDay: string;
+  createdAt: Date;
+  assessedAt: Date | null;
+  pending: number;
+  done: number;
+};
+
+export type PlanAttempt = {
+  taskSlotId: string;
+  itemId: string;
+  familyId: string;
+  senseIds: string[];
+  evidenceType: "recall" | "comprehension";
+  phase: "initial" | "delayed" | "practice";
+  outcome: AttemptOutcome;
+  confidence: Confidence | null;
+  aided: boolean;
+  submittedAt: Date;
+};
+
+export type SeenFamily = { senseId: string; familyId: string };
 
 export type OpportunityInput = {
   taskSlotId: string;
@@ -85,6 +113,18 @@ export interface LearningStore {
   }): Promise<Settings>;
   getPlan(localDay: string): Promise<StoredPlan | null>;
   savePlan(tasks: { id: string; kind: TaskKind; minutes: number }[]): Promise<string>;
+  getCurrentPlan(): Promise<StoredPlan | null>;
+  /** Create learning day `afterSeq + 1`; idempotent; `out_of_order` when afterSeq is stale. */
+  startLearningDay(
+    afterSeq: number,
+    tasks: { id: string; kind: TaskKind; minutes: number }[],
+  ): Promise<string>;
+  getPlanBySeq(seq: number): Promise<StoredPlan | null>;
+  listLearningDays(): Promise<LearningDaySummary[]>;
+  markDayAssessed(planId: string): Promise<void>;
+  listPlanAttempts(planId: string): Promise<PlanAttempt[]>;
+  /** Every (sense, family) the learner has an attempt for, in any phase. */
+  listSeenFamilies(): Promise<SeenFamily[]>;
   completeTask(planId: string, taskId: string): Promise<void>;
   allocateOpportunity(o: OpportunityInput): Promise<string>;
   submitAttempt(a: AttemptInput): Promise<{ id: string; submittedAt: Date }>;

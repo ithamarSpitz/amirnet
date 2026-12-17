@@ -9,7 +9,9 @@ export type TaskKind =
   | "unassigned_new_sense"
   | "server_only_pending"
   | "simulation_obligation"
-  | "optional_existing_practice";
+  | "optional_existing_practice"
+  | "same_day_recall"
+  | "day_assessment";
 
 export type PlanTask = {
   id: string;

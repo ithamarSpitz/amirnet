@@ -167,7 +167,9 @@ describe("row mapping", () => {
     const f = fake({
       data: {
         id: "plan-1",
+        seq: 3,
         local_day: "2026-12-12",
+        assessed_at: null,
         tasks: [
           { task_id: "t1", position: 1, kind: "due_review", minutes: 5, status: "done", completed_at: TS },
           { task_id: "t2", position: 2, kind: "unassigned_new_skill", minutes: 10, status: "pending", completed_at: null },
@@ -177,13 +179,43 @@ describe("row mapping", () => {
     const s = createSupabaseStore(f.client);
     expect(await s.getPlan("2026-12-12")).toEqual({
       id: "plan-1",
+      seq: 3,
       localDay: "2026-12-12",
+      assessedAt: null,
       tasks: [
         { taskId: "t1", position: 1, kind: "due_review", minutes: 5, status: "done", completedAt: new Date(TS) },
         { taskId: "t2", position: 2, kind: "unassigned_new_skill", minutes: 10, status: "pending", completedAt: null },
       ],
     });
     expect(f.calls[0]).toEqual({ kind: "rpc", name: "get_plan", args: { p_local_day: "2026-12-12" } });
+  });
+
+  it("learning-day calls map arguments and rows", async () => {
+    const f = fake({ data: "plan-2" });
+    const s = createSupabaseStore(f.client);
+    expect(await s.startLearningDay(1, [{ id: "a", kind: "due_review", minutes: 1 }])).toBe("plan-2");
+    expect(f.calls[0]).toEqual({
+      kind: "rpc",
+      name: "start_learning_day",
+      args: { p_after_seq: 1, p_tasks: [{ id: "a", kind: "due_review", minutes: 1 }] },
+    });
+    const g = fake({ data: [{ sense_id: "s1", family_id: "f1" }] });
+    expect(await createSupabaseStore(g.client).listSeenFamilies()).toEqual([
+      { senseId: "s1", familyId: "f1" },
+    ]);
+    const h = fake({
+      data: [{ seq: 1, id: "p", local_day: "2026-12-12", created_at: TS, assessed_at: TS, pending: 2, done: 1 }],
+    });
+    expect(await createSupabaseStore(h.client).listLearningDays()).toEqual([
+      { seq: 1, id: "p", localDay: "2026-12-12", createdAt: new Date(TS), assessedAt: new Date(TS), pending: 2, done: 1 },
+    ]);
+  });
+
+  it("startLearningDay maps out_of_order", async () => {
+    const f = fake({ data: null, error: { code: "23514", message: "out_of_order" } });
+    await expect(createSupabaseStore(f.client).startLearningDay(0, [])).rejects.toMatchObject({
+      code: "out_of_order",
+    });
   });
 
   it("getPlan returns null for SQL null", async () => {
