@@ -9,6 +9,7 @@ import { GameShell, type GameResult } from "../games/GameShell.tsx";
 import { t } from "../i18n/index.ts";
 import { attemptSeed } from "../games/shuffle.ts";
 import { finishTask, recordAnswer } from "../learning/attempt.ts";
+import { exerciseTexts, recordShown } from "../learning/shownSentences.ts";
 import { exercisesForTask, sensesShownBy, type TaskExercise } from "../learning/taskExercises.ts";
 
 type Props = {
@@ -18,6 +19,8 @@ type Props = {
   fallbackPacks?: SamplePack[];
   taskId: string;
   onDone(): void;
+  /** Finishing the last task before the day's assessment goes straight to it. */
+  onAssessment?(): void;
 };
 
 type Load =
@@ -28,7 +31,7 @@ type Load =
 
 const NO_FALLBACK: SamplePack[] = [];
 
-export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, onDone }: Props) {
+export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, onDone, onAssessment }: Props) {
   const [load, setLoad] = useState<Load>({ status: "loading" });
   const [attempt, setAttempt] = useState(0);
   const [index, setIndex] = useState(0);
@@ -129,6 +132,7 @@ export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, onDone 
     const blocked = (id: string) => shown.some((senseId) => exposes(id, senseId));
     if (!blocked(first.taskId)) return setNextId(null);
     const alt = pending.find((x) => {
+      if (x.kind === "day_assessment") return false;
       if (blocked(x.taskId)) return false;
       const colon = x.taskId.indexOf(":");
       const senseOfTask = x.taskId.slice(colon + 1);
@@ -169,11 +173,26 @@ export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, onDone 
         await store.recordUnlock(pack.countryId);
         setUnlocked(true);
       }
+      // The last task before the day's assessment: no completion message, straight to it.
+      const after = await store.getCurrentPlan();
+      if (after && after.id === planId && onAssessment) {
+        const open = after.tasks.filter((x) => x.status === "pending");
+        if (open.length > 0 && open.every((x) => x.kind === "day_assessment")) {
+          onAssessment();
+          return;
+        }
+      }
       setFinishing("done");
     } catch {
       setFinishing("error");
     }
   }
+
+  const shownExercise = load.status === "ready" ? load.items[index]?.exercise : undefined;
+  const shownPlan = load.status === "ready" ? load.planId : "";
+  useEffect(() => {
+    if (shownExercise) recordShown(shownPlan, exerciseTexts(shownExercise));
+  }, [shownExercise?.id, shownPlan]);
 
   const allAnswered = load.status === "ready" && index >= load.items.length;
   const planIdForEffect = load.status === "ready" ? load.planId : "";

@@ -4,6 +4,7 @@ import {
   fireEvent,
   render,
   screen,
+  waitFor,
   within,
 } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
@@ -146,5 +147,23 @@ describe("Notebook", () => {
   it("shows the empty state", () => {
     render(<Notebook pack={{ ...pack, rules: [] }} store={newStore()} />);
     expect(screen.getByText(t("notebook.empty"))).toBeTruthy();
+  });
+});
+
+describe("Dictionary reports the sentences it shows", () => {
+  it("records the example of every displayed entry for the current learning day", async () => {
+    const { listShown } = await import("../learning/shownSentences.ts");
+    const store = newStore();
+    await store.saveSettings({ examDate: null, simulationWeekday: 5, reminderTime: "20:00" });
+    await store.savePlan([{ id: "learn:remote", kind: "unassigned_new_sense", minutes: 6 }]);
+    const plan = (await store.getCurrentPlan())!;
+    const remote = pack.senses.find((s) => s.id === "remote")!;
+    render(<Dictionary pack={pack} store={store} />);
+    expect(listShown(plan.id)).not.toContain(remote.example);
+    search("remote");
+    await screen.findByText(remote.example);
+    await waitFor(() => expect(listShown(plan.id)).toContain(remote.example));
+    const despite = pack.senses.find((s) => s.id === "despite")!;
+    expect(listShown(plan.id)).not.toContain(despite.example);
   });
 });

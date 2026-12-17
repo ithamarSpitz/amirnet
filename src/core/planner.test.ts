@@ -124,8 +124,8 @@ describe("same-day recall", () => {
   });
 
   it("puts a recall after all other tasks when the plan is short", () => {
-    expect(plan([learn("a", 1)])).toEqual(["learn:a", "recall:a"]);
-    expect(plan([learn("a", 1), learn("b", 2)])).toEqual(["learn:a", "learn:b", "recall:a", "recall:b"]);
+    expect(plan([learn("a", 1)])).toEqual(["learn:a", "recall:a", "assess"]);
+    expect(plan([learn("a", 1), learn("b", 2)])).toEqual(["learn:a", "learn:b", "recall:a", "recall:b", "assess"]);
   });
 
   it("moves a recall past a task that shows its word, plus one more unrelated task", () => {
@@ -137,5 +137,31 @@ describe("same-day recall", () => {
     // Past learn:c (which shows the word) and one more unrelated task, learn:d.
     expect(ids.indexOf("recall:a")).toBeGreaterThanOrEqual(ids.indexOf("learn:d") + 1);
     expect(ids.indexOf("recall:a")).toBeGreaterThan(plain.indexOf("recall:a"));
+  });
+});
+
+describe("day assessment", () => {
+  const p = (tasks: PlanTask[]) =>
+    buildDailyPlan({ ...base, localDay: "2027-01-10", tasks }).tasks;
+
+  it("ends every plan with study work with one assessment, always last", () => {
+    const tasks = p([
+      t("prior_learner_action", 5, { id: "check:x", order: 0 }),
+      t("unassigned_new_sense", 6, { id: "learn:a", order: 1 }),
+    ]);
+    const ids = tasks.map((x) => x.id);
+    expect(ids.filter((i) => i === "assess")).toHaveLength(1);
+    expect(ids.at(-1)).toBe("assess");
+    expect(tasks.at(-1)?.kind).toBe("day_assessment");
+  });
+
+  it("decides by id prefix, so a carried learn task counts", () => {
+    expect(p([t("prior_learner_action", 5, { id: "learn:a" })]).map((x) => x.id)).toContain("assess");
+    expect(p([t("prior_learner_action", 5, { id: "recall:a" })]).map((x) => x.id)).toContain("assess");
+  });
+
+  it("adds none to a plan without learn, recall or check tasks", () => {
+    expect(p([t("due_review", 5, { id: "rev:a" })]).map((x) => x.id)).toEqual(["rev:a"]);
+    expect(p([])).toEqual([]);
   });
 });

@@ -7,6 +7,7 @@ import {
 import type { SamplePack } from "../content/samplePack.ts";
 import type { LearningStore } from "../data/learningStore.ts";
 import { t } from "../i18n/index.ts";
+import { recordShown } from "../learning/shownSentences.ts";
 
 type Props = {
   pack: SamplePack;
@@ -58,6 +59,22 @@ export function Dictionary({ pack, store, initialQuery = "" }: Props) {
             s.lemma.toLowerCase().startsWith(q) ||
             s.gloss.toLowerCase().includes(q),
         );
+
+  // Report what is displayed: the example of every entry shown while a learning day is current.
+  const shownExamples = states === null ? "" : results.map((s) => s.example).join("\n");
+  useEffect(() => {
+    if (shownExamples === "") return;
+    let live = true;
+    void store.getCurrentPlan().then(
+      (plan) => {
+        if (live && plan) recordShown(plan.id, shownExamples.split("\n"));
+      },
+      () => {},
+    );
+    return () => {
+      live = false;
+    };
+  }, [shownExamples, store]);
 
   return (
     <section>

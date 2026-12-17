@@ -23,8 +23,18 @@ export type ShowsWord = (taskId: string) => string[];
 /** Tasks that belong to their own learning day and are never carried forward. */
 const OWN_DAY_KINDS: readonly string[] = ["same_day_recall", "day_assessment"];
 
+/** Finished means every task is done and the day's assessment has been marked. */
 function isFinished(plan: StoredPlan): boolean {
-  return plan.tasks.every((t) => t.status === "done");
+  return plan.tasks.every((t) => t.status === "done") && plan.assessedAt !== null;
+}
+
+/** True when every study task is done but the day's assessment is not yet marked. */
+function hasOpenAssessment(plan: StoredPlan): boolean {
+  return (
+    plan.assessedAt === null &&
+    plan.tasks.some((t) => t.kind === "day_assessment") &&
+    plan.tasks.filter((t) => t.kind !== "day_assessment").every((t) => t.status === "done")
+  );
 }
 
 /**
@@ -131,6 +141,9 @@ export async function planCurrent(
   const current = await store.getCurrentPlan();
   if (!current) return startAfter(store, 0, senseIds, playable, [], shows);
   if (current.localDay === localDay(now)) return current;
+  // A day whose study tasks are done but whose assessment is open stays current across
+  // midnight: the assessment (session `day:<planId>`) must be finished first.
+  if (hasOpenAssessment(current)) return current;
   return startAfter(store, current.seq, senseIds, playable, current.tasks, shows);
 }
 

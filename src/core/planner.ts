@@ -42,6 +42,8 @@ export type DailyPlan = {
 };
 
 const RECALL_MINUTES = 2;
+const ASSESSMENT_MINUTES = 4;
+export const ASSESSMENT_ID = "assess";
 const MIN_GAP = 2;
 
 function involvesSense(id: string, senseId: string): boolean {
@@ -207,9 +209,22 @@ export function buildDailyPlan(input: DailyPlanInput): DailyPlan {
 
   const shows = input.shows ?? (() => []);
   const withRecalls = withSameDayRecalls(planned, shows);
+  // Every learning day with learn, recall or check work ends with one assessment, always last.
+  const hasStudy = withRecalls.some((t) => /^(learn|recall|check):/.test(t.id));
+  const hasAssessment = withRecalls.some((t) => t.kind === "day_assessment");
+  if (hasStudy && !hasAssessment) {
+    withRecalls.push({
+      id: ASSESSMENT_ID,
+      kind: "day_assessment",
+      minutes: ASSESSMENT_MINUTES,
+      dueAt: null,
+      order: Number.MAX_SAFE_INTEGER,
+    });
+  }
 
   let counted = 0;
   for (const t of withRecalls) {
+    if (t.kind === "day_assessment") continue;
     if (service && t.kind === "simulation_obligation") continue;
     counted += t.minutes;
   }

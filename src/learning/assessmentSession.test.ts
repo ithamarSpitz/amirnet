@@ -78,4 +78,16 @@ describe("assessmentSession", () => {
     clearAssessmentSessions();
     expect(readSession(key)).toBeNull();
   });
+
+  it("never removes the session of a learning day's assessment as stale", () => {
+    const id = "day:6c1f0f7e-0000-4000-8000-000000000001";
+    const key = sessionKey("account", id, "2026-12-10");
+    updateSession(key, () => ({ ...make("2026-12-10"), assessmentId: id }));
+    removeStaleSessions("account", id, "2026-12-12");
+    expect(readSession(key)).not.toBeNull();
+    const other = sessionKey("account", "diagnosis", "2026-12-10");
+    updateSession(other, () => make("2026-12-10"));
+    removeStaleSessions("account", "diagnosis", "2026-12-12");
+    expect(readSession(other)).toBeNull();
+  });
 });

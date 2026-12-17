@@ -193,6 +193,7 @@ describe("Today", () => {
     const { planToday } = await import("../learning/planToday.ts");
     const plan = await planToday(store, SENSES);
     for (const x of plan.tasks) await store.completeTask(plan.id, x.taskId);
+    await store.markDayAssessed(plan.id);
     render(
       <Today store={store} senseIds={SENSES} fatigue="normal" onFatigue={vi.fn()} />,
     );
@@ -233,5 +234,46 @@ describe("Today same-day recall placement", () => {
       }
     }
     expect(ids.indexOf("recall:remote")).toBeGreaterThan(ids.indexOf("learn:cancel") + 1);
+  });
+});
+
+describe("Today and the day's assessment", () => {
+  async function studied() {
+    const store = mk();
+    const { planToday } = await import("../learning/planToday.ts");
+    const plan = await planToday(store, SENSES);
+    return { store, plan };
+  }
+
+  it("shows the assessment as the remaining task until it is done", async () => {
+    const { store, plan } = await studied();
+    for (const x of plan.tasks) if (x.taskId !== "assess") await store.completeTask(plan.id, x.taskId);
+    render(<Today store={store} senseIds={SENSES} fatigue="normal" onFatigue={vi.fn()} />);
+    await screen.findByText(t("today.plan.explain"));
+    const link = screen.getByRole("link", { name: t("today.assessment.start") });
+    expect(link.getAttribute("href")).toBe("#assessment");
+    expect(screen.queryByText(t("today.complete"))).toBeNull();
+    expect(screen.queryByText(t("today.nextDay"))).toBeNull();
+    expect(plan.tasks.at(-1)?.taskId).toBe("assess");
+  });
+
+  it("keeps offering the assessment when its task is done but the day is not marked", async () => {
+    const { store, plan } = await studied();
+    for (const x of plan.tasks) await store.completeTask(plan.id, x.taskId);
+    render(<Today store={store} senseIds={SENSES} fatigue="normal" onFatigue={vi.fn()} />);
+    await screen.findByText(t("today.plan.explain"));
+    expect(screen.getByRole("link", { name: t("today.assessment.start") })).toBeTruthy();
+    expect(screen.queryByText(t("today.complete"))).toBeNull();
+  });
+
+  it("marks a finished day with no assessment task as assessed", async () => {
+    const store = mk();
+    await store.saveSettings({ examDate: null, simulationWeekday: 5, reminderTime: "20:00" });
+    await store.startLearningDay(0, [{ id: "rev:x", kind: "due_review", minutes: 3 }]);
+    const plan = (await store.getCurrentPlan())!;
+    await store.completeTask(plan.id, "rev:x");
+    render(<Today store={store} senseIds={[]} fatigue="normal" onFatigue={vi.fn()} />);
+    await screen.findByText(t("today.complete"));
+    expect((await store.getCurrentPlan())!.assessedAt).not.toBeNull();
   });
 });

@@ -2,7 +2,7 @@
 // assessment later). One localStorage key per (scope, assessmentId, localDay). Broken or
 // missing storage falls back to memory and never throws to the UI.
 
-import type { Response } from "../content/exercise";
+import type { Exercise, Response } from "../content/exercise";
 import type { Confidence } from "../core/fsrs";
 import type { DiagnosisResult } from "./diagnosis.ts";
 
@@ -30,6 +30,11 @@ export type AssessmentSession = {
   /** Questions answered in another tab or device: skipped, not counted. */
   elsewhere: string[];
   finished: boolean;
+  /**
+   * The questions themselves, for assessments built at run time (the end-of-day one): a
+   * resumed session shows exactly what was first built, whatever has been shown since.
+   */
+  exercises?: Exercise[];
 };
 
 const PREFIX = "amirnet.assessment.";
@@ -145,8 +150,16 @@ export function updateSession(
   return next;
 }
 
-/** Remove sessions of this scope and assessment from days before `day`. */
+/** End-of-day assessments are `day:<planId>`; they belong to a learning day, not a calendar day. */
+export const DAY_ASSESSMENT_PREFIX = "day:";
+
+/**
+ * Remove sessions of this scope and assessment from days before `day`. The session of a
+ * learning day's assessment is never stale while that day is not assessed, so it is never
+ * removed here (it resumes after midnight too).
+ */
 export function removeStaleSessions(scope: AssessmentScope, assessmentId: string, day: string): void {
+  if (assessmentId.startsWith(DAY_ASSESSMENT_PREFIX)) return;
   const prefix = `${PREFIX}${scope}.${assessmentId}.`;
   for (const k of rawKeys()) {
     if (k.startsWith(prefix) && k.slice(prefix.length) < day) rawRemove(k);

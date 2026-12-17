@@ -1,7 +1,14 @@
 import { describe, expect, it } from "vitest";
 import { loadSamplePack } from "../content/samplePack.ts";
 import { grade } from "../core/grading.ts";
-import { genRecall, isGeneratedFamily } from "./generatedItems.ts";
+import {
+  blankSentence,
+  genCloze,
+  genGlossChoice,
+  genGlossMatch,
+  genRecall,
+  isGeneratedFamily,
+} from "./generatedItems.ts";
 import { exercisesForTask } from "./taskExercises.ts";
 
 const pack = loadSamplePack();
@@ -61,5 +68,48 @@ describe("genRecall", () => {
     const items = exercisesForTask(`recall:${sense.id}`, pack.exercises, [], pack.senses);
     expect(items.map((i) => [i.exercise.id, i.phase])).toEqual([[ex.id, "initial"]]);
     expect(exercisesForTask("recall:nope", pack.exercises, [], pack.senses)).toEqual([]);
+  });
+});
+
+describe("assessment items", () => {
+  it("builds a cloze with the target blanked and the recall hints", () => {
+    const ex = genCloze(sense);
+    expect(ex.id).toBe(`gen:cloze:${sense.id}`);
+    expect(ex.familyId).toBe(`${sense.id}-gen-cloze`);
+    expect(ex.kind).toBe("typed");
+    expect(ex.evidenceType).toBe("recall");
+    expect(ex.prompt).toContain(sense.pos);
+    expect(ex.prompt).toContain(`"${sense.lemma[0]}"`);
+    expect(ex.prompt).toContain(String(sense.lemma.length));
+    expect(ex.prompt).toContain("_____");
+    expect(ex.prompt.toLowerCase()).not.toContain(sense.example.toLowerCase());
+    expect(grade(ex, { kind: "typed", text: sense.lemma })).toBe("correct");
+    expect(isGeneratedFamily(ex.familyId)).toBe(true);
+  });
+
+  it("blanks whole words only", () => {
+    expect(blankSentence("Remotely remote.", "remote")).toBe("Remotely _____.");
+    expect(blankSentence("Nothing here.", "remote")).toBeNull();
+    expect(blankSentence("The ___ valley", "remote")).toBe("The _____ valley");
+  });
+
+  it("builds a gloss choice with the lemma and up to three others", () => {
+    const others = pack.senses.slice(1);
+    const ex = genGlossChoice(sense, others);
+    expect(ex.id).toBe(`gen:gloss:${sense.id}`);
+    expect(ex.familyId).toBe(`${sense.id}-gen-gloss`);
+    expect(ex.cue).toBe(sense.gloss);
+    expect(ex.options).toHaveLength(4);
+    expect(ex.options[ex.correctIndex]).toBe(sense.lemma);
+    expect(new Set(ex.options).size).toBe(4);
+  });
+
+  it("builds a match of at most four pairs", () => {
+    const ex = genGlossMatch(pack.senses, "plan-9");
+    expect(ex.id).toBe("gen:match:plan-9");
+    expect(ex.familyId).toBe(`${pack.senses[0]!.id}-gen-match`);
+    expect(ex.template).toBe("suitcase");
+    expect(ex.pairs).toHaveLength(4);
+    expect(ex.senseIds).toEqual(ex.pairs.map((p) => p.senseId));
   });
 });

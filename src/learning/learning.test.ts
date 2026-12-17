@@ -75,6 +75,7 @@ describe("planToday", () => {
       "recall:s1",
       "recall:s2",
       "recall:s3",
+      "assess",
     ]);
     const b = await planToday(store, senses);
     expect(b).toEqual(a);
@@ -87,8 +88,8 @@ describe("planToday", () => {
     advance(24 * HOUR);
     const b = await planToday(store, senses);
     expect(b.id).not.toBe(a.id);
-    expect(b.tasks.map((x) => x.taskId)).toEqual(["learn:s1", "learn:s3", "recall:s1", "recall:s3"]);
-    expect(b.tasks.filter((x) => x.kind !== "same_day_recall").every((x) => x.kind === "prior_learner_action")).toBe(true);
+    expect(b.tasks.map((x) => x.taskId)).toEqual(["learn:s1", "learn:s3", "recall:s1", "recall:s3", "assess"]);
+    expect(b.tasks.filter((x) => x.kind !== "same_day_recall" && x.kind !== "day_assessment").every((x) => x.kind === "prior_learner_action")).toBe(true);
   });
 
   it("plans a check after initial evidence and 25 hours", async () => {
@@ -97,9 +98,14 @@ describe("planToday", () => {
     await learnWithRecall(store, a.id, "s1");
     await finishTask(store, a.id, "learn:s1");
     await finishTask(store, a.id, "recall:s1");
+    await finishTask(store, a.id, "assess");
+    await store.markDayAssessed(a.id);
     advance(25 * HOUR);
     const b = await planToday(store, ["s1"]);
-    expect(b.tasks.map((x) => [x.taskId, x.kind])).toEqual([["check:s1", "matured_assigned_check"]]);
+    expect(b.tasks.map((x) => [x.taskId, x.kind])).toEqual([
+      ["check:s1", "matured_assigned_check"],
+      ["assess", "day_assessment"],
+    ]);
     const check = exercisesForTask("check:s1", bank, await store.listSeenFamilies());
     expect(check).toHaveLength(1);
     expect(check[0]?.phase).toBe("delayed");
@@ -117,9 +123,11 @@ describe("planToday with a playable rule", () => {
     await learnWithRecall(store, a.id, "s1");
     await finishTask(store, a.id, "learn:s1");
     await finishTask(store, a.id, "recall:s1");
+    await finishTask(store, a.id, "assess");
+    await store.markDayAssessed(a.id);
     advance(25 * HOUR);
     const b = await planToday(store, ["s1"], playable);
-    expect(b.tasks.map((x) => x.taskId)).toEqual(["check:s1"]);
+    expect(b.tasks.map((x) => x.taskId)).toEqual(["check:s1", "assess"]);
     // The last unseen family is answered with a hint (mastery ignores it): the check stays
     // due, but nothing unseen is left, so tomorrow neither carries nor plans it.
     const check = exercisesForTask("check:s1", bank, await store.listSeenFamilies());
@@ -244,6 +252,7 @@ describe("planToday carry-over order", () => {
       "recall:s1",
       "recall:s2",
       "recall:s3",
+      "assess",
     ]);
   });
 });
@@ -257,6 +266,16 @@ describe("learning days", () => {
     expect((await store.getCurrentPlan())?.seq).toBe(1);
   });
 
+  it("refuses the next learning day until the assessment is marked", async () => {
+    const { store } = setup();
+    const a = await planToday(store, ["s1"]);
+    for (const x of a.tasks) await finishTask(store, a.id, x.taskId);
+    expect((await store.getCurrentPlan())?.assessedAt).toBeNull();
+    await expect(startNextLearningDay(store, ["s1"])).rejects.toMatchObject({ code: "out_of_order" });
+    await store.markDayAssessed(a.id);
+    expect((await startNextLearningDay(store, ["s1"])).seq).toBe(2);
+  });
+
   it("starts day 2 on the same date with only checks due by real time", async () => {
     const { store, advance } = setup();
     const a = await planToday(store, ["s1", "s2"]);
@@ -266,6 +285,8 @@ describe("learning days", () => {
     await finishTask(store, a.id, "learn:s2");
     await finishTask(store, a.id, "recall:s1");
     await finishTask(store, a.id, "recall:s2");
+    await finishTask(store, a.id, "assess");
+    await store.markDayAssessed(a.id);
     advance(HOUR);
     const b = await startNextLearningDay(store, ["s1", "s2"]);
     expect(b.seq).toBe(2);
@@ -288,8 +309,10 @@ describe("learning days", () => {
     await learnWithRecall(store, a.id, "s1");
     await finishTask(store, a.id, "learn:s1");
     await finishTask(store, a.id, "recall:s1");
+    await finishTask(store, a.id, "assess");
+    await store.markDayAssessed(a.id);
     const b = await startNextLearningDay(store, ["s1", "s2"]);
-    expect(b.tasks.map((x) => x.taskId)).toEqual(["learn:s2", "recall:s2"]);
+    expect(b.tasks.map((x) => x.taskId)).toEqual(["learn:s2", "recall:s2", "assess"]);
   });
 
   it("starts the next day automatically on a new date when the current one is finished", async () => {
@@ -298,10 +321,28 @@ describe("learning days", () => {
     await learnWithRecall(store, a.id, "s1");
     await finishTask(store, a.id, "learn:s1");
     await finishTask(store, a.id, "recall:s1");
+    await finishTask(store, a.id, "assess");
+    await store.markDayAssessed(a.id);
     advance(24 * HOUR);
     const b = await planToday(store, ["s1", "s2"]);
     expect(b.seq).toBe(2);
-    expect(b.tasks.map((x) => x.taskId)).toEqual(["check:s1", "learn:s2", "recall:s2"]);
+    expect(b.tasks.map((x) => x.taskId)).toEqual(["check:s1", "learn:s2", "recall:s2", "assess"]);
+  });
+
+  it("keeps a day with an open assessment current after midnight", async () => {
+    const { store, advance } = setup();
+    const a = await planToday(store, ["s1"]);
+    await learnWithRecall(store, a.id, "s1");
+    await finishTask(store, a.id, "learn:s1");
+    await finishTask(store, a.id, "recall:s1");
+    advance(24 * HOUR);
+    const b = await planToday(store, ["s1", "s2"]);
+    expect(b.id).toBe(a.id);
+    expect((await store.getCurrentPlan())?.seq).toBe(1);
+    await finishTask(store, a.id, "assess");
+    await store.markDayAssessed(a.id);
+    const c = await planToday(store, ["s1", "s2"]);
+    expect(c.seq).toBe(2);
   });
 
   it("never carries same-day recall or assessment tasks", async () => {
@@ -313,7 +354,7 @@ describe("learning days", () => {
     ]);
     advance(24 * HOUR);
     const b = await planToday(store, ["s1"]);
-    expect(b.tasks.map((x) => x.taskId)).toEqual(["learn:s1", "recall:s1"]);
+    expect(b.tasks.map((x) => x.taskId)).toEqual(["learn:s1", "recall:s1", "assess"]);
   });
 });
 
