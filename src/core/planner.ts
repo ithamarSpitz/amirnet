@@ -28,6 +28,8 @@ export type DailyPlanInput = {
   isSimulationDay: boolean;
   requestedMinutes: number;
   tasks: PlanTask[];
+  /** Sense ids whose word a task shows (lemma in a prompt, passage, option or match pair). */
+  shows?: (taskId: string) => string[];
 };
 
 export type DailyPlan = {
@@ -38,6 +40,70 @@ export type DailyPlan = {
   remainingMinutes: number;
   reason: "prior_work" | "obligations" | "new_material" | "empty";
 };
+
+const RECALL_MINUTES = 2;
+const MIN_GAP = 2;
+
+function involvesSense(id: string, senseId: string): boolean {
+  return id.endsWith(`:${senseId}`);
+}
+
+/**
+ * Add one same-day recall after each learn task: after at least two other tasks that do
+ * not involve its sense (or after all other tasks when the plan is short), and after any
+ * task that shows the word plus one more unrelated task.
+ */
+function withSameDayRecalls(base: PlanTask[], shows: (id: string) => string[]): PlanTask[] {
+  const list = [...base];
+  const place = (learn: PlanTask, countRecalls: boolean): boolean => {
+    const senseId = learn.id.slice("learn:".length);
+    const start = list.findIndex((t) => t.id === learn.id);
+    const unrelated = (t: PlanTask): boolean =>
+      !involvesSense(t.id, senseId) && (countRecalls || t.kind !== "same_day_recall");
+    // Index just after `count` unrelated tasks, scanning from `from`; -1 when short.
+    const after = (from: number, count: number): number => {
+      let seen = 0;
+      for (let i = from; i < list.length; i++) {
+        if (unrelated(list[i] as PlanTask)) seen++;
+        if (seen === count) return i + 1;
+      }
+      return -1;
+    };
+    let pos = after(start + 1, MIN_GAP);
+    while (pos >= 0) {
+      let lastExposure = -1;
+      for (let i = start + 1; i < pos; i++) {
+        if (shows((list[i] as PlanTask).id).includes(senseId)) lastExposure = i;
+      }
+      if (lastExposure < 0) break;
+      const next = after(lastExposure + 1, 1);
+      if (next < 0) {
+        pos = -1;
+        break;
+      }
+      if (next <= pos) break;
+      pos = next;
+    }
+    if (pos < 0) {
+      if (!countRecalls) return false;
+      pos = list.length;
+    }
+    list.splice(pos, 0, {
+      id: `recall:${senseId}`,
+      kind: "same_day_recall",
+      minutes: RECALL_MINUTES,
+      dueAt: null,
+      order: learn.order,
+    });
+    return true;
+  };
+  // First the learns with enough other plan tasks after them; the rest go as late as
+  // possible, after the recalls already placed (which also count as unrelated work).
+  const learns = base.filter((t) => t.id.startsWith("learn:"));
+  const deferred = learns.filter((l) => !place(l, false));
+  for (const l of deferred) place(l, true);
+  return list;
+}
 
 const SERVICE_CAP_MINUTES = 60;
 const POST_SERVICE_CAP_MINUTES = 360;
@@ -139,8 +205,11 @@ export function buildDailyPlan(input: DailyPlanInput): DailyPlan {
   // (e) server-only work waits; (f) optional practice is never planned.
   const waiting = ofKind("server_only_pending").sort(byOrderThenId);
 
+  const shows = input.shows ?? (() => []);
+  const withRecalls = withSameDayRecalls(planned, shows);
+
   let counted = 0;
-  for (const t of planned) {
+  for (const t of withRecalls) {
     if (service && t.kind === "simulation_obligation") continue;
     counted += t.minutes;
   }
@@ -155,7 +224,7 @@ export function buildDailyPlan(input: DailyPlanInput): DailyPlan {
           : "empty";
 
   return {
-    tasks: planned,
+    tasks: withRecalls,
     deferred,
     waiting,
     budgetMinutes,

@@ -13,6 +13,9 @@ import type { TaskKind } from "../core/planner.ts";
 import { t } from "../i18n/index.ts";
 import { Setup } from "./Setup.tsx";
 import { Today } from "./Today.tsx";
+import { loadSamplePack } from "../content/samplePack.ts";
+import { planCurrent } from "../learning/planToday.ts";
+import { sensesShownBy } from "../learning/taskExercises.ts";
 
 afterEach(cleanup);
 
@@ -196,5 +199,39 @@ describe("Today", () => {
     await screen.findByText(t("today.plan.explain"));
     expect(screen.getByText(t("today.complete"))).toBeTruthy();
     expect(screen.queryByRole("link")).toBeNull();
+  });
+});
+
+describe("Today same-day recall placement", () => {
+  // Sample pack: the learn task for "cancel" shows "remote" in its exercises.
+  const IDS = ["remote", "despite", "cancel", "delay"];
+
+  it("without the content lookup the recall would follow the task that shows its word", async () => {
+    const plan = await planCurrent(mk(), IDS, () => true, () => []);
+    const ids = plan.tasks.map((x) => x.taskId);
+    expect(ids.indexOf("recall:remote")).toBe(ids.indexOf("learn:cancel") + 1);
+  });
+
+  it("places recalls with the app content when no lookup is passed (exposure rule)", async () => {
+    const store = mk();
+    render(<Today store={store} senseIds={IDS} fatigue="normal" onFatigue={vi.fn()} />);
+    await screen.findByText(t("today.plan.explain"));
+    const plan = (await store.getCurrentPlan())!;
+    const ids = [...plan.tasks].sort((a, b) => a.position - b.position).map((x) => x.taskId);
+    const pack = loadSamplePack();
+    expect(sensesShownBy("learn:cancel", pack.exercises, pack.senses)).toContain("remote");
+    for (const senseId of IDS) {
+      const learn = ids.indexOf(`learn:${senseId}`);
+      const recall = ids.indexOf(`recall:${senseId}`);
+      expect(recall).toBeGreaterThan(learn);
+      const between = ids.slice(learn + 1, recall);
+      const shown = between.map((id) => sensesShownBy(id, pack.exercises, pack.senses).includes(senseId));
+      const lastShown = shown.lastIndexOf(true);
+      if (lastShown >= 0) {
+        const after = between.slice(lastShown + 1).filter((id) => !id.endsWith(`:${senseId}`));
+        expect(after.length).toBeGreaterThanOrEqual(1);
+      }
+    }
+    expect(ids.indexOf("recall:remote")).toBeGreaterThan(ids.indexOf("learn:cancel") + 1);
   });
 });

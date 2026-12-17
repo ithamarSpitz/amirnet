@@ -108,3 +108,34 @@ describe("buildDailyPlan", () => {
     expect(second).toEqual(first);
   });
 });
+
+describe("same-day recall", () => {
+  const learn = (id: string, order: number) => t("unassigned_new_sense", 6, { id: `learn:${id}`, order });
+  const plan = (tasks: PlanTask[], shows?: (id: string) => string[]) =>
+    buildDailyPlan({ ...base, requestedMinutes: 360, localDay: "2027-06-10", tasks, shows }).tasks.map((x) => x.id);
+
+  it("adds one recall per learn task after at least two unrelated tasks", () => {
+    const ids = plan([learn("a", 1), learn("b", 2), learn("c", 3), learn("d", 4)]);
+    for (const s of ["a", "b", "c", "d"]) {
+      expect(ids.filter((i) => i === `recall:${s}`)).toHaveLength(1);
+      const gap = ids.indexOf(`recall:${s}`) - ids.indexOf(`learn:${s}`) - 1;
+      expect(gap).toBeGreaterThanOrEqual(2);
+    }
+  });
+
+  it("puts a recall after all other tasks when the plan is short", () => {
+    expect(plan([learn("a", 1)])).toEqual(["learn:a", "recall:a"]);
+    expect(plan([learn("a", 1), learn("b", 2)])).toEqual(["learn:a", "learn:b", "recall:a", "recall:b"]);
+  });
+
+  it("moves a recall past a task that shows its word, plus one more unrelated task", () => {
+    const tasks = [learn("a", 1), learn("b", 2), learn("c", 3), learn("d", 4), learn("e", 5)];
+    const plain = plan(tasks);
+    expect(plain.indexOf("recall:a")).toBe(3);
+    const ids = plan(tasks, (id) => (id === "learn:c" ? ["a"] : []));
+    expect(ids.indexOf("recall:a")).toBeGreaterThan(ids.indexOf("learn:c") + 1);
+    // Past learn:c (which shows the word) and one more unrelated task, learn:d.
+    expect(ids.indexOf("recall:a")).toBeGreaterThanOrEqual(ids.indexOf("learn:d") + 1);
+    expect(ids.indexOf("recall:a")).toBeGreaterThan(plain.indexOf("recall:a"));
+  });
+});

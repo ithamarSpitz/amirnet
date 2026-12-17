@@ -24,5 +24,10 @@
   "games.feedback.incorrect": "לא נכון",
   "games.feedback.evidence": "הראיה בקטע מסומנת",
   "games.continue": "המשך",
-  "games.unsupported": "התרגיל הזה אינו נתמך."
+  "games.unsupported": "התרגיל הזה אינו נתמך.",
+  "games.nextTask": "למשימה הבאה",
+  "games.recall.prompt": "הקלידו באנגלית את המילה שפירושה למעלה.",
+  "games.recall.pos": "חלק דיבר:",
+  "games.recall.first": "האות הראשונה:",
+  "games.recall.count": "מספר האותיות:"
 }
