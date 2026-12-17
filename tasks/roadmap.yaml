@@ -428,3 +428,14 @@ sprints:
         file: tasks/sprint-08-content-england/08-story-england.md
         stage: 3
         depends_on: [S08-T2, S08-T3, S08-T4, S08-T5, S08-T6, S08-T7]
+  sprint-09-fb-assessments:
+    name: Feedback v10 - resumable assessments and shuffled options
+    tasks:
+      S09-T1:
+        file: tasks/sprint-09-fb-assessments/01-resumable-assessments.md
+        stage: 1
+        depends_on: []
+      S09-T2:
+        file: tasks/sprint-09-fb-assessments/02-shuffle-options.md
+        stage: 2
+        depends_on: [S09-T1]
