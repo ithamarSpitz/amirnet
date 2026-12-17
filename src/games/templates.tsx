@@ -9,6 +9,25 @@ import type {
 import { t } from "../i18n/index.ts";
 import { shuffledOrder } from "./shuffle.ts";
 
+/** Optional fields of an exercise that shows a Hebrew cue (the gloss) above its prompt. */
+export type Cued = { cue?: string; promptLang?: "en" | "he" };
+
+function Prompt({ exercise }: { exercise: { prompt: string } & Cued }) {
+  const he = exercise.promptLang === "he";
+  return (
+    <>
+      {exercise.cue !== undefined && (
+        <p lang="he" dir="rtl">
+          {exercise.cue}
+        </p>
+      )}
+      <p lang={he ? "he" : "en"} dir={he ? "rtl" : "ltr"}>
+        {exercise.prompt}
+      </p>
+    </>
+  );
+}
+
 export type TemplateProps<E extends Exercise = Exercise> = {
   exercise: E;
   disabled: boolean;
@@ -88,9 +107,7 @@ function ChoiceBody({ exercise, disabled, onAnswer, shuffleSeed }: TemplateProps
   );
   return (
     <div>
-      <p lang="en" dir="ltr">
-        {exercise.prompt}
-      </p>
+      <Prompt exercise={exercise} />
       <ul>
         {order.map((index) => {
           const option = exercise.options[index] as string;
@@ -139,9 +156,7 @@ export function WordFactory({ exercise, disabled, onAnswer }: TemplateProps<Type
         if (!disabled) onAnswer({ kind: "typed", text });
       }}
     >
-      <p lang="en" dir="ltr">
-        {exercise.prompt}
-      </p>
+      <Prompt exercise={exercise} />
       <label>
         {t("games.typed.label")}
         <input

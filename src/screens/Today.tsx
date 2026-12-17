@@ -4,7 +4,11 @@ import {
   type LearningStore,
   type StoredPlan,
 } from "../data/learningStore.ts";
-import { planCurrent, startNextLearningDay, type Playable } from "../learning/planToday.ts";
+import { planCurrent, startNextLearningDay, type Playable, type ShowsWord } from "../learning/planToday.ts";
+import { sensesShownBy } from "../learning/taskExercises.ts";
+import { loadCountryPack } from "../content/countryPack.ts";
+import { ROUTE } from "../content/route.ts";
+import { loadSamplePack, type SamplePack } from "../content/samplePack.ts";
 import { routeToHash } from "../app/router.ts";
 import { t } from "../i18n/index.ts";
 
@@ -13,6 +17,11 @@ type Props = {
   senseIds: string[];
   /** Whether a task can be played with the content shown now (see planCurrent). */
   playable?: Playable;
+  /**
+   * Which senses a task shows, so same-day recalls are placed away from their word.
+   * Defaults to the content the app can show (see contentShows).
+   */
+  shows?: ShowsWord;
   fatigue: string | null;
   onFatigue(id: string): void;
 };
@@ -24,12 +33,45 @@ const FATIGUE = [
   { id: "veryTired", key: "today.fatigue.veryTired" },
 ] as const;
 
+let contentShowsCache: ShowsWord | null = null;
+
+/**
+ * The default exposure lookup for the plan (DEC-35 item 04): every pack the app can show,
+ * read the same way as the shell (the sample pack and each country pack). A sense's
+ * exercises live in its own pack, so each pack is read on its own and the results joined;
+ * lemmas are matched across all packs. Reading more packs than are open only makes the
+ * recall placement more cautious.
+ */
+function contentShows(): ShowsWord {
+  if (contentShowsCache) return contentShowsCache;
+  const includePending = import.meta.env.VITE_SHOW_PENDING_CONTENT === "true";
+  const packs: SamplePack[] = [loadSamplePack()];
+  for (const id of ROUTE) {
+    const loaded = loadCountryPack(id, { includePending });
+    if (loaded) packs.push(loaded);
+  }
+  const senses = packs.flatMap((p) => p.senses);
+  const memo = new Map<string, string[]>();
+  const shows: ShowsWord = (taskId) => {
+    let result = memo.get(taskId);
+    if (!result) {
+      const all = new Set<string>();
+      for (const p of packs) for (const id of sensesShownBy(taskId, p.exercises, senses)) all.add(id);
+      result = [...all];
+      memo.set(taskId, result);
+    }
+    return result;
+  };
+  contentShowsCache = shows;
+  return shows;
+}
+
 type Load =
   | { status: "loading" }
   | { status: "ready"; plan: StoredPlan }
   | { status: "error"; offline: boolean };
 
-export function Today({ store, senseIds, playable, fatigue, onFatigue }: Props) {
+export function Today({ store, senseIds, playable, shows, fatigue, onFatigue }: Props) {
   const [attempt, setAttempt] = useState(0);
   const [load, setLoad] = useState<Load>({ status: "loading" });
 
@@ -37,7 +79,7 @@ export function Today({ store, senseIds, playable, fatigue, onFatigue }: Props) 
     if (fatigue === null) return;
     let cancelled = false;
     setLoad({ status: "loading" });
-    planCurrent(store, senseIds, playable).then(
+    planCurrent(store, senseIds, playable, shows ?? contentShows()).then(
       (plan) => {
         if (!cancelled) setLoad({ status: "ready", plan });
       },
@@ -83,7 +125,7 @@ export function Today({ store, senseIds, playable, fatigue, onFatigue }: Props) 
         onNextDay={async () => {
           setLoad({ status: "loading" });
           try {
-            const plan = await startNextLearningDay(store, senseIds, playable);
+            const plan = await startNextLearningDay(store, senseIds, playable, shows ?? contentShows());
             setLoad({ status: "ready", plan });
           } catch (err: unknown) {
             setLoad({

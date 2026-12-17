@@ -17,6 +17,9 @@ const POST_SERVICE_REQUEST_MINUTES = 360;
 /** Says whether a task can be played with the content shown now. */
 export type Playable = (taskId: string, seen: SeenFamily[]) => boolean;
 
+/** Sense ids whose word a task shows (used to place same-day recalls). */
+export type ShowsWord = (taskId: string) => string[];
+
 /** Tasks that belong to their own learning day and are never carried forward. */
 const OWN_DAY_KINDS: readonly string[] = ["same_day_recall", "day_assessment"];
 
@@ -34,6 +37,7 @@ async function buildNextTasks(
   senseIds: string[],
   playable: Playable,
   carried: StoredTask[],
+  shows?: ShowsWord,
 ): Promise<{ id: string; kind: PlanTask["kind"]; minutes: number }[]> {
   const now = await store.serverNow();
   const day = localDay(now);
@@ -92,6 +96,7 @@ async function buildNextTasks(
     isSimulationDay: false,
     requestedMinutes: isServicePeriod(day) ? SERVICE_REQUEST_MINUTES : POST_SERVICE_REQUEST_MINUTES,
     tasks,
+    shows,
   });
   return plan.tasks.map((t) => ({ id: t.id, kind: t.kind, minutes: t.minutes }));
 }
@@ -102,8 +107,9 @@ async function startAfter(
   senseIds: string[],
   playable: Playable,
   carried: StoredTask[],
+  shows?: ShowsWord,
 ): Promise<StoredPlan> {
-  const tasks = await buildNextTasks(store, senseIds, playable, carried);
+  const tasks = await buildNextTasks(store, senseIds, playable, carried, shows);
   await store.startLearningDay(afterSeq, tasks);
   const saved = await store.getPlanBySeq(afterSeq + 1);
   if (!saved) throw new Error("saved plan could not be read back");
@@ -119,12 +125,13 @@ export async function planCurrent(
   store: LearningStore,
   senseIds: string[],
   playable: Playable = () => true,
+  shows?: ShowsWord,
 ): Promise<StoredPlan> {
   const now = await store.serverNow();
   const current = await store.getCurrentPlan();
-  if (!current) return startAfter(store, 0, senseIds, playable, []);
+  if (!current) return startAfter(store, 0, senseIds, playable, [], shows);
   if (current.localDay === localDay(now)) return current;
-  return startAfter(store, current.seq, senseIds, playable, current.tasks);
+  return startAfter(store, current.seq, senseIds, playable, current.tasks, shows);
 }
 
 /** Alias kept for callers that still use the old name. */
@@ -139,9 +146,10 @@ export async function startNextLearningDay(
   store: LearningStore,
   senseIds: string[],
   playable: Playable = () => true,
+  shows?: ShowsWord,
 ): Promise<StoredPlan> {
   const current = await store.getCurrentPlan();
-  if (!current) return startAfter(store, 0, senseIds, playable, []);
+  if (!current) return startAfter(store, 0, senseIds, playable, [], shows);
   if (!isFinished(current)) throw new StoreError("out_of_order", "current learning day is unfinished");
-  return startAfter(store, current.seq, senseIds, playable, []);
+  return startAfter(store, current.seq, senseIds, playable, [], shows);
 }

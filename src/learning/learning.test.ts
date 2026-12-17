@@ -4,7 +4,8 @@ import { createMemoryStore } from "../data/memoryStore";
 import { StoreError, type LearningStore } from "../data/learningStore";
 import { finishTask, recordAnswer } from "./attempt";
 import { planToday, startNextLearningDay } from "./planToday";
-import { exercisesForTask } from "./taskExercises";
+import { evaluateSense } from "../core/mastery";
+import { exercisesForTask, type TaskExercise } from "./taskExercises";
 
 const HOUR = 3_600_000;
 const licence = { source: "test", licence: "CC0", attribution: "none" };
@@ -38,9 +39,12 @@ const bank: Exercise[] = [
   typed("r1b", "fam-r2", "s1", "recall"),
 ];
 
-async function answerAll(store: LearningStore, taskId: string, phase: "initial" | "delayed", list: Exercise[]) {
+const genSenses = ["s1", "s2", "s3"].map((id) => ({ id, lemma: "right", pos: "noun", gloss: "g" }));
+
+/** Answer a task's exercises, each in the phase the task gives it. */
+async function answerAll(store: LearningStore, taskId: string, list: TaskExercise[]) {
   let n = 1;
-  for (const ex of list) {
+  for (const { exercise: ex, phase } of list) {
     await recordAnswer(store, {
       taskId,
       attemptOrdinal: n++,
@@ -54,11 +58,24 @@ async function answerAll(store: LearningStore, taskId: string, phase: "initial" 
   }
 }
 
+/** Learn a word and give its later same-day recall, so it has initial evidence. */
+async function learnWithRecall(store: LearningStore, planId: string, senseId: string) {
+  await answerAll(store, `${planId}:learn:${senseId}`, exercisesForTask(`learn:${senseId}`, bank, []));
+  await answerAll(store, `${planId}:recall:${senseId}`, exercisesForTask(`recall:${senseId}`, bank, [], genSenses));
+}
+
 describe("planToday", () => {
   it("plans learn tasks once per day", async () => {
     const { store } = setup();
     const a = await planToday(store, senses);
-    expect(a.tasks.map((x) => x.taskId)).toEqual(["learn:s1", "learn:s2", "learn:s3"]);
+    expect(a.tasks.map((x) => x.taskId)).toEqual([
+      "learn:s1",
+      "learn:s2",
+      "learn:s3",
+      "recall:s1",
+      "recall:s2",
+      "recall:s3",
+    ]);
     const b = await planToday(store, senses);
     expect(b).toEqual(a);
   });
@@ -70,16 +87,16 @@ describe("planToday", () => {
     advance(24 * HOUR);
     const b = await planToday(store, senses);
     expect(b.id).not.toBe(a.id);
-    expect(b.tasks.map((x) => x.taskId)).toEqual(["learn:s1", "learn:s3"]);
-    expect(b.tasks.every((x) => x.kind === "prior_learner_action")).toBe(true);
+    expect(b.tasks.map((x) => x.taskId)).toEqual(["learn:s1", "learn:s3", "recall:s1", "recall:s3"]);
+    expect(b.tasks.filter((x) => x.kind !== "same_day_recall").every((x) => x.kind === "prior_learner_action")).toBe(true);
   });
 
   it("plans a check after initial evidence and 25 hours", async () => {
     const { store, advance } = setup();
     const a = await planToday(store, ["s1"]);
-    const initial = exercisesForTask("learn:s1", bank, []);
-    await answerAll(store, "learn:s1", "initial", initial.map((x) => x.exercise));
+    await learnWithRecall(store, a.id, "s1");
     await finishTask(store, a.id, "learn:s1");
+    await finishTask(store, a.id, "recall:s1");
     advance(25 * HOUR);
     const b = await planToday(store, ["s1"]);
     expect(b.tasks.map((x) => [x.taskId, x.kind])).toEqual([["check:s1", "matured_assigned_check"]]);
@@ -97,9 +114,9 @@ describe("planToday with a playable rule", () => {
   it("does not plan a check with no unseen exercise, nor carry one forward", async () => {
     const { store, advance } = setup();
     const a = await planToday(store, ["s1"], playable);
-    const initial = exercisesForTask("learn:s1", bank, []);
-    await answerAll(store, "learn:s1", "initial", initial.map((x) => x.exercise));
+    await learnWithRecall(store, a.id, "s1");
     await finishTask(store, a.id, "learn:s1");
+    await finishTask(store, a.id, "recall:s1");
     advance(25 * HOUR);
     const b = await planToday(store, ["s1"], playable);
     expect(b.tasks.map((x) => x.taskId)).toEqual(["check:s1"]);
@@ -126,7 +143,7 @@ describe("exercisesForTask", () => {
   it("gives comprehension then recall in different families", () => {
     const r = exercisesForTask("learn:s1", bank, []);
     expect(r.map((x) => x.exercise.id)).toEqual(["c1", "r1"]);
-    expect(r.every((x) => x.phase === "initial")).toBe(true);
+    expect(r.map((x) => x.phase)).toEqual(["initial", "practice"]);
   });
   it("returns [] for unknown ids", () => {
     expect(exercisesForTask("nope", bank, [])).toEqual([]);
@@ -220,7 +237,14 @@ describe("planToday carry-over order", () => {
       },
     };
     const next = await planToday(shuffled, senses);
-    expect(next.tasks.map((t) => t.taskId)).toEqual(["learn:s1", "learn:s2", "learn:s3"]);
+    expect(next.tasks.map((t) => t.taskId)).toEqual([
+      "learn:s1",
+      "learn:s2",
+      "learn:s3",
+      "recall:s1",
+      "recall:s2",
+      "recall:s3",
+    ]);
   });
 });
 
@@ -237,10 +261,11 @@ describe("learning days", () => {
     const { store, advance } = setup();
     const a = await planToday(store, ["s1", "s2"]);
     expect(a.seq).toBe(1);
-    const initial = exercisesForTask("learn:s1", bank, []);
-    await answerAll(store, `${a.id}:learn:s1`, "initial", initial.map((x) => x.exercise));
+        await learnWithRecall(store, a.id, "s1");
     await finishTask(store, a.id, "learn:s1");
     await finishTask(store, a.id, "learn:s2");
+    await finishTask(store, a.id, "recall:s1");
+    await finishTask(store, a.id, "recall:s2");
     advance(HOUR);
     const b = await startNextLearningDay(store, ["s1", "s2"]);
     expect(b.seq).toBe(2);
@@ -260,21 +285,23 @@ describe("learning days", () => {
   it("limits new material in the next day to the senses it is given", async () => {
     const { store } = setup();
     const a = await planToday(store, ["s1"]);
-    await answerAll(store, `${a.id}:learn:s1`, "initial", exercisesForTask("learn:s1", bank, []).map((x) => x.exercise));
+    await learnWithRecall(store, a.id, "s1");
     await finishTask(store, a.id, "learn:s1");
+    await finishTask(store, a.id, "recall:s1");
     const b = await startNextLearningDay(store, ["s1", "s2"]);
-    expect(b.tasks.map((x) => x.taskId)).toEqual(["learn:s2"]);
+    expect(b.tasks.map((x) => x.taskId)).toEqual(["learn:s2", "recall:s2"]);
   });
 
   it("starts the next day automatically on a new date when the current one is finished", async () => {
     const { store, advance } = setup();
     const a = await planToday(store, ["s1"]);
-    await answerAll(store, `${a.id}:learn:s1`, "initial", exercisesForTask("learn:s1", bank, []).map((x) => x.exercise));
+    await learnWithRecall(store, a.id, "s1");
     await finishTask(store, a.id, "learn:s1");
+    await finishTask(store, a.id, "recall:s1");
     advance(24 * HOUR);
     const b = await planToday(store, ["s1", "s2"]);
     expect(b.seq).toBe(2);
-    expect(b.tasks.map((x) => x.taskId)).toEqual(["check:s1", "learn:s2"]);
+    expect(b.tasks.map((x) => x.taskId)).toEqual(["check:s1", "learn:s2", "recall:s2"]);
   });
 
   it("never carries same-day recall or assessment tasks", async () => {
@@ -286,6 +313,61 @@ describe("learning days", () => {
     ]);
     advance(24 * HOUR);
     const b = await planToday(store, ["s1"]);
-    expect(b.tasks.map((x) => x.taskId)).toEqual(["learn:s1"]);
+    expect(b.tasks.map((x) => x.taskId)).toEqual(["learn:s1", "recall:s1"]);
+  });
+});
+
+describe("same-day recall evidence", () => {
+  const evaluate = async (store: LearningStore) =>
+    evaluateSense((await store.listEvidenceEvents()).filter((e) => e.senseId === "s1"), await store.serverNow());
+
+  it("stores the immediate typed answer as practice and the later recall as initial", async () => {
+    const { store } = setup();
+    const a = await planToday(store, ["s1"]);
+    await answerAll(store, `${a.id}:learn:s1`, exercisesForTask("learn:s1", bank, []));
+    const events = await store.listEvidenceEvents();
+    expect(events.map((e) => [e.itemFamilyId, e.phase])).toEqual([["fam-c", "initial"]]);
+    expect(await store.listSeenFamilies()).toContainEqual({ senseId: "s1", familyId: "fam-r" });
+    await answerAll(store, `${a.id}:recall:s1`, exercisesForTask("recall:s1", bank, [], genSenses));
+    const after = await store.listEvidenceEvents();
+    expect(after.map((e) => [e.itemFamilyId, e.phase])).toEqual([
+      ["fam-c", "initial"],
+      ["s1-gen-recall", "initial"],
+    ]);
+  });
+
+  it("does not reach initial evidence from the immediate recall alone", async () => {
+    const { store } = setup();
+    const a = await planToday(store, ["s1"]);
+    // Only the typed recall, answered right after the word was shown.
+    const typedOnly = exercisesForTask("learn:s1", bank, []).filter((x) => x.exercise.evidenceType === "recall");
+    await answerAll(store, `${a.id}:learn:s1`, typedOnly);
+    expect((await evaluate(store)).state).toBe("unseen");
+  });
+
+  it("reaches initial evidence with a correct unaided later recall", async () => {
+    const { store } = setup();
+    const a = await planToday(store, ["s1"]);
+    await learnWithRecall(store, a.id, "s1");
+    expect((await evaluate(store)).state).not.toBe("unseen");
+    expect((await evaluate(store)).state).toBe("initial_evidence");
+  });
+
+  it("an aided later recall gives no initial recall evidence", async () => {
+    const { store } = setup();
+    const a = await planToday(store, ["s1"]);
+    await answerAll(store, `${a.id}:learn:s1`, exercisesForTask("learn:s1", bank, []).slice(1));
+    const [recall] = exercisesForTask("recall:s1", bank, [], genSenses);
+    await recordAnswer(store, {
+      taskId: `${a.id}:recall:s1`,
+      attemptOrdinal: 1,
+      exercise: recall!.exercise,
+      phase: "initial",
+      response: { kind: "typed", text: "right" },
+      confidence: "knew",
+      aided: true,
+      operationId: crypto.randomUUID(),
+    });
+    expect((await evaluate(store)).state).not.toBe("initial_evidence");
   });
 });

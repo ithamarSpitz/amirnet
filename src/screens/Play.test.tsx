@@ -230,3 +230,50 @@ describe("Play across learning days", () => {
     expect(alloc.mock.calls[0]![0].itemId).not.toBe(ex.id);
   });
 });
+
+describe("Play same-day recall", () => {
+  const remote = pack.senses.find((x) => x.id === "remote")!;
+
+  it("stores the immediate typed answer as practice, so only the comprehension is evidence", async () => {
+    const store = await makeStore();
+    render(<Play store={store} pack={pack} taskId={TASK} onDone={() => {}} />);
+    await answerChoice();
+    fireEvent.click(await screen.findByText(t("games.continue")));
+    await answerTyped();
+    fireEvent.click(await screen.findByText(t("games.continue")));
+    await screen.findByText(t("play.complete"));
+    const events = await store.listEvidenceEvents();
+    expect(events.map((e) => e.evidenceType)).toEqual(["comprehension"]);
+    expect((await store.listSeenFamilies()).length).toBe(2);
+  });
+
+  it("plays the later recall with the Hebrew gloss cue and records it as initial recall", async () => {
+    const store = await makeStore(["recall:remote"]);
+    render(<Play store={store} pack={pack} taskId="recall:remote" onDone={() => {}} />);
+    fireEvent.click(await screen.findByText(t("games.start")));
+    const cue = await screen.findByText(remote.gloss);
+    expect(cue.getAttribute("lang")).toBe("he");
+    expect(cue.getAttribute("dir")).toBe("rtl");
+    fireEvent.change(await screen.findByLabelText(t("games.typed.label")), { target: { value: "remote" } });
+    fireEvent.click(screen.getByText(t("games.typed.submit")));
+    fireEvent.click(await screen.findByText(t("games.confidence.knew")));
+    fireEvent.click(await screen.findByText(t("games.continue")));
+    await screen.findByText(t("play.complete"));
+    const events = await store.listEvidenceEvents();
+    expect(events.map((e) => [e.phase, e.evidenceType, e.itemFamilyId])).toEqual([
+      ["initial", "recall", "remote-gen-recall"],
+    ]);
+  });
+
+  it("offers an unrelated task first when the next recall's word was just shown", async () => {
+    const store = await makeStore(["learn:remote", "recall:remote", "check:other"]);
+    render(<Play store={store} pack={pack} taskId={TASK} onDone={() => {}} />);
+    await answerChoice();
+    fireEvent.click(await screen.findByText(t("games.continue")));
+    await answerTyped();
+    fireEvent.click(await screen.findByText(t("games.continue")));
+    await screen.findByText(t("play.complete"));
+    const next = await screen.findByText(t("games.nextTask"));
+    expect(next.getAttribute("href")).toContain("check%3Aother");
+  });
+});

@@ -3,12 +3,13 @@ import type { SamplePack } from "../content/samplePack.ts";
 import { evaluateGate } from "../core/gate.ts";
 import { evaluateSense } from "../core/mastery.ts";
 import { localDay } from "../core/time.ts";
+import { routeToHash } from "../app/router.ts";
 import { StoreError, type LearningStore } from "../data/learningStore.ts";
 import { GameShell, type GameResult } from "../games/GameShell.tsx";
 import { t } from "../i18n/index.ts";
 import { attemptSeed } from "../games/shuffle.ts";
 import { finishTask, recordAnswer } from "../learning/attempt.ts";
-import { exercisesForTask, type TaskExercise } from "../learning/taskExercises.ts";
+import { exercisesForTask, sensesShownBy, type TaskExercise } from "../learning/taskExercises.ts";
 
 type Props = {
   store: LearningStore;
@@ -35,6 +36,8 @@ export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, onDone 
   const [unlocked, setUnlocked] = useState(false);
   const operationIds = useRef(new Map<string, string>());
   const taskFinished = useRef(false);
+  const answeredHere = useRef(false);
+  const [nextId, setNextId] = useState<string | null>(null);
 
   useEffect(() => {
     let cancelled = false;
@@ -79,15 +82,15 @@ export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, onDone 
         if (!due) return { status: "ready", day, planId: plan.id, items: none, source: pack } as const;
       }
       for (const source of [pack, ...fallbackPacks]) {
-        let items = exercisesForTask(taskId, source.exercises, seen);
+        let items = exercisesForTask(taskId, source.exercises, seen, source.senses);
         if (items.length === 0) continue;
         // After a reload, exercises already answered in this plan (any phase) are not offered
         // again: their first answer stands. A check answered in this plan is complete.
         const slotPrefix = `${plan.id}:${taskId}|`;
-        const answeredHere = planAttempts.filter((a) => a.taskSlotId.startsWith(slotPrefix));
-        if (taskId.startsWith("check:") && answeredHere.length > 0) items = [];
+        const answeredBefore = planAttempts.filter((a) => a.taskSlotId.startsWith(slotPrefix));
+        if (taskId.startsWith("check:") && answeredBefore.length > 0) items = [];
         else {
-          const answeredItems = new Set(answeredHere.map((a) => a.itemId));
+          const answeredItems = new Set(answeredBefore.map((a) => a.itemId));
           items = items.filter((it) => !answeredItems.has(it.exercise.id));
         }
         return { status: "ready", day, planId: plan.id, items, source } as const;
@@ -106,6 +109,34 @@ export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, onDone 
     };
   }, [store, pack, fallbackPacks, taskId, attempt]);
 
+  /**
+   * After a task answered in this session: when the next pending task is a recall of a word
+   * this task just showed, offer the next unrelated pending task first. After a reload
+   * nothing was answered here, so the planned order applies.
+   */
+  async function chooseNext(planId: string) {
+    if (!answeredHere.current || load.status !== "ready") return;
+    const plan = await store.getCurrentPlan();
+    if (!plan || plan.id !== planId) return;
+    const pending = plan.tasks
+      .filter((x) => x.status === "pending" && x.taskId !== taskId)
+      .sort((a, b) => a.position - b.position);
+    const first = pending[0];
+    if (!first) return;
+    const src = load.source;
+    const shown = sensesShownBy(taskId, src.exercises, src.senses);
+    const exposes = (id: string, senseId: string) => id.startsWith("recall:") && id === `recall:${senseId}`;
+    const blocked = (id: string) => shown.some((senseId) => exposes(id, senseId));
+    if (!blocked(first.taskId)) return setNextId(null);
+    const alt = pending.find((x) => {
+      if (blocked(x.taskId)) return false;
+      const colon = x.taskId.indexOf(":");
+      const senseOfTask = x.taskId.slice(colon + 1);
+      return !(x.taskId.startsWith("recall:") && shown.includes(senseOfTask));
+    });
+    setNextId(alt ? alt.taskId : null);
+  }
+
   async function complete(planId: string) {
     setFinishing("busy");
     try {
@@ -113,6 +144,7 @@ export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, onDone 
         await finishTask(store, planId, taskId);
         taskFinished.current = true;
       }
+      await chooseNext(planId);
       const [unlocks, events, now] = await Promise.all([
         store.listUnlocks(),
         store.listEvidenceEvents(),
@@ -173,6 +205,7 @@ export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, onDone 
         <section>
           <p role="status">{t("play.complete")}</p>
           {unlocked && <p role="status">{t("play.unlocked")}</p>}
+          {nextId !== null && <a href={routeToHash({ name: "play", taskId: nextId })}>{t("games.nextTask")}</a>}
           <button type="button" onClick={onDone}>
             {t("play.backToday")}
           </button>
@@ -197,6 +230,7 @@ export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, onDone 
 
   async function onResult(r: GameResult) {
     if (current === undefined) return;
+    answeredHere.current = true;
     let operationId = operationIds.current.get(current.exercise.id);
     if (operationId === undefined) {
       operationId = crypto.randomUUID();
