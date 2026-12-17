@@ -462,3 +462,26 @@ sprints:
         file: tasks/sprint-10-fb-daily-flow/05-progress-tab.md
         stage: 5
         depends_on: [S10-T4]
+  sprint-11-fb-spelling:
+    name: Feedback v10 - recurring spelling patterns, targeted practice, trend and transfer
+    tasks:
+      S11-T1:
+        file: tasks/sprint-11-fb-spelling/01-spelling-classifier.md
+        stage: 1
+        depends_on: []
+      S11-T2:
+        file: tasks/sprint-11-fb-spelling/02-spelling-store.md
+        stage: 1
+        depends_on: []
+      S11-T3:
+        file: tasks/sprint-11-fb-spelling/03-spelling-patterns.md
+        stage: 2
+        depends_on: [S11-T1, S11-T2]
+      S11-T4:
+        file: tasks/sprint-11-fb-spelling/04-spelling-practice.md
+        stage: 3
+        depends_on: [S11-T3]
+      S11-T5:
+        file: tasks/sprint-11-fb-spelling/05-spelling-progress.md
+        stage: 3
+        depends_on: [S11-T3]
