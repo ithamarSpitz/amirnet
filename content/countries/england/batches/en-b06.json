@@ -2,7 +2,7 @@
   "batchId": "en-b06",
   "countryId": "england",
   "version": 1,
-  "review_status": "pending_cross_provider",
+  "review_status": "passed",
   "source": {
     "list": "NAWL 1.2",
     "ranks": [
@@ -3998,6 +3998,12 @@
           "senseId": "dose-n"
         }
       ]
+    }
+  ],
+  "excluded_by_review": [
+    {
+      "id": "en-b06-sin-n-1",
+      "finding": "sweep-claude-2026-12-17-en-b06-en-b06-sin-n-1: The hint \"Starts with \\\"sin\\\" and has 3 letters\" gives away the whole answer, so the item tests nothing."
     }
   ]
 }

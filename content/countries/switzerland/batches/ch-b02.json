@@ -5,52 +5,8 @@
   "review_status": "passed",
   "excluded_by_review": [
     {
-      "id": "ch-b02-label-n-1",
-      "finding": "sweep-2026-12-14-ch-b02-ch-b02-label-n-1: Instructions for repairing the glass jar are an implausible distractor for a honey label."
-    },
-    {
-      "id": "ch-b02-factory-n-1",
-      "finding": "sweep-2026-12-14-ch-b02-ch-b02-factory-n-1: The passage describes past production, but the key uses the present tense and the Hebrew feedback claims the factory is still operating."
-    },
-    {
-      "id": "ch-b02-channel-n-1",
-      "finding": "sweep-2026-12-14-ch-b02-ch-b02-channel-n-1: Changing a planned train is an implausible way to watch the hotel weather forecast."
-    },
-    {
-      "id": "ch-b02-channel-n-2-1",
-      "finding": "sweep-2026-12-14-ch-b02-ch-b02-channel-n-2-1: Workers’ buckets are an implausible source for filling the canal, and the shared Hebrew gloss uses a singular verb with the plural subject [Hebrew word]."
-    },
-    {
-      "id": "ch-b02-channel-n-2-2",
-      "finding": "sweep-2026-12-14-ch-b02-ch-b02-channel-n-2-2: The Hebrew gloss uses the singular [Hebrew word] with the plural subject [Hebrew word]."
-    },
-    {
-      "id": "ch-b02-channel-n-2-3",
-      "finding": "sweep-2026-12-14-ch-b02-ch-b02-channel-n-2-3: The Hebrew gloss uses the singular [Hebrew word] with the plural subject [Hebrew word]."
-    },
-    {
-      "id": "ch-b02-investigate-v-1",
-      "finding": "sweep-2026-12-14-ch-b02-ch-b02-investigate-v-1: The evidence span omits the bell, so it fails to establish what the guard wanted to investigate."
-    },
-    {
-      "id": "ch-b02-typical-adj-1",
-      "finding": "sweep-2026-12-14-ch-b02-ch-b02-typical-adj-1: The Hebrew explanation uses the malformed phrase [Hebrew word] for “like most days of that kind.”"
-    },
-    {
-      "id": "ch-b02-friendly-adj-1",
-      "finding": "sweep-2026-12-14-ch-b02-ch-b02-friendly-adj-1: The Hebrew feedback for “Old and tired” and “Rude and unpleasant” uses singular predicates with unmarked plural subjects."
-    },
-    {
       "id": "ch-b02-provision-n-1",
-      "finding": "sweep-2026-12-14-ch-b02-ch-b02-provision-n-1: The distractor that a remote mountain hut grows all its own food is implausible."
-    },
-    {
-      "id": "ch-b02-concentrate-v-1",
-      "finding": "sweep-2026-12-14-ch-b02-ch-b02-concentrate-v-1: The keyed phrase “keep attention on the book” is unidiomatic without a possessive, such as “keep their attention on the book.”"
-    },
-    {
-      "id": "ch-b02-channel-n-4",
-      "finding": "sweep-2026-12-14-ch-b02-ch-b02-channel-n-4: The Hebrew match for the waterway sense uses the singular [Hebrew word] with the plural subject [Hebrew word]."
+      "finding": "sweep-claude-2026-12-17-ch-b02-ch-b02-provision-n-1: The passage mixes tenses (\"The mountain hut was far from any shop\" but \"The provision of food... is done by helicopter\"), so it is grammatically inconsistent; \"is done\" is also stiff."
     }
   ],
   "source": {

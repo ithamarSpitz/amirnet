@@ -2,7 +2,7 @@
   "batchId": "en-b02",
   "countryId": "england",
   "version": 1,
-  "review_status": "pending_cross_provider",
+  "review_status": "passed",
   "source": {
     "list": "NGSL 1.2",
     "ranks": [
@@ -1813,6 +1813,12 @@
           "senseId": "capture-v-2"
         }
       ]
+    }
+  ],
+  "excluded_by_review": [
+    {
+      "id": "en-b02-selection-n-2",
+      "finding": "sweep-claude-2026-12-17-en-b02-en-b02-selection-n-2: The Hebrew explanation for the correct option has a grammar error: \"[Hebrew word]\" should be \"[Hebrew word]\", because [Hebrew word] is masculine."
     }
   ]
 }

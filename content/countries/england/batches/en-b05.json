@@ -2,8 +2,61 @@
   "batchId": "en-b05",
   "countryId": "england",
   "version": 1,
-  "review_status": "pending_cross_provider",
-  "excluded_by_review": [],
+  "review_status": "passed",
+  "excluded_by_review": [
+    {
+      "id": "en-b05-plate-n-1",
+      "finding": "sweep-claude-2026-12-17-en-b05-en-b05-plate-n-1: The answer key accepts \"plates\", which is ungrammatical after \"on a ___\"."
+    },
+    {
+      "id": "en-b05-ban-v-1",
+      "finding": "sweep-claude-2026-12-17-en-b05-en-b05-ban-v-1: The answer key accepts \"bans\", \"banned\" and \"banning\", which are ungrammatical after \"plans to ___\"."
+    },
+    {
+      "id": "en-b05-steal-v-1",
+      "finding": "sweep-claude-2026-12-17-en-b05-en-b05-steal-v-1: The answer key accepts \"steals\", \"stole\", \"stolen\" and \"stealing\", which are ungrammatical after \"came at night to ___\"."
+    },
+    {
+      "id": "en-b05-protest-n-1",
+      "finding": "sweep-claude-2026-12-17-en-b05-en-b05-protest-n-1: The answer key accepts \"protests\", which is ungrammatical after \"joined a ___\"."
+    },
+    {
+      "id": "en-b05-circle-n-1",
+      "finding": "sweep-claude-2026-12-17-en-b05-en-b05-circle-n-1: The answer key accepts \"circles\", which is ungrammatical after \"sat in a ___\"."
+    },
+    {
+      "id": "en-b05-command-n-1",
+      "finding": "sweep-claude-2026-12-17-en-b05-en-b05-command-n-1: The answer key accepts \"commands\", which is ungrammatical after \"gave a ___\"."
+    },
+    {
+      "id": "en-b05-impression-n-1",
+      "finding": "sweep-claude-2026-12-17-en-b05-en-b05-impression-n-1: The answer key accepts \"impressions\", which is ungrammatical after \"made a good ___\"."
+    },
+    {
+      "id": "en-b05-impression-n-2",
+      "finding": "sweep-claude-2026-12-17-en-b05-en-b05-impression-n-2: The Hebrew explanation wrongly defines impression as \"first impression\" ([Hebrew word]), but the passage's second \"impression\" is not a first impression."
+    },
+    {
+      "id": "en-b05-joke-n-1",
+      "finding": "sweep-claude-2026-12-17-en-b05-en-b05-joke-n-1: The answer key accepts \"jokes\", which is ungrammatical after \"told a funny ___\"."
+    },
+    {
+      "id": "en-b05-sky-n-1",
+      "finding": "sweep-claude-2026-12-17-en-b05-en-b05-sky-n-1: The answer key accepts \"skies\", which does not agree with the singular verb in \"the ___ ... was full of stars\"."
+    },
+    {
+      "id": "en-b05-column-n-1",
+      "finding": "sweep-claude-2026-12-17-en-b05-en-b05-column-n-1: The answer key accepts \"columns\", which is ungrammatical after \"A tall stone ___ stood\"."
+    },
+    {
+      "id": "en-b05-column-n-2-1",
+      "finding": "sweep-claude-2026-12-17-en-b05-en-b05-column-n-2-1: The answer key accepts \"columns\", which is ungrammatical after \"writes a weekly ___\"."
+    },
+    {
+      "id": "en-b05-impose-v-1",
+      "finding": "sweep-claude-2026-12-17-en-b05-en-b05-impose-v-1: The answer key accepts \"imposes\", \"imposed\" and \"imposing\", which are ungrammatical after \"decided to ___\"."
+    }
+  ],
   "source": {
     "list": "NGSL 1.2",
     "ranks": [

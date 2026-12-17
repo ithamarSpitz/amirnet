@@ -2,7 +2,7 @@
   "batchId": "en-b04",
   "countryId": "england",
   "version": 1,
-  "review_status": "pending_cross_provider",
+  "review_status": "passed",
   "source": {
     "list": "NGSL 1.2",
     "ranks": [
@@ -2445,6 +2445,20 @@
           "senseId": "joint-n"
         }
       ]
+    }
+  ],
+  "excluded_by_review": [
+    {
+      "id": "en-b04-passenger-n-1",
+      "finding": "sweep-claude-2026-12-17-en-b04-en-b04-passenger-n-1: The Hebrew gloss says \"[Hebrew word]\" (\"does not lead it\"); it should say \"[Hebrew word]\" (\"does not drive it\")."
+    },
+    {
+      "id": "en-b04-justice-n-1",
+      "finding": "sweep-claude-2026-12-17-en-b04-en-b04-justice-n-1: \"Justice for the man who had stolen the church bell\" is unidiomatic and misleading, because \"justice for X\" normally means justice on behalf of a victim, not punishment of a wrongdoer."
+    },
+    {
+      "id": "en-b04-reject-v-3",
+      "finding": "sweep-claude-2026-12-17-en-b04-en-b04-reject-v-3: The passage contradicts itself: Mira sends a \"short article\" that is then rejected for being \"too long\"."
     }
   ]
 }

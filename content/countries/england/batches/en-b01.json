@@ -2,7 +2,7 @@
   "batchId": "en-b01",
   "countryId": "england",
   "version": 1,
-  "review_status": "pending_cross_provider",
+  "review_status": "passed",
   "source": {
     "list": "NGSL 1.2",
     "ranks": [
@@ -2371,6 +2371,12 @@
           "senseId": "retire-v"
         }
       ]
+    }
+  ],
+  "excluded_by_review": [
+    {
+      "id": "en-b01-debt-n-3",
+      "finding": "sweep-claude-2026-12-17-en-b01-en-b01-debt-n-3: The Hebrew explanation for the key says \"[Hebrew word]\", which means \"the money he lent from his brother\". He borrowed the money, so it should say \"[Hebrew word]\"."
     }
   ]
 }

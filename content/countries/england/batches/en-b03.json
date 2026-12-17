@@ -2,7 +2,7 @@
   "batchId": "en-b03",
   "countryId": "england",
   "version": 1,
-  "review_status": "pending_cross_provider",
+  "review_status": "passed",
   "source": {
     "list": "NGSL 1.2",
     "ranks": [
@@ -2446,6 +2446,40 @@
           "senseId": "tip-n-2"
         }
       ]
+    }
+  ],
+  "excluded_by_review": [
+    {
+      "id": "en-b03-proportion-n-1",
+      "finding": "sweep-claude-2026-12-17-en-b03-en-b03-proportion-n-1: The verb doesn't agree with the plural noun: \"a small proportion of the villagers ... owns\" should be \"own\" (the batch itself uses \"come\" in proportion-n-2)."
+    },
+    {
+      "id": "en-b03-discount-n-1",
+      "finding": "sweep-claude-2026-12-17-en-b03-en-b03-discount-n-1: The prompt has no letter hint, so \"reduction\" (\"a reduction of a third\" on a railcard, standard British usage) is an equally correct answer that is not accepted."
+    },
+    {
+      "id": "en-b03-considerable-adj-1",
+      "finding": "sweep-claude-2026-12-17-en-b03-en-b03-considerable-adj-1: The hint \"starts with c\" is too weak, so \"costly\", \"catastrophic\" or \"colossal\" damage also fit, and none of these is accepted."
+    },
+    {
+      "id": "en-b03-folk-adj-1",
+      "finding": "sweep-claude-2026-12-17-en-b03-en-b03-folk-adj-1: The prompt has no letter hint, so \"traditional English/country/Celtic music\" are also defensible answers that are not accepted."
+    },
+    {
+      "id": "en-b03-intelligence-n-1",
+      "finding": "sweep-claude-2026-12-17-en-b03-en-b03-intelligence-n-1: \"Mira's quick answers showed her high intellect\" also fits the \"starts with i\" hint, and \"intellect\" is not accepted."
+    },
+    {
+      "id": "en-b03-surely-adv-1",
+      "finding": "sweep-claude-2026-12-17-en-b03-en-b03-surely-adv-1: \"it will soon rain before we reach the coast\" also fits the \"starts with s\" hint, so there are two defensible answers and only \"surely\" is accepted."
+    },
+    {
+      "id": "en-b03-significantly-adv-3",
+      "finding": "sweep-claude-2026-12-17-en-b03-en-b03-significantly-adv-3: The Hebrew explanation renders \"pence\" as \"[Hebrew word]\", which in Hebrew reads as \"lanterns\" and is misleading (it should be \"[Hebrew word]\" or \"[Hebrew word]\")."
+    },
+    {
+      "id": "en-b03-presentation-n-3",
+      "finding": "sweep-claude-2026-12-17-en-b03-en-b03-presentation-n-3: The Hebrew explanation for option C has a gender error: \"[Hebrew word]\" should be \"[Hebrew word]\", because \"[Hebrew word]\" is masculine."
     }
   ]
 }

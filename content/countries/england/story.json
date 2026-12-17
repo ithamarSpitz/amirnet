@@ -1,8 +1,8 @@
 {
   "countryId": "england",
   "version": 1,
-  "review_status": "pending_cross_provider",
-  "opening": "The cover of this old journal is stained with tea, and its pages smell of salt and smoke. Someone wrote it long ago, travelling through England by train, boat, and foot. As you read, you follow that same journey, one short station at a time. Each page holds ordinary things: a tiny harbour, a careful clerk, a suitable coat for the rain. Be patient, and do not rush. Some words may seem strange at first, but they will return, and each time they will feel more familiar. Turn the page, and begin.",
+  "review_status": "passed",
+  "opening": "The cover of this old journal is stained with tea, and its pages smell of salt and smoke. Someone wrote it long ago, travelling through England by train and boat, and on foot. As you read, you follow that same journey, one short station at a time. Each page holds ordinary things: a tiny harbour, a careful clerk, a plate of hot bread by the sea. Be patient, and do not rush. Some words may seem strange at first, but they will return, and each time they will feel more familiar. Turn the page, and begin.",
   "chapters": [
     {
       "id": "en-c1",
@@ -875,5 +875,5 @@
       ]
     }
   ],
-  "summary": "You have reached the last line of the English chapters of this journal. The writer arrived at a grey port, studied in a library town, sailed along a canal, and ended in a city museum. Along the way, you met a native fisherman, a helpful boatman, and a careful clerk, and you collected many new words. Some were tiny and ordinary; others were formal and rare. Read the closing note slowly, then look back at the pages you have filled. Everything you learned here is kept on your saved journal page, ready to be read again whenever you wish. The journey continues elsewhere, but this page is yours."
+  "summary": "You have reached the last line of the England chapters of this journal. The writer arrived at a grey port, found a quiet place for study in a university town, rode a narrow boat along a canal, and ended in a city museum. Along the way, you met a careful clerk, a helpful boatman, and a woman in a fishing village who served hot bread, and you collected many new words. Some were tiny and ordinary; others were formal and rare. Read the closing note slowly, then look back at the pages you have read. Everything you learned here is kept on your saved journal page, ready to be read again whenever you wish. The journey continues elsewhere, but this page is yours."
 }

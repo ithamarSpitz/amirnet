@@ -5,224 +5,24 @@
   "review_status": "passed",
   "excluded_by_review": [
     {
-      "id": "ch-b06-repertoire-n-1",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-repertoire-n-1: “Range” also fits the starting-letter clue and describes the set of songs the pianist can play."
+      "id": "ch-b06-obtain-v-1",
+      "finding": "sweep-claude-2026-12-17-ch-b06-ch-b06-obtain-v-1: \"order\" also starts with \"o\", fits \"you can ___ a ticket\" and the \"by asking or paying\" gloss, and there is no letter count to rule it out."
     },
     {
-      "id": "ch-b06-repertoire-n-2",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-repertoire-n-2: “Souvenir” is implausible as a category containing waltzes, marches and songs an accordionist plays."
+      "id": "ch-b06-interval-n-3",
+      "finding": "sweep-claude-2026-12-17-ch-b06-ch-b06-interval-n-3: The Hebrew feedback for \"Only in the morning.\" wrongly says the six o'clock last train could be morning or evening; it should point to \"every hour\"."
     },
     {
-      "id": "ch-b06-obtain-v-2",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-obtain-v-2: “Renew” also fits if visitors are extending the first permit they received. The Hebrew feedback assumes they have yet to receive it."
-    },
-    {
-      "id": "ch-b06-distribution-n-1",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-distribution-n-1: “Dispersion” also fits the definition, the rainfall context and the starting-letter clue."
-    },
-    {
-      "id": "ch-b06-distribution-n-2",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-distribution-n-2: “The invention of snow was uneven” is an implausible description of different amounts of snow cover."
-    },
-    {
-      "id": "ch-b06-parameter-n-2",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-parameter-n-2: “Parcels” is implausible as a collective description of a watch’s accuracy, size and strength."
-    },
-    {
-      "id": "ch-b06-aspect-n-1",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-aspect-n-1: “Attribute” also fits the definition and starting-letter clue when cost and weather are treated as features of the plan."
-    },
-    {
-      "id": "ch-b06-aspect-n-2",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-aspect-n-2: “Article of travel” is implausible as a description of the role of weather."
-    },
-    {
-      "id": "ch-b06-dynamic-adj-3",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-dynamic-adj-3: The Hebrew feedback for “Closed for the season” uses a malformed definite noun phrase for “the cafés.”"
-    },
-    {
-      "id": "ch-b06-impact-n-2",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-impact-n-2: “Had a huge insurance on the village” is ungrammatical, and the Hebrew feedback incorrectly treats “impression on” as invalid."
-    },
-    {
-      "id": "ch-b06-domain-n-1",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-domain-n-1: “Duty” also fits when making cheese is understood as the village dairy’s responsibility."
-    },
-    {
-      "id": "ch-b06-domain-n-2",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-domain-n-2: “Dozen” is implausible as a name for Herr Keller’s area of expertise."
-    },
-    {
-      "id": "ch-b06-publish-v-1",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-publish-v-1: The unaccepted phrasal verb “put out” also means “publish” and fits the sentence and starting-letter clue."
-    },
-    {
-      "id": "ch-b06-publish-v-2",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-publish-v-2: “Punish the letters as a book for public sale” is an implausible completion."
-    },
-    {
-      "id": "ch-b06-denote-v-2",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-denote-v-2: A triangle symbol dividing a mountain peak is implausible in this trail-map context."
-    },
-    {
-      "id": "ch-b06-authority-n-2",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-authority-n-2: Every distractor omits “authority,” so none can plausibly exemplify the two requested uses."
-    },
-    {
-      "id": "ch-b06-authority-n-3",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-authority-n-3: A traveller’s personal opinion is an implausible meaning for either use of “authority” in the official notice."
-    },
-    {
-      "id": "ch-b06-graph-n-2",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-graph-n-2: “The line on the gallery” is implausible as a way to identify where monthly rainfall is plotted."
-    },
-    {
-      "id": "ch-b06-correlation-n-1",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-correlation-n-1: “Concordance” also has eleven letters and can describe the statistical agreement between the rankings of elevation and snowfall."
-    },
-    {
-      "id": "ch-b06-correlation-n-2",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-correlation-n-2: A “ceremony between warm evenings and crowded lakeside cafés” is an implausible completion."
-    },
-    {
-      "id": "ch-b06-induce-v-2",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-induce-v-2: “Inspect” and “inform” implausibly make ascent the agent that examines or notifies headaches."
-    },
-    {
-      "id": "ch-b06-interval-n-2",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-interval-n-2: “At regular instruments of thirty minutes” is an implausible way to describe a departure schedule."
-    },
-    {
-      "id": "ch-b06-discourse-n-2",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-discourse-n-2: “Distance about the new road” is ungrammatical in context, and the Hebrew feedback wrongly rules out a document having a calm, respectful tone."
-    },
-    {
-      "id": "ch-b06-stimulus-n-2",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-stimulus-n-2: Calling the bell a “schedule” is implausible when the sentence describes an immediate reaction to its sound."
-    },
-    {
-      "id": "ch-b06-algorithm-n-2",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-algorithm-n-2: “Uses an altitude” is an implausible completion for an app finding the cheapest rail route."
-    },
-    {
-      "id": "ch-b06-fluid-n-2",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-fluid-n-2: Adding a filter to a braking system is plausible, and the stem gives no detail to distinguish a filter from a fluid."
-    },
-    {
-      "id": "ch-b06-fluid-n-3",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-fluid-n-3: Cleaning windows and cooling passenger seats are implausible reasons to check the fluid in the train’s brakes."
-    },
-    {
-      "id": "ch-b06-bound-adj-3",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-bound-adj-3: The key shifts the driver’s inference that the road is already closed into a prediction about its future state."
-    },
-    {
-      "id": "ch-b06-bound-adj-2-2",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-bound-adj-2-2: A ferry being “responsible for” the town is implausible in a sentence announcing its destination."
-    },
-    {
-      "id": "ch-b06-bound-adj-2-3",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-bound-adj-2-3: “The traveller needed Zurich” is unidiomatic for a passenger who needed to get to Zurich."
-    },
-    {
-      "id": "ch-b06-transformation-n-2",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-transformation-n-2: “The tradition of the dull grey town into a bright festival site” is an ungrammatical completion."
-    },
-    {
-      "id": "ch-b06-spatial-adj-2",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-spatial-adj-2: “Seasonal awareness” is implausible as the skill used to visualize hills from map contours."
-    },
-    {
-      "id": "ch-b06-translation-n-2",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-translation-n-2: “Transcription” could refer to an English phonetic rendering of a German dish name, while “transition” is implausible as a menu entry."
-    },
-    {
-      "id": "ch-b06-simulation-n-2",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-simulation-n-2: “A computer situation shows how an avalanche moves” is an unidiomatic completion."
-    },
-    {
-      "id": "ch-b06-regime-n-1",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-regime-n-1: “Regency” also meets the starting-letter clue and can name a government that closed the borders."
+      "id": "ch-b06-transformation-n-3",
+      "finding": "sweep-claude-2026-12-17-ch-b06-ch-b06-transformation-n-3: The passage uses \"transformation\" for a mill that was simply demolished, with nothing turned into anything else, so it misrepresents the sense being taught."
     },
     {
       "id": "ch-b06-regime-n-2",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-regime-n-2: “Under the strict request of the old government” is unidiomatic in a sentence describing border requirements."
+      "finding": "sweep-claude-2026-12-17-ch-b06-ch-b06-regime-n-2: The stem refers to \"these strict border controls\" but nothing earlier in the sentence tells you which controls are meant."
     },
     {
-      "id": "ch-b06-regime-n-3",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-regime-n-3: The evidence establishes that permission was required to cross the border and leaves the reason for three separate checks unexplained."
-    },
-    {
-      "id": "ch-b06-marker-n-2",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-marker-n-2: A “mirror” or “master” painted on rocks is implausible as the intended trail sign."
-    },
-    {
-      "id": "ch-b06-empirical-adj-1",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-empirical-adj-1: The Hebrew gloss presents observation and experimentation as joint requirements, although observation alone can provide empirical evidence."
-    },
-    {
-      "id": "ch-b06-empirical-adj-2",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-empirical-adj-2: “Elegant” is also defensible because evidence collected by careful measurement can be elegant, as the Hebrew feedback acknowledges."
-    },
-    {
-      "id": "ch-b06-empirical-adj-3",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-empirical-adj-3: Flying a kite is implausible as a standalone test of whether low-flying swallows predict rain."
-    },
-    {
-      "id": "ch-b06-robot-n-2",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-robot-n-2: The human roles “runner,” “ranger” and “referee” are implausible completions for a small metal object that greets visitors automatically."
-    },
-    {
-      "id": "ch-b06-equilibrium-n-2",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-equilibrium-n-2: A boat “regaining its entrance” is implausible, and the Hebrew feedback for “equipment” is incoherent."
-    },
-    {
-      "id": "ch-b06-intensity-n-1",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-intensity-n-1: “Irradiance” also starts with “i” and fits as a measure of the strength of sunlight."
-    },
-    {
-      "id": "ch-b06-intensity-n-2",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-intensity-n-2: “The intention of the storm” implausibly attributes intent to the weather."
-    },
-    {
-      "id": "ch-b06-diagnosis-n-2",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-diagnosis-n-2: “Made a quick direction” is unidiomatic English in this context."
-    },
-    {
-      "id": "ch-b06-identification-n-2",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-identification-n-2: Every distractor omits “identification,” so none can plausibly exemplify the two requested uses."
-    },
-    {
-      "id": "ch-b06-partial-adj-1",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-partial-adj-1: “Patchy” also fits the starting-letter clue and can describe incomplete views through cloud."
-    },
-    {
-      "id": "ch-b06-partial-adj-2",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-partial-adj-2: “Practical view” is implausible as a description of what fog allowed the observers to see."
-    },
-    {
-      "id": "ch-b06-partial-adj-3",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-partial-adj-3: The Hebrew feedback for “The whole church” uses a malformed phrase to say that the church is only partly visible."
-    },
-    {
-      "id": "ch-b06-correlate-v-2",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-correlate-v-2: The number of tourists “cancels with the depth of snow” is nonsensical in the stated relationship."
-    },
-    {
-      "id": "ch-b06-correlate-v-3",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-correlate-v-3: The Hebrew feedback for the winter option claims sales were high in July, while the passage establishes only that they rose in July."
-    },
-    {
-      "id": "ch-b06-developmental-adj-2",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-developmental-adj-2: “Decorative stages of childhood” is implausible as a description of phases of growth."
-    },
-    {
-      "id": "ch-b06-statistical-adj-2",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-statistical-adj-2: “Seasonal” also fits records tracking average visitor numbers by month, and “stationary” is implausible in this context."
-    },
-    {
-      "id": "ch-b06-m3-1",
-      "finding": "sweep-2026-12-14-ch-b06-ch-b06-m3-1: The English and Hebrew clues for “empirical” present observation and experimentation as joint requirements, although either can supply empirical evidence."
+      "id": "ch-b06-developmental-adj-3",
+      "finding": "sweep-claude-2026-12-17-ch-b06-ch-b06-developmental-adj-3: The Hebrew feedback for \"They end before babies learn to sit.\" is garbled (\"sitting is the first stage, not after the end\") and does not explain why the option is wrong."
     }
   ],
   "source": {
@@ -3901,7 +3701,7 @@
           "senseId": "diagnosis-n"
         },
         {
-        "english": "based on observation or experiment",
+          "english": "based on observation or experiment",
           "senseId": "empirical-adj"
         },
         {
