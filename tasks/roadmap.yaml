@@ -439,3 +439,26 @@ sprints:
         file: tasks/sprint-09-fb-assessments/02-shuffle-options.md
         stage: 2
         depends_on: [S09-T1]
+  sprint-10-fb-daily-flow:
+    name: Feedback v10 - learning days, same-day recall, end-of-day assessment, report, progress
+    tasks:
+      S10-T1:
+        file: tasks/sprint-10-fb-daily-flow/01-learning-days.md
+        stage: 1
+        depends_on: []
+      S10-T2:
+        file: tasks/sprint-10-fb-daily-flow/02-same-day-recall.md
+        stage: 2
+        depends_on: [S10-T1]
+      S10-T3:
+        file: tasks/sprint-10-fb-daily-flow/03-day-assessment.md
+        stage: 3
+        depends_on: [S10-T2]
+      S10-T4:
+        file: tasks/sprint-10-fb-daily-flow/04-daily-report.md
+        stage: 4
+        depends_on: [S10-T3]
+      S10-T5:
+        file: tasks/sprint-10-fb-daily-flow/05-progress-tab.md
+        stage: 5
+        depends_on: [S10-T4]
