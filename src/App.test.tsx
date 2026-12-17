@@ -223,6 +223,25 @@ describe("App", () => {
     expect(screen.queryByText(t("today.plan.explain"))).toBeNull();
   });
 
+  it("clears every saved assessment session on sign-out", async () => {
+    const port = {
+      signInWithPassword: async () => ({ error: null }),
+      resetPasswordForEmail: async () => ({ error: null }),
+      signOut: async () => ({ error: null }),
+    };
+    localStorage.setItem("amirnet.assessment.account.diagnosis.2026-12-10", "{}");
+    localStorage.setItem("amirnet.assessment.demo.diagnosis.2026-12-10", "{}");
+    localStorage.setItem("unrelated.key", "kept");
+    render(<App auth={{ port, initialSignedIn: true, redirectTo: "http://x/" }} />);
+    await finishSetup();
+    expect(localStorage.getItem("amirnet.assessment.account.diagnosis.2026-12-10")).toBe("{}");
+    fireEvent.click(screen.getByRole("button", { name: t("auth.signOut") }));
+    await screen.findByRole("heading", { name: t("auth.title") });
+    expect(Object.keys(localStorage).filter((k) => k.startsWith("amirnet.assessment."))).toEqual([]);
+    expect(localStorage.getItem("unrelated.key")).toBe("kept");
+    localStorage.removeItem("unrelated.key");
+  });
+
   it("shows the sign-up form signed out at #signup", async () => {
     const port = {
       signInWithPassword: async () => ({ error: null }),
