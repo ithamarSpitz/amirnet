@@ -99,15 +99,26 @@ assessment task is always last.
    shows the correct spelling (transfer words are never reused for that category).
    Phase `practice`, evidence type `recall`, aided false, id
    `gen:spell-transfer:<category>:<senseId>`, family `<senseId>-gen-spell`.
-5. Placement and budget (`buildDailyPlan`): spelling tasks are a new step after step (d),
-   added only when nothing is carried over, every obligation fitted, and they fit the
-   remaining time budget (they never displace or shorten required work). `ofKind` must
-   pick up both kinds. They are inserted after `withSameDayRecalls` has placed the
-   recalls, and before the assessment; when both exist, the transfer task comes before
-   the practice task. Spelling tasks alone never create an assessment (the `hasStudy`
-   rule stays). Their words are not today's new words, so they do not move same-day
-   recalls; `sensesShownBy` reports the practice words (the rule card and feedback show
-   them) and nothing for transfer.
+5. Placement and budget (`buildDailyPlan`): spelling tasks are a new step after step (d).
+   `ofKind` must pick up both kinds. Normally they are added only when nothing is
+   carried over, every obligation fitted, and they fit the remaining time budget.
+   Exception (guarantee): a category with status `supported` or `practising` must get a
+   practice task within 3 learning days. Its practice is *due* when no practice of it
+   was planned on the previous 2 learning days and it became supported (first learning
+   day with status `supported`) at least 2 learning days ago or has been practised
+   before; among due categories the one with the oldest last practice wins. A due
+   practice is always added: if it does not fit, new-material tasks
+   (`unassigned_new_sense`, then `unassigned_new_skill`) are removed from the end of the
+   plan and deferred with reason `over_budget` until it fits; if it still does not fit,
+   it is added anyway. It never removes carried, prior, obligation, simulation, recall or
+   assessment tasks. Transfer tasks get no such exception. With more than 3 supported
+   categories at once, the rotation covers them in oldest-first order.
+   Spelling tasks are inserted after `withSameDayRecalls` has placed the recalls, and
+   before the assessment; when both exist, the transfer task comes before the practice
+   task. Spelling tasks alone never create an assessment (the `hasStudy` rule stays).
+   Their words are not today's new words, so they do not move same-day recalls;
+   `sensesShownBy` reports the practice words (the rule card and feedback show them)
+   and nothing for transfer.
 6. Both kinds join `OWN_DAY_KINDS` (never carried). They count as tasks for the "all
    tasks done" check before the assessment, like the other tasks.
 7. Extend `GEN_FAMILY` with `spell`. `buildNextTasks` in `planToday.ts` (the planner
@@ -125,9 +136,12 @@ assessment task is always last.
    eligible senses; `possible`/`resolved` add none; fewer than 2 eligible senses add
    none; the previous-day rotation; a transfer appears only on a later day than a
    finished practice, with words never practised for that category; placement before the
-   assessment, transfer before practice, recalls unchanged; no spelling task when work is
-   carried over, an obligation did not fit, or the budget is full; neither kind is
-   carried.
+   assessment, transfer before practice, recalls unchanged; a non-due practice or a
+   transfer is skipped when work is carried over, an obligation did not fit, or the
+   budget is full; a due practice is still added in those cases, trimming new material
+   first and never removing other tasks; over consecutive learning days with a full
+   budget, every supported category (up to 3) gets a practice within 3 learning days;
+   neither kind is carried.
 2. Item tests: practice and transfer item fields, prompts (transfer has no first letter,
    letter count or hint), ids and families; generated spell families are ignored by the
    delayed-check rule.
