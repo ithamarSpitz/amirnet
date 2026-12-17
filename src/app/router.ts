@@ -1,6 +1,7 @@
 export type Route =
   | { name: "today" }
   | { name: "journal" }
+  | { name: "progress" }
   | { name: "dictionary"; query: string }
   | { name: "notebook" }
   | { name: "settings" }
@@ -23,6 +24,7 @@ function parse(hash: string): Route {
   const search = qIndex === -1 ? "" : raw.slice(qIndex + 1);
   switch (path) {
     case "journal":
+    case "progress":
     case "notebook":
     case "settings":
     case "diagnosis":

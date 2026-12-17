@@ -31,6 +31,7 @@ import { DayAssessment } from "./screens/DayAssessment.tsx";
 import { Diagnosis } from "./screens/Diagnosis.tsx";
 import { Journal } from "./screens/Journal.tsx";
 import { Notebook } from "./screens/Notebook.tsx";
+import { Progress } from "./screens/Progress.tsx";
 import { Play } from "./screens/Play.tsx";
 import { Readiness } from "./screens/Readiness.tsx";
 import { Simulation } from "./screens/Simulation.tsx";
@@ -50,6 +51,7 @@ export type AuthProps = {
 const NAV: { name: Exclude<Route["name"], "play" | "signup" | "assessment" | "practice" | "report">; key: string }[] =
   [
     { name: "today", key: "nav.today" },
+    { name: "progress", key: "nav.progress" },
     { name: "journal", key: "nav.journal" },
     { name: "dictionary", key: "nav.dictionary" },
     { name: "notebook", key: "nav.notebook" },
@@ -370,6 +372,9 @@ function SignedIn({
         // Journal reads unlocks once per mount; remount it when the open countries change
         // (an unlock write can finish after the learner has left Play).
         body = <Journal key={open.join("+")} store={store} packs={packs} />;
+        break;
+      case "progress":
+        body = <Progress store={store} pack={pack} fallbackPacks={fallbackPacks} />;
         break;
       case "dictionary":
         body = (
