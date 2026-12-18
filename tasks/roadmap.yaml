@@ -530,3 +530,42 @@ sprints:
         file: tasks/sprint-13b-fb-polish/01-polish.md
         stage: 1
         depends_on: []
+  sprint-14g-grammar:
+    name: Grammar rules for Switzerland and England (DEC-36), before Italy
+    tasks:
+      S14g-T1:
+        file: tasks/sprint-14g-grammar/01-grammar-format.md
+        stage: 1
+        depends_on: []
+      S14g-T9:
+        file: tasks/sprint-14g-grammar/09-journal-labels.md
+        stage: 1
+        depends_on: []
+      S14g-T2:
+        file: tasks/sprint-14g-grammar/02-unit-ch-g01.md
+        stage: 2
+        depends_on: [S14g-T1]
+      S14g-T3:
+        file: tasks/sprint-14g-grammar/03-unit-ch-g02.md
+        stage: 2
+        depends_on: [S14g-T1]
+      S14g-T4:
+        file: tasks/sprint-14g-grammar/04-unit-ch-g03.md
+        stage: 2
+        depends_on: [S14g-T1]
+      S14g-T5:
+        file: tasks/sprint-14g-grammar/05-unit-en-g01.md
+        stage: 2
+        depends_on: [S14g-T1]
+      S14g-T6:
+        file: tasks/sprint-14g-grammar/06-unit-en-g02.md
+        stage: 2
+        depends_on: [S14g-T1]
+      S14g-T7:
+        file: tasks/sprint-14g-grammar/07-unit-en-g03.md
+        stage: 2
+        depends_on: [S14g-T1]
+      S14g-T8:
+        file: tasks/sprint-14g-grammar/08-grammar-planning.md
+        stage: 3
+        depends_on: [S14g-T1, S14g-T9]

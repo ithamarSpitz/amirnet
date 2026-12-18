@@ -195,6 +195,21 @@ Format: decision — one-line rationale. Spec references in brackets.
   grammar rules, so item 01's grammar games use word order and word classes only.
   Backlog: a separate grammar-rules content sprint (original rules and items for
   rule-based grammar games) after S13; the operator raises its timing with the user.
+- **DEC-36 Grammar rules before Italy (2026-12-18, operator for the user).** The
+  grammar-rules content sprint (sprint 14g) runs before Italy, because the learner is on
+  Switzerland and Italy is two gates away. Scope: grammar units for Switzerland and
+  England in the spec §4.2 order, split by the operator: Switzerland ch-g01 parts of
+  speech and word order, ch-g02 tenses, ch-g03 agreement, prepositions and
+  collocations; England en-g01 linking words, en-g02 passive and modality, en-g03
+  comparatives and negation; Italy and Japan later take stages 6-7. A grammar rule is
+  its own evidence unit `rule:<ruleId>` (mastery and spaced checks as for senses); it is
+  never a pack sense, so the vocabulary gate, dictionary and word counts do not change.
+  Rule examples are correct sentences only, so games may reuse them. Each item passes
+  the DEC-32 gate: Codex writes the units and Claude sweeps every item (cross-provider,
+  DEC-34). The gate's grammar condition stays met in this sprint; making it real is a
+  later decision. Run: Codex implements, Claude reviews in a separate session, from
+  2026-12-20 11:39 after the Codex re-sweep of the six ch batches; Claude stays under
+  the 70% weekly guard until 2026-12-22 00:00.
 
 ## Technology
 
