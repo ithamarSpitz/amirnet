@@ -167,7 +167,7 @@ describe("App", () => {
   it("shows each screen by hash and links every route", async () => {
     render(<App />);
     await finishSetup();
-    expect(screen.getByRole("navigation").querySelectorAll("a")).toHaveLength(10);
+    expect(screen.getByRole("navigation", { name: t("app.nav") }).querySelectorAll("a")).toHaveLength(10);
     for (const [hash, key] of [
       ["#dictionary", "dictionary.title"],
       ["#notebook", "notebook.title"],

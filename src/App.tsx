@@ -1,6 +1,8 @@
 import type { SeenFamily } from "./data/learningStore.ts";
 import { exercisesForTask } from "./learning/taskExercises.ts";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { Shell } from "./app/Shell.tsx";
+import { applyCountryTheme } from "./app/theme.ts";
 import { parseHash, routeToHash, type Route } from "./app/router.ts";
 import { signOut, type AuthPort } from "./auth/auth.ts";
 import type { SignUpPort } from "./auth/signUp.ts";
@@ -62,6 +64,14 @@ const NAV: { name: Exclude<Route["name"], "play" | "signup" | "assessment" | "pr
     { name: "readiness", key: "nav.readiness" },
     { name: "settings", key: "nav.settings" },
   ];
+
+// Routes outside the nav highlight the destination they belong to.
+const NAV_FOR_ROUTE: Record<string, string> = {
+  play: "today",
+  assessment: "today",
+  practice: "today",
+  report: "today",
+};
 
 // Writing is shown since the drafts client passed the cross-provider review (S07E,
 // 2026-12-14); VITE_SHOW_WRITING=false hides it again.
@@ -271,6 +281,14 @@ function SignedIn({
     rawRoute.name === "writing" && !SHOW_WRITING ? { name: "today" } : rawRoute;
 
   const open = useMemo(() => openCountries(unlocks), [unlocks]);
+  // The current country is the last open one, the same the Journal shows as active.
+  const currentCountry = open[open.length - 1] ?? ROUTE[0];
+  useEffect(() => {
+    applyCountryTheme(currentCountry);
+    return () => {
+      applyCountryTheme(undefined);
+    };
+  }, [currentCountry]);
   const hasLoadedCountry = useMemo(
     () => ROUTE.some((id) => loadedPacks[id] !== undefined),
     [loadedPacks],
@@ -484,30 +502,21 @@ function SignedIn({
   }
 
   return (
-    <main dir="rtl" lang="he">
-      <header>
-        <h1>{t("app.title")}</h1>
-        <nav aria-label={t("app.nav")}>
-          {VISIBLE_NAV.map((n) => (
-            <a key={n.name} href={navHash(n.name)}>
-              {t(n.key)}
-            </a>
-          ))}
-        </nav>
-        {auth && (
-          <button
-            type="button"
-            onClick={() => {
+    <Shell
+      items={VISIBLE_NAV.map((n) => ({ name: n.name, key: n.key, href: navHash(n.name) }))}
+      current={NAV_FOR_ROUTE[route.name] ?? route.name}
+      countryId={currentCountry}
+      onSignOut={
+        auth
+          ? () => {
               void signOut(auth.port).then(onSignedOut);
-            }}
-          >
-            {t("auth.signOut")}
-          </button>
-        )}
-      </header>
+            }
+          : undefined
+      }
+    >
       {demo && <p role="note">{t("app.demo")}</p>}
       {body}
-    </main>
+    </Shell>
   );
 }
 
