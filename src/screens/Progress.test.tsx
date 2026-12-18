@@ -5,6 +5,7 @@ import { loadSamplePack } from "../content/samplePack.ts";
 import { createMemoryStore } from "../data/memoryStore.ts";
 import type { LearningStore } from "../data/learningStore.ts";
 import App from "../App.tsx";
+import { Progress } from "./Progress.tsx";
 import { t } from "../i18n/index.ts";
 import { genCloze } from "../learning/generatedItems.ts";
 import { recordAnswer } from "../learning/attempt.ts";
@@ -98,5 +99,23 @@ describe("Progress", () => {
     window.location.hash = "#progress";
     render(<App store={store} />);
     expect(await screen.findByText(t("progress.empty"))).toBeTruthy();
+  });
+
+  it("shows the spelling section with a neutral line when no pattern was found", async () => {
+    const { store } = await assessedDay();
+    render(<Progress store={store} pack={pack} />);
+    await screen.findByText(t("progress.spelling.heading"));
+    expect(screen.getByText(t("progress.spelling.none"))).toBeTruthy();
+  });
+
+  it("keeps Progress and shows a not-available line when listSpellingErrors rejects", async () => {
+    const { store: good } = await assessedDay();
+    const store = new Proxy(good, {
+      get: (target, key) =>
+        key === "listSpellingErrors" ? () => Promise.reject(new Error("down")) : (target as never)[key],
+    }) as LearningStore;
+    render(<Progress store={store} pack={pack} />);
+    await screen.findByText(t("progress.spelling.unavailable"));
+    expect(screen.getByText(`${t("progress.completedDays")}: 1`)).toBeTruthy();
   });
 });

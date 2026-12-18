@@ -5,6 +5,8 @@
 
 import { evaluateSense, type EvidenceEvent } from "../core/mastery";
 import type { DailyReport } from "./dailyReport";
+import type { SpellingCategory } from "./spelling";
+import { isShownPattern, type PatternState, type PatternStatus, type TrendKind } from "./spellingPatterns";
 
 /** How many of the latest assessed days the score trend covers. */
 export const TREND_DAYS = 7;
@@ -93,4 +95,35 @@ export function buildProgress(input: { days: ProgressDay[]; events: EvidenceEven
       .map((d) => ({ seq: d.seq, localDay: d.localDay, assessed: d.assessed }))
       .reverse(),
   };
+}
+
+/** How many learning days with applicable attempts the spelling error rate covers. */
+export const SPELLING_RATE_DAYS = 7;
+
+export type SpellingRow = {
+  category: SpellingCategory;
+  status: PatternState;
+  verdict: TrendKind;
+  /** Error rate (percent) of the last learning days that had applicable attempts, oldest first. */
+  rates: number[];
+  transfer: { applied: number; total: number } | null;
+};
+
+/** One row per category the learner may be told about; counts and percentages only. */
+export function buildSpellingProgress(statuses: PatternStatus[]): SpellingRow[] {
+  return statuses
+    .filter((s) => isShownPattern(s.status))
+    .map((s) => ({
+      category: s.category,
+      status: s.status,
+      verdict: s.trend.kind,
+      rates: s.series
+        .filter((p) => p.attempts > 0)
+        .slice(-SPELLING_RATE_DAYS)
+        .map((p) => Math.round((100 * p.errors) / p.attempts)),
+      transfer:
+        s.transfer.length > 0
+          ? { applied: s.transfer.filter((r) => r === "applied").length, total: s.transfer.length }
+          : null,
+    }));
 }

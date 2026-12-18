@@ -20,5 +20,18 @@
   "progress.none": "אין",
   "progress.pastDays": "ימי לימוד קודמים",
   "progress.notAssessed": "ההערכה לא הושלמה",
-  "progress.openReport": "פתיחת הדוח"
+  "progress.openReport": "פתיחת הדוח",
+  "progress.spelling.heading": "דפוסי כתיב",
+  "progress.spelling.none": "עוד לא נמצא דפוס כתיב שחוזר.",
+  "progress.spelling.unavailable": "פרטי דפוסי הכתיב לא זמינים כרגע.",
+  "progress.spelling.status.supported": "נראה שחוזר",
+  "progress.spelling.status.practising": "בתרגול",
+  "progress.spelling.status.resolved": "נראה שנפתר",
+  "progress.spelling.trend.decreasing": "הטעויות יורדות",
+  "progress.spelling.trend.steady": "ללא שינוי ברור",
+  "progress.spelling.trend.increasing": "הטעויות עולות",
+  "progress.spelling.trend.insufficient": "עוד אין מספיק נתונים למגמה",
+  "progress.spelling.rates": "שיעור טעויות בימים האחרונים (מהישן לחדש)",
+  "progress.spelling.transfer": "יושם",
+  "progress.spelling.transferOf": "מתוך"
 }

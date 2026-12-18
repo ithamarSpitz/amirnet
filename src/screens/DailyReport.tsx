@@ -2,7 +2,8 @@ import { useEffect, useState } from "react";
 import type { SamplePack } from "../content/samplePack";
 import type { LearningStore, StoredPlan } from "../data/learningStore";
 import { t } from "../i18n/index.ts";
-import { buildDailyReport, type DailyReport as Report } from "../learning/dailyReport.ts";
+import { buildDailyReport, buildSpellingPart, type DailyReport as Report, type SpellingPart } from "../learning/dailyReport.ts";
+import { analyseSpelling } from "../learning/spellingPatterns.ts";
 
 type Props = {
   store: LearningStore;
@@ -20,7 +21,7 @@ type Load =
   | { status: "loading" }
   | { status: "missing" }
   | { status: "error" }
-  | { status: "ready"; plan: StoredPlan; report: Report; isCurrent: boolean; unlocked: boolean };
+  | { status: "ready"; plan: StoredPlan; report: Report; spelling: SpellingPart | null; isCurrent: boolean; unlocked: boolean };
 
 const NO_FALLBACK: SamplePack[] = [];
 
@@ -53,12 +54,39 @@ export function DailyReport({ store, pack, fallbackPacks = NO_FALLBACK, seq, onP
         now,
         skillOf: (id) => skills.get(id) ?? (id.startsWith("gen:") ? "vocabulary" : null),
       });
+      // Spelling-only reads: a failure leaves the rest of the report intact.
+      let spelling: SpellingPart | null;
+      try {
+        const lemmas = new Map(packs.flatMap((p) => p.senses).map((x) => [x.id, x.lemma]));
+        const [errors, summaries] = await Promise.all([store.listSpellingErrors(), store.listLearningDays()]);
+        const ordered = [...summaries].sort((a, b) => a.seq - b.seq);
+        const days = await Promise.all(
+          ordered.map(async (sm) => {
+            const [p, at] = await Promise.all([store.getPlanBySeq(sm.seq), store.listPlanAttempts(sm.id)]);
+            return {
+              planId: sm.id,
+              seq: sm.seq,
+              tasks: (p?.tasks ?? []).map((x) => ({ taskId: x.taskId, status: x.status })),
+              attempts: at,
+            };
+          }),
+        );
+        const statuses = analyseSpelling({
+          errors,
+          days,
+          lemmaOf: (id) => lemmas.get(id),
+          currentSeq: ordered.reduce((m, d) => Math.max(m, d.seq), 0),
+        });
+        spelling = buildSpellingPart({ planId: plan.id, attempts, errors, statuses });
+      } catch {
+        spelling = null;
+      }
       const first = attempts.reduce<number | null>(
         (m, a) => (m === null || a.submittedAt.getTime() < m ? a.submittedAt.getTime() : m),
         null,
       );
       const unlocked = first !== null && unlocks.some((u) => u.unlockedAt.getTime() >= first);
-      return { status: "ready", plan, report, isCurrent: current?.id === plan.id, unlocked } as const;
+      return { status: "ready", plan, report, spelling, isCurrent: current?.id === plan.id, unlocked } as const;
     })().then(
       (l) => {
         if (!cancelled) setLoad(l);
@@ -94,7 +122,7 @@ export function DailyReport({ store, pack, fallbackPacks = NO_FALLBACK, seq, onP
     );
   }
 
-  const { plan, report, isCurrent, unlocked } = load;
+  const { plan, report, spelling, isCurrent, unlocked } = load;
   const packs = [pack, ...fallbackPacks];
   const lemma = new Map(packs.flatMap((p) => p.senses).map((s) => [s.id, s.lemma]));
   const word = (id: string): string => lemma.get(id) ?? id;
@@ -114,9 +142,9 @@ export function DailyReport({ store, pack, fallbackPacks = NO_FALLBACK, seq, onP
       </h2>
       {!assessed && <p role="note">{t("report.notAssessed")}</p>}
       {unlocked && <p role="status">{t("play.unlocked")}</p>}
-      {!report.hasDetail ? (
+      {!report.hasDetail && !spelling?.hasSlots ? (
         <p>{t("report.noDetail")}</p>
-      ) : (
+      ) : !report.hasDetail ? null : (
         <>
           <p>
             {t("report.studied")}: {words(report.studied)}
@@ -164,6 +192,37 @@ export function DailyReport({ store, pack, fallbackPacks = NO_FALLBACK, seq, onP
               </li>
             ))}
           </ul>
+        </>
+      )}
+      <h3>{t("report.spelling.heading")}</h3>
+      {spelling === null ? (
+        <p>{t("report.spelling.unavailable")}</p>
+      ) : (
+        <>
+          <p role="note">{t("report.spelling.note")}</p>
+          {spelling.rows.length === 0 ? (
+            <p>{t("report.spelling.none")}</p>
+          ) : (
+            <ul>
+              {spelling.rows.map((r) => (
+                <li key={r.category}>
+                  {t(`spelling.name.${r.category}`)}: {r.errors} {t("report.spelling.errors")}.{" "}
+                  {t(`spelling.rule.${r.category}.short`)}
+                </li>
+              ))}
+            </ul>
+          )}
+          {spelling.practice !== null && (
+            <p>
+              {t("report.spelling.practice")} {spelling.practice.correct} {t("report.of")} {spelling.practice.total}
+            </p>
+          )}
+          {spelling.transfer !== null && (
+            <p>
+              {t("report.spelling.transfer")}
+              {spelling.transfer.applied} {t("report.of")} {spelling.transfer.counted}
+            </p>
+          )}
         </>
       )}
       {failed && <p role="alert">{t("report.error")}</p>}
