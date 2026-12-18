@@ -327,3 +327,46 @@ main > form + a {
   display: block;
   text-align: center;
 }
+
+/* Games: memory, sort, order, tiles */
+.game-cards,
+.game-pool,
+.game-bins,
+.game-line {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-block: 0.5rem;
+}
+
+.game-card {
+  min-width: 5rem;
+  min-height: 3rem;
+}
+
+.game-card.is-matched {
+  background: #d9f2dc;
+}
+
+.game-bin {
+  flex: 1 1 10rem;
+  border: 1px dashed #888;
+  border-radius: 6px;
+  padding: 0.5rem;
+}
+
+.game-tile,
+.game-word {
+  min-height: 2.75rem;
+  min-width: 2.75rem;
+}
+
+.game-word[aria-pressed="true"],
+.game-card.is-open {
+  outline: 2px solid #1f5fbf;
+}
+
+.game-fixed {
+  align-self: center;
+  font-weight: bold;
+}
