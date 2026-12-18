@@ -10,7 +10,7 @@ export type GenSense = { id: string; lemma: string; pos: string; gloss: string }
 export type ClozeSense = GenSense & { example: string };
 
 const GEN_RECALL_SUFFIX = "-gen-recall";
-const GEN_FAMILY = /-gen-(recall|cloze|gloss|match|spell)$/;
+const GEN_FAMILY = /-gen-(recall|cloze|gloss|match|spell|game)$/;
 
 /** Generated families are runtime-only; they never count as "seen" for the delayed-check rule. */
 export function isGeneratedFamily(familyId: string): boolean {
