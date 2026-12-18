@@ -48,5 +48,17 @@
   "today.kind.day_assessment": "הערכת סוף יום",
   "today.kind.spelling_practice": "תרגול איות",
   "today.kind.spelling_transfer": "איות במשפט חדש",
-  "today.kind.game": "משחק"
+  "today.kind.game": "משחק",
+  "today.hero.eyebrow": "המסע הנוכחי",
+  "today.hero.title": "ממשיכים במסע",
+  "today.hero.line": "משימה אחת בכל פעם, לפי הסדר.",
+  "today.hero.line.start": "ענו איך אתם מרגישים, ואז נבנה את תוכנית היום.",
+  "today.stat.minutes": "דקות להיום",
+  "today.stat.tasks": "משימות שבוצעו",
+  "today.plan.title": "התוכנית של היום",
+  "today.next": "הבאה",
+  "today.guide.title": "המדריך שלכם",
+  "today.goal.title": "היעד הבא",
+  "today.goal.tasks": "משימות היום שבוצעו",
+  "today.goal.link": "ליומן המסע"
 }

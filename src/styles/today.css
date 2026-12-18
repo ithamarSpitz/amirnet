@@ -1,0 +1,209 @@
+/* Today: the journal dashboard (theme variables and base classes only). */
+.today {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+
+.today > * {
+  min-width: 0;
+}
+
+.today-hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  border-radius: 22px;
+  padding: 28px;
+  min-height: 210px;
+  color: var(--white);
+  background: var(--hero1);
+  background-image: linear-gradient(to left, var(--hero1) 0 55%, var(--hero2));
+}
+
+.today-hero-text {
+  position: relative;
+  z-index: 1;
+  max-width: 58%;
+}
+
+.today-hero-text h1 {
+  margin-block: 4px 6px;
+}
+
+.today-hero-text p {
+  margin-block: 6px;
+}
+
+.today-hero-eyebrow {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+a.today-hero-action {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-block-start: 10px;
+  padding: 10px 20px;
+  border-radius: 12px;
+  background: var(--white);
+  color: var(--hero1);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+a.today-hero-action:hover {
+  filter: brightness(0.96);
+}
+
+.today-hero-art {
+  position: absolute;
+  inset-block-end: 0;
+  inset-inline-end: 12px;
+  width: min(42%, 380px);
+  height: auto;
+}
+
+.today-guide {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.today-guide-art {
+  width: 84px;
+  height: 84px;
+  flex: none;
+}
+
+.today-guide-body {
+  min-width: 0;
+}
+
+.today-fatigue {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.today-stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.today-stat-value {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.today-plan h2 {
+  margin-block-end: 0;
+}
+
+.today-tasks {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+}
+
+.today-task-text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.today-task-sub {
+  color: var(--muted);
+}
+
+.today-next {
+  background: var(--accent);
+  color: var(--ink);
+}
+
+.task[data-status="done"] .num {
+  background: var(--green2);
+  color: var(--green);
+}
+
+.today-goal {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.today-goal-ring {
+  width: 96px;
+  height: 96px;
+  flex: none;
+}
+
+.today-note {
+  grid-column: 1 / -1;
+}
+
+@media (min-width: 901px) {
+  .today-ready {
+    grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+    grid-template-areas:
+      "hero hero"
+      "stats guide"
+      "plan goal";
+  }
+
+  .today-ready > .today-hero {
+    grid-area: hero;
+  }
+
+  .today-ready > .today-stats {
+    grid-area: stats;
+  }
+
+  .today-ready > .today-guide {
+    grid-area: guide;
+  }
+
+  .today-ready > .today-plan {
+    grid-area: plan;
+  }
+
+  .today-ready > .today-goal {
+    grid-area: goal;
+  }
+}
+
+@media (max-width: 900px) {
+  .today-hero-text {
+    max-width: 70%;
+  }
+}
+
+@media (max-width: 600px) {
+  .today-hero {
+    padding: 20px;
+    background-image: none;
+  }
+
+  .today-hero-text {
+    max-width: 100%;
+  }
+
+  .today-hero-art {
+    display: none;
+  }
+
+  .today-stats {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .today-guide {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

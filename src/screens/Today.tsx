@@ -12,9 +12,13 @@ import { ROUTE } from "../content/route.ts";
 import { loadSamplePack, type SamplePack } from "../content/samplePack.ts";
 import { routeToHash } from "../app/router.ts";
 import { t } from "../i18n/index.ts";
+import { GuidePortrait, HeroIllustration, ProgressRing } from "../app/illustrations.tsx";
+import "../styles/today.css";
 
 type Props = {
   store: LearningStore;
+  /** The current country (the last open one): named in the journey hero. */
+  countryId: string;
   senseIds: string[];
   /** Whether a task can be played with the content shown now (see planCurrent). */
   playable?: Playable;
@@ -102,7 +106,7 @@ type Load =
   | { status: "ready"; plan: StoredPlan }
   | { status: "error"; offline: boolean };
 
-export function Today({ store, senseIds, playable, shows, fatigue, onFatigue }: Props) {
+export function Today({ store, countryId, senseIds, playable, shows, fatigue, onFatigue }: Props) {
   const [attempt, setAttempt] = useState(0);
   const [load, setLoad] = useState<Load>({ status: "loading" });
 
@@ -137,49 +141,127 @@ export function Today({ store, senseIds, playable, shows, fatigue, onFatigue }: 
     };
   }, [store, fatigue, attempt, senseIds.join("\u0000")]);
 
-  if (fatigue === null) {
-    return (
-      <section>
-        <h1>{t("today.title")}</h1>
-        <p>{t("today.fatigue.question")}</p>
-        {FATIGUE.map((f) => (
-          <button key={f.id} type="button" onClick={() => onFatigue(f.id)}>
-            {t(f.key)}
-          </button>
-        ))}
-      </section>
-    );
-  }
-
   const chosen = FATIGUE.find((f) => f.id === fatigue);
+  const ready = fatigue !== null && load.status === "ready" ? load.plan : null;
+  const view = ready ? summarize(ready) : null;
+  const country = t(`journal.country.${countryId}`);
+
   return (
-    <section>
-      <h1>{t("today.title")}</h1>
-      {chosen && (
-        <p>
-          {t("today.fatigue.shown")} {t(chosen.key)}
-        </p>
+    <section className={view && view.tasks.length > 0 ? "today today-ready" : "today"}>
+      <Hero country={country} view={view} />
+      <div className="today-guide card">
+        <GuidePortrait className="today-guide-art" />
+        <div className="today-guide-body">
+          <h2>{t("today.guide.title")}</h2>
+          {chosen ? (
+            <p>
+              {t("today.fatigue.shown")} {t(chosen.key)}
+            </p>
+          ) : (
+            <>
+              <p>{t("today.fatigue.question")}</p>
+              <div className="today-fatigue">
+                {FATIGUE.map((f) => (
+                  <button key={f.id} type="button" onClick={() => onFatigue(f.id)}>
+                    {t(f.key)}
+                  </button>
+                ))}
+              </div>
+            </>
+          )}
+        </div>
+      </div>
+      {fatigue !== null && (
+        <PlanView load={load} view={view} onRetry={() => setAttempt((n) => n + 1)} />
       )}
-      <PlanView
-        load={load}
-        onRetry={() => setAttempt((n) => n + 1)}
-      />
     </section>
+  );
+}
+
+type Tasks = StoredPlan["tasks"];
+type View = {
+  seq: number;
+  tasks: Tasks;
+  next: Tasks[number] | undefined;
+  remaining: number;
+  planned: number;
+  doneCount: number;
+  action: "assessment" | "play" | "report" | "none";
+};
+
+function summarize(plan: StoredPlan): View {
+  const tasks = [...plan.tasks].sort((a, b) => a.position - b.position);
+  const pending = tasks.filter((x) => x.status === "pending");
+  const next = pending[0];
+  const remaining = pending.reduce((sum, x) => sum + x.minutes, 0);
+  const planned = tasks.reduce((sum, x) => sum + x.minutes, 0);
+  // The assessment is finished only when its task is done and the day is marked assessed.
+  const assessmentOpen =
+    tasks.some((x) => x.kind === "day_assessment") &&
+    (next?.kind === "day_assessment" || (!next && plan.assessedAt === null));
+  const action = tasks.length === 0 ? "none" : assessmentOpen ? "assessment" : next ? "play" : "report";
+  return { seq: plan.seq, tasks, next, remaining, planned, doneCount: tasks.length - pending.length, action };
+}
+
+function Hero({ country, view }: { country: string; view: View | null }) {
+  return (
+    <div className="today-hero">
+      <div className="today-hero-text">
+        <p className="today-hero-eyebrow">
+          {`${t("today.hero.eyebrow")} · ${country}`}
+          {view && (
+            <>
+              {" · "}
+              <span>{`${t("today.day")} ${view.seq}`}</span>
+            </>
+          )}
+        </p>
+        <h1>{t("today.hero.title")}</h1>
+        {view?.action === "report" ? (
+          <p role="status">{t("today.complete")}</p>
+        ) : (
+          <p>{t(view ? "today.hero.line" : "today.hero.line.start")}</p>
+        )}
+        {view && view.action !== "none" && (
+          <a
+            className="today-hero-action"
+            href={
+              view.action === "assessment"
+                ? routeToHash({ name: "assessment" })
+                : view.action === "play" && view.next
+                  ? routeToHash({ name: "play", taskId: view.next.taskId })
+                  : routeToHash({ name: "report", seq: null })
+            }
+          >
+            {t(
+              view.action === "assessment"
+                ? "today.assessment.start"
+                : view.action === "play"
+                  ? "today.start"
+                  : "today.report",
+            )}
+          </a>
+        )}
+      </div>
+      <HeroIllustration className="today-hero-art" />
+    </div>
   );
 }
 
 function PlanView({
   load,
+  view,
   onRetry,
 }: {
   load: Load;
+  view: View | null;
   onRetry(): void;
 }) {
   if (load.status === "loading")
-    return <p role="status">{t("today.loading")}</p>;
+    return <p role="status" className="today-note">{t("today.loading")}</p>;
   if (load.status === "error") {
     return (
-      <div>
+      <div className="today-note">
         <p role="alert">{t(load.offline ? "today.offline" : "today.error")}</p>
         <button type="button" onClick={onRetry}>
           {t("today.retry")}
@@ -187,51 +269,63 @@ function PlanView({
       </div>
     );
   }
-  const tasks = [...load.plan.tasks].sort((a, b) => a.position - b.position);
-  if (tasks.length === 0) return <p>{t("today.empty")}</p>;
-  const pending = tasks.filter((x) => x.status === "pending");
-  const remaining = pending.reduce((sum, x) => sum + x.minutes, 0);
-  const next = pending[0];
-  // The assessment is finished only when its task is done and the day is marked assessed.
-  const assessmentOpen =
-    tasks.some((x) => x.kind === "day_assessment") && (next?.kind === "day_assessment" || (!next && load.plan.assessedAt === null));
+  if (!view) return null;
+  const { tasks, next, remaining, planned, doneCount } = view;
+  if (tasks.length === 0) return <p className="today-note">{t("today.empty")}</p>;
+  const pct = planned > 0 ? Math.round(((planned - remaining) / planned) * 100) : 0;
   return (
-    <div>
-      <h2>
-        {t("today.day")} {load.plan.seq}
-      </h2>
-      <p>{t("today.plan.explain")}</p>
-      <ol>
-        {tasks.map((x) => (
-          <li key={x.taskId}>
-            {t(`today.kind.${x.kind}`)} · {x.minutes} {t("today.minutes")}
-            {x.status === "done" && <> · {t("today.done")}</>}
-          </li>
-        ))}
-      </ol>
-      {assessmentOpen ? (
-        <>
-          <p>
-            {t("today.remaining")} {remaining}
+    <>
+      <div className="today-stats">
+        <div className="card">
+          <p className="muted">{t("today.stat.minutes")}</p>
+          <p className="today-stat-value">{`${t("today.remaining")} ${remaining}`}</p>
+          <div className="bar" aria-hidden="true">
+            <span style={{ width: `${pct}%` }} />
+          </div>
+        </div>
+        <div className="card">
+          <p className="muted">{t("today.stat.tasks")}</p>
+          <p className="today-stat-value">
+            {doneCount} / {tasks.length}
           </p>
-          <a href={routeToHash({ name: "assessment" })}>{t("today.assessment.start")}</a>
-        </>
-      ) : next ? (
-        <>
-          <p>
-            {t("today.remaining")} {remaining}
-          </p>
-          <a href={routeToHash({ name: "play", taskId: next.taskId })}>
-            {t("today.start")}
-          </a>
-        </>
-      ) : (
-        <>
-          <p role="status">{t("today.complete")}</p>
-          <a href={routeToHash({ name: "report", seq: null })}>{t("today.report")}</a>
-        </>
-      )}
-    </div>
+          <div className="bar" aria-hidden="true">
+            <span style={{ width: `${Math.round((doneCount / tasks.length) * 100)}%` }} />
+          </div>
+        </div>
+      </div>
+      <div className="card today-plan">
+        <h2>{t("today.plan.title")}</h2>
+        <p>{t("today.plan.explain")}</p>
+        <ol className="today-tasks">
+          {tasks.map((x, i) => (
+            <li key={x.taskId} className="task" data-status={x.status}>
+              <span className="num" aria-hidden="true">
+                {i + 1}
+              </span>
+              <div className="today-task-text">
+                <strong>{t(`today.kind.${x.kind}`)}</strong>
+                <small className="today-task-sub">
+                  {t(`today.kind.${x.kind}`)} · {x.minutes} {t("today.minutes")}
+                </small>
+              </div>
+              {x.status === "done" ? (
+                <span className="tag">{t("today.done")}</span>
+              ) : x === next ? (
+                <span className="tag today-next">{t("today.next")}</span>
+              ) : null}
+            </li>
+          ))}
+        </ol>
+      </div>
+      <div className="card today-goal">
+        <ProgressRing value={doneCount} max={tasks.length} className="today-goal-ring" />
+        <div>
+          <h2>{t("today.goal.title")}</h2>
+          <p>{t("today.goal.tasks")}</p>
+          <a href={routeToHash({ name: "journal" })}>{t("today.goal.link")}</a>
+        </div>
+      </div>
+    </>
   );
 }
 
