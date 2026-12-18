@@ -504,3 +504,22 @@ sprints:
         file: tasks/sprint-12-fb-games/04-game-planning.md
         stage: 3
         depends_on: [S12-T2, S12-T3]
+  sprint-13-fb-design:
+    name: Feedback v10 - visual redesign from the v0.3 prototype (shell, Today, journal, learning screens)
+    tasks:
+      S13-T1:
+        file: tasks/sprint-13-fb-design/01-design-shell.md
+        stage: 1
+        depends_on: []
+      S13-T2:
+        file: tasks/sprint-13-fb-design/02-today-dashboard.md
+        stage: 2
+        depends_on: [S13-T1]
+      S13-T3:
+        file: tasks/sprint-13-fb-design/03-journal-progress.md
+        stage: 2
+        depends_on: [S13-T1]
+      S13-T4:
+        file: tasks/sprint-13-fb-design/04-learning-screens.md
+        stage: 2
+        depends_on: [S13-T1]
