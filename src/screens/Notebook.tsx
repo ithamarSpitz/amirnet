@@ -62,7 +62,7 @@ export function Notebook({ pack, store }: Props) {
   }
 
   return (
-    <section>
+    <section className="card">
       <h1>{t("notebook.title")}</h1>
       <ul>
         {pack.rules.map((r) => (

@@ -107,6 +107,13 @@ describe("DayAssessment", () => {
     }
   });
 
+  it("shows the progress as item n of m", async () => {
+    const { store } = await setup();
+    render(ui(store));
+    await start();
+    expect(await screen.findByText(`1 ${t("assessment.of")} 5`)).toBeTruthy();
+  });
+
   it("is not complete before the last answer: the day stays unassessed", async () => {
     const { store } = await setup();
     const marked = vi.spyOn(store, "markDayAssessed");

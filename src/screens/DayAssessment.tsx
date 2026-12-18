@@ -1,3 +1,4 @@
+import "../styles/screens.css";
 import { useEffect, useRef, useState } from "react";
 import type { SamplePack } from "../content/samplePack";
 import type { Exercise } from "../content/exercise";
@@ -479,6 +480,8 @@ export function DayAssessment({ store, pack, fallbackPacks = NO_FALLBACK, scope 
         glossFor={(id) => glosses.get(id) ?? ""}
         shuffleSeed={attemptSeed(slotTask, ex.id, 1, session.day)}
         explanations={null}
+        eyebrow={t(`journal.country.${pack.countryId}`)}
+        progress={`${index + 1} ${t("assessment.of")} ${session.order.length}`}
         spellingNote={makeSpellingNote(patterns)}
         onResult={onResult}
         onFinish={advance}

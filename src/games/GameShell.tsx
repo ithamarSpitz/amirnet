@@ -4,6 +4,7 @@ import { grade } from "../core/grading.ts";
 import type { Exercise, Response } from "../content/exercise";
 import { t } from "../i18n/index.ts";
 import { classifySpelling, type SpellingDiagnosis } from "../learning/spelling.ts";
+import "../styles/screens.css";
 import { Archive, Cafe, Suitcase, WordFactory } from "./templates.tsx";
 
 export type GameResult = {
@@ -33,6 +34,9 @@ export type GameShellProps = {
   showCorrect?: boolean;
   /** A rule shown in the feedback of every answer (spelling practice). */
   feedbackRule?: string;
+  /** Journal scene header: the country name, and a progress text such as "2 of 5". */
+  eyebrow?: string;
+  progress?: string;
 };
 
 type Step = "instructions" | "answer" | "confidence" | "saving" | "error" | "feedback";
@@ -40,7 +44,7 @@ type Step = "instructions" | "answer" | "confidence" | "saving" | "error" | "fee
 const CONFIDENCE: Confidence[] = ["knew", "hesitated", "guessed"];
 
 function Passage({ text, span }: { text: string; span: { start: number; end: number } | null }) {
-  if (!span) return <blockquote lang="en" dir="ltr">{text}</blockquote>;
+  if (!span) return <blockquote lang="en" dir="ltr" className="en">{text}</blockquote>;
   return (
     <blockquote lang="en" dir="ltr">
       {text.slice(0, span.start)}
@@ -127,10 +131,14 @@ export function GameShell(props: GameShellProps) {
   }
 
   return (
-    <section>
-      <button type="button" onClick={onExit}>
-        {t("games.exit")}
-      </button>
+    <section className="card scene">
+      <div className="scene-head">
+        <button type="button" className="secondary" onClick={onExit}>
+          {t("games.exit")}
+        </button>
+        {props.eyebrow !== undefined && <span className="eyebrow">{props.eyebrow}</span>}
+        {props.progress !== undefined && <span className="progress-label">{props.progress}</span>}
+      </div>
 
       {step === "instructions" && (
         <div>
@@ -145,12 +153,12 @@ export function GameShell(props: GameShellProps) {
       {step === "answer" && (
         <div>
           {hints && (
-            <button type="button" onClick={showHint}>
+            <button type="button" className="ghost" onClick={showHint}>
               {t("games.hint")}
             </button>
           )}
           {hints && hint !== null && (
-            <p role="status">
+            <p role="status" className="hint">
               {t("games.hint.label")} {hint}
             </p>
           )}
@@ -159,7 +167,7 @@ export function GameShell(props: GameShellProps) {
       )}
 
       {step === "confidence" && (
-        <div role="group" aria-labelledby="games-confidence-q">
+        <div role="group" aria-labelledby="games-confidence-q" className="confidence">
           <p id="games-confidence-q">{t("games.confidence.question")}</p>
           {CONFIDENCE.map((c) => (
             <button
@@ -179,7 +187,7 @@ export function GameShell(props: GameShellProps) {
       {step === "saving" && <p role="status">{t("games.saving")}</p>}
 
       {step === "error" && result && (
-        <div role="alert">
+        <div role="alert" className="feedback incorrect">
           <p>{t("games.error")}</p>
           <button type="button" onClick={() => void save(result)}>
             {t("games.retry")}
@@ -188,12 +196,12 @@ export function GameShell(props: GameShellProps) {
       )}
 
       {step === "feedback" && result && (
-        <div>
-          <p role="status">
+        <div className={`feedback ${result.outcome}`}>
+          <p role="status" className="verdict">
             {result.outcome === "correct" ? t("games.feedback.correct") : t("games.feedback.incorrect")}
           </p>
           {explanation !== null && (
-            <p lang="he" dir="rtl">
+            <p lang="he" dir="rtl" className="explanation">
               {explanation}
             </p>
           )}

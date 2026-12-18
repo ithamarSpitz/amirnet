@@ -1,0 +1,232 @@
+/* Journal scenes for tasks and games (S13-T4). Theme variables only. */
+.scene {
+  display: grid;
+  gap: 14px;
+  max-width: 760px;
+  margin-inline: auto;
+}
+
+.scene-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.scene-head .eyebrow {
+  margin: 0;
+  flex: 1;
+  min-width: 0;
+}
+
+.progress-label {
+  font-size: 13px;
+  font-weight: bold;
+  color: var(--muted);
+  background: var(--soft);
+  border-radius: 999px;
+  padding: 4px 12px;
+}
+
+.scene .prompt {
+  margin: 0;
+}
+
+.scene blockquote {
+  background: var(--paper);
+  border-inline-start: 4px solid var(--gold);
+  border-radius: 12px;
+  padding: 12px 16px;
+  margin: 0;
+}
+
+/* Answer options: large tappable tiles */
+.options {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.options li + li {
+  margin: 0;
+}
+
+.option {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  padding: 12px 16px;
+  text-align: start;
+  font-family: Georgia, serif;
+  font-size: 18px;
+  line-height: 1.4;
+  background: var(--white);
+  color: var(--ink);
+  border: 2px solid var(--line);
+  border-radius: 14px;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.option:hover:not(:disabled) {
+  border-color: var(--green);
+  background: var(--green2);
+}
+
+/* Feedback panels */
+.feedback {
+  display: grid;
+  gap: 8px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: var(--soft);
+}
+
+.feedback.correct {
+  background: var(--green2);
+  border-color: var(--green);
+}
+
+.feedback.incorrect {
+  background: var(--danger-soft);
+  border-color: var(--danger);
+}
+
+.feedback .verdict,
+.verdict {
+  font-weight: bold;
+  margin: 0;
+}
+
+.feedback.correct .verdict {
+  color: var(--green);
+}
+
+.feedback.incorrect .verdict {
+  color: var(--danger);
+}
+
+.feedback .explanation {
+  margin: 0;
+  color: var(--ink);
+}
+
+.hint {
+  background: var(--paper);
+  border-radius: 12px;
+  padding: 8px 12px;
+  margin: 0;
+}
+
+.mission,
+.confidence {
+  display: grid;
+  gap: 10px;
+}
+
+.confidence button,
+.mission button {
+  min-height: 44px;
+}
+
+/* Game cards: luggage labels, stamped bins */
+.game-cards,
+.game-pool,
+.game-bins,
+.game-line {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-block: 0.5rem;
+}
+
+.game-cards button,
+.game-pool button,
+.game-line button,
+.game-bin > button {
+  min-height: 44px;
+  max-width: 100%;
+}
+
+.game-card,
+.game-word,
+.game-tile,
+.game-line > button {
+  background: var(--paper);
+  color: var(--ink);
+  border: 2px dashed var(--gold);
+  border-radius: 10px;
+  border-inline-start: 8px solid var(--gold);
+  padding: 8px 14px;
+  font-family: Georgia, serif;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.game-card {
+  min-width: 84px;
+  min-height: 64px;
+  font-size: 18px;
+}
+
+.game-card.is-open {
+  background: var(--white);
+  border-style: solid;
+}
+
+.game-card.is-matched {
+  background: var(--green2);
+  border-color: var(--green);
+}
+
+.game-word[aria-pressed="true"],
+.game-line > button[aria-pressed="true"] {
+  border-style: solid;
+  background: var(--green2);
+}
+
+.game-bins {
+  align-items: stretch;
+}
+
+.game-bin {
+  flex: 1 1 140px;
+  min-width: 0;
+  padding: 10px;
+  border: 3px double var(--green);
+  border-radius: 14px;
+  background: var(--soft);
+}
+
+.game-bin > button {
+  width: 100%;
+  background: var(--white);
+  color: var(--green);
+  border: 2px solid var(--green);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: bold;
+}
+
+.game-fixed {
+  font-family: Georgia, serif;
+  font-weight: bold;
+  color: var(--muted);
+  padding: 8px 4px;
+}
+
+@media (max-width: 520px) {
+  .option {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .game-card,
+  .game-word,
+  .game-tile,
+  .option {
+    transition: none;
+  }
+}

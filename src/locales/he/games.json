@@ -1,4 +1,5 @@
 {
+  "games.progress": "{n} מתוך {m}",
   "games.instructions.title": "מוכנים?",
   "games.instructions.suitcase": "התאימו כל מילה באנגלית לפירוש שלה בעברית: בחרו מילה ואז פירוש.",
   "games.instructions.cafe": "קראו את השאלה ובחרו את התשובה הנכונה.",

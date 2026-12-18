@@ -1,3 +1,4 @@
+import "../styles/screens.css";
 import { useEffect, useRef, useState } from "react";
 import { t } from "../i18n/index.ts";
 import { MemoryGame, parseMemoryState } from "./MemoryGame.tsx";
@@ -124,11 +125,11 @@ function ItemRun({ item, saveKey, onResult, onDone }: {
   const canRetry = status === "feedback" && !correct && item.mechanic !== "memory";
   return (
     <div>
-      {tryNo === 2 && status === "play" && <p role="status">{t("games.try.second")}</p>}
+      {tryNo === 2 && status === "play" && <p role="status" className="hint">{t("games.try.second")}</p>}
       {view}
       {status === "saving" && <p role="status">{t("games.saving")}</p>}
       {status === "error" && first && (
-        <div role="alert">
+        <div role="alert" className="feedback incorrect">
           <p>{t("games.error")}</p>
           <button type="button" onClick={() => void save(first)}>
             {t("games.retry")}
@@ -136,8 +137,8 @@ function ItemRun({ item, saveKey, onResult, onDone }: {
         </div>
       )}
       {(status === "feedback" || status === "end") && (
-        <div>
-          <p role="status">{correct ? t("games.feedback.correct") : t("games.feedback.incorrect")}</p>
+        <div className={`feedback ${correct ? "correct" : "incorrect"}`}>
+          <p role="status" className="verdict">{correct ? t("games.feedback.correct") : t("games.feedback.incorrect")}</p>
           {status === "end" && !correct && <p>{t("games.answer.label")}</p>}
           {canRetry ? (
             <button type="button" onClick={tryAgain}>
@@ -179,13 +180,21 @@ export function GamePlayer({ items, countryId, saveKey, onResult, onFinish, onEx
   }
 
   return (
-    <section>
-      <button type="button" onClick={exit}>
-        {t("games.exit")}
-      </button>
+    <section className="card scene">
+      <div className="scene-head">
+        <button type="button" className="secondary" onClick={exit}>
+          {t("games.exit")}
+        </button>
+        <span className="eyebrow">{t(`journal.country.${countryId}`)}</span>
+        {!finished && item && started && (
+          <span className="progress-label">
+            {t("games.progress").replace("{n}", String(index + 1)).replace("{m}", String(items.length))}
+          </span>
+        )}
+      </div>
       {finished && <p role="status">{t("games.finish")}</p>}
       {!finished && item && !started && (
-        <div>
+        <div className="mission">
           <h2>{t("games.instructions.title")}</h2>
           <p>{missionText(item.mechanic, countryId)}</p>
           <p>{t(`games.howto.${item.mechanic}`)}</p>

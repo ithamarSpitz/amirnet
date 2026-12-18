@@ -58,6 +58,20 @@ describe("Play", () => {
     for (const s of spies) expect(s).not.toHaveBeenCalled();
   });
 
+  it("shows the journal eyebrow and progress, and options as 44px tiles", async () => {
+    const store = await makeStore();
+    render(<Play store={store} pack={pack} taskId={TASK} onDone={() => {}} />);
+    fireEvent.click(await screen.findByText(t("games.start")));
+    expect(screen.getByText(t("games.progress").replace("{n}", "1").replace("{m}", "2"))).toBeTruthy();
+    expect(screen.getByText(t(`journal.country.${pack.countryId}`))).toBeTruthy();
+    const options = screen.getAllByRole("listitem").map((li) => li.querySelector("button"));
+    expect(options.length).toBeGreaterThan(1);
+    for (const b of options) {
+      expect(b?.className).toContain("option");
+      expect(b?.textContent?.length).toBeGreaterThan(0);
+    }
+  });
+
   it("records two attempts and completes the task only after both are confirmed", async () => {
     const store = await makeStore();
     const submit = vi.spyOn(store, "submitAttempt");

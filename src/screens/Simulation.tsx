@@ -136,7 +136,7 @@ function Run({
   }
 
   return (
-    <section>
+    <section className="card">
       <h1>{t("simulation.title")}</h1>
       {state.phase === "preflight" && (
         <Preflight session={session} finePointer={finePointer} />
