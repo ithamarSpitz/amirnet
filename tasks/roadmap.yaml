@@ -485,3 +485,22 @@ sprints:
         file: tasks/sprint-11-fb-spelling/05-spelling-progress.md
         stage: 3
         depends_on: [S11-T3]
+  sprint-12-fb-games:
+    name: Feedback v10 - real games for vocabulary and grammar in every learning day
+    tasks:
+      S12-T1:
+        file: tasks/sprint-12-fb-games/01-game-items.md
+        stage: 1
+        depends_on: []
+      S12-T2:
+        file: tasks/sprint-12-fb-games/02-game-task-kind.md
+        stage: 1
+        depends_on: []
+      S12-T3:
+        file: tasks/sprint-12-fb-games/03-game-ui.md
+        stage: 2
+        depends_on: [S12-T1]
+      S12-T4:
+        file: tasks/sprint-12-fb-games/04-game-planning.md
+        stage: 3
+        depends_on: [S12-T2, S12-T3]

@@ -191,6 +191,10 @@ Format: decision — one-line rationale. Spec references in brackets.
   cumulative progress, assessment results, improvement over time, error patterns and
   past daily reports; Readiness and weekly reports stay. Order of work: 07, 03, the
   daily flow (04, 06, 08, 09, 10), 05, 01, 02; then Italy.
+  Amendment (operator, 2026-12-18): the packs hold almost no grammar items and no
+  grammar rules, so item 01's grammar games use word order and word classes only.
+  Backlog: a separate grammar-rules content sprint (original rules and items for
+  rule-based grammar games) after S13; the operator raises its timing with the user.
 
 ## Technology
 
