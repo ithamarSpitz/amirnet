@@ -2,6 +2,7 @@ import type { Exercise, Response } from "../content/exercise";
 import type { Confidence } from "../core/fsrs";
 import { grade } from "../core/grading";
 import type { LearningStore } from "../data/learningStore";
+import { gradeGame, type GameItem, type GameResult } from "../games/gameItems";
 import { classifySpelling } from "./spelling";
 
 export type AnswerInput = {
@@ -82,6 +83,53 @@ export async function recordAnswer(
       void keepSpelling(store, opportunityId, d.categories, d.typo);
     }
   }
+  return { outcome, submittedAt };
+}
+
+export type GameAnswerInput = {
+  taskId: string;
+  attemptOrdinal: number;
+  item: GameItem;
+  result: GameResult;
+  operationId: string;
+};
+
+/**
+ * Record the first check of a game as a practice attempt (comprehension, unaided, no
+ * confidence). Same opportunity reuse and retry safety as recordAnswer; never classifies
+ * spelling.
+ */
+export async function recordGameAnswer(
+  store: LearningStore,
+  input: GameAnswerInput,
+): Promise<{ outcome: "correct" | "incorrect"; submittedAt: Date }> {
+  const { item } = input;
+  const outcome = gradeGame(item, input.result);
+  const slot = `${input.taskId}|${item.id}`;
+  const prior = allocated.get(input.operationId);
+  let opportunityId: string;
+  if (prior && prior.slot === slot && prior.ordinal === input.attemptOrdinal) {
+    opportunityId = prior.opportunityId;
+  } else {
+    opportunityId = await store.allocateOpportunity({
+      taskSlotId: slot,
+      attemptOrdinal: input.attemptOrdinal,
+      itemId: item.id,
+      itemVersion: item.version,
+      evidenceType: "comprehension",
+      phase: "practice",
+      familyId: item.familyId,
+      senseIds: item.senseIds,
+    });
+    remember(input.operationId, slot, input.attemptOrdinal, opportunityId);
+  }
+  const { submittedAt } = await store.submitAttempt({
+    opportunityId,
+    operationId: input.operationId,
+    outcome,
+    confidence: null,
+    aided: false,
+  });
   return { outcome, submittedAt };
 }
 
