@@ -5,6 +5,7 @@ import { t } from "../i18n/index.ts";
 import { buildDailyReport } from "../learning/dailyReport.ts";
 import { buildProgress, buildSpellingProgress, type Progress as Data, type SpellingRow } from "../learning/progress.ts";
 import { loadSpellingAnalysis } from "../learning/spellingPatterns.ts";
+import "../styles/journal.css";
 
 type Props = {
   store: LearningStore;
@@ -94,50 +95,74 @@ export function Progress({ store, pack, fallbackPacks = NO_FALLBACK }: Props) {
       : list.map((r) => `${name(r.id)} (${r.days} ${t("progress.recurring.days")})`).join(", ");
 
   return (
-    <section>
+    <section className="progress-screen">
       <h1>{t("progress.title")}</h1>
       {d.days.length === 0 ? (
         <p>{t("progress.empty")}</p>
       ) : (
         <>
-          <p>
-            {t("progress.completedDays")}: {d.completedDays}
-          </p>
-          <p>
-            {t("progress.studied")}: {d.studied.length}
-          </p>
-          <p>
-            {t("progress.confirmed")}: {d.confirmed.length}
-          </p>
-          <p role="note">{t("progress.confirmedNote")}</p>
-          <p>
-            {t("progress.needReview")}: {words(d.needReview)}
-          </p>
-          <h2>{t("progress.scores")}</h2>
-          {d.trend.length === 0 ? (
-            <p>{t("progress.noScores")}</p>
-          ) : (
-            <ul>
-              {d.trend.map((s) => (
-                <li key={s.seq}>
-                  {t("progress.day")} {s.seq}: {s.correct} {t("progress.of")} {s.total} ({s.percent}%){" "}
-                  <progress value={s.percent} max={100} aria-hidden="true" />
-                </li>
-              ))}
-            </ul>
-          )}
-          {d.improvement !== null && (
+          <div className="stat-tiles">
+            <p className="stat-tile">{`${t("progress.completedDays")}: ${d.completedDays}`}</p>
+            <p className="stat-tile">{`${t("progress.studied")}: ${d.studied.length}`}</p>
+            <p className="stat-tile">{`${t("progress.confirmed")}: ${d.confirmed.length}`}</p>
+          </div>
+          <section className="card" aria-labelledby="progress-longterm">
+            <h2 id="progress-longterm">{t("progress.longTerm.heading")}</h2>
+            <p role="note">{t("progress.confirmedNote")}</p>
             <p>
-              {t("progress.improvement")}: <span dir="ltr">{d.improvement > 0 ? `+${d.improvement}` : d.improvement}</span>
+              {t("progress.needReview")}: {words(d.needReview)}
             </p>
-          )}
-          <p>
-            {t("progress.recurring.senses")}: {recurring(d.recurring.senses, word)}
-          </p>
-          <p>
-            {t("progress.recurring.skills")}: {recurring(d.recurring.skills, skillName)}
-          </p>
-          <h2>{t("progress.spelling.heading")}</h2>
+          </section>
+          <section className="card" aria-labelledby="progress-scores">
+            <h2 id="progress-scores">{t("progress.scores")}</h2>
+            {d.trend.length === 0 ? (
+              <p>{t("progress.noScores")}</p>
+            ) : (
+              <>
+                <svg
+                  className="chart"
+                  viewBox={`0 0 ${d.trend.length * 40} 100`}
+                  role="img"
+                  aria-label={t("progress.chart.summary")}
+                  preserveAspectRatio="none"
+                >
+                  {d.trend.map((s, i) => (
+                    <rect
+                      key={s.seq}
+                      x={i * 40 + 6}
+                      y={100 - s.percent}
+                      width={28}
+                      height={s.percent}
+                      rx={4}
+                      fill="var(--green)"
+                    />
+                  ))}
+                </svg>
+                <ul className="plain-list">
+                  {d.trend.map((s) => (
+                    <li key={s.seq}>
+                      {t("progress.day")} {s.seq}: {s.correct} {t("progress.of")} {s.total} ({s.percent}%){" "}
+                      <progress value={s.percent} max={100} aria-hidden="true" />
+                    </li>
+                  ))}
+                </ul>
+              </>
+            )}
+            {d.improvement !== null && (
+              <p>
+                {t("progress.improvement")}: <span dir="ltr">{d.improvement > 0 ? `+${d.improvement}` : d.improvement}</span>
+              </p>
+            )}
+          </section>
+          <section className="card" aria-labelledby="progress-recurring">
+            <h2 id="progress-recurring">{t("progress.recurring.senses")}</h2>
+            <p>{recurring(d.recurring.senses, word)}</p>
+            <p>
+              {t("progress.recurring.skills")}: {recurring(d.recurring.skills, skillName)}
+            </p>
+          </section>
+          <section className="card" aria-labelledby="progress-spelling">
+          <h2 id="progress-spelling">{t("progress.spelling.heading")}</h2>
           {spellingRows === null ? (
             <p>{t("progress.spelling.unavailable")}</p>
           ) : spellingRows.length === 0 ? (
@@ -165,8 +190,10 @@ export function Progress({ store, pack, fallbackPacks = NO_FALLBACK }: Props) {
               ))}
             </ul>
           )}
-          <h2>{t("progress.pastDays")}</h2>
-          <ul>
+          </section>
+          <section className="card" aria-labelledby="progress-past">
+          <h2 id="progress-past">{t("progress.pastDays")}</h2>
+          <ul className="plain-list">
             {d.days.map((day) => (
               <li key={day.seq}>
                 <a href={`#report/${day.seq}`}>
@@ -176,6 +203,7 @@ export function Progress({ store, pack, fallbackPacks = NO_FALLBACK }: Props) {
               </li>
             ))}
           </ul>
+          </section>
         </>
       )}
     </section>

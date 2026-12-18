@@ -4,6 +4,7 @@ import type { LearningStore, StoredPlan } from "../data/learningStore";
 import { t } from "../i18n/index.ts";
 import { buildDailyReport, buildGamesPart, buildSpellingPart, type GamesPart, type DailyReport as Report, type SpellingPart } from "../learning/dailyReport.ts";
 import { analyseSpelling } from "../learning/spellingPatterns.ts";
+import "../styles/journal.css";
 
 type Props = {
   store: LearningStore;
@@ -24,6 +25,22 @@ type Load =
   | { status: "ready"; plan: StoredPlan; report: Report; spelling: SpellingPart | null; games: GamesPart; isCurrent: boolean; unlocked: boolean };
 
 const NO_FALLBACK: SamplePack[] = [];
+
+type Ratio = { correct: number; total: number };
+
+/** Bars of same-day results; the text lines next to it are the text equivalent. */
+function ResultBars({ rows, label }: { rows: Ratio[]; label: string }) {
+  const shown = rows.filter((r) => r.total > 0);
+  if (shown.length === 0) return null;
+  return (
+    <svg className="chart" viewBox={`0 0 ${shown.length * 40} 100`} role="img" aria-label={label} preserveAspectRatio="none">
+      {shown.map((r, i) => {
+        const h = Math.round((r.correct / r.total) * 100);
+        return <rect key={i} x={i * 40 + 6} y={100 - h} width={28} height={h} rx={4} fill="var(--green)" />;
+      })}
+    </svg>
+  );
+}
 
 export function DailyReport({ store, pack, fallbackPacks = NO_FALLBACK, seq, onPractice, onNextDay, onDone }: Props) {
   const [load, setLoad] = useState<Load>({ status: "loading" });
@@ -136,7 +153,7 @@ export function DailyReport({ store, pack, fallbackPacks = NO_FALLBACK, seq, onP
   const actions = isCurrent && assessed;
 
   return (
-    <section>
+    <section className="report-screen">
       <h1>{t("report.title")}</h1>
       <h2>
         {t("report.day")} {plan.seq}
@@ -146,20 +163,26 @@ export function DailyReport({ store, pack, fallbackPacks = NO_FALLBACK, seq, onP
       {!report.hasDetail && !spelling?.hasSlots && games.played === 0 ? (
         <p>{t("report.noDetail")}</p>
       ) : !report.hasDetail ? null : (
-        <>
+        <section className="card" aria-labelledby="report-sameday">
           <p>
             {t("report.studied")}: {words(report.studied)}
           </p>
-          <h3>{t("report.sameDay.heading")}</h3>
+          <h3 id="report-sameday">{t("report.sameDay.heading")}</h3>
           <p role="note">{t("report.sameDay.note")}</p>
-          <p>
-            {t("report.recall")} {report.independentRecall.correct} {t("report.of")} {report.independentRecall.total}
-          </p>
-          {report.assessment !== null && (
-            <p>
-              {t("report.assessment")} {report.assessment.correct} {t("report.of")} {report.assessment.total}
+          <ResultBars
+            label={t("report.chart.summary")}
+            rows={[report.independentRecall, ...(report.assessment !== null ? [report.assessment] : [])]}
+          />
+          <div className="stat-tiles">
+            <p className="stat-tile">
+              {t("report.recall")} {report.independentRecall.correct} {t("report.of")} {report.independentRecall.total}
             </p>
-          )}
+            {report.assessment !== null && (
+              <p className="stat-tile">
+                {t("report.assessment")} {report.assessment.correct} {t("report.of")} {report.assessment.total}
+              </p>
+            )}
+          </div>
           <p>
             {t("report.strengths")}: {words(report.strengths)}
           </p>
@@ -175,35 +198,36 @@ export function DailyReport({ store, pack, fallbackPacks = NO_FALLBACK, seq, onP
           <p>
             {t("report.needsPractice")}: {words(report.needsPractice)}
           </p>
-        </>
+        </section>
       )}
       {report.practice.total > 0 && (
-        <p>
+        <p className="stat-tile">
           {t("report.practiceRounds")} {report.practice.correct} {t("report.practiceCorrect")} {t("report.of")}{" "}
           {report.practice.total}
         </p>
       )}
       {report.hasDetail && (
-        <>
-          <h3>{t("report.longTerm.heading")}</h3>
-          <ul>
+        <section className="card" aria-labelledby="report-longterm">
+          <h3 id="report-longterm">{t("report.longTerm.heading")}</h3>
+          <ul className="plain-list">
             {report.longTerm.map((l) => (
               <li key={l.senseId}>
                 {word(l.senseId)}: {t(l.confirmed ? "report.longTerm.confirmed" : "report.longTerm.notYet")}
               </li>
             ))}
           </ul>
-        </>
+        </section>
       )}
       {games.played > 0 && (
-        <>
+        <section className="card">
           <h3>{t("report.games.heading")}</h3>
           <p>
             {t("report.games.played")} {games.played}. {t("report.games.right")} {games.checks.correct}{" "}
             {t("report.of")} {games.checks.total}
           </p>
-        </>
+        </section>
       )}
+      <section className="card">
       <h3>{t("report.spelling.heading")}</h3>
       {spelling === null ? (
         <p>{t("report.spelling.unavailable")}</p>
@@ -235,7 +259,9 @@ export function DailyReport({ store, pack, fallbackPacks = NO_FALLBACK, seq, onP
           )}
         </>
       )}
+      </section>
       {failed && <p role="alert">{t("report.error")}</p>}
+      <div className="report-actions">
       {actions && (
         <>
           <button type="button" onClick={onPractice}>
@@ -263,6 +289,7 @@ export function DailyReport({ store, pack, fallbackPacks = NO_FALLBACK, seq, onP
       <button type="button" onClick={onDone}>
         {t("report.backToday")}
       </button>
+      </div>
     </section>
   );
 }

@@ -33,5 +33,7 @@
   "progress.spelling.trend.insufficient": "עוד אין מספיק נתונים למגמה",
   "progress.spelling.rates": "שיעור טעויות בימים האחרונים (מהישן לחדש)",
   "progress.spelling.transfer": "יושם",
-  "progress.spelling.transferOf": "מתוך"
+  "progress.spelling.transferOf": "מתוך",
+  "progress.chart.summary": "גרף ציונים לפי יום. הנתונים המלאים ברשימה שמתחת.",
+  "progress.longTerm.heading": "שליטה לטווח ארוך"
 }

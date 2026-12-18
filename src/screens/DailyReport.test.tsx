@@ -276,4 +276,16 @@ describe("DailyReport games line", () => {
     expect(screen.queryByText(t("report.noDetail"))).toBeNull();
     expect(screen.queryByText(t("report.sameDay.heading"))).toBeNull();
   });
+
+  it("draws result bars with a text equivalent, keeps same-day and long-term apart, no nested main", async () => {
+    const { store } = await assessedDay();
+    const { container } = render(<DailyReport store={store} pack={pack} seq={1} onPractice={() => {}} onNextDay={async () => {}} onDone={() => {}} />);
+    await screen.findByText(t("report.sameDay.heading"));
+    expect(screen.getByRole("img", { name: t("report.chart.summary") })).toBeTruthy();
+    expect(screen.getByText(new RegExp(`${t("report.assessment")} \\d+ ${t("report.of")} \\d+`))).toBeTruthy();
+    const sameDay = screen.getByRole("heading", { name: t("report.sameDay.heading") }).closest("section");
+    const longTerm = screen.getByRole("heading", { name: t("report.longTerm.heading") }).closest("section");
+    expect(sameDay).not.toBe(longTerm);
+    expect(container.querySelector("main")).toBeNull();
+  });
 });
