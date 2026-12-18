@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import type { EvidenceEvent } from "../core/mastery";
 import type { PlanAttempt } from "../data/learningStore";
-import { buildDailyReport, parseSlot } from "./dailyReport";
+import { buildDailyReport, buildSpellingPart, parseSlot } from "./dailyReport";
 
 const P = "plan-1";
 const NOW = new Date("2027-01-10T20:00:00Z");
@@ -153,5 +153,73 @@ describe("buildDailyReport", () => {
     expect(v.longTerm.find((l) => l.senseId === "a")).toMatchObject({ state: "verified", confirmed: true });
     expect(v.longTerm.find((l) => l.senseId === "b")?.confirmed).toBe(false);
     expect(v.strengths).toEqual(["a", "c"]);
+  });
+});
+
+describe("spelling slots", () => {
+  const spellAtt = [
+    att("spell:double_missing:1", "gen:spell-practice:double_missing:x", ["a"]),
+    att("spell:double_missing:1", "gen:spell-practice:double_missing:y", ["b"], { outcome: "incorrect" }),
+    att("transfer:double_missing:1", "gen:spell-transfer:double_missing:z", ["c"], { outcome: "incorrect" }),
+    att("transfer:double_missing:1", "gen:spell-transfer:double_missing:w", ["a"]),
+  ];
+
+  it("classifies spell: and transfer: as spelling", () => {
+    expect(parseSlot(P, `${P}:spell:double_missing:1|x`)?.kind).toBe("spelling");
+    expect(parseSlot(P, `${P}:transfer:ie_ei:2|x`)?.kind).toBe("spelling");
+  });
+
+  it("excludes spelling slots from the existing tallies and lists", () => {
+    const base = buildDailyReport({ planId: P, taskIds, attempts, events: [], now: NOW, skillOf: (i) => skills[i] ?? null });
+    const withSpell = buildDailyReport({
+      planId: P,
+      taskIds,
+      attempts: [...attempts, ...spellAtt],
+      events: [],
+      now: NOW,
+      skillOf: (i) => skills[i] ?? null,
+    });
+    expect(withSpell).toEqual(base);
+  });
+
+  it("lists only supported-or-later categories with an error that day, with practice and transfer", () => {
+    const status = (category: string, st: string) => ({ category, status: st, transfer: [], series: [] }) as never;
+    const row = (category: string, planId = P) => ({
+      opportunityId: `o-${category}-${planId}`,
+      senseId: "a",
+      planId,
+      localDay: "2027-01-10",
+      source: "study" as const,
+      aided: false,
+      categories: [category],
+      typo: false,
+    });
+    const part = buildSpellingPart({
+      planId: P,
+      attempts: spellAtt,
+      errors: {
+        recent: [
+          row("double_missing"),
+          row("double_missing"),
+          row("ie_ei"),
+          row("vowel", "other"),
+          { ...row("double_missing"), source: "spell_transfer" },
+        ],
+        counts: [{ planId: P, source: "study", aided: false, typo: false, category: "silent_letter", n: 3 }],
+      },
+      statuses: [
+        status("double_missing", "practising"),
+        status("ie_ei", "possible"),
+        status("vowel", "supported"),
+        status("silent_letter", "resolved"),
+      ],
+    });
+    expect(part.hasSlots).toBe(true);
+    expect(part.rows).toEqual([
+      { category: "double_missing", errors: 3 },
+      { category: "silent_letter", errors: 3 },
+    ]);
+    expect(part.practice).toEqual({ correct: 1, total: 2 });
+    expect(part.transfer).toEqual({ applied: 1, counted: 2 });
   });
 });

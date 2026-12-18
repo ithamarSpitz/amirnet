@@ -3,7 +3,8 @@ import type { SamplePack } from "../content/samplePack";
 import type { LearningStore } from "../data/learningStore";
 import { t } from "../i18n/index.ts";
 import { buildDailyReport } from "../learning/dailyReport.ts";
-import { buildProgress, type Progress as Data } from "../learning/progress.ts";
+import { buildProgress, buildSpellingProgress, type Progress as Data, type SpellingRow } from "../learning/progress.ts";
+import { loadSpellingAnalysis } from "../learning/spellingPatterns.ts";
 
 type Props = {
   store: LearningStore;
@@ -11,7 +12,7 @@ type Props = {
   fallbackPacks?: SamplePack[];
 };
 
-type Load = { status: "loading" } | { status: "error"; offline: boolean } | { status: "ready"; data: Data };
+type Load = { status: "loading" } | { status: "error"; offline: boolean } | { status: "ready"; data: Data; spelling: SpellingRow[] | null };
 
 const NO_FALLBACK: SamplePack[] = [];
 
@@ -46,10 +47,16 @@ export function Progress({ store, pack, fallbackPacks = NO_FALLBACK }: Props) {
           return { seq: s.seq, localDay: s.localDay, assessed: s.assessedAt !== null, report };
         }),
       );
-      return buildProgress({ days, events, now });
+      const lemmas = new Map([pack, ...fallbackPacks].flatMap((p) => p.senses).map((x) => [x.id, x.lemma]));
+      // Spelling-only reads: a failure leaves the rest of Progress intact.
+      const spelling = await loadSpellingAnalysis(store, (id) => lemmas.get(id)).then(
+        buildSpellingProgress,
+        () => null,
+      );
+      return { data: buildProgress({ days, events, now }), spelling };
     })().then(
-      (data) => {
-        if (!cancelled) setLoad({ status: "ready", data });
+      ({ data, spelling }) => {
+        if (!cancelled) setLoad({ status: "ready", data, spelling });
       },
       (e: unknown) => {
         if (!cancelled) setLoad({ status: "error", offline: (e as { code?: string } | null)?.code === "offline" });
@@ -73,6 +80,7 @@ export function Progress({ store, pack, fallbackPacks = NO_FALLBACK }: Props) {
   }
 
   const d = load.data;
+  const spellingRows = load.spelling;
   const lemma = new Map([pack, ...fallbackPacks].flatMap((p) => p.senses).map((s) => [s.id, s.lemma]));
   const word = (id: string): string => lemma.get(id) ?? id;
   const words = (ids: string[]): string => (ids.length === 0 ? t("progress.none") : ids.map(word).join(", "));
@@ -129,6 +137,34 @@ export function Progress({ store, pack, fallbackPacks = NO_FALLBACK }: Props) {
           <p>
             {t("progress.recurring.skills")}: {recurring(d.recurring.skills, skillName)}
           </p>
+          <h2>{t("progress.spelling.heading")}</h2>
+          {spellingRows === null ? (
+            <p>{t("progress.spelling.unavailable")}</p>
+          ) : spellingRows.length === 0 ? (
+            <p>{t("progress.spelling.none")}</p>
+          ) : (
+            <ul>
+              {spellingRows.map((r) => (
+                <li key={r.category}>
+                  {t(`spelling.name.${r.category}`)}: {t(`progress.spelling.status.${r.status}`)},{" "}
+                  {t(`progress.spelling.trend.${r.verdict}`)}
+                  {r.rates.length > 0 && (
+                    <>
+                      {" "}
+                      ({t("progress.spelling.rates")}: <span dir="ltr">{r.rates.map((x) => `${x}%`).join(" ")}</span>)
+                    </>
+                  )}
+                  {r.transfer !== null && (
+                    <>
+                      {" "}
+                      {t("progress.spelling.transfer")} {r.transfer.applied} {t("progress.spelling.transferOf")}{" "}
+                      {r.transfer.total}
+                    </>
+                  )}
+                </li>
+              ))}
+            </ul>
+          )}
           <h2>{t("progress.pastDays")}</h2>
           <ul>
             {d.days.map((day) => (

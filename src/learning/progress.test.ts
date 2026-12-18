@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import type { EvidenceEvent } from "../core/mastery";
 import type { DailyReport } from "./dailyReport";
-import { buildProgress, TREND_DAYS, type ProgressDay } from "./progress";
+import { buildProgress, buildSpellingProgress, TREND_DAYS, type ProgressDay } from "./progress";
 
 const NOW = new Date("2027-03-01T10:00:00Z");
 
@@ -136,5 +136,48 @@ describe("buildProgress", () => {
       { id: "grammar", days: 2 },
       { id: "vocabulary", days: 1 },
     ]);
+  });
+});
+
+describe("buildSpellingProgress", () => {
+  const st = (category: string, status: string, o: Record<string, unknown> = {}) =>
+    ({
+      category,
+      status,
+      trend: { kind: "steady", before: null, after: null },
+      series: [],
+      transfer: [],
+      resolvedSeq: null,
+      practiceSeq: null,
+      ...o,
+    }) as never;
+
+  it("gives one row per shown category with percentages (last 7 days with attempts) and transfer", () => {
+    const series = Array.from({ length: 9 }, (_, i) => ({ seq: i + 1, errors: i === 3 ? 1 : i, attempts: i === 2 ? 0 : 10 }));
+    const rows = buildSpellingProgress([
+      st("vowel", "possible"),
+      st("ie_ei", "none"),
+      st("double_missing", "practising", {
+        trend: { kind: "decreasing", before: 0.5, after: 0.1 },
+        series,
+        transfer: ["applied", "not_applied", "applied"],
+      }),
+      st("phonetic", "resolved"),
+      st("silent_letter", "supported", { transfer: [] }),
+    ]);
+    expect(rows.map((r) => [r.category, r.status])).toEqual([
+      ["double_missing", "practising"],
+      ["phonetic", "resolved"],
+      ["silent_letter", "supported"],
+    ]);
+    const dm = rows.find((r) => r.category === "double_missing")!;
+    expect(dm.verdict).toBe("decreasing");
+    expect(dm.rates).toEqual([10, 10, 40, 50, 60, 70, 80]);
+    expect(dm.transfer).toEqual({ applied: 2, total: 3 });
+    expect(rows.find((r) => r.category === "silent_letter")!.transfer).toBeNull();
+  });
+
+  it("is empty when no category is shown", () => {
+    expect(buildSpellingProgress([st("vowel", "possible"), st("ie_ei", "none")])).toEqual([]);
   });
 });

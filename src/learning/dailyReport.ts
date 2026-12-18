@@ -5,9 +5,11 @@
 // status (evaluateSense) are kept apart: a good same-day result never confirms a word.
 
 import { evaluateSense, type EvidenceEvent, type SenseState } from "../core/mastery";
-import type { PlanAttempt } from "../data/learningStore";
+import type { PlanAttempt, SpellingErrors } from "../data/learningStore";
+import { PATTERN_CATEGORIES, type SpellingCategory } from "./spelling";
+import { isShownPattern, type PatternStatus } from "./spellingPatterns";
 
-export type SlotKind = "task" | "recall" | "assessment" | "practice";
+export type SlotKind = "task" | "recall" | "assessment" | "practice" | "spelling";
 
 /** Wrong answers of one sense or skill in a day from which it counts as recurring. */
 export const RECURRING_ERRORS = 2;
@@ -20,6 +22,7 @@ export function parseSlot(planId: string, slot: string): ParsedSlot | null {
   if (!slot.startsWith(prefix)) return null;
   const bar = slot.indexOf("|");
   const task = slot.slice(prefix.length, bar === -1 ? undefined : bar);
+  if (task.startsWith("spell:") || task.startsWith("transfer:")) return { task, kind: "spelling", round: 0 };
   if (task === "assess") return { task, kind: "assessment", round: 0 };
   if (task.startsWith("recall:")) return { task, kind: "recall", round: 0 };
   const m = /^practice(\d+)$/.exec(task);
@@ -84,7 +87,7 @@ function byCountThenId(counts: Map<string, number>, min: number): string[] {
 export function buildDailyReport(input: ReportInput): DailyReport {
   const studied = [...new Set(idsWithPrefix(input.taskIds, "learn:"))];
   const slots = input.attempts.map((a) => ({ a, slot: parseSlot(input.planId, a.taskSlotId) }));
-  const counted = slots.filter((x) => x.slot !== null && x.slot.kind !== "practice");
+  const counted = slots.filter((x) => x.slot !== null && x.slot.kind !== "practice" && x.slot.kind !== "spelling");
   const practiced = slots.filter((x) => x.slot?.kind === "practice");
 
   const wrong = new Map<string, number>();
@@ -157,5 +160,75 @@ export function buildDailyReport(input: ReportInput): DailyReport {
       rounds: practiceRounds.size,
     },
     longTerm,
+  };
+}
+
+export type SpellingPart = {
+  /** True when the day has any answered spelling practice or transfer slot. */
+  hasSlots: boolean;
+  /** Pattern categories (supported or later) with at least one error on the day. */
+  rows: { category: SpellingCategory; errors: number }[];
+  /** Result of the day's spelling practice tasks, or null when none was done. */
+  practice: Tally | null;
+  /** Transfer of the day: the rule applied in `applied` of `counted` words, or null. */
+  transfer: { applied: number; counted: number } | null;
+};
+
+const isPattern = (c: string): c is SpellingCategory => (PATTERN_CATEGORIES as readonly string[]).includes(c);
+
+/** The spelling part of a day's report. Kept apart from buildDailyReport. Counts only, no text. */
+export function buildSpellingPart(input: {
+  planId: string;
+  attempts: PlanAttempt[];
+  errors: SpellingErrors;
+  statuses: PatternStatus[];
+}): SpellingPart {
+  const spelling = input.attempts.filter((a) => parseSlot(input.planId, a.taskSlotId)?.kind === "spelling");
+  const shown = new Set(input.statuses.filter((s) => isShownPattern(s.status)).map((s) => s.category));
+
+  const perCategory = new Map<SpellingCategory, number>();
+  for (const r of input.errors.recent) {
+    if (r.planId !== input.planId || r.typo) continue;
+    for (const c of new Set(r.categories.filter(isPattern))) perCategory.set(c, (perCategory.get(c) ?? 0) + 1);
+  }
+  for (const c of input.errors.counts) {
+    if (c.planId !== input.planId || c.typo || !isPattern(c.category)) continue;
+    perCategory.set(c.category, (perCategory.get(c.category) ?? 0) + c.n);
+  }
+  const rows = PATTERN_CATEGORIES.filter((c) => shown.has(c) && (perCategory.get(c) ?? 0) > 0).map((category) => ({
+    category,
+    errors: perCategory.get(category) ?? 0,
+  }));
+
+  const practiced = spelling.filter((a) => parseSlot(input.planId, a.taskSlotId)?.task.startsWith("spell:"));
+  const transferred = spelling.filter((a) => parseSlot(input.planId, a.taskSlotId)?.task.startsWith("transfer:"));
+
+  let transfer: SpellingPart["transfer"] = null;
+  if (transferred.length > 0) {
+    const cats = new Set<string>();
+    for (const a of transferred) {
+      const m = /^gen:spell-transfer:([^:]+):/.exec(a.itemId);
+      if (m?.[1]) cats.add(m[1]);
+    }
+    let notApplied = 0;
+    for (const r of input.errors.recent) {
+      if (r.planId === input.planId && r.source === "spell_transfer" && r.categories.some((c) => cats.has(c))) {
+        notApplied++;
+      }
+    }
+    for (const c of input.errors.counts) {
+      if (c.planId === input.planId && c.source === "spell_transfer" && cats.has(c.category)) notApplied += c.n;
+    }
+    transfer = { applied: Math.max(0, transferred.length - notApplied), counted: transferred.length };
+  }
+
+  return {
+    hasSlots: spelling.length > 0,
+    rows,
+    practice:
+      practiced.length > 0
+        ? { correct: practiced.filter((a) => a.outcome === "correct").length, total: practiced.length }
+        : null,
+    transfer,
   };
 }

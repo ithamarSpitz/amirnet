@@ -31,5 +31,12 @@
   "report.skill.grammar": "דקדוק",
   "report.skill.sentence_completion": "השלמת משפטים",
   "report.skill.reading": "הבנת הנקרא",
-  "report.skill.restatement": "ניסוח מחדש"
+  "report.skill.restatement": "ניסוח מחדש",
+  "report.spelling.heading": "דפוסי כתיב",
+  "report.spelling.note": "אלה דפוסים שנראים כקושי אפשרי אצלך, לא קביעה סופית.",
+  "report.spelling.errors": "טעויות היום",
+  "report.spelling.none": "היום לא היו טעויות בדפוס כתיב שחוזר.",
+  "report.spelling.practice": "תרגול כתיב:",
+  "report.spelling.transfer": "יישום הכלל במילים חדשות: הכלל יושם ב-",
+  "report.spelling.unavailable": "פרטי דפוסי הכתיב לא זמינים כרגע."
 }

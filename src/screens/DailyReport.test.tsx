@@ -183,4 +183,60 @@ describe("report routes in the app", () => {
     expect(link.getAttribute("href")).toBe("#report");
     expect(screen.queryByText(t("today.nextDay"))).toBeNull();
   });
+
+  async function spellingOnlyDay(failSpelling = false) {
+    const base = createMemoryStore({ now: () => new Date(NOW) });
+    await base.saveSettings({ examDate: null, simulationWeekday: 5, reminderTime: "20:00" });
+    await base.startLearningDay(0, [{ id: "spell:double_missing:1", kind: "unassigned_new_sense", minutes: 5 }]);
+    const plan = (await base.getCurrentPlan())!;
+    for (const [n, outcome] of [["a", "correct"], ["b", "incorrect"]] as const) {
+      const opportunityId = await base.allocateOpportunity({
+        taskSlotId: `${plan.id}:spell:double_missing:1|gen:spell-practice:double_missing:${n}`,
+        attemptOrdinal: 1,
+        itemId: `gen:spell-practice:double_missing:${n}`,
+        itemVersion: 1,
+        evidenceType: "recall",
+        phase: "practice",
+        familyId: `fam-${n}`,
+        senseIds: ["remote"],
+      });
+      await base.submitAttempt({ opportunityId, operationId: crypto.randomUUID(), outcome, confidence: "knew", aided: false });
+    }
+    await base.completeTask(plan.id, "spell:double_missing:1");
+    await base.markDayAssessed(plan.id);
+    if (!failSpelling) return base;
+    return new Proxy(base, {
+      get: (target, key) =>
+        key === "listSpellingErrors" ? () => Promise.reject(new Error("down")) : (target as never)[key],
+    }) as LearningStore;
+  }
+
+  it("a day with only spelling tasks shows the spelling part, not the no-detail line", async () => {
+    const store = await spellingOnlyDay();
+    render(<DailyReport store={store} pack={pack} seq={1} onPractice={() => {}} onNextDay={async () => {}} onDone={() => {}} />);
+    await screen.findByText(t("report.spelling.heading"));
+    expect(screen.queryByText(t("report.noDetail"))).toBeNull();
+    expect(screen.getByText(t("report.spelling.none"))).toBeTruthy();
+    expect(screen.getByText(new RegExp(`${t("report.spelling.practice")} 1 ${t("report.of")} 2`))).toBeTruthy();
+    // Spelling slots are not study results.
+    expect(screen.queryByText(t("report.sameDay.heading"))).toBeNull();
+  });
+
+  it("keeps the report and shows a not-available line when a spelling read fails", async () => {
+    const { store: good } = await assessedDay();
+    const store = new Proxy(good, {
+      get: (target, key) =>
+        key === "listSpellingErrors" ? () => Promise.reject(new Error("down")) : (target as never)[key],
+    }) as LearningStore;
+    render(<DailyReport store={store} pack={pack} seq={null} onPractice={() => {}} onNextDay={async () => {}} onDone={() => {}} />);
+    await screen.findByText(t("report.spelling.unavailable"));
+    expect(screen.getByText(t("report.sameDay.heading"))).toBeTruthy();
+  });
+
+  it("shows the neutral spelling line when no pattern had an error that day", async () => {
+    const { store } = await assessedDay();
+    render(<DailyReport store={store} pack={pack} seq={null} onPractice={() => {}} onNextDay={async () => {}} onDone={() => {}} />);
+    await screen.findByText(t("report.spelling.none"));
+    expect(screen.getByText(t("report.sameDay.heading"))).toBeTruthy();
+  });
 });
