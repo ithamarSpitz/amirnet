@@ -77,7 +77,7 @@ export function Dictionary({ pack, store, initialQuery = "" }: Props) {
   }, [shownExamples, store]);
 
   return (
-    <section>
+    <section className="card">
       <h1>{t("dictionary.title")}</h1>
       <label htmlFor={inputId}>{t("dictionary.search")}</label>
       <input

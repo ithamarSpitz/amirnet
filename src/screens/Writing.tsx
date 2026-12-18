@@ -106,7 +106,7 @@ export function Writing({
   const canDone = words >= 3 && st === "saved_cloud" && !state.deviceOnly;
 
   return (
-    <section>
+    <section className="card">
       <h1>{t("writing.title")}</h1>
       <p>{t("writing.instruction")}</p>
       {warn && (

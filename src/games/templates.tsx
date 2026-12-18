@@ -7,6 +7,7 @@ import type {
   TypedExercise,
 } from "../content/exercise";
 import { t } from "../i18n/index.ts";
+import "../styles/screens.css";
 import { shuffledOrder } from "./shuffle.ts";
 
 /** Optional fields of an exercise that shows a Hebrew cue (the gloss) above its prompt. */
@@ -21,7 +22,7 @@ function Prompt({ exercise }: { exercise: { prompt: string } & Cued }) {
           {exercise.cue}
         </p>
       )}
-      <p lang={he ? "he" : "en"} dir={he ? "rtl" : "ltr"}>
+      <p lang={he ? "he" : "en"} dir={he ? "rtl" : "ltr"} className={he ? undefined : "en prompt"}>
         {exercise.prompt}
       </p>
     </>
@@ -60,7 +61,7 @@ export function Suitcase({ exercise, disabled, onAnswer, glossFor }: TemplatePro
 
   return (
     <div>
-      <section aria-label={t("games.match.words")}>
+      <section aria-label={t("games.match.words")} className="game-line">
         {exercise.pairs.map((p) => {
           const paired = p.english in pairs;
           return (
@@ -79,7 +80,7 @@ export function Suitcase({ exercise, disabled, onAnswer, glossFor }: TemplatePro
           );
         })}
       </section>
-      <section aria-label={t("games.match.glosses")}>
+      <section aria-label={t("games.match.glosses")} className="game-line">
         {exercise.pairs.map((p) => (
           <button
             key={p.senseId}
@@ -108,13 +109,14 @@ function ChoiceBody({ exercise, disabled, onAnswer, shuffleSeed }: TemplateProps
   return (
     <div>
       <Prompt exercise={exercise} />
-      <ul>
+      <ul className="options">
         {order.map((index) => {
           const option = exercise.options[index] as string;
           return (
           <li key={index}>
             <button
               type="button"
+              className="option"
               lang="en"
               dir="ltr"
               disabled={disabled}
@@ -138,7 +140,7 @@ export function Archive(props: TemplateProps<ChoiceExercise>) {
   return (
     <div>
       {props.exercise.passage !== null && (
-        <blockquote lang="en" dir="ltr">
+        <blockquote lang="en" dir="ltr" className="en">
           {props.exercise.passage}
         </blockquote>
       )}

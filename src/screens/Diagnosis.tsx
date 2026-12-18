@@ -1,3 +1,4 @@
+import "../styles/screens.css";
 import { useEffect, useRef, useState } from "react";
 import type { SamplePack } from "../content/samplePack";
 import type { Exercise } from "../content/exercise";
@@ -263,6 +264,8 @@ export function Diagnosis({ store, pack, scope = "account", onDone }: Props) {
         glossFor={(id) => glosses.get(id) ?? ""}
         shuffleSeed={attemptSeed("diagnosis", ex.id, 1, session.day)}
         explanations={pack.explanations[ex.id] ?? null}
+        eyebrow={t(`journal.country.${pack.countryId}`)}
+        progress={`${index + 1} ${t("diagnosis.of")} ${session.order.length}`}
         onResult={onResult}
         onFinish={advance}
         onExit={finish}

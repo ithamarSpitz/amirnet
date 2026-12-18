@@ -1,3 +1,4 @@
+import "../styles/screens.css";
 import { useEffect, useRef, useState } from "react";
 import type { SamplePack } from "../content/samplePack.ts";
 import { evaluateGate } from "../core/gate.ts";
@@ -273,8 +274,8 @@ export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, senseOf
   if ((current === undefined && load.gameItems === undefined) || finishing !== "idle") {
     if (finishing === "done") {
       return (
-        <section>
-          <p role="status">{t("play.complete")}</p>
+        <section className="card scene">
+          <p role="status" className="verdict">{t("play.complete")}</p>
           {unlocked && <p role="status">{t("play.unlocked")}</p>}
           {nextId !== null && <a href={routeToHash({ name: "play", taskId: nextId })}>{t("games.nextTask")}</a>}
           <button type="button" onClick={onDone}>
@@ -333,8 +334,8 @@ export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, senseOf
   const spelling = parseSpellingTask(taskId);
   if (spelling?.kind === "practice" && !ruleSeen) {
     return (
-      <section>
-        <button type="button" onClick={onDone}>
+      <section className="card scene">
+        <button type="button" className="secondary" onClick={onDone}>
           {t("games.exit")}
         </button>
         <h2 lang="he" dir="rtl">
@@ -390,6 +391,10 @@ export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, senseOf
       glossFor={(id) => glosses.get(id) ?? ""}
       shuffleSeed={attemptSeed(slotTask, current.exercise.id, 1, loadDay)}
       explanations={source.explanations[current.exercise.id] ?? null}
+      eyebrow={t(`journal.country.${pack.countryId}`)}
+      progress={t("games.progress")
+        .replace("{n}", String(index + 1))
+        .replace("{m}", String(items.length))}
       spellingNote={taskId.startsWith("transfer:") ? undefined : makeSpellingNote(patterns)}
       hints={spelling?.kind !== "transfer"}
       showCorrect={spelling !== null}

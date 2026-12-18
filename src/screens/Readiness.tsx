@@ -107,7 +107,7 @@ export function Readiness({ store, bank }: Props) {
 
   const { summary, other } = data;
   return (
-    <main dir="rtl">
+    <section dir="rtl" className="card">
       <h1>{t("readiness.title")}</h1>
       <p data-testid="valid-count">
         {t("readiness.valid.count")
@@ -180,6 +180,6 @@ export function Readiness({ store, bank }: Props) {
       </section>
 
       <p>{t("readiness.note")}</p>
-    </main>
+    </section>
   );
 }
