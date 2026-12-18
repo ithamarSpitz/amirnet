@@ -136,6 +136,48 @@ describe("Journal", () => {
     await waitFor(() => expect(called).toEqual([]));
   });
 
+  it("renders done, current and locked route cards", async () => {
+    const store = makeStore();
+    await store.recordUnlock("switzerland");
+    render(<Journal store={store} packs={packs} />);
+    const done = await screen.findByTestId("country-switzerland");
+    expect(within(done).getByText(t("journal.status.open"))).toBeTruthy();
+    expect(within(done).queryByRole("link")).toBeNull();
+    const current = screen.getByTestId("country-england");
+    expect(current.getAttribute("data-state")).toBe("active");
+    expect(within(current).getByRole("link", { name: t("journal.continue") }).getAttribute("href")).toBe("#today");
+    const locked = screen.getByTestId("country-italy");
+    expect(within(locked).getByText(t("journal.locked.reason"))).toBeTruthy();
+    expect(locked.querySelector(".lock")).toBeTruthy();
+    // No pack for England: no conditions card.
+    expect(screen.queryByRole("progressbar")).toBeNull();
+  });
+
+  it("shows the words bar with an accessible value and met / not met rows", async () => {
+    render(<Journal store={makeStore()} packs={packs} />);
+    await screen.findByTestId("country-switzerland");
+    const total = pack.senses.length;
+    const bar = screen.getByRole("progressbar");
+    expect(bar.getAttribute("aria-valuenow")).toBe("0");
+    expect(bar.getAttribute("aria-valuemax")).toBe(String(total));
+    expect(bar.getAttribute("aria-valuetext")).toBe(
+      t("journal.conditions.wordsValue").replace("{done}", "0").replace("{total}", String(total)),
+    );
+    for (const name of ["grammar", "skills", "story"]) {
+      expect(screen.getByTestId(`condition-${name}`).textContent).toBe(
+        `${t(`journal.conditions.${name}`)}: ${t("journal.conditions.met")}`,
+      );
+    }
+    expect(screen.getByRole("heading", { level: 1, name: t("journal.title") })).toBeTruthy();
+    expect(screen.getByRole("heading", { level: 2, name: t("journal.chapters.title") })).toBeTruthy();
+  });
+
+  it("renders no nested main", async () => {
+    const { container } = render(<Journal store={makeStore()} packs={packs} />);
+    await screen.findByTestId("country-switzerland");
+    expect(container.querySelector("main")).toBeNull();
+  });
+
   it("contains no Hebrew characters in tsx sources", () => {
     const hebrew = new RegExp(
       `[${String.fromCharCode(0x590)}-${String.fromCharCode(0x5ff)}]`,

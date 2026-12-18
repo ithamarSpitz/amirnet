@@ -41,5 +41,6 @@
   "report.spelling.none": "היום לא היו טעויות בדפוס כתיב שחוזר.",
   "report.spelling.practice": "תרגול כתיב:",
   "report.spelling.transfer": "יישום הכלל במילים חדשות: הכלל יושם ב-",
-  "report.spelling.unavailable": "פרטי דפוסי הכתיב לא זמינים כרגע."
+  "report.spelling.unavailable": "פרטי דפוסי הכתיב לא זמינים כרגע.",
+  "report.chart.summary": "גרף עמודות של התוצאות. הנתונים המלאים מופיעים בטקסט."
 }

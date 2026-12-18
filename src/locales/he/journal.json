@@ -19,5 +19,16 @@
   "journal.missing.story": "חסר תנאי סיפור",
   "journal.nextCheck": "הבדיקה הבאה אפשרית מ־{time}",
   "journal.nextCheck.unknown": "מועד הבדיקה הבאה עדיין לא ידוע",
-  "journal.ready": "כל התנאים מתקיימים. המדינה הבאה תיפתח במסלול המשחק."
+  "journal.ready": "כל התנאים מתקיימים. המדינה הבאה תיפתח במסלול המשחק.",
+  "journal.chapters.title": "הפרקים שלי",
+  "journal.continue": "להמשך",
+  "journal.conditions.title": "תנאים למעבר",
+  "journal.conditions.words": "מילים מאומתות",
+  "journal.conditions.wordsValue": "{done} מתוך {total} מילים",
+  "journal.conditions.grammar": "דקדוק",
+  "journal.conditions.skills": "מיומנויות",
+  "journal.conditions.story": "סיפור",
+  "journal.conditions.met": "התנאי מתקיים",
+  "journal.conditions.notMet": "התנאי עדיין לא מתקיים",
+  "journal.conditions.note": "כדי לעבור למדינה הבאה צריך שכל התנאים יתקיימו."
 }

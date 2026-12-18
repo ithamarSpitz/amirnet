@@ -118,4 +118,19 @@ describe("Progress", () => {
     await screen.findByText(t("progress.spelling.unavailable"));
     expect(screen.getByText(`${t("progress.completedDays")}: 1`)).toBeTruthy();
   });
+
+  it("draws the score chart with a text equivalent and no nested main", async () => {
+    const { store } = await assessedDay();
+    window.location.hash = "#progress";
+    const { container } = render(<Progress store={store} pack={pack} />);
+    await screen.findByText(`${t("progress.completedDays")}: 1`);
+    const chart = screen.getByRole("img", { name: t("progress.chart.summary") });
+    expect(chart.tagName.toLowerCase()).toBe("svg");
+    // The per-day list carries the same numbers as text.
+    expect(screen.getByText(new RegExp(`${t("progress.day")} 1: \\d+ ${t("progress.of")} \\d+`))).toBeTruthy();
+    expect(container.querySelector("main")).toBeNull();
+    // Long-term mastery and same-day scores sit in separate sections.
+    expect(screen.getByRole("heading", { name: t("progress.longTerm.heading") })).toBeTruthy();
+    expect(screen.getByRole("heading", { name: t("progress.scores") })).toBeTruthy();
+  });
 });

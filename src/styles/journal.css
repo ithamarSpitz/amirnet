@@ -1,0 +1,134 @@
+/* Journal, Progress and daily report. Theme variables and base classes only. */
+.journal-cols {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  gap: 16px;
+  align-items: start;
+}
+
+.journal-page {
+  position: relative;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 20px;
+  padding-inline-start: 44px;
+  box-shadow: var(--shadow);
+  min-width: 0;
+}
+
+.journal-ribbon {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-start: 16px;
+  width: 16px;
+  height: 44px;
+  background: var(--accent);
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 80%, 0 100%);
+}
+
+.journey {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.journey-stop {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 14px 16px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.journey-stop h3,
+.journey-stop h4 {
+  margin: 0 0 4px;
+}
+
+.journey-stop[data-state="active"] {
+  border: 2px solid var(--green);
+  background: var(--green2);
+}
+
+.journey-stop[data-state="open"] {
+  border-inline-start: 6px solid var(--green);
+}
+
+.journey-stop[data-state="locked"] {
+  color: var(--muted);
+  border-style: dashed;
+}
+
+.journey-missing ul,
+.conditions-list,
+.plain-list {
+  margin: 8px 0;
+  padding-inline-start: 20px;
+}
+
+.conditions-list li[data-met="true"]::marker {
+  color: var(--green);
+}
+
+.conditions-list li[data-met="false"] {
+  color: var(--danger);
+}
+
+.journey-continue {
+  display: inline-block;
+  margin-block-start: 8px;
+  padding: 8px 14px;
+  border-radius: 12px;
+  background: var(--green);
+  color: var(--white);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.stat-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr));
+  gap: 12px;
+  margin-block: 12px;
+}
+
+.stat-tile {
+  margin: 0;
+  background: var(--green2);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 14px;
+  font-weight: bold;
+  overflow-wrap: anywhere;
+}
+
+.progress-screen > .card,
+.report-screen > .card {
+  margin-block: 14px;
+}
+
+.chart {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: 120px;
+  background: var(--soft);
+  border-radius: 12px;
+}
+
+.report-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-block-start: 14px;
+}
+
+@media (max-width: 720px) {
+  .journal-cols {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
