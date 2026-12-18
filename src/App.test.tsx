@@ -243,6 +243,23 @@ describe("App", () => {
     localStorage.removeItem("unrelated.key");
   });
 
+  it("clears saved games in progress on sign-out", async () => {
+    const port = {
+      signInWithPassword: async () => ({ error: null }),
+      resetPasswordForEmail: async () => ({ error: null }),
+      signOut: async () => ({ error: null }),
+    };
+    localStorage.setItem("amirnet.game.plan:game:tiles:a+b+c", "{}");
+    localStorage.setItem("unrelated.key", "kept");
+    render(<App auth={{ port, initialSignedIn: true, redirectTo: "http://x/" }} />);
+    await finishSetup();
+    fireEvent.click(screen.getByRole("button", { name: t("auth.signOut") }));
+    await screen.findByRole("heading", { name: t("auth.title") });
+    expect(Object.keys(localStorage).filter((k) => k.startsWith("amirnet.game."))).toEqual([]);
+    expect(localStorage.getItem("unrelated.key")).toBe("kept");
+    localStorage.removeItem("unrelated.key");
+  });
+
   it("shows the sign-up form signed out at #signup", async () => {
     const port = {
       signInWithPassword: async () => ({ error: null }),

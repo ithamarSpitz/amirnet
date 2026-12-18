@@ -7,6 +7,8 @@ import { loadSamplePack } from "../content/samplePack.ts";
 import { createMemoryStore } from "../data/memoryStore.ts";
 import { StoreError, type LearningStore } from "../data/learningStore.ts";
 import { t } from "../i18n/index.ts";
+import { listShown, wasShown } from "../learning/shownSentences.ts";
+import type { ClozeSense } from "../learning/generatedItems.ts";
 import { Play } from "./Play.tsx";
 
 afterEach(cleanup);
@@ -475,5 +477,102 @@ describe("Play spelling tasks", () => {
     expect(screen.getByText("remote")).toBeTruthy();
     expect(screen.queryByText(short())).toBeNull();
     expect(screen.queryByText(new RegExp(short().slice(0, 12)))).toBeNull();
+  });
+});
+
+describe("Play game tasks", () => {
+  const GAME = "game:tiles:aa+bb+cc";
+  const senses: Record<string, ClozeSense> = {
+    aa: { id: "aa", lemma: "cat", pos: "noun", gloss: "g-cat", example: "The cat sat on the old warm mat" },
+    bb: { id: "bb", lemma: "dog", pos: "noun", gloss: "g-dog", example: "A dog ran across the wide green field" },
+    cc: { id: "cc", lemma: "sun", pos: "noun", gloss: "g-sun", example: "The sun rose over the quiet hills today" },
+  };
+  const senseOf = (id: string) => senses[id];
+
+  async function gameStore(taskId = GAME): Promise<LearningStore> {
+    const store = createMemoryStore({ now: () => NOW });
+    await store.saveSettings({ examDate: null, simulationWeekday: 5, reminderTime: "20:00" });
+    await store.savePlan([{ id: taskId, kind: "game", minutes: 3 }]);
+    return store;
+  }
+  function spellTiles(lemma: string) {
+    for (const ch of lemma) {
+      const pool = screen.getByRole("group", { name: t("games.tiles.pool") });
+      const btn = [...pool.querySelectorAll("button")].find((b) => b.textContent === ch) as HTMLElement;
+      fireEvent.click(btn);
+    }
+    fireEvent.click(screen.getByRole("button", { name: t("games.check") }));
+  }
+  // The instructions show before the first item only.
+  async function playTiles(lemma: string, intro = false) {
+    if (intro) fireEvent.click(await screen.findByText(t("games.start")));
+    await screen.findByText(t("games.tiles.pool"));
+    spellTiles(lemma);
+    fireEvent.click(await screen.findByText(t("games.continue")));
+  }
+
+  it("plays each item through GamePlayer, records it once under the plan-scoped task id and finishes", async () => {
+    const store = await gameStore();
+    const submit = vi.spyOn(store, "submitAttempt");
+    const alloc = vi.spyOn(store, "allocateOpportunity");
+    render(<Play store={store} pack={pack} taskId={GAME} senseOf={senseOf} onDone={() => {}} />);
+    await playTiles("cat", true);
+    expect((await store.getCurrentPlan())?.tasks[0]?.status).toBe("pending");
+    await playTiles("dog");
+    await playTiles("sun");
+    await screen.findByText(t("play.complete"));
+    const plan = (await store.getCurrentPlan())!;
+    expect(plan.tasks[0]?.status).toBe("done");
+    expect(submit).toHaveBeenCalledTimes(3);
+    const slots = alloc.mock.calls.map((c) => c[0].taskSlotId);
+    expect(new Set(slots).size).toBe(3);
+    for (const s of slots) expect(s.startsWith(`${plan.id}:${GAME}|gen:game:tiles:`)).toBe(true);
+    for (const [o] of alloc.mock.calls) expect(o.attemptOrdinal).toBe(1);
+  });
+
+  it("skips items already answered when the learner returns", async () => {
+    const store = await gameStore();
+    const first = render(<Play store={store} pack={pack} taskId={GAME} senseOf={senseOf} onDone={() => {}} />);
+    await playTiles("cat", true);
+    first.unmount();
+    const alloc = vi.spyOn(store, "allocateOpportunity");
+    render(<Play store={store} pack={pack} taskId={GAME} senseOf={senseOf} onDone={() => {}} />);
+    await playTiles("dog");
+    await playTiles("sun");
+    await screen.findByText(t("play.complete"));
+    expect(alloc).toHaveBeenCalledTimes(2);
+    expect(alloc.mock.calls.every((c) => c[0].itemId !== "gen:game:tiles:aa")).toBe(true);
+  });
+
+  it("reads senses from the app's content lookup, not only the open packs", async () => {
+    const [a, b, c] = pack.senses.filter((s) => !/\s/.test(s.lemma)).slice(0, 3);
+    const id = `game:tiles:${a!.id}+${b!.id}+${c!.id}`;
+    const store = await gameStore(id);
+    const other = { ...pack, senses: [], exercises: [] } as unknown as typeof pack;
+    render(<Play store={store} pack={other} taskId={id} onDone={() => {}} />);
+    await screen.findByText(t("games.start"));
+  });
+
+  it("shows content missing for a game with an unknown sense", async () => {
+    const store = await gameStore("game:tiles:aa+bb+nope");
+    render(<Play store={store} pack={pack} taskId="game:tiles:aa+bb+nope" senseOf={senseOf} onDone={() => {}} />);
+    await screen.findByText(t("play.missing"));
+  });
+
+  it("records an order item's sentence so the day assessment's cloze avoids it", async () => {
+    const id = "game:order:aa+bb";
+    const store = await gameStore(id);
+    render(<Play store={store} pack={pack} taskId={id} senseOf={senseOf} onDone={() => {}} />);
+    fireEvent.click(await screen.findByText(t("games.start")));
+    await screen.findByText(t("games.order.pool"));
+    const plan = (await store.getCurrentPlan())!;
+    const pool = screen.getByRole("group", { name: t("games.order.pool") });
+    for (const w of senses.aa!.example.split(" ").slice(1, -1)) {
+      const btn = [...pool.querySelectorAll("button")].find((x) => x.textContent === w);
+      if (btn) fireEvent.click(btn);
+    }
+    fireEvent.click(screen.getByRole("button", { name: t("games.check") }));
+    await screen.findByText(t("games.continue"));
+    expect(wasShown(senses.aa!.example, listShown(plan.id), "cat")).toBe(true);
   });
 });

@@ -1,6 +1,7 @@
 import type { Exercise } from "../content/exercise";
 import type { SeenFamily } from "../data/learningStore";
 import { genRecall, genSpellPractice, genSpellTransfer, isGeneratedFamily, type GenSense } from "./generatedItems";
+import { parseGameTask } from "../games/gameTasks";
 import { parseSpellingTask } from "./spellingPractice";
 
 export type TaskExercise = { exercise: Exercise; phase: "initial" | "delayed" | "practice" };
@@ -78,6 +79,8 @@ export function sensesShownBy(taskId: string, exercises: Exercise[], senses: Gen
     if (spelling.kind === "transfer") return [];
     return spelling.senseIds.filter((id) => senses.some((s) => s.id === id));
   }
+  const game = parseGameTask(taskId);
+  if (game) return game.senseIds;
   const colon = taskId.indexOf(":");
   const kind = taskId.slice(0, colon);
   const own = taskId.slice(colon + 1);

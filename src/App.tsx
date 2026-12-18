@@ -25,6 +25,7 @@ import { t } from "./i18n/index.ts";
 import { Dictionary } from "./screens/Dictionary.tsx";
 import { clearAssessmentSessions } from "./learning/assessmentSession.ts";
 import { startNextLearningDay } from "./learning/planToday.ts";
+import { clearGameSaves } from "./games/gameSave.ts";
 import { clearShown } from "./learning/shownSentences.ts";
 import { DailyReport } from "./screens/DailyReport.tsx";
 import { DayAssessment } from "./screens/DayAssessment.tsx";
@@ -38,7 +39,7 @@ import { Simulation } from "./screens/Simulation.tsx";
 import { Setup } from "./screens/Setup.tsx";
 import { SignIn } from "./screens/SignIn.tsx";
 import { SignUp } from "./screens/SignUp.tsx";
-import { Today, contentLemmas, contentShows } from "./screens/Today.tsx";
+import { Today, contentLemmas, contentSenses, contentShows } from "./screens/Today.tsx";
 import { Writing } from "./screens/Writing.tsx";
 
 export type AuthProps = {
@@ -462,7 +463,7 @@ function SignedIn({
               window.location.hash = routeToHash({ name: "practice" });
             }}
             onNextDay={async () => {
-              await startNextLearningDay(store, senseIds, playable, contentShows(), contentLemmas());
+              await startNextLearningDay(store, senseIds, playable, contentShows(), contentLemmas(), contentSenses());
               goToday();
             }}
             onDone={goToday}
@@ -594,6 +595,7 @@ export function App({
       onFatigue={setFatigue}
       onSignedOut={() => {
         clearAssessmentSessions();
+        clearGameSaves();
         clearShown();
         setFatigue(null);
         setSignedIn(false);

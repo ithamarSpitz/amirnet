@@ -237,3 +237,111 @@ describe("buildDailyPlan spelling tasks", () => {
     expect(ids(plan)).toContain("spell:ie_ei:a+b");
   });
 });
+
+describe("buildDailyPlan games", () => {
+  const day = "2027-02-10";
+  const game = (mech: string, ids: string[]): PlanTask => ({
+    id: `game:${mech}:${ids.join("+")}`,
+    kind: "game",
+    minutes: 3,
+    dueAt: null,
+    order: 0,
+  });
+  // Stub chooser: vocabulary memory/tiles, grammar order/sort, all over fixed words.
+  const chooser =
+    (opts: { vocab?: string[] | null; grammar?: string[] | null; useLearn?: boolean } = {}) =>
+    (skill: "vocabulary" | "grammar", learn: string[], seq: number): PlanTask | null => {
+      const fixed = skill === "vocabulary" ? (opts.vocab === undefined ? ["p1", "p2", "p3", "p4"] : opts.vocab) : opts.grammar === undefined ? ["p1", "p2"] : opts.grammar;
+      if (fixed === null) return null;
+      const ids = opts.useLearn ? [...fixed, ...learn] : fixed;
+      const odd = seq % 2 === 1;
+      const mech = skill === "vocabulary" ? (odd ? "memory" : "tiles") : odd ? "order" : "sort";
+      return game(mech, ids);
+    };
+  const learn = (id: string, order = 0) => t("unassigned_new_sense", 6, { id: `learn:${id}`, order });
+  const run = (over: Partial<Parameters<typeof buildDailyPlan>[0]>) =>
+    buildDailyPlan({ ...base, localDay: day, requestedMinutes: 60, tasks: [], seq: 1, gameFor: chooser(), ...over });
+  const gamesOf = (p: ReturnType<typeof buildDailyPlan>) => p.tasks.filter((x) => x.kind === "game").map((x) => x.id);
+
+  it("gives a game-only day two games, grammar first on odd days, and no assessment", () => {
+    const odd = run({ seq: 1 });
+    expect(gamesOf(odd)).toEqual(["game:order:p1+p2", "game:memory:p1+p2+p3+p4"]);
+    expect(odd.tasks.some((x) => x.kind === "day_assessment")).toBe(false);
+    expect(odd.reason).toBe("new_material");
+    expect(gamesOf(run({ seq: 2 }))).toEqual(["game:tiles:p1+p2+p3+p4", "game:sort:p1+p2"]);
+  });
+
+  it("falls back to the other skill and to no game", () => {
+    expect(gamesOf(run({ gameFor: chooser({ grammar: null }) }))).toEqual(["game:memory:p1+p2+p3+p4"]);
+    expect(gamesOf(run({ gameFor: chooser({ grammar: null, vocab: null }) }))).toEqual([]);
+  });
+
+  it("keeps the guaranteed game with a full budget by trimming new material only", () => {
+    const tasks = [learn("a", 1), learn("b", 2), learn("c", 3)];
+    const due = t("due_review", 20, { id: "due" });
+    const p = run({ tasks: [...tasks, due], requestedMinutes: 38, gameFor: chooser({ useLearn: true }) });
+    // 20 + 6 + 6 = 32 fits; the game (3) and its recalls push past 38: newest learn goes first.
+    expect(gamesOf(p).length).toBeGreaterThanOrEqual(1);
+    expect(p.tasks.some((x) => x.id === "due")).toBe(true);
+    expect(p.deferred.every((d) => d.reason === "over_budget")).toBe(true);
+    expect(p.deferred.map((d) => d.id)).not.toContain("due");
+    const counted = p.tasks.filter((x) => x.kind !== "day_assessment").reduce((s, x) => s + x.minutes, 0);
+    expect(counted).toBeLessThanOrEqual(38);
+  });
+
+  it("adds the guaranteed game even when nothing can be trimmed", () => {
+    const due = t("due_review", 30, { id: "due" });
+    const p = run({ tasks: [due], requestedMinutes: 31 });
+    expect(gamesOf(p)).toEqual(["game:order:p1+p2"]);
+  });
+
+  it("never uses a sense whose learn task was trimmed", () => {
+    const due = t("due_review", 20, { id: "due" });
+    const p = run({
+      tasks: [due, learn("a", 1), learn("b", 2)],
+      requestedMinutes: 36,
+      gameFor: chooser({ useLearn: true }),
+    });
+    const survivors = p.tasks.filter((x) => x.id.startsWith("learn:")).map((x) => x.id.slice(6));
+    for (const g of gamesOf(p)) {
+      for (const id of g.split(":")[2]!.split("+")) {
+        if (id === "a" || id === "b") expect(survivors).toContain(id);
+      }
+    }
+    expect(survivors.length).toBeLessThan(2);
+  });
+
+  it("adds the second game only within the remaining budget and when nothing is carried over", () => {
+    const tight = run({ tasks: [t("due_review", 56, { id: "due" })] });
+    expect(gamesOf(tight)).toHaveLength(1);
+    const prior = run({ tasks: [t("prior_learner_action", 5, { id: "pr" })] });
+    expect(gamesOf(prior)).toHaveLength(1);
+    expect(gamesOf(run({}))).toHaveLength(2);
+  });
+
+  it("places a game that uses today's words after all recalls, others after the learn and check tasks", () => {
+    const tasks = [learn("a", 1), learn("b", 2), t("matured_assigned_check", 3, { id: "check:z", order: 0 })];
+    const own = run({ tasks, gameFor: chooser({ useLearn: true }) });
+    const lastRecall = Math.max(...own.tasks.map((x, i) => (x.kind === "same_day_recall" ? i : -1)));
+    for (const g of gamesOf(own)) expect(own.tasks.findIndex((x) => x.id === g)).toBeGreaterThan(lastRecall);
+    expect(own.tasks.at(-1)?.kind).toBe("day_assessment");
+
+    const other = run({ tasks, gameFor: chooser() });
+    const lastStudy = Math.max(...other.tasks.map((x, i) => (/^(learn|check):/.test(x.id) ? i : -1)));
+    expect(other.tasks.findIndex((x) => x.kind === "game")).toBe(lastStudy + 1);
+  });
+
+  it("counts a game as a task and puts games before spelling and the assessment", () => {
+    const p = run({
+      tasks: [learn("a", 1), t("spelling_practice", 4, { id: "spell:ie_ei:x+y" })],
+      dueSpelling: "spell:ie_ei:x+y",
+    });
+    const ids = p.tasks.map((x) => x.id);
+    expect(ids.indexOf("spell:ie_ei:x+y")).toBeGreaterThan(Math.max(...ids.map((x, i) => (x.startsWith("game:") ? i : -1))));
+    expect(ids.at(-1)).toBe("assess");
+  });
+
+  it("plans no games without a chooser", () => {
+    expect(buildDailyPlan({ ...base, localDay: day, tasks: [] }).tasks).toEqual([]);
+  });
+});

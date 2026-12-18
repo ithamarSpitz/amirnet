@@ -8,7 +8,13 @@ import { StoreError, type LearningStore } from "../data/learningStore.ts";
 import { GameShell, type GameResult } from "../games/GameShell.tsx";
 import { t } from "../i18n/index.ts";
 import { attemptSeed } from "../games/shuffle.ts";
-import { finishTask, recordAnswer } from "../learning/attempt.ts";
+import { GamePlayer } from "../games/GamePlayer.tsx";
+import type { GameItem, GameResult as GameCheck } from "../games/gameItems.ts";
+import { gameItemsForTask, parseGameTask } from "../games/gameTasks.ts";
+import { finishTask, recordAnswer, recordGameAnswer } from "../learning/attempt.ts";
+import type { ClozeSense } from "../learning/generatedItems.ts";
+import type { SenseOf } from "../learning/planToday.ts";
+import { contentSenses } from "./Today.tsx";
 import { loadSpellingAnalysis, makeSpellingNote, type PatternStatus } from "../learning/spellingPatterns.ts";
 import { exerciseTexts, recordShown } from "../learning/shownSentences.ts";
 import { exercisesForTask, sensesShownBy, type TaskExercise } from "../learning/taskExercises.ts";
@@ -20,6 +26,8 @@ type Props = {
   /** Older packs (the sample pack) for tasks planned before the current pack existed. */
   fallbackPacks?: SamplePack[];
   taskId: string;
+  /** Sense data for game tasks; defaults to every pack the app can show. */
+  senseOf?: SenseOf;
   onDone(): void;
   /** Finishing the last task before the day's assessment goes straight to it. */
   onAssessment?(): void;
@@ -29,11 +37,11 @@ type Load =
   | { status: "loading" }
   | { status: "missing" }
   | { status: "error" }
-  | { status: "ready"; day: string; planId: string; items: TaskExercise[]; source: SamplePack };
+  | { status: "ready"; day: string; planId: string; items: TaskExercise[]; source: SamplePack; gameItems?: GameItem[] };
 
 const NO_FALLBACK: SamplePack[] = [];
 
-export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, onDone, onAssessment }: Props) {
+export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, senseOf, onDone, onAssessment }: Props) {
   const [load, setLoad] = useState<Load>({ status: "loading" });
   const [attempt, setAttempt] = useState(0);
   const [index, setIndex] = useState(0);
@@ -88,6 +96,23 @@ export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, onDone,
           !answered;
         if (!due) return { status: "ready", day, planId: plan.id, items: none, source: pack } as const;
       }
+      const game = parseGameTask(taskId);
+      if (game) {
+        // Game words may come from any pack the app can show, not only the open ones.
+        const lookup = senseOf ?? contentSenses();
+        const senses = game.senseIds.map((id) => lookup(id));
+        if (senses.some((x) => x === undefined)) return { status: "missing" } as const;
+        const seed = attemptSeed(`${plan.id}:${taskId}`, taskId, 1, day);
+        let gameItems = gameItemsForTask(taskId, senses as ClozeSense[], seed);
+        if (gameItems.length === 0) return { status: "missing" } as const;
+        // Items answered already in this plan are not offered again: the first answer stands.
+        const slotPrefix = `${plan.id}:${taskId}|`;
+        const answeredItems = new Set(
+          planAttempts.filter((a) => a.taskSlotId.startsWith(slotPrefix)).map((a) => a.itemId),
+        );
+        gameItems = gameItems.filter((it) => !answeredItems.has(it.id));
+        return { status: "ready", day, planId: plan.id, items: none, source: pack, gameItems } as const;
+      }
       // Spelling words may come from any pack: read them all as one source.
       const packs = parseSpellingTask(taskId)
         ? [{ ...pack, senses: [pack, ...fallbackPacks].flatMap((p) => p.senses) }]
@@ -118,7 +143,7 @@ export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, onDone,
     return () => {
       cancelled = true;
     };
-  }, [store, pack, fallbackPacks, taskId, attempt]);
+  }, [store, pack, fallbackPacks, taskId, senseOf, attempt]);
 
   /**
    * After a task answered in this session: when the next pending task is a recall of a word
@@ -221,7 +246,7 @@ export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, onDone,
     if (shownExercise) recordShown(shownPlan, exerciseTexts(shownExercise));
   }, [shownExercise?.id, shownPlan]);
 
-  const allAnswered = load.status === "ready" && index >= load.items.length;
+  const allAnswered = load.status === "ready" && load.gameItems === undefined && index >= load.items.length;
   const planIdForEffect = load.status === "ready" ? load.planId : "";
   useEffect(() => {
     if (allAnswered && finishing === "idle") void complete(planIdForEffect);
@@ -245,7 +270,7 @@ export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, onDone,
   const slotTask = `${planId}:${taskId}`;
   const current = items[index];
 
-  if (current === undefined || finishing !== "idle") {
+  if ((current === undefined && load.gameItems === undefined) || finishing !== "idle") {
     if (finishing === "done") {
       return (
         <section>
@@ -271,6 +296,39 @@ export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, onDone,
     return <p role="status">{t("play.finishing")}</p>;
   }
 
+  if (load.gameItems !== undefined) {
+    async function onGameResult(item: GameItem, result: GameCheck) {
+      answeredHere.current = true;
+      // The sentence of an order item was shown; later clozes avoid it.
+      if (item.mechanic === "order") recordShown(planId, [item.answer.join(" ")]);
+      let operationId = operationIds.current.get(item.id);
+      if (operationId === undefined) {
+        operationId = crypto.randomUUID();
+        operationIds.current.set(item.id, operationId);
+      }
+      try {
+        await recordGameAnswer(store, { taskId: slotTask, attemptOrdinal: 1, item, result, operationId });
+      } catch (e) {
+        if (e instanceof StoreError && e.code === "already_answered") {
+          setAttempt((n) => n + 1);
+          return new Promise<void>(() => {});
+        }
+        throw e;
+      }
+    }
+    return (
+      <GamePlayer
+        items={load.gameItems}
+        countryId={pack.countryId}
+        saveKey={slotTask}
+        onResult={onGameResult}
+        onFinish={() => void complete(planId)}
+        onExit={onDone}
+      />
+    );
+  }
+
+  if (current === undefined) return <p role="status">{t("play.finishing")}</p>;
   const source = load.source;
   const spelling = parseSpellingTask(taskId);
   if (spelling?.kind === "practice" && !ruleSeen) {
