@@ -66,6 +66,8 @@ describe("task kind labels", () => {
       optional_existing_practice: true,
       same_day_recall: true,
       day_assessment: true,
+      spelling_practice: true,
+      spelling_transfer: true,
     };
     for (const k of Object.keys(kinds)) {
       const label = t(`today.kind.${k}`);

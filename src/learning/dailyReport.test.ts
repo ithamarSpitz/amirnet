@@ -14,6 +14,7 @@ function att(
   o: Partial<PlanAttempt> = {},
 ): PlanAttempt {
   return {
+    opportunityId: `opp-${itemId}-${n}`,
     taskSlotId: `${P}:${task}|${itemId}`,
     itemId,
     familyId: `fam-${itemId}`,

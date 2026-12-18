@@ -11,7 +11,9 @@ export type TaskKind =
   | "simulation_obligation"
   | "optional_existing_practice"
   | "same_day_recall"
-  | "day_assessment";
+  | "day_assessment"
+  | "spelling_practice"
+  | "spelling_transfer";
 
 export type PlanTask = {
   id: string;

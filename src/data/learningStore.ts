@@ -42,6 +42,7 @@ export type LearningDaySummary = {
 };
 
 export type PlanAttempt = {
+  opportunityId: string;
   taskSlotId: string;
   itemId: string;
   familyId: string;
@@ -52,6 +53,33 @@ export type PlanAttempt = {
   confidence: Confidence | null;
   aided: boolean;
   submittedAt: Date;
+};
+
+export type SpellingSource = "study" | "spell_practice" | "spell_transfer";
+
+export type SpellingErrorRow = {
+  opportunityId: string;
+  senseId: string;
+  planId: string;
+  localDay: string;
+  source: SpellingSource;
+  aided: boolean;
+  categories: string[];
+  typo: boolean;
+};
+
+export type SpellingErrorCount = {
+  planId: string;
+  source: SpellingSource;
+  aided: boolean;
+  typo: boolean;
+  category: string;
+  n: number;
+};
+
+export type SpellingErrors = {
+  recent: SpellingErrorRow[];
+  counts: SpellingErrorCount[];
 };
 
 export type SeenFamily = { senseId: string; familyId: string };
@@ -125,6 +153,17 @@ export interface LearningStore {
   listPlanAttempts(planId: string): Promise<PlanAttempt[]>;
   /** Every (sense, family) the learner has an attempt for, in any phase. */
   listSeenFamilies(): Promise<SeenFamily[]>;
+  /**
+   * Keep the categories of one wrong typed answer (never its text). Server-filled fields;
+   * idempotent; `expired` once the attempt is 720 hours old; `not_found` outside a plan.
+   */
+  recordSpellingError(e: {
+    opportunityId: string;
+    categories: string[];
+    typo: boolean;
+  }): Promise<void>;
+  /** Rows of the last 720 hours plus per-learning-day counts (expired rows only as counts). */
+  listSpellingErrors(): Promise<SpellingErrors>;
   completeTask(planId: string, taskId: string): Promise<void>;
   allocateOpportunity(o: OpportunityInput): Promise<string>;
   submitAttempt(a: AttemptInput): Promise<{ id: string; submittedAt: Date }>;

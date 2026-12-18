@@ -142,8 +142,10 @@ describe("start_learning_day", () => {
     await start(a, 0, [
       { id: "r", kind: "same_day_recall", minutes: 2 },
       { id: "d", kind: "day_assessment", minutes: 5 },
+      { id: "p", kind: "spelling_practice", minutes: 3 },
+      { id: "q", kind: "spelling_transfer", minutes: 3 },
     ]);
-    expect((await current(a))!.tasks).toHaveLength(2);
+    expect((await current(a))!.tasks).toHaveLength(4);
   });
 });
 
