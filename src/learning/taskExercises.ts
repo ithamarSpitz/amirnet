@@ -1,6 +1,7 @@
 import type { Exercise } from "../content/exercise";
 import type { SeenFamily } from "../data/learningStore";
-import { genRecall, isGeneratedFamily, type GenSense } from "./generatedItems";
+import { genRecall, genSpellPractice, genSpellTransfer, isGeneratedFamily, type GenSense } from "./generatedItems";
+import { parseSpellingTask } from "./spellingPractice";
 
 export type TaskExercise = { exercise: Exercise; phase: "initial" | "delayed" | "practice" };
 
@@ -11,6 +12,22 @@ export function exercisesForTask(
   seenFamilies: SeenFamily[],
   senses: GenSense[] = [],
 ): TaskExercise[] {
+  const spelling = parseSpellingTask(taskId);
+  if (spelling) {
+    // Every word must be available; a task with a missing sense cannot be played.
+    const items: TaskExercise[] = [];
+    for (const senseId of spelling.senseIds) {
+      const sense = senses.find((s) => s.id === senseId);
+      if (!sense) return [];
+      const own = exercises.filter((e) => e.senseIds.includes(senseId));
+      const exercise =
+        spelling.kind === "practice"
+          ? genSpellPractice(sense, spelling.category, own)
+          : genSpellTransfer(sense, spelling.category, own);
+      items.push({ exercise, phase: "practice" });
+    }
+    return items;
+  }
   if (taskId.startsWith("recall:")) {
     // The later same-day recall: the only independent initial recall of the word.
     const senseId = taskId.slice("recall:".length);
@@ -55,6 +72,12 @@ export function exercisesForTask(
  * show only a gloss and a first letter, so they show nothing.
  */
 export function sensesShownBy(taskId: string, exercises: Exercise[], senses: GenSense[]): string[] {
+  const spelling = parseSpellingTask(taskId);
+  if (spelling) {
+    // The rule card and the feedback show the practice words; transfer shows nothing.
+    if (spelling.kind === "transfer") return [];
+    return spelling.senseIds.filter((id) => senses.some((s) => s.id === id));
+  }
   const colon = taskId.indexOf(":");
   const kind = taskId.slice(0, colon);
   const own = taskId.slice(colon + 1);

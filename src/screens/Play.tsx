@@ -12,6 +12,7 @@ import { finishTask, recordAnswer } from "../learning/attempt.ts";
 import { loadSpellingAnalysis, makeSpellingNote, type PatternStatus } from "../learning/spellingPatterns.ts";
 import { exerciseTexts, recordShown } from "../learning/shownSentences.ts";
 import { exercisesForTask, sensesShownBy, type TaskExercise } from "../learning/taskExercises.ts";
+import { parseSpellingTask } from "../learning/spellingPractice.ts";
 
 type Props = {
   store: LearningStore;
@@ -43,6 +44,7 @@ export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, onDone,
   const answeredHere = useRef(false);
   const [nextId, setNextId] = useState<string | null>(null);
   const [patterns, setPatterns] = useState<PatternStatus[] | null>(null);
+  const [ruleSeen, setRuleSeen] = useState(false);
 
   useEffect(() => {
     let cancelled = false;
@@ -86,7 +88,11 @@ export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, onDone,
           !answered;
         if (!due) return { status: "ready", day, planId: plan.id, items: none, source: pack } as const;
       }
-      for (const source of [pack, ...fallbackPacks]) {
+      // Spelling words may come from any pack: read them all as one source.
+      const packs = parseSpellingTask(taskId)
+        ? [{ ...pack, senses: [pack, ...fallbackPacks].flatMap((p) => p.senses) }]
+        : [pack, ...fallbackPacks];
+      for (const source of packs) {
         let items = exercisesForTask(taskId, source.exercises, seen, source.senses);
         if (items.length === 0) continue;
         // After a reload, exercises already answered in this plan (any phase) are not offered
@@ -266,6 +272,25 @@ export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, onDone,
   }
 
   const source = load.source;
+  const spelling = parseSpellingTask(taskId);
+  if (spelling?.kind === "practice" && !ruleSeen) {
+    return (
+      <section>
+        <button type="button" onClick={onDone}>
+          {t("games.exit")}
+        </button>
+        <h2 lang="he" dir="rtl">
+          {t(`spelling.rule.${spelling.category}.title`)}
+        </h2>
+        <p lang="he" dir="rtl">
+          {t(`spelling.rule.${spelling.category}.body`)}
+        </p>
+        <button type="button" onClick={() => setRuleSeen(true)}>
+          {t("spelling.rule.continue")}
+        </button>
+      </section>
+    );
+  }
   const glosses = new Map(source.senses.map((s) => [s.id, s.gloss]));
 
   async function onResult(r: GameResult) {
@@ -308,6 +333,9 @@ export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, onDone,
       shuffleSeed={attemptSeed(slotTask, current.exercise.id, 1, loadDay)}
       explanations={source.explanations[current.exercise.id] ?? null}
       spellingNote={taskId.startsWith("transfer:") ? undefined : makeSpellingNote(patterns)}
+      hints={spelling?.kind !== "transfer"}
+      showCorrect={spelling !== null}
+      feedbackRule={spelling?.kind === "practice" ? t(`spelling.rule.${spelling.category}.short`) : undefined}
       onResult={onResult}
       onFinish={() => setIndex((i) => i + 1)}
       onExit={onDone}

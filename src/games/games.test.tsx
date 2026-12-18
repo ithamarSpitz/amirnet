@@ -238,3 +238,27 @@ describe("GameShell spelling note", () => {
     expect(spellingNote).not.toHaveBeenCalled();
   });
 });
+
+describe("GameShell spelling options", () => {
+  it("hides the hint button when hints are off", () => {
+    setup(factory, { hints: false });
+    expect(screen.queryByText(t("games.hint"))).toBeNull();
+  });
+
+  it("shows the correct spelling after a wrong answer, and a rule, when asked", async () => {
+    setup(factory, { showCorrect: true, feedbackRule: "RULE-TEXT" });
+    fireEvent.change(screen.getByLabelText(t("games.typed.label")), { target: { value: "kat" } });
+    fireEvent.click(screen.getByText(t("games.typed.submit")));
+    await screen.findByText(t("games.feedback.incorrect"));
+    expect(screen.getByText("cat")).toBeTruthy();
+    expect(screen.getByText("RULE-TEXT")).toBeTruthy();
+  });
+
+  it("shows no correct spelling after a right answer or by default", async () => {
+    setup(factory, { showCorrect: true });
+    fireEvent.change(screen.getByLabelText(t("games.typed.label")), { target: { value: "cat" } });
+    fireEvent.click(screen.getByText(t("games.typed.submit")));
+    await screen.findByText(t("games.feedback.correct"));
+    expect(screen.queryByText(t("spelling.correct.label"), { exact: false })).toBeNull();
+  });
+});

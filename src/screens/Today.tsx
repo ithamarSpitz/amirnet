@@ -5,6 +5,7 @@ import {
   type StoredPlan,
 } from "../data/learningStore.ts";
 import { planCurrent, type Playable, type ShowsWord } from "../learning/planToday.ts";
+import type { LemmaOf } from "../learning/spellingPractice.ts";
 import { sensesShownBy } from "../learning/taskExercises.ts";
 import { loadCountryPack } from "../content/countryPack.ts";
 import { ROUTE } from "../content/route.ts";
@@ -34,6 +35,21 @@ const FATIGUE = [
 ] as const;
 
 let contentShowsCache: ShowsWord | null = null;
+let contentLemmasCache: LemmaOf | null = null;
+
+/** Lemma by sense id over every pack the app can show (spelling tasks need the words). */
+export function contentLemmas(): LemmaOf {
+  if (contentLemmasCache) return contentLemmasCache;
+  const includePending = import.meta.env.VITE_SHOW_PENDING_CONTENT === "true";
+  const packs: SamplePack[] = [loadSamplePack()];
+  for (const id of ROUTE) {
+    const loaded = loadCountryPack(id, { includePending });
+    if (loaded) packs.push(loaded);
+  }
+  const lemmas = new Map(packs.flatMap((p) => p.senses).map((s) => [s.id, s.lemma]));
+  contentLemmasCache = (id) => lemmas.get(id);
+  return contentLemmasCache;
+}
 
 /**
  * The default exposure lookup for the plan (DEC-35 item 04): every pack the app can show,
@@ -79,7 +95,7 @@ export function Today({ store, senseIds, playable, shows, fatigue, onFatigue }: 
     if (fatigue === null) return;
     let cancelled = false;
     setLoad({ status: "loading" });
-    planCurrent(store, senseIds, playable, shows ?? contentShows())
+    planCurrent(store, senseIds, playable, shows ?? contentShows(), contentLemmas())
       .then(async (plan) => {
         // A finished day with no study work has nothing to assess: it counts as assessed.
         const done = plan.tasks.length > 0 && plan.tasks.every((x) => x.status === "done");

@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { loadSamplePack } from "../content/samplePack.ts";
 import { createMemoryStore } from "../data/memoryStore.ts";
 import type { SeenFamily } from "../data/learningStore.ts";
-import { exercisesForTask } from "./taskExercises.ts";
+import { exercisesForTask, sensesShownBy } from "./taskExercises.ts";
 
 const pack = loadSamplePack();
 const sense = pack.senses[0]!.id;
@@ -43,5 +43,34 @@ describe("exercisesForTask check", () => {
     const picked = exercisesForTask(`check:${sense}`, pack.exercises, await store.listSeenFamilies());
     expect(picked[0]?.exercise.familyId).not.toBe(families[0]);
     expect(picked.length).toBe(1);
+  });
+});
+
+describe("exercisesForTask spelling tasks", () => {
+  const [a, b] = pack.senses;
+  const id = (kind: string) => `${kind}:double_missing:${a!.id}+${b!.id}`;
+
+  it("builds one practice-phase typed item per word of a practice task", () => {
+    const items = exercisesForTask(id("spell"), pack.exercises, [], pack.senses);
+    expect(items.map((x) => x.exercise.id)).toEqual([
+      `gen:spell-practice:double_missing:${a!.id}`,
+      `gen:spell-practice:double_missing:${b!.id}`,
+    ]);
+    expect(items.every((x) => x.phase === "practice")).toBe(true);
+  });
+
+  it("builds transfer items, and nothing when a word is unknown", () => {
+    const items = exercisesForTask(id("transfer"), pack.exercises, [], pack.senses);
+    expect(items.map((x) => x.exercise.id)).toEqual([
+      `gen:spell-transfer:double_missing:${a!.id}`,
+      `gen:spell-transfer:double_missing:${b!.id}`,
+    ]);
+    expect(exercisesForTask(`transfer:double_missing:${a!.id}+nope`, pack.exercises, [], pack.senses)).toEqual([]);
+    expect(exercisesForTask("spell:nonsense:x+y", pack.exercises, [], pack.senses)).toEqual([]);
+  });
+
+  it("shows the practice words and nothing for transfer", () => {
+    expect(sensesShownBy(id("spell"), pack.exercises, pack.senses)).toEqual([a!.id, b!.id]);
+    expect(sensesShownBy(id("transfer"), pack.exercises, pack.senses)).toEqual([]);
   });
 });

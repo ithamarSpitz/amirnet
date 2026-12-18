@@ -165,3 +165,75 @@ describe("day assessment", () => {
     expect(p([])).toEqual([]);
   });
 });
+
+describe("buildDailyPlan spelling tasks", () => {
+  const day = "2027-01-10";
+  const practice = (over: Partial<PlanTask> = {}) =>
+    t("spelling_practice", 4, { id: "spell:ie_ei:a+b", ...over });
+  const transfer = (over: Partial<PlanTask> = {}) =>
+    t("spelling_transfer", 2, { id: "transfer:vowel:c+d", ...over });
+  const learns = (count: number) =>
+    Array.from({ length: count }, (_, i) =>
+      t("unassigned_new_sense", 6, { id: `learn:s${i + 1}`, order: i }),
+    );
+  const run = (tasks: PlanTask[], requestedMinutes = 60, dueSpelling?: string) =>
+    buildDailyPlan({ ...base, localDay: day, requestedMinutes, tasks, dueSpelling });
+  const ids = (plan: { tasks: PlanTask[] }) => plan.tasks.map((x) => x.id);
+
+  it("places transfer then practice after the recalls and before the assessment", () => {
+    const plan = run([...learns(2), practice(), transfer()]);
+    expect(ids(plan)).toEqual([
+      "learn:s1", "learn:s2", "recall:s1", "recall:s2",
+      "transfer:vowel:c+d", "spell:ie_ei:a+b", "assess",
+    ]);
+    const without = run(learns(2));
+    expect(ids(without)).toEqual(["learn:s1", "learn:s2", "recall:s1", "recall:s2", "assess"]);
+  });
+
+  it("does not create an assessment for spelling tasks alone", () => {
+    const plan = run([practice(), transfer()]);
+    expect(ids(plan)).toEqual(["transfer:vowel:c+d", "spell:ie_ei:a+b"]);
+    expect(plan.remainingMinutes).toBe(54);
+  });
+
+  it("skips a non-due practice and a transfer when work is carried over", () => {
+    const carried = t("prior_learner_action", 5, { id: "check:x" });
+    const plan = run([carried, practice(), transfer()]);
+    expect(ids(plan)).toEqual(["check:x", "assess"]);
+  });
+
+  it("skips them when an obligation did not fit, or the budget is full", () => {
+    const due = [1, 2].map((i) => t("due_review", 8, { id: `r${i}`, dueAt: new Date(2027, 0, i) }));
+    expect(ids(run([...due, practice(), transfer()], 10))).toEqual(["r1"]);
+    expect(ids(run([...learns(2), practice(), transfer()], 12)).filter((x) => /^(spell|transfer):/.test(x))).toEqual([]);
+    expect(ids(run([...learns(1), practice(), transfer()], 9)).filter((x) => /^(spell|transfer):/.test(x))).toEqual([]);
+  });
+
+  it("adds a due practice anyway, trimming the newest new material first", () => {
+    const tasks = [...learns(3), practice()];
+    const plan = run(tasks, 24, "spell:ie_ei:a+b");
+    // 3 learns + 3 recalls = 24 minutes with no room: the last learn and its recall go.
+    expect(ids(plan)).toEqual(["learn:s1", "learn:s2", "recall:s1", "recall:s2", "spell:ie_ei:a+b", "assess"]);
+    expect(plan.deferred).toEqual([{ id: "learn:s3", reason: "over_budget" }]);
+  });
+
+  it("trims new senses before new skills, and never removes other tasks", () => {
+    const skill = t("unassigned_new_skill", 10, { id: "skill:x", order: 0 });
+    const sense = t("unassigned_new_sense", 6, { id: "learn:s1", order: 1 });
+    const plan = run([skill, sense, practice()], 16, "spell:ie_ei:a+b");
+    expect(ids(plan)).toContain("skill:x");
+    expect(ids(plan)).not.toContain("learn:s1");
+    const review = t("due_review", 12, { id: "r1", dueAt: new Date(2027, 0, 1) });
+    const full = run([review, practice()], 12, "spell:ie_ei:a+b");
+    expect(ids(full)).toEqual(["r1", "spell:ie_ei:a+b"]);
+    const carried = t("prior_learner_action", 30, { id: "p1" });
+    const withPrior = run([carried, practice()], 20, "spell:ie_ei:a+b");
+    expect(ids(withPrior)).toEqual(["p1", "spell:ie_ei:a+b"]);
+  });
+
+  it("gives a transfer no exception, even next to a due practice", () => {
+    const plan = run([...learns(2), practice(), transfer()], 20, "spell:ie_ei:a+b");
+    expect(ids(plan).some((x) => x.startsWith("transfer:"))).toBe(false);
+    expect(ids(plan)).toContain("spell:ie_ei:a+b");
+  });
+});

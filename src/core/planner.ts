@@ -32,6 +32,8 @@ export type DailyPlanInput = {
   tasks: PlanTask[];
   /** Sense ids whose word a task shows (lemma in a prompt, passage, option or match pair). */
   shows?: (taskId: string) => string[];
+  /** Id of a spelling practice task that is due (the 3-learning-day guarantee), if any. */
+  dueSpelling?: string;
 };
 
 export type DailyPlan = {
@@ -209,8 +211,58 @@ export function buildDailyPlan(input: DailyPlanInput): DailyPlan {
   // (e) server-only work waits; (f) optional practice is never planned.
   const waiting = ofKind("server_only_pending").sort(byOrderThenId);
 
+  // (g) spelling tasks (DEC-35 item 05), after the recalls and before the assessment.
   const shows = input.shows ?? (() => []);
-  const withRecalls = withSameDayRecalls(planned, shows);
+  const sumMinutes = (list: PlanTask[]): number => {
+    let total = 0;
+    for (const t of list) {
+      if (t.kind === "day_assessment") continue;
+      if (service && t.kind === "simulation_obligation") continue;
+      total += t.minutes;
+    }
+    return total;
+  };
+  let withRecalls = withSameDayRecalls(planned, shows);
+  const spellPractice = ofKind("spelling_practice").sort(byOrderThenId);
+  const spellTransfer = ofKind("spelling_transfer").sort(byOrderThenId);
+  const quiet = prior.length === 0 && allFitted;
+  const addedPractice: PlanTask[] = [];
+  const addedTransfer: PlanTask[] = [];
+  for (const t of spellPractice) {
+    const due = input.dueSpelling === t.id;
+    if (!due && !quiet) {
+      deferred.push({ id: t.id, reason: "backlog" });
+      continue;
+    }
+    if (due) {
+      // A due practice always goes in: new material makes room, newest first.
+      while (sumMinutes(withRecalls) + sumMinutes(addedPractice) + t.minutes > budgetMinutes) {
+        let at = -1;
+        for (const kind of ["unassigned_new_sense", "unassigned_new_skill"] as const) {
+          for (let i = planned.length - 1; i >= 0 && at < 0; i--) {
+            if ((planned[i] as PlanTask).kind === kind) at = i;
+          }
+          if (at >= 0) break;
+        }
+        if (at < 0) break;
+        const [removed] = planned.splice(at, 1);
+        deferred.push({ id: (removed as PlanTask).id, reason: "over_budget" });
+        newAdded--;
+        withRecalls = withSameDayRecalls(planned, shows);
+      }
+      addedPractice.push(t);
+    } else if (sumMinutes(withRecalls) + sumMinutes(addedPractice) + t.minutes <= budgetMinutes) {
+      addedPractice.push(t);
+    } else deferred.push({ id: t.id, reason: "over_budget" });
+  }
+  for (const t of spellTransfer) {
+    if (!quiet) deferred.push({ id: t.id, reason: "backlog" });
+    else if (sumMinutes(withRecalls) + sumMinutes(addedPractice) + sumMinutes(addedTransfer) + t.minutes <= budgetMinutes) {
+      addedTransfer.push(t);
+    } else deferred.push({ id: t.id, reason: "over_budget" });
+  }
+  withRecalls.push(...addedTransfer, ...addedPractice);
+  if (addedTransfer.length + addedPractice.length > 0) newAdded += 1;
   // Every learning day with learn, recall or check work ends with one assessment, always last.
   const hasStudy = withRecalls.some((t) => /^(learn|recall|check):/.test(t.id));
   const hasAssessment = withRecalls.some((t) => t.kind === "day_assessment");
