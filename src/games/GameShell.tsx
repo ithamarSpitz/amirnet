@@ -3,6 +3,7 @@ import type { Confidence } from "../core/fsrs";
 import { grade } from "../core/grading.ts";
 import type { Exercise, Response } from "../content/exercise";
 import { t } from "../i18n/index.ts";
+import { classifySpelling, type SpellingDiagnosis } from "../learning/spelling.ts";
 import { Archive, Cafe, Suitcase, WordFactory } from "./templates.tsx";
 
 export type GameResult = {
@@ -24,6 +25,8 @@ export type GameShellProps = {
   resume?: GameResult;
   /** Identifies the attempt; choice options are shown shuffled by it. Absent: original order. */
   shuffleSeed?: string;
+  /** Text for a wrong typed recall answer's spelling diagnosis, or null for none. */
+  spellingNote?(exercise: Exercise, diagnosis: SpellingDiagnosis): string | null;
 };
 
 type Step = "instructions" | "answer" | "confidence" | "saving" | "error" | "feedback";
@@ -42,7 +45,7 @@ function Passage({ text, span }: { text: string; span: { start: number; end: num
 }
 
 export function GameShell(props: GameShellProps) {
-  const { exercise, askConfidence, glossFor, explanations, onResult, onFinish, onExit, resume, shuffleSeed } = props;
+  const { exercise, askConfidence, glossFor, explanations, onResult, onFinish, onExit, resume, shuffleSeed, spellingNote } = props;
   const [step, setStep] = useState<Step>(resume ? "saving" : "instructions");
   const [hint, setHint] = useState<string | null>(null);
   const [result, setResult] = useState<GameResult | null>(resume ?? null);
@@ -100,6 +103,20 @@ export function GameShell(props: GameShellProps) {
   let explanation: string | null = null;
   if (result && explanations && result.response.kind === "choice") {
     explanation = explanations[result.response.index] ?? null;
+  }
+
+  let note: string | null = null;
+  if (
+    step === "feedback" &&
+    result &&
+    spellingNote &&
+    result.outcome === "incorrect" &&
+    exercise.kind === "typed" &&
+    exercise.evidenceType === "recall" &&
+    result.response.kind === "typed"
+  ) {
+    const diagnosis = classifySpelling(exercise.acceptedAnswers, result.response.text);
+    if (diagnosis !== null) note = spellingNote(exercise, diagnosis);
   }
 
   return (
@@ -169,6 +186,11 @@ export function GameShell(props: GameShellProps) {
           {explanation !== null && (
             <p lang="he" dir="rtl">
               {explanation}
+            </p>
+          )}
+          {note !== null && (
+            <p lang="he" dir="rtl">
+              {note}
             </p>
           )}
           {exercise.kind === "choice" && exercise.template === "archive" && exercise.passage !== null && (

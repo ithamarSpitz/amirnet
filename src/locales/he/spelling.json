@@ -1,0 +1,19 @@
+{
+  "spelling.note.prefix": "אולי זה דפוס שחוזר אצלך:",
+  "spelling.name.double_missing": "אות כפולה שחסרה",
+  "spelling.name.double_extra": "אות כפולה מיותרת",
+  "spelling.name.ie_ei": "ie או ei",
+  "spelling.name.vowel": "תנועה לא נכונה",
+  "spelling.name.silent_letter": "אות שאינה נהגית",
+  "spelling.name.ending_suffix": "סיומת המילה",
+  "spelling.name.consonant_sound": "עיצור שנשמע דומה",
+  "spelling.name.phonetic": "כתיבה כפי ששומעים",
+  "spelling.rule.double_missing.short": "בהרבה מילים יש אות כפולה, כמו ב-accommodate, necessary ו-committee. כדאי לזכור מראש איזו אות מוכפלת.",
+  "spelling.rule.double_extra.short": "לא כל עיצור מוכפל. אות בודדת היא ברירת המחדל, ורק בחלק מהמילים היא מוכפלת, כמו ב-occur אבל לא ב-begin.",
+  "spelling.rule.ie_ei.short": "i לפני e, חוץ מאחרי c: believe אבל receive. יש חריגים, למשל weird ו-neighbour.",
+  "spelling.rule.vowel.short": "תנועות באנגלית נשמעות דומה אבל נכתבות אחרת, כמו ב-separate (ולא seperate). כדאי לשים לב לתנועה שלא ברורה בהגייה.",
+  "spelling.rule.silent_letter.short": "יש אותיות שנכתבות ולא נהגות, כמו k ב-knife, w ב-write ו-b ב-doubt. בכל זאת צריך לכתוב אותן.",
+  "spelling.rule.ending_suffix.short": "סיומות דומות נכתבות אחרת: able או ible, ance או ence, ant או ent. אין כלל בטוח, ולכן כדאי ללמוד את הסיומת יחד עם המילה.",
+  "spelling.rule.consonant_sound.short": "אותו צליל נכתב בכמה דרכים: c יכול להישמע כמו k או כמו s, ו-ph נשמע כמו f. כדאי לבדוק איך המילה נכתבת בפועל.",
+  "spelling.rule.phonetic.short": "באנגלית לא תמיד כותבים כפי ששומעים. יש מילים שבהן כמה צלילים נכתבים בדרך לא צפויה, ולכן כדאי לזכור את צורת המילה כולה."
+}

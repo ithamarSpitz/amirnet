@@ -23,6 +23,7 @@ import {
   practiceAssessmentId,
   practiceSlotTask,
 } from "../learning/practiceAgain.ts";
+import { loadSpellingAnalysis, makeSpellingNote, type PatternStatus } from "../learning/spellingPatterns.ts";
 import { exerciseTexts, listShown } from "../learning/shownSentences.ts";
 
 type Props = {
@@ -77,6 +78,7 @@ export function DayAssessment({ store, pack, fallbackPacks = NO_FALLBACK, scope 
   const [fin, setFin] = useState<"idle" | "busy" | "error" | "done">("idle");
   const [nextBusy, setNextBusy] = useState(false);
   const [nextError, setNextError] = useState(false);
+  const [patterns, setPatterns] = useState<PatternStatus[] | null>(null);
   const keyRef = useRef("");
   const latest = useRef<AssessmentSession | null>(null);
   const alive = useRef(true);
@@ -257,6 +259,25 @@ export function DayAssessment({ store, pack, fallbackPacks = NO_FALLBACK, scope 
       cancelled = true;
     };
   }, [store, pack, fallbackPacks, scope, attempt, practice]);
+
+  // Spelling notes load after the assessment is shown; any failure leaves it without notes.
+  const readyId = load.status === "ready" ? load.plan.id : "";
+  useEffect(() => {
+    if (readyId === "") return;
+    let cancelled = false;
+    const lemmas = new Map([pack, ...fallbackPacks].flatMap((p) => p.senses).map((s) => [s.id, s.lemma]));
+    loadSpellingAnalysis(store, (id) => lemmas.get(id)).then(
+      (p) => {
+        if (!cancelled) setPatterns(p);
+      },
+      () => {
+        if (!cancelled) setPatterns(null);
+      },
+    );
+    return () => {
+      cancelled = true;
+    };
+  }, [store, pack, fallbackPacks, readyId]);
 
   function mutate(fn: (s: AssessmentSession) => AssessmentSession): AssessmentSession {
     if (!alive.current) return fn(latest.current as AssessmentSession);
@@ -458,6 +479,7 @@ export function DayAssessment({ store, pack, fallbackPacks = NO_FALLBACK, scope 
         glossFor={(id) => glosses.get(id) ?? ""}
         shuffleSeed={attemptSeed(slotTask, ex.id, 1, session.day)}
         explanations={null}
+        spellingNote={makeSpellingNote(patterns)}
         onResult={onResult}
         onFinish={advance}
         onExit={onDone}

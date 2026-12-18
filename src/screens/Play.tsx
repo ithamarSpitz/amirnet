@@ -9,6 +9,7 @@ import { GameShell, type GameResult } from "../games/GameShell.tsx";
 import { t } from "../i18n/index.ts";
 import { attemptSeed } from "../games/shuffle.ts";
 import { finishTask, recordAnswer } from "../learning/attempt.ts";
+import { loadSpellingAnalysis, makeSpellingNote, type PatternStatus } from "../learning/spellingPatterns.ts";
 import { exerciseTexts, recordShown } from "../learning/shownSentences.ts";
 import { exercisesForTask, sensesShownBy, type TaskExercise } from "../learning/taskExercises.ts";
 
@@ -41,6 +42,7 @@ export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, onDone,
   const taskFinished = useRef(false);
   const answeredHere = useRef(false);
   const [nextId, setNextId] = useState<string | null>(null);
+  const [patterns, setPatterns] = useState<PatternStatus[] | null>(null);
 
   useEffect(() => {
     let cancelled = false;
@@ -188,6 +190,25 @@ export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, onDone,
     }
   }
 
+  // Spelling notes load after the task is shown; any failure leaves the task without notes.
+  const readyPlan = load.status === "ready" ? load.planId : "";
+  useEffect(() => {
+    if (readyPlan === "") return;
+    let cancelled = false;
+    const lemmas = new Map([pack, ...fallbackPacks].flatMap((p) => p.senses).map((s) => [s.id, s.lemma]));
+    loadSpellingAnalysis(store, (id) => lemmas.get(id)).then(
+      (p) => {
+        if (!cancelled) setPatterns(p);
+      },
+      () => {
+        if (!cancelled) setPatterns(null);
+      },
+    );
+    return () => {
+      cancelled = true;
+    };
+  }, [store, pack, fallbackPacks, readyPlan]);
+
   const shownExercise = load.status === "ready" ? load.items[index]?.exercise : undefined;
   const shownPlan = load.status === "ready" ? load.planId : "";
   useEffect(() => {
@@ -286,6 +307,7 @@ export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, onDone,
       glossFor={(id) => glosses.get(id) ?? ""}
       shuffleSeed={attemptSeed(slotTask, current.exercise.id, 1, loadDay)}
       explanations={source.explanations[current.exercise.id] ?? null}
+      spellingNote={taskId.startsWith("transfer:") ? undefined : makeSpellingNote(patterns)}
       onResult={onResult}
       onFinish={() => setIndex((i) => i + 1)}
       onExit={onDone}

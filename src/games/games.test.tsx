@@ -202,3 +202,39 @@ describe("GameShell shuffled options", () => {
     expect(shown()).toEqual(["w0", "w1", "w2", "w3"]);
   });
 });
+
+describe("GameShell spelling note", () => {
+  const recall: TypedExercise = { ...factory, acceptedAnswers: ["receive"], prompt: "Type receive" };
+
+  async function typeAnswer(text: string) {
+    fireEvent.change(await screen.findByLabelText(t("games.typed.label")), { target: { value: text } });
+    fireEvent.click(screen.getByText(t("games.typed.submit")));
+  }
+
+  it("passes the diagnosis of a wrong typed recall answer and shows the note", async () => {
+    const spellingNote = vi.fn(() => "NOTE-TEXT");
+    setup(recall, { spellingNote });
+    await typeAnswer("recieve");
+    await screen.findByText("NOTE-TEXT");
+    expect(spellingNote).toHaveBeenCalledWith(recall, { kind: "spelling", categories: ["ie_ei"], typo: false });
+  });
+
+  it("shows no note when the function returns null", async () => {
+    setup(recall, { spellingNote: () => null });
+    await typeAnswer("recieve");
+    await screen.findByText(t("games.feedback.incorrect"));
+    expect(screen.queryByText("NOTE-TEXT")).toBeNull();
+  });
+
+  it("does not ask for a note on a correct answer or a non-recall exercise", async () => {
+    const spellingNote = vi.fn(() => "NOTE-TEXT");
+    setup(recall, { spellingNote });
+    await typeAnswer("receive");
+    await screen.findByText(t("games.feedback.correct"));
+    cleanup();
+    setup({ ...recall, evidenceType: "comprehension" }, { spellingNote });
+    await typeAnswer("recieve");
+    await screen.findByText(t("games.feedback.incorrect"));
+    expect(spellingNote).not.toHaveBeenCalled();
+  });
+});

@@ -11,6 +11,16 @@ import { Play } from "./Play.tsx";
 
 afterEach(cleanup);
 
+// S11-T4 adds transfer tasks; until then a transfer task is played with a recall exercise.
+vi.mock("../learning/taskExercises.ts", async (orig) => {
+  const mod = await orig<typeof import("../learning/taskExercises.ts")>();
+  return {
+    ...mod,
+    exercisesForTask: (taskId: string, ...rest: Parameters<typeof mod.exercisesForTask>extends [string, ...infer R] ? R : never) =>
+      mod.exercisesForTask(taskId.startsWith("transfer:") ? `recall:${taskId.slice("transfer:".length)}` : taskId, ...rest),
+  };
+});
+
 const pack = loadSamplePack();
 const NOW = new Date("2027-01-10T10:00:00Z");
 const TASK = "learn:remote";
@@ -344,5 +354,85 @@ describe("Play before the day's assessment", () => {
     const { listShown } = await import("../learning/shownSentences.ts");
     const plan = (await store.getCurrentPlan())!;
     await waitFor(() => expect(listShown(plan.id).some((x) => x.includes("What does remote mean here?"))).toBe(true));
+  });
+});
+
+describe("Play spelling notes", () => {
+  const RECALL = "recall:remote";
+  const base = {
+    senseId: "s",
+    localDay: "2027-01-01",
+    source: "study" as const,
+    aided: false,
+    categories: ["silent_letter"],
+    typo: false,
+  };
+
+  async function setupStore(rowCount: number, task = RECALL) {
+    const store = await makeStore([task]);
+    const plan = (await store.getCurrentPlan())!;
+    const ids = ["old-plan", plan.id];
+    const recent = Array.from({ length: rowCount }, (_, i) => ({
+      ...base,
+      opportunityId: `o${i}`,
+      senseId: `s${i % 2}`,
+      planId: ids[i % 2]!,
+    }));
+    store.listSpellingErrors = async () => ({ recent, counts: [] });
+    const realDays = store.listLearningDays.bind(store);
+    store.listLearningDays = async () => [
+      { seq: 1, id: "old-plan", localDay: "2027-01-01", createdAt: NOW, assessedAt: null, pending: 0, done: 0 },
+      ...(await realDays()).map((d) => ({ ...d, seq: 2 })),
+    ];
+    const realAttempts = store.listPlanAttempts.bind(store);
+    store.listPlanAttempts = async (id) => (id === "old-plan" ? [] : realAttempts(id));
+    return store;
+  }
+
+  async function answerWrong(task: string) {
+    fireEvent.click(await screen.findByText(t("games.start")));
+    fireEvent.change(await screen.findByLabelText(t("games.typed.label")), { target: { value: "remot" } });
+    fireEvent.click(screen.getByText(t("games.typed.submit")));
+    fireEvent.click(await screen.findByText(t("games.confidence.knew")));
+    await screen.findByText(t("games.feedback.incorrect"));
+    expect(task).toBeTruthy();
+  }
+
+  const rule = () => t("spelling.rule.silent_letter.short");
+
+  it("shows the short rule for a supported category", async () => {
+    const store = await setupStore(3);
+    render(<Play store={store} pack={pack} taskId={RECALL} onDone={() => {}} />);
+    await waitFor(() => expect(store.listSpellingErrors).toBeDefined());
+    await new Promise((r) => setTimeout(r, 20));
+    await answerWrong(RECALL);
+    expect(screen.getByText(new RegExp(rule().slice(0, 12)))).toBeTruthy();
+  });
+
+  it("shows no rule for a merely possible category", async () => {
+    const store = await setupStore(1);
+    render(<Play store={store} pack={pack} taskId={RECALL} onDone={() => {}} />);
+    await new Promise((r) => setTimeout(r, 20));
+    await answerWrong(RECALL);
+    expect(screen.queryByText(new RegExp(rule().slice(0, 12)))).toBeNull();
+  });
+
+  it("shows no rule in a transfer task", async () => {
+    const store = await setupStore(3, "transfer:remote");
+    render(<Play store={store} pack={pack} taskId="transfer:remote" onDone={() => {}} />);
+    await new Promise((r) => setTimeout(r, 20));
+    await answerWrong("transfer:remote");
+    expect(screen.queryByText(new RegExp(rule().slice(0, 12)))).toBeNull();
+  });
+
+  it("leaves the task playable, without a note, when a spelling read fails", async () => {
+    const store = await setupStore(3);
+    store.listSpellingErrors = async () => {
+      throw new StoreError("offline");
+    };
+    render(<Play store={store} pack={pack} taskId={RECALL} onDone={() => {}} />);
+    await new Promise((r) => setTimeout(r, 20));
+    await answerWrong(RECALL);
+    expect(screen.queryByText(new RegExp(rule().slice(0, 12)))).toBeNull();
   });
 });
