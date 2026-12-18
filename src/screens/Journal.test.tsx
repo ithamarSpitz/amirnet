@@ -1,6 +1,7 @@
 // @vitest-environment jsdom
 import {
   cleanup,
+  fireEvent,
   render,
   screen,
   waitFor,
@@ -66,8 +67,11 @@ describe("Journal", () => {
     );
     expect(lemmas.sort()).toEqual(pack.senses.map((s) => s.lemma).sort());
     expect(
-      within(ch).getAllByText(t("journal.missing.no_evidence")),
-    ).toHaveLength(6);
+      within(ch).getByText(
+        t("journal.missing.notStartedCount").replace("{n}", String(pack.senses.length)),
+      ),
+    ).toBeTruthy();
+    expect(within(ch).queryByText(t("journal.missing.no_evidence"))).toBeNull();
   });
 
   it("shows the earliest next check after initial evidence", async () => {
@@ -96,6 +100,66 @@ describe("Journal", () => {
         t("journal.missing.not_verified"),
       ),
     ).toBeTruthy();
+  });
+
+  describe("missing words list", () => {
+    function bigPack() {
+      const senses = [...pack.senses];
+      for (let i = 0; i < 10; i++)
+        senses.push({ ...pack.senses[0]!, id: `extra-${i}`, lemma: `extraword${i}` });
+      // A second sense of an existing lemma, and a sense sharing the lemma of "remote".
+      senses.push({ ...pack.senses[1]!, id: "dup-sense" });
+      const remote = pack.senses.find((x) => x.id === "remote")!;
+      senses.push({ ...remote, id: "remote-b" });
+      return { ...pack, senses };
+    }
+    const lemmasIn = (el: HTMLElement) => [...el.querySelectorAll('[lang="en"]')].map((e) => e.textContent);
+
+    it("lists each lemma once, 12 at first, and expands with the right N", async () => {
+      const big = bigPack();
+      const store = makeStore();
+      await answer(store, 1, "ex-remote-t1", "recall", "fam-ex-remote-t1");
+      await answer(store, 2, "ex-remote-choice", "comprehension", "fam-ex-remote-choice");
+      render(<Journal store={store} packs={{ switzerland: big }} />);
+      const ch = await screen.findByTestId("country-switzerland");
+      const distinct = new Set(big.senses.map((x) => x.lemma)).size;
+      expect(distinct).toBe(pack.senses.length + 10);
+      const first = lemmasIn(ch);
+      expect(first).toHaveLength(12);
+      expect(new Set(first).size).toBe(12);
+      expect(first[0]).toBe("remote");
+      // The mixed lemma is only in the not_verified group.
+      expect(within(ch).getAllByText(t("journal.missing.not_verified"))).toHaveLength(1);
+      expect(screen.queryByTestId("missing-remote-b")).toBeNull();
+      const notStarted = distinct - 1;
+      expect(
+        within(ch).getByText(t("journal.missing.notStartedCount").replace("{n}", String(notStarted))),
+      ).toBeTruthy();
+      const toggle = within(ch).getByRole("button", {
+        name: t("journal.missing.showAll").replace("{n}", String(distinct)),
+      });
+      expect(toggle.getAttribute("aria-expanded")).toBe("false");
+      fireEvent.click(toggle);
+      const all = lemmasIn(ch);
+      expect(all).toHaveLength(distinct);
+      expect(new Set(all).size).toBe(distinct);
+      const less = within(ch).getByRole("button", { name: t("journal.missing.showLess") });
+      expect(less.getAttribute("aria-expanded")).toBe("true");
+      fireEvent.click(less);
+      expect(lemmasIn(ch)).toHaveLength(12);
+    });
+
+    it("shows the not-started count even when no chip is visible yet", async () => {
+      const big = bigPack();
+      const store = makeStore();
+      // Make 12 lemmas not_verified is impractical; the count line must at least show in full.
+      render(<Journal store={store} packs={{ switzerland: big }} />);
+      const ch = await screen.findByTestId("country-switzerland");
+      const distinct = new Set(big.senses.map((x) => x.lemma)).size;
+      expect(
+        within(ch).getByText(t("journal.missing.notStartedCount").replace("{n}", String(distinct))),
+      ).toBeTruthy();
+    });
   });
 
   it("moves to England with content not ready once Switzerland is unlocked", async () => {

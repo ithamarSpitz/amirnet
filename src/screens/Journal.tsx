@@ -80,6 +80,95 @@ async function load(
   };
 }
 
+const WORD_LIMIT = 12;
+
+type WordEntry = { id: string; lemma: string; next: Date | null };
+
+function MissingList({
+  missing,
+  lemmas,
+}: {
+  missing: GateMissing[];
+  lemmas: Record<string, string>;
+}) {
+  const [expanded, setExpanded] = useState(false);
+  const isWord = (m: GateMissing) =>
+    (m.reason === "no_evidence" || m.reason === "not_verified") && Object.hasOwn(lemmas, m.unit);
+  const others = missing.filter((m) => !isWord(m));
+  const verifying = new Map<string, WordEntry>();
+  for (const m of missing) {
+    if (!isWord(m) || m.reason !== "not_verified") continue;
+    const lemma = lemmas[m.unit] ?? m.unit;
+    const e = verifying.get(lemma);
+    if (!e) verifying.set(lemma, { id: m.unit, lemma, next: m.nextCheckEarliest });
+    else if (m.nextCheckEarliest && (!e.next || m.nextCheckEarliest < e.next)) e.next = m.nextCheckEarliest;
+  }
+  const fresh = new Map<string, WordEntry>();
+  for (const m of missing) {
+    if (!isWord(m) || m.reason !== "no_evidence") continue;
+    const lemma = lemmas[m.unit] ?? m.unit;
+    if (verifying.has(lemma) || fresh.has(lemma)) continue;
+    fresh.set(lemma, { id: m.unit, lemma, next: null });
+  }
+  const verifyingList = [...verifying.values()];
+  const freshList = [...fresh.values()];
+  const total = verifyingList.length + freshList.length;
+  const limit = expanded ? total : WORD_LIMIT;
+  const shownVerifying = verifyingList.slice(0, limit);
+  const shownFresh = freshList.slice(0, Math.max(0, limit - verifyingList.length));
+  return (
+    <>
+      {shownVerifying.length > 0 && (
+        <ul>
+          {shownVerifying.map((w) => (
+            <li key={w.id} data-testid={`missing-${w.id}`}>
+              <span lang="en">{w.lemma}</span> <span>{t("journal.missing.not_verified")}</span>{" "}
+              <span data-testid={`next-check-${w.id}`}>
+                {w.next
+                  ? t("journal.nextCheck").replace("{time}", formatTime(w.next))
+                  : t("journal.nextCheck.unknown")}
+              </span>
+            </li>
+          ))}
+        </ul>
+      )}
+      {freshList.length > 0 && (
+        <>
+          <p>{t("journal.missing.notStartedCount").replace("{n}", String(freshList.length))}</p>
+          {shownFresh.length > 0 && (
+            <ul className="missing-chips">
+              {shownFresh.map((w) => (
+                <li key={w.id} className="missing-chip" data-testid={`missing-${w.id}`}>
+                  <span lang="en">{w.lemma}</span>
+                </li>
+              ))}
+            </ul>
+          )}
+        </>
+      )}
+      {total > WORD_LIMIT && (
+        <button
+          type="button"
+          className="missing-toggle"
+          aria-expanded={expanded}
+          onClick={() => setExpanded((v) => !v)}
+        >
+          {expanded ? t("journal.missing.showLess") : t("journal.missing.showAll").replace("{n}", String(total))}
+        </button>
+      )}
+      {others.length > 0 && (
+        <ul>
+          {others.map((m) => (
+            <li key={m.unit} data-testid={`missing-${m.unit}`}>
+              <span>{t(`journal.missing.${m.reason}`)}</span>
+            </li>
+          ))}
+        </ul>
+      )}
+    </>
+  );
+}
+
 export function Journal({ store, packs }: Props) {
   const [data, setData] = useState<Loaded | null>(null);
   const [failed, setFailed] = useState(false);
@@ -152,24 +241,7 @@ export function Journal({ store, packs }: Props) {
                       {active.missing.length === 0 ? (
                         <p>{t("journal.ready")}</p>
                       ) : (
-                        <ul>
-                          {active.missing.map((m) => (
-                            <li key={m.unit} data-testid={`missing-${m.unit}`}>
-                              {Object.hasOwn(lemmas, m.unit) ? <span lang="en">{lemmas[m.unit]}</span> : null}{" "}
-                              <span>{t(`journal.missing.${m.reason}`)}</span>
-                              {m.reason === "not_verified" && (
-                                <>
-                                  {" "}
-                                  <span data-testid={`next-check-${m.unit}`}>
-                                    {m.nextCheckEarliest
-                                      ? t("journal.nextCheck").replace("{time}", formatTime(m.nextCheckEarliest))
-                                      : t("journal.nextCheck.unknown")}
-                                  </span>
-                                </>
-                              )}
-                            </li>
-                          ))}
-                        </ul>
+                        <MissingList missing={active.missing} lemmas={lemmas} />
                       )}
                     </div>
                   )}

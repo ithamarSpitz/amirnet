@@ -79,6 +79,12 @@ describe("task kind labels", () => {
   });
 });
 
+function expectMinutes(total: number) {
+  const el = screen.getByTestId("stat-minutes");
+  expect(el.textContent).toBe(`${total} ${t("today.stat.minutesUnit")}`);
+  expect(el.querySelector(".today-stat-number")?.textContent).toBe(String(total));
+}
+
 describe("Today", () => {
   it("asks fatigue when it is null and reports the chosen option", () => {
     const store = mk();
@@ -118,7 +124,24 @@ describe("Today", () => {
     const total = plan.tasks.reduce((s, x) => s + x.minutes, 0);
     expect(screen.getAllByRole("listitem")).toHaveLength(plan.tasks.length);
     expect(document.querySelectorAll("li")).toHaveLength(plan.tasks.length);
-    expect(screen.getByText(`${t("today.remaining")} ${total}`)).toBeTruthy();
+    expectMinutes(total);
+  });
+
+  it("isolates the tasks stat as left-to-right", async () => {
+    const store = mk();
+    render(
+      <Today
+        store={store}
+        countryId="switzerland"
+        senseIds={SENSES}
+        fatigue="normal"
+        onFatigue={vi.fn()}
+      />,
+    );
+    await screen.findByText(t("today.plan.explain"));
+    const plan = (await store.getPlan("2026-12-11"))!;
+    const ltr = screen.getByTestId("stat-tasks").querySelector('[dir="ltr"]');
+    expect(ltr?.textContent).toBe(`0 / ${plan.tasks.length}`);
   });
 
   it("renders tasks in position order even when the store returns them shuffled", async () => {
@@ -167,7 +190,7 @@ describe("Today", () => {
     expect(screen.getAllByText(new RegExp(t("today.done")))).toHaveLength(1);
     const total =
       plan.tasks.reduce((s, x) => s + x.minutes, 0) - first!.minutes;
-    expect(screen.getByText(`${t("today.remaining")} ${total}`)).toBeTruthy();
+    expectMinutes(total);
     const link = screen.getByRole("link", { name: t("today.start") });
     expect(link.getAttribute("href")).toBe(
       `#play/${encodeURIComponent(second!.taskId)}`,
@@ -311,7 +334,7 @@ describe("Today dashboard", () => {
     expect(eyebrow).toContain(t("journal.country.england"));
     expect(eyebrow).toContain(`${t("today.day")} ${plan.seq}`);
     const total = plan.tasks.reduce((n, x) => n + x.minutes, 0);
-    expect(screen.getByText(`${t("today.remaining")} ${total}`)).toBeTruthy();
+    expectMinutes(total);
     expect(screen.getByText(`0 / ${plan.tasks.length}`)).toBeTruthy();
     const guide = document.querySelector(".today-guide") as HTMLElement;
     expect(within(guide).getByText(`${t("today.fatigue.shown")} ${t("today.fatigue.tired")}`)).toBeTruthy();

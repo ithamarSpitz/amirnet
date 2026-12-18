@@ -278,15 +278,18 @@ function PlanView({
       <div className="today-stats">
         <div className="card">
           <p className="muted">{t("today.stat.minutes")}</p>
-          <p className="today-stat-value">{`${t("today.remaining")} ${remaining}`}</p>
+          <p className="today-stat-value" data-testid="stat-minutes">
+            <span className="today-stat-number">{remaining}</span>{" "}
+            <span className="today-stat-unit">{t("today.stat.minutesUnit")}</span>
+          </p>
           <div className="bar" aria-hidden="true">
             <span style={{ width: `${pct}%` }} />
           </div>
         </div>
         <div className="card">
           <p className="muted">{t("today.stat.tasks")}</p>
-          <p className="today-stat-value">
-            {doneCount} / {tasks.length}
+          <p className="today-stat-value" data-testid="stat-tasks">
+            <bdi dir="ltr">{`${doneCount} / ${tasks.length}`}</bdi>
           </p>
           <div className="bar" aria-hidden="true">
             <span style={{ width: `${Math.round((doneCount / tasks.length) * 100)}%` }} />
