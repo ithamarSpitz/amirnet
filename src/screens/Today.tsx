@@ -4,7 +4,7 @@ import {
   type LearningStore,
   type StoredPlan,
 } from "../data/learningStore.ts";
-import { planCurrent, type Playable, type ShowsWord } from "../learning/planToday.ts";
+import { planCurrent, type Playable, type SenseOf, type ShowsWord } from "../learning/planToday.ts";
 import type { LemmaOf } from "../learning/spellingPractice.ts";
 import { sensesShownBy } from "../learning/taskExercises.ts";
 import { loadCountryPack } from "../content/countryPack.ts";
@@ -36,6 +36,7 @@ const FATIGUE = [
 
 let contentShowsCache: ShowsWord | null = null;
 let contentLemmasCache: LemmaOf | null = null;
+let contentSensesCache: SenseOf | null = null;
 
 /** Lemma by sense id over every pack the app can show (spelling tasks need the words). */
 export function contentLemmas(): LemmaOf {
@@ -49,6 +50,20 @@ export function contentLemmas(): LemmaOf {
   const lemmas = new Map(packs.flatMap((p) => p.senses).map((s) => [s.id, s.lemma]));
   contentLemmasCache = (id) => lemmas.get(id);
   return contentLemmasCache;
+}
+
+/** Sense data (with example and gloss) by id over every pack the app can show (games). */
+export function contentSenses(): SenseOf {
+  if (contentSensesCache) return contentSensesCache;
+  const includePending = import.meta.env.VITE_SHOW_PENDING_CONTENT === "true";
+  const packs: SamplePack[] = [loadSamplePack()];
+  for (const id of ROUTE) {
+    const loaded = loadCountryPack(id, { includePending });
+    if (loaded) packs.push(loaded);
+  }
+  const senses = new Map(packs.flatMap((p) => p.senses).map((s) => [s.id, s]));
+  contentSensesCache = (id) => senses.get(id);
+  return contentSensesCache;
 }
 
 /**
@@ -95,7 +110,7 @@ export function Today({ store, senseIds, playable, shows, fatigue, onFatigue }: 
     if (fatigue === null) return;
     let cancelled = false;
     setLoad({ status: "loading" });
-    planCurrent(store, senseIds, playable, shows ?? contentShows(), contentLemmas())
+    planCurrent(store, senseIds, playable, shows ?? contentShows(), contentLemmas(), contentSenses())
       .then(async (plan) => {
         // A finished day with no study work has nothing to assess: it counts as assessed.
         const done = plan.tasks.length > 0 && plan.tasks.every((x) => x.status === "done");

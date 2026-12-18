@@ -35,6 +35,14 @@ export type DailyPlanInput = {
   shows?: (taskId: string) => string[];
   /** Id of a spelling practice task that is due (the 3-learning-day guarantee), if any. */
   dueSpelling?: string;
+  /** Learning day number; with `gameFor` it drives the game alternation. */
+  seq?: number;
+  /**
+   * A game task of one skill, or null when the data does not allow it. `learnSenseIds`
+   * are the senses of the learn tasks that are still in the plan; a game may use one only
+   * from that list.
+   */
+  gameFor?: (skill: "vocabulary" | "grammar", learnSenseIds: string[], seq: number) => PlanTask | null;
 };
 
 export type DailyPlan = {
@@ -50,6 +58,44 @@ const RECALL_MINUTES = 2;
 const ASSESSMENT_MINUTES = 4;
 export const ASSESSMENT_ID = "assess";
 const MIN_GAP = 2;
+
+type GameSkill = "vocabulary" | "grammar";
+
+function skillOfGame(id: string): GameSkill {
+  return /^game:(memory|tiles):/.test(id) ? "vocabulary" : "grammar";
+}
+
+function gameSenseIds(id: string): string[] {
+  return id.split(":").slice(2).join(":").split("+").filter((x) => x !== "");
+}
+
+/**
+ * Put games into a plan list that already holds the recalls. A game using a sense learned
+ * today goes after every same-day recall; any other game goes right after the learn and
+ * check tasks.
+ */
+function withGames(list: PlanTask[], games: PlanTask[], learnSenseIds: string[]): PlanTask[] {
+  const out = [...list];
+  for (const g of games) {
+    const usesToday = gameSenseIds(g.id).some((id) => learnSenseIds.includes(id));
+    let at = out.length;
+    if (usesToday) {
+      let last = -1;
+      out.forEach((t, i) => {
+        if (t.kind === "same_day_recall") last = i;
+      });
+      if (last >= 0) at = last + 1;
+    } else {
+      let last = -1;
+      out.forEach((t, i) => {
+        if (/^(learn|check):/.test(t.id) || t.kind === "game") last = i;
+      });
+      at = last >= 0 ? last + 1 : out.length;
+    }
+    out.splice(at, 0, g);
+  }
+  return out;
+}
 
 function involvesSense(id: string, senseId: string): boolean {
   return id.endsWith(`:${senseId}`);
@@ -223,7 +269,48 @@ export function buildDailyPlan(input: DailyPlanInput): DailyPlan {
     }
     return total;
   };
-  let withRecalls = withSameDayRecalls(planned, shows);
+  // Games (DEC-35 item 01): chosen after the learn tasks are known, and again after a trim.
+  let secondGame = false;
+  const learnSenseIds = (): string[] =>
+    planned.filter((t) => t.id.startsWith("learn:")).map((t) => t.id.slice("learn:".length));
+  const gameOrder: GameSkill[] = (input.seq ?? 0) % 2 === 1 ? ["grammar", "vocabulary"] : ["vocabulary", "grammar"];
+  const chooseGames = (): PlanTask[] => {
+    if (!input.gameFor || input.seq === undefined) return [];
+    const learn = learnSenseIds();
+    let first: PlanTask | null = null;
+    for (const skill of gameOrder) {
+      first = input.gameFor(skill, learn, input.seq);
+      if (first) break;
+    }
+    if (!first) return [];
+    if (!secondGame) return [first];
+    const other = gameOrder.find((k) => k !== skillOfGame((first as PlanTask).id)) as GameSkill;
+    const second = input.gameFor(other, learn, input.seq);
+    return second ? [first, second] : [first];
+  };
+  const assemble = (): PlanTask[] => {
+    const games = chooseGames();
+    return withGames(withSameDayRecalls(planned, shows), games, learnSenseIds());
+  };
+  // Make room by dropping the newest new material; false when there is none left.
+  const trimNew = (): boolean => {
+    let at = -1;
+    for (const kind of ["unassigned_new_sense", "unassigned_new_skill"] as const) {
+      for (let i = planned.length - 1; i >= 0 && at < 0; i--) {
+        if ((planned[i] as PlanTask).kind === kind) at = i;
+      }
+      if (at >= 0) break;
+    }
+    if (at < 0) return false;
+    const [removed] = planned.splice(at, 1);
+    deferred.push({ id: (removed as PlanTask).id, reason: "over_budget" });
+    newAdded--;
+    return true;
+  };
+  let withRecalls = assemble();
+  const hadGame = withRecalls.some((t) => t.kind === "game");
+  // The guaranteed game goes in even when tight: new material makes room, then it stays anyway.
+  while (hadGame && sumMinutes(withRecalls) > budgetMinutes && trimNew()) withRecalls = assemble();
   const spellPractice = ofKind("spelling_practice").sort(byOrderThenId);
   const spellTransfer = ofKind("spelling_transfer").sort(byOrderThenId);
   const quiet = prior.length === 0 && allFitted;
@@ -237,19 +324,8 @@ export function buildDailyPlan(input: DailyPlanInput): DailyPlan {
     }
     if (due) {
       // A due practice always goes in: new material makes room, newest first.
-      while (sumMinutes(withRecalls) + sumMinutes(addedPractice) + t.minutes > budgetMinutes) {
-        let at = -1;
-        for (const kind of ["unassigned_new_sense", "unassigned_new_skill"] as const) {
-          for (let i = planned.length - 1; i >= 0 && at < 0; i--) {
-            if ((planned[i] as PlanTask).kind === kind) at = i;
-          }
-          if (at >= 0) break;
-        }
-        if (at < 0) break;
-        const [removed] = planned.splice(at, 1);
-        deferred.push({ id: (removed as PlanTask).id, reason: "over_budget" });
-        newAdded--;
-        withRecalls = withSameDayRecalls(planned, shows);
+      while (sumMinutes(withRecalls) + sumMinutes(addedPractice) + t.minutes > budgetMinutes && trimNew()) {
+        withRecalls = assemble();
       }
       addedPractice.push(t);
     } else if (sumMinutes(withRecalls) + sumMinutes(addedPractice) + t.minutes <= budgetMinutes) {
@@ -262,8 +338,15 @@ export function buildDailyPlan(input: DailyPlanInput): DailyPlan {
       addedTransfer.push(t);
     } else deferred.push({ id: t.id, reason: "over_budget" });
   }
+  // The second game only fits in what is left, and never when work is carried over.
+  if (hadGame && prior.length === 0) {
+    secondGame = true;
+    const both = assemble();
+    const extra = sumMinutes(both) + sumMinutes(addedPractice) + sumMinutes(addedTransfer);
+    if (both.filter((t) => t.kind === "game").length === 2 && extra <= budgetMinutes) withRecalls = both;
+  }
   withRecalls.push(...addedTransfer, ...addedPractice);
-  if (addedTransfer.length + addedPractice.length > 0) newAdded += 1;
+  if (addedTransfer.length + addedPractice.length > 0 || withRecalls.some((t) => t.kind === "game")) newAdded += 1;
   // Every learning day with learn, recall or check work ends with one assessment, always last.
   const hasStudy = withRecalls.some((t) => /^(learn|recall|check):/.test(t.id));
   const hasAssessment = withRecalls.some((t) => t.kind === "day_assessment");

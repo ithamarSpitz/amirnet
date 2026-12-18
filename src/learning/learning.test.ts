@@ -495,3 +495,86 @@ describe("recordAnswer spelling errors", () => {
     vi.restoreAllMocks();
   });
 });
+
+describe("planned games", () => {
+  const pos = ["noun", "verb", "adjective", "adverb"];
+  const words = ["table", "river", "jump", "run", "quick", "tall", "slowly", "often", "chair", "walk"];
+  const gameSenses = words.map((lemma, i) => ({
+    id: `w${i}`,
+    lemma,
+    pos: pos[i % 4] as string,
+    gloss: `g-${lemma}`,
+    example: `Yesterday the ${lemma} was here with us today`,
+  }));
+  const senseOf = (id: string) => gameSenses.find((s) => s.id === id);
+  const gameKinds = (p: { tasks: { taskId: string; kind: string }[] }) =>
+    p.tasks.filter((x) => x.kind === "game").map((x) => x.taskId);
+
+  async function study(store: LearningStore) {
+    for (const [i, s] of gameSenses.entries()) {
+      const opp = await store.allocateOpportunity({
+        taskSlotId: `old:learn:${s.id}|i${i}`,
+        attemptOrdinal: 1,
+        itemId: `i${i}`,
+        itemVersion: 1,
+        evidenceType: "comprehension",
+        phase: "initial",
+        familyId: `f${i}`,
+        senseIds: [s.id],
+      });
+      await store.submitAttempt({
+        opportunityId: opp,
+        operationId: crypto.randomUUID(),
+        outcome: "correct",
+        confidence: "knew",
+        aided: false,
+      });
+    }
+  }
+
+  it("gives a day with no study task a vocabulary and a grammar game, alternating by seq", async () => {
+    const { store, advance } = setup();
+    await study(store);
+    const a = await planToday(store, [], undefined, undefined, undefined, senseOf);
+    const first = gameKinds(a);
+    expect(first).toHaveLength(2);
+    expect(first[0]).toMatch(/^game:order:/);
+    expect(first[1]).toMatch(/^game:memory:/);
+    expect(a.tasks.some((x) => x.kind === "day_assessment")).toBe(false);
+    for (const x of a.tasks) await finishTask(store, a.id, x.taskId);
+    await store.markDayAssessed(a.id);
+    advance(HOUR);
+    const b = await startNextLearningDay(store, [], undefined, undefined, undefined, senseOf);
+    expect(b.seq).toBe(2);
+    expect(gameKinds(b).map((id) => id.split(":")[1])).toEqual(["tiles", "sort"]);
+  });
+
+  it("plans no games without sense data, and never carries a game to the next day", async () => {
+    const { store } = setup();
+    await study(store);
+    expect(gameKinds(await planToday(store, []))).toEqual([]);
+    const { store: s2, advance: adv2 } = setup();
+    await study(s2);
+    const a = await planToday(s2, [], undefined, undefined, undefined, senseOf);
+    adv2(24 * HOUR);
+    const b = await planToday(s2, [], undefined, undefined, undefined, senseOf);
+    expect(b.id).not.toBe(a.id);
+    expect(b.tasks.some((x) => x.kind === "prior_learner_action")).toBe(false);
+    expect(gameKinds(b)).toHaveLength(2);
+  });
+
+  it("uses a word learned today only when its learn task is planned, after the recalls", async () => {
+    const { store } = setup();
+    await study(store);
+    const a = await planToday(store, ["s1"], undefined, undefined, undefined, (id) =>
+      id === "s1" ? { id: "s1", lemma: "novel", pos: "noun", gloss: "g", example: "Yesterday the novel was here with us today" } : senseOf(id),
+    );
+    expect(a.tasks.map((x) => x.taskId)).toContain("learn:s1");
+    const lastRecall = Math.max(...a.tasks.map((x, i) => (x.kind === "same_day_recall" ? i : -1)));
+    for (const g of gameKinds(a)) {
+      const ids = g.split(":")[2]!.split("+");
+      if (ids.includes("s1")) expect(a.tasks.findIndex((x) => x.taskId === g)).toBeGreaterThan(lastRecall);
+    }
+    expect(a.tasks.at(-1)?.taskId).toBe("assess");
+  });
+});

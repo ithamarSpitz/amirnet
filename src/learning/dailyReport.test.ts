@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import type { EvidenceEvent } from "../core/mastery";
 import type { PlanAttempt } from "../data/learningStore";
-import { buildDailyReport, buildSpellingPart, parseSlot } from "./dailyReport";
+import { buildDailyReport, buildGamesPart, buildSpellingPart, parseSlot } from "./dailyReport";
 
 const P = "plan-1";
 const NOW = new Date("2027-01-10T20:00:00Z");
@@ -221,5 +221,34 @@ describe("spelling slots", () => {
     ]);
     expect(part.practice).toEqual({ correct: 1, total: 2 });
     expect(part.transfer).toEqual({ applied: 1, counted: 2 });
+  });
+});
+
+describe("game slots", () => {
+  const gameId = "game:order:a+b";
+  const withGames = [
+    ...attempts,
+    att(gameId, "gen:game:order:a", ["a"], { evidenceType: "comprehension", outcome: "incorrect" }),
+    att(gameId, "gen:game:order:b", ["b"], { evidenceType: "comprehension", outcome: "incorrect" }),
+    att("game:tiles:a+b+c", "gen:game:tiles:c", ["c"], { evidenceType: "comprehension" }),
+  ];
+  it("parses a game slot", () => {
+    expect(parseSlot(P, `${P}:${gameId}|x`)).toEqual({ task: gameId, kind: "game", round: 0 });
+  });
+  it("keeps games out of the study tallies and recurring lists", () => {
+    const base = buildDailyReport({ planId: P, taskIds, attempts, events: [], now: NOW, skillOf: (id) => skills[id] ?? null });
+    const withG = buildDailyReport({
+      planId: P,
+      taskIds: [...taskIds, gameId],
+      attempts: withGames,
+      events: [],
+      now: NOW,
+      skillOf: (id) => skills[id] ?? "grammar",
+    });
+    expect(withG).toEqual(base);
+  });
+  it("counts games played and first checks right", () => {
+    expect(buildGamesPart({ planId: P, attempts: withGames })).toEqual({ played: 2, checks: { correct: 1, total: 3 } });
+    expect(buildGamesPart({ planId: P, attempts })).toEqual({ played: 0, checks: { correct: 0, total: 0 } });
   });
 });

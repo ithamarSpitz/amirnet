@@ -9,7 +9,7 @@ import type { PlanAttempt, SpellingErrors } from "../data/learningStore";
 import { PATTERN_CATEGORIES, type SpellingCategory } from "./spelling";
 import { isShownPattern, type PatternStatus } from "./spellingPatterns";
 
-export type SlotKind = "task" | "recall" | "assessment" | "practice" | "spelling";
+export type SlotKind = "task" | "recall" | "assessment" | "practice" | "spelling" | "game";
 
 /** Wrong answers of one sense or skill in a day from which it counts as recurring. */
 export const RECURRING_ERRORS = 2;
@@ -23,6 +23,7 @@ export function parseSlot(planId: string, slot: string): ParsedSlot | null {
   const bar = slot.indexOf("|");
   const task = slot.slice(prefix.length, bar === -1 ? undefined : bar);
   if (task.startsWith("spell:") || task.startsWith("transfer:")) return { task, kind: "spelling", round: 0 };
+  if (task.startsWith("game:")) return { task, kind: "game", round: 0 };
   if (task === "assess") return { task, kind: "assessment", round: 0 };
   if (task.startsWith("recall:")) return { task, kind: "recall", round: 0 };
   const m = /^practice(\d+)$/.exec(task);
@@ -87,7 +88,7 @@ function byCountThenId(counts: Map<string, number>, min: number): string[] {
 export function buildDailyReport(input: ReportInput): DailyReport {
   const studied = [...new Set(idsWithPrefix(input.taskIds, "learn:"))];
   const slots = input.attempts.map((a) => ({ a, slot: parseSlot(input.planId, a.taskSlotId) }));
-  const counted = slots.filter((x) => x.slot !== null && x.slot.kind !== "practice" && x.slot.kind !== "spelling");
+  const counted = slots.filter((x) => x.slot !== null && x.slot.kind !== "practice" && x.slot.kind !== "spelling" && x.slot.kind !== "game");
   const practiced = slots.filter((x) => x.slot?.kind === "practice");
 
   const wrong = new Map<string, number>();
@@ -161,6 +162,27 @@ export function buildDailyReport(input: ReportInput): DailyReport {
     },
     longTerm,
   };
+}
+
+export type GamesPart = {
+  /** Games played that day (distinct game tasks with an answered item). */
+  played: number;
+  /** First checks of the day's game items, and how many were right. */
+  checks: Tally;
+};
+
+/** The games line of a day's report. Game answers never join the study tallies. */
+export function buildGamesPart(input: { planId: string; attempts: PlanAttempt[] }): GamesPart {
+  const tasks = new Set<string>();
+  const checks: Tally = { correct: 0, total: 0 };
+  for (const a of input.attempts) {
+    const slot = parseSlot(input.planId, a.taskSlotId);
+    if (slot?.kind !== "game") continue;
+    tasks.add(slot.task);
+    checks.total++;
+    if (a.outcome === "correct") checks.correct++;
+  }
+  return { played: tasks.size, checks };
 }
 
 export type SpellingPart = {

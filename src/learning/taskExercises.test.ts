@@ -74,3 +74,10 @@ describe("exercisesForTask spelling tasks", () => {
     expect(sensesShownBy(id("transfer"), pack.exercises, pack.senses)).toEqual([]);
   });
 });
+
+describe("game tasks", () => {
+  it("shows every sense of the game and has no exercises", () => {
+    expect(sensesShownBy("game:memory:x+y+z+w", pack.exercises, pack.senses)).toEqual(["x", "y", "z", "w"]);
+    expect(exercisesForTask("game:memory:x+y+z+w", pack.exercises, [])).toEqual([]);
+  });
+});

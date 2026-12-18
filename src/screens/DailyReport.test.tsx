@@ -240,3 +240,40 @@ describe("report routes in the app", () => {
     expect(screen.getByText(t("report.sameDay.heading"))).toBeTruthy();
   });
 });
+
+describe("DailyReport games line", () => {
+  async function gameDay() {
+    const store = createMemoryStore({ now: () => new Date(NOW) });
+    await store.saveSettings({ examDate: null, simulationWeekday: 5, reminderTime: "20:00" });
+    await store.startLearningDay(0, [
+      { id: "game:order:a+b", kind: "game", minutes: 3 },
+      { id: "game:memory:a+b+c+d", kind: "game", minutes: 3 },
+    ]);
+    const plan = (await store.getCurrentPlan())!;
+    for (const [i, outcome] of (["correct", "incorrect"] as const).entries()) {
+      const opp = await store.allocateOpportunity({
+        taskSlotId: `${plan.id}:game:order:a+b|gen:game:order:${i}`,
+        attemptOrdinal: 1,
+        itemId: `gen:game:order:${i}`,
+        itemVersion: 1,
+        evidenceType: "comprehension",
+        phase: "practice",
+        familyId: `f${i}-gen-game`,
+        senseIds: ["a"],
+      });
+      await store.submitAttempt({ opportunityId: opp, operationId: crypto.randomUUID(), outcome, confidence: null, aided: false });
+    }
+    for (const x of plan.tasks) await store.completeTask(plan.id, x.taskId);
+    await store.markDayAssessed(plan.id);
+    return store;
+  }
+
+  it("shows games played and first checks right, and no study detail", async () => {
+    const store = await gameDay();
+    render(<DailyReport store={store} pack={pack} seq={null} onPractice={() => {}} onNextDay={async () => {}} onDone={() => {}} />);
+    await screen.findByText(t("report.games.heading"));
+    expect(screen.getByText(new RegExp(`${t("report.games.played")} 1\\. ${t("report.games.right")} 1 ${t("report.of")} 2`))).toBeTruthy();
+    expect(screen.queryByText(t("report.noDetail"))).toBeNull();
+    expect(screen.queryByText(t("report.sameDay.heading"))).toBeNull();
+  });
+});
