@@ -523,3 +523,10 @@ sprints:
         file: tasks/sprint-13-fb-design/04-learning-screens.md
         stage: 2
         depends_on: [S13-T1]
+  sprint-13b-fb-polish:
+    name: Feedback v10 - redesign polish after the operator's comparison (stats, Journal list, mobile order)
+    tasks:
+      S13b-T1:
+        file: tasks/sprint-13b-fb-polish/01-polish.md
+        stage: 1
+        depends_on: []
