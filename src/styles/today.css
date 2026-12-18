@@ -101,6 +101,16 @@ a.today-hero-action:hover {
   font-weight: 700;
 }
 
+.today-stat-number {
+  font-size: 32px;
+  line-height: 1.1;
+}
+
+.today-stat-unit {
+  font-size: 15px;
+  font-weight: 600;
+}
+
 .today-plan h2 {
   margin-block-end: 0;
 }
@@ -179,6 +189,26 @@ a.today-hero-action:hover {
 }
 
 @media (max-width: 900px) {
+  .today-ready > .today-hero {
+    order: 0;
+  }
+
+  .today-ready > .today-stats {
+    order: 1;
+  }
+
+  .today-ready > .today-guide {
+    order: 2;
+  }
+
+  .today-ready > .today-plan {
+    order: 3;
+  }
+
+  .today-ready > .today-goal {
+    order: 4;
+  }
+
   .today-hero-text {
     max-width: 70%;
   }
@@ -191,11 +221,13 @@ a.today-hero-action:hover {
   }
 
   .today-hero-text {
-    max-width: 100%;
+    max-width: 64%;
   }
 
   .today-hero-art {
-    display: none;
+    width: 32%;
+    max-width: 120px;
+    inset-inline-end: 8px;
   }
 
   .today-stats {

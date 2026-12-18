@@ -132,3 +132,23 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+.missing-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+  margin: 6px 0;
+  padding: 0;
+}
+
+.missing-chip {
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--green2);
+  color: var(--ink);
+}
+
+.missing-toggle {
+  min-height: 44px;
+}
