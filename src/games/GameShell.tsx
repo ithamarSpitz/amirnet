@@ -27,6 +27,12 @@ export type GameShellProps = {
   shuffleSeed?: string;
   /** Text for a wrong typed recall answer's spelling diagnosis, or null for none. */
   spellingNote?(exercise: Exercise, diagnosis: SpellingDiagnosis): string | null;
+  /** Show the hint button (default true); a transfer task offers no hint. */
+  hints?: boolean;
+  /** Show the correct spelling in the feedback after an incorrect typed answer. */
+  showCorrect?: boolean;
+  /** A rule shown in the feedback of every answer (spelling practice). */
+  feedbackRule?: string;
 };
 
 type Step = "instructions" | "answer" | "confidence" | "saving" | "error" | "feedback";
@@ -46,6 +52,7 @@ function Passage({ text, span }: { text: string; span: { start: number; end: num
 
 export function GameShell(props: GameShellProps) {
   const { exercise, askConfidence, glossFor, explanations, onResult, onFinish, onExit, resume, shuffleSeed, spellingNote } = props;
+  const hints = props.hints ?? true;
   const [step, setStep] = useState<Step>(resume ? "saving" : "instructions");
   const [hint, setHint] = useState<string | null>(null);
   const [result, setResult] = useState<GameResult | null>(resume ?? null);
@@ -137,10 +144,12 @@ export function GameShell(props: GameShellProps) {
 
       {step === "answer" && (
         <div>
-          <button type="button" onClick={showHint}>
-            {t("games.hint")}
-          </button>
-          {hint !== null && (
+          {hints && (
+            <button type="button" onClick={showHint}>
+              {t("games.hint")}
+            </button>
+          )}
+          {hints && hint !== null && (
             <p role="status">
               {t("games.hint.label")} {hint}
             </p>
@@ -186,6 +195,22 @@ export function GameShell(props: GameShellProps) {
           {explanation !== null && (
             <p lang="he" dir="rtl">
               {explanation}
+            </p>
+          )}
+          {props.showCorrect &&
+            result.outcome === "incorrect" &&
+            exercise.kind === "typed" &&
+            exercise.acceptedAnswers[0] !== undefined && (
+              <p>
+                {t("spelling.correct.label")}{" "}
+                <span lang="en" dir="ltr">
+                  {exercise.acceptedAnswers[0]}
+                </span>
+              </p>
+            )}
+          {props.feedbackRule !== undefined && (
+            <p lang="he" dir="rtl">
+              {props.feedbackRule}
             </p>
           )}
           {note !== null && (

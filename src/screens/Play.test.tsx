@@ -11,16 +11,6 @@ import { Play } from "./Play.tsx";
 
 afterEach(cleanup);
 
-// S11-T4 adds transfer tasks; until then a transfer task is played with a recall exercise.
-vi.mock("../learning/taskExercises.ts", async (orig) => {
-  const mod = await orig<typeof import("../learning/taskExercises.ts")>();
-  return {
-    ...mod,
-    exercisesForTask: (taskId: string, ...rest: Parameters<typeof mod.exercisesForTask>extends [string, ...infer R] ? R : never) =>
-      mod.exercisesForTask(taskId.startsWith("transfer:") ? `recall:${taskId.slice("transfer:".length)}` : taskId, ...rest),
-  };
-});
-
 const pack = loadSamplePack();
 const NOW = new Date("2027-01-10T10:00:00Z");
 const TASK = "learn:remote";
@@ -417,11 +407,12 @@ describe("Play spelling notes", () => {
     expect(screen.queryByText(new RegExp(rule().slice(0, 12)))).toBeNull();
   });
 
-  it("shows no rule in a transfer task", async () => {
-    const store = await setupStore(3, "transfer:remote");
-    render(<Play store={store} pack={pack} taskId="transfer:remote" onDone={() => {}} />);
+  it("shows no rule note in a transfer task", async () => {
+    const task = `transfer:silent_letter:remote+${pack.senses[1]!.id}`;
+    const store = await setupStore(3, task);
+    render(<Play store={store} pack={pack} taskId={task} onDone={() => {}} />);
     await new Promise((r) => setTimeout(r, 20));
-    await answerWrong("transfer:remote");
+    await answerWrong(task);
     expect(screen.queryByText(new RegExp(rule().slice(0, 12)))).toBeNull();
   });
 
@@ -434,5 +425,55 @@ describe("Play spelling notes", () => {
     await new Promise((r) => setTimeout(r, 20));
     await answerWrong(RECALL);
     expect(screen.queryByText(new RegExp(rule().slice(0, 12)))).toBeNull();
+  });
+});
+
+describe("Play spelling tasks", () => {
+  const second = pack.senses[1]!;
+  const PRACTICE = `spell:silent_letter:remote+${second.id}`;
+  const TRANSFER = `transfer:silent_letter:remote+${second.id}`;
+  const title = () => t("spelling.rule.silent_letter.title");
+  const short = () => t("spelling.rule.silent_letter.short");
+
+  async function typeWrong() {
+    fireEvent.change(await screen.findByLabelText(t("games.typed.label")), { target: { value: "remot" } });
+    fireEvent.click(screen.getByText(t("games.typed.submit")));
+    fireEvent.click(await screen.findByText(t("games.confidence.knew")));
+    await screen.findByText(t("games.feedback.incorrect"));
+  }
+
+  it("shows the rule card before the practice items", async () => {
+    const store = await makeStore([PRACTICE]);
+    render(<Play store={store} pack={pack} taskId={PRACTICE} onDone={() => {}} />);
+    await screen.findByText(title());
+    expect(screen.getByText(t("spelling.rule.silent_letter.body"))).toBeTruthy();
+    expect(screen.queryByText(t("games.start"))).toBeNull();
+    fireEvent.click(screen.getByText(t("spelling.rule.continue")));
+    fireEvent.click(await screen.findByText(t("games.start")));
+    expect(await screen.findByText(t("games.hint"))).toBeTruthy();
+    expect(screen.queryByText(title())).toBeNull();
+  });
+
+  it("shows the correct spelling and the short rule after a wrong practice answer", async () => {
+    const store = await makeStore([PRACTICE]);
+    render(<Play store={store} pack={pack} taskId={PRACTICE} onDone={() => {}} />);
+    fireEvent.click(await screen.findByText(t("spelling.rule.continue")));
+    fireEvent.click(await screen.findByText(t("games.start")));
+    await typeWrong();
+    expect(screen.getByText("remote")).toBeTruthy();
+    expect(screen.getByText(short())).toBeTruthy();
+  });
+
+  it("never shows the rule card, a hint or the rule in a transfer task", async () => {
+    const store = await makeStore([TRANSFER]);
+    render(<Play store={store} pack={pack} taskId={TRANSFER} onDone={() => {}} />);
+    fireEvent.click(await screen.findByText(t("games.start")));
+    await screen.findByLabelText(t("games.typed.label"));
+    expect(screen.queryByText(title())).toBeNull();
+    expect(screen.queryByText(t("games.hint"))).toBeNull();
+    await typeWrong();
+    expect(screen.getByText("remote")).toBeTruthy();
+    expect(screen.queryByText(short())).toBeNull();
+    expect(screen.queryByText(new RegExp(short().slice(0, 12)))).toBeNull();
   });
 });

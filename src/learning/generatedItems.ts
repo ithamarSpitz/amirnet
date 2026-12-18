@@ -1,6 +1,7 @@
 import type { ChoiceExercise, Exercise, MatchExercise, TypedExercise } from "../content/exercise";
 import type { Cued } from "../games/templates.tsx";
 import { t } from "../i18n/index.ts";
+import type { SpellingCategory } from "./spelling.ts";
 
 /** The sense data a generated exercise needs (the pack's sense with its Hebrew gloss). */
 export type GenSense = { id: string; lemma: string; pos: string; gloss: string };
@@ -9,7 +10,7 @@ export type GenSense = { id: string; lemma: string; pos: string; gloss: string }
 export type ClozeSense = GenSense & { example: string };
 
 const GEN_RECALL_SUFFIX = "-gen-recall";
-const GEN_FAMILY = /-gen-(recall|cloze|gloss|match)$/;
+const GEN_FAMILY = /-gen-(recall|cloze|gloss|match|spell)$/;
 
 /** Generated families are runtime-only; they never count as "seen" for the delayed-check rule. */
 export function isGeneratedFamily(familyId: string): boolean {
@@ -157,5 +158,66 @@ export function genGlossMatch(senses: GenSense[], planId: string): MatchExercise
     licence: LICENCE,
     kind: "match",
     pairs: picked.map((s) => ({ english: s.lemma, senseId: s.id })),
+  };
+}
+
+/**
+ * A typed spelling practice item: the Hebrew gloss, part of speech, first letter and letter
+ * count (hints are allowed). Practice phase, so it is not independent evidence.
+ */
+export function genSpellPractice(
+  sense: GenSense,
+  category: SpellingCategory,
+  senseExercises: Exercise[] = [],
+): TypedExercise & Cued {
+  const length = [...sense.lemma].length;
+  const first = [...sense.lemma][0] ?? "";
+  const prompt = [
+    t("games.recall.prompt"),
+    `${t("games.recall.pos")} ${sense.pos}.`,
+    `${t("games.recall.first")} "${first}".`,
+    `${t("games.recall.count")} ${length}.`,
+  ].join(" ");
+  return {
+    id: `gen:spell-practice:${category}:${sense.id}`,
+    version: 1,
+    familyId: `${sense.id}-gen-spell`,
+    senseIds: [sense.id],
+    evidenceType: "recall",
+    skill: "vocabulary",
+    template: "word_factory",
+    licence: LICENCE,
+    kind: "typed",
+    prompt,
+    promptLang: "he",
+    cue: sense.gloss,
+    acceptedAnswers: acceptedAnswers(sense, senseExercises),
+  };
+}
+
+/**
+ * A typed transfer item: the Hebrew gloss and part of speech only (no first letter, no
+ * letter count). The task offers no hint and no rule.
+ */
+export function genSpellTransfer(
+  sense: GenSense,
+  category: SpellingCategory,
+  senseExercises: Exercise[] = [],
+): TypedExercise & Cued {
+  const prompt = [t("games.recall.prompt"), `${t("games.recall.pos")} ${sense.pos}.`].join(" ");
+  return {
+    id: `gen:spell-transfer:${category}:${sense.id}`,
+    version: 1,
+    familyId: `${sense.id}-gen-spell`,
+    senseIds: [sense.id],
+    evidenceType: "recall",
+    skill: "vocabulary",
+    template: "word_factory",
+    licence: LICENCE,
+    kind: "typed",
+    prompt,
+    promptLang: "he",
+    cue: sense.gloss,
+    acceptedAnswers: acceptedAnswers(sense, senseExercises),
   };
 }

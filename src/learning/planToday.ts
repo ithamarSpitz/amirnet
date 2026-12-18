@@ -1,5 +1,6 @@
 import { buildDailyPlan, type PlanTask } from "../core/planner";
 import { evaluateSense } from "../core/mastery";
+import { loadSpellingInput, planSpelling, type LemmaOf } from "./spellingPractice";
 import { isServicePeriod, localDay } from "../core/time";
 import {
   StoreError,
@@ -21,7 +22,7 @@ export type Playable = (taskId: string, seen: SeenFamily[]) => boolean;
 export type ShowsWord = (taskId: string) => string[];
 
 /** Tasks that belong to their own learning day and are never carried forward. */
-const OWN_DAY_KINDS: readonly string[] = ["same_day_recall", "day_assessment"];
+const OWN_DAY_KINDS: readonly string[] = ["same_day_recall", "day_assessment", "spelling_practice", "spelling_transfer"];
 
 /** Finished means every task is done and the day's assessment has been marked. */
 function isFinished(plan: StoredPlan): boolean {
@@ -48,6 +49,7 @@ async function buildNextTasks(
   playable: Playable,
   carried: StoredTask[],
   shows?: ShowsWord,
+  lemmaOf?: LemmaOf,
 ): Promise<{ id: string; kind: PlanTask["kind"]; minutes: number }[]> {
   const now = await store.serverNow();
   const day = localDay(now);
@@ -101,12 +103,34 @@ async function buildNextTasks(
     }
   });
 
+  // Spelling practice and transfer; a failed read plans the day without them.
+  let dueSpelling: string | undefined;
+  if (lemmaOf) {
+    try {
+      const { errors, days } = await loadSpellingInput(store);
+      const excluded = new Set<string>();
+      for (const t of tasks) {
+        const m = /^(?:learn|check|recall):(.+)$/.exec(t.id);
+        if (m) excluded.add(m[1] as string);
+      }
+      const spell = planSpelling({ errors, days, lemmaOf, excluded });
+      if (spell.practice) {
+        tasks.push(spell.practice);
+        if (spell.practiceDue) dueSpelling = spell.practice.id;
+      }
+      if (spell.transfer) tasks.push(spell.transfer);
+    } catch {
+      // plan without spelling tasks
+    }
+  }
+
   const plan = buildDailyPlan({
     localDay: day,
     isSimulationDay: false,
     requestedMinutes: isServicePeriod(day) ? SERVICE_REQUEST_MINUTES : POST_SERVICE_REQUEST_MINUTES,
     tasks,
     shows,
+    dueSpelling,
   });
   return plan.tasks.map((t) => ({ id: t.id, kind: t.kind, minutes: t.minutes }));
 }
@@ -118,8 +142,9 @@ async function startAfter(
   playable: Playable,
   carried: StoredTask[],
   shows?: ShowsWord,
+  lemmaOf?: LemmaOf,
 ): Promise<StoredPlan> {
-  const tasks = await buildNextTasks(store, senseIds, playable, carried, shows);
+  const tasks = await buildNextTasks(store, senseIds, playable, carried, shows, lemmaOf);
   await store.startLearningDay(afterSeq, tasks);
   const saved = await store.getPlanBySeq(afterSeq + 1);
   if (!saved) throw new Error("saved plan could not be read back");
@@ -136,15 +161,16 @@ export async function planCurrent(
   senseIds: string[],
   playable: Playable = () => true,
   shows?: ShowsWord,
+  lemmaOf?: LemmaOf,
 ): Promise<StoredPlan> {
   const now = await store.serverNow();
   const current = await store.getCurrentPlan();
-  if (!current) return startAfter(store, 0, senseIds, playable, [], shows);
+  if (!current) return startAfter(store, 0, senseIds, playable, [], shows, lemmaOf);
   if (current.localDay === localDay(now)) return current;
   // A day whose study tasks are done but whose assessment is open stays current across
   // midnight: the assessment (session `day:<planId>`) must be finished first.
   if (hasOpenAssessment(current)) return current;
-  return startAfter(store, current.seq, senseIds, playable, current.tasks, shows);
+  return startAfter(store, current.seq, senseIds, playable, current.tasks, shows, lemmaOf);
 }
 
 /** Alias kept for callers that still use the old name. */
@@ -160,9 +186,10 @@ export async function startNextLearningDay(
   senseIds: string[],
   playable: Playable = () => true,
   shows?: ShowsWord,
+  lemmaOf?: LemmaOf,
 ): Promise<StoredPlan> {
   const current = await store.getCurrentPlan();
-  if (!current) return startAfter(store, 0, senseIds, playable, [], shows);
+  if (!current) return startAfter(store, 0, senseIds, playable, [], shows, lemmaOf);
   if (!isFinished(current)) throw new StoreError("out_of_order", "current learning day is unfinished");
-  return startAfter(store, current.seq, senseIds, playable, [], shows);
+  return startAfter(store, current.seq, senseIds, playable, [], shows, lemmaOf);
 }

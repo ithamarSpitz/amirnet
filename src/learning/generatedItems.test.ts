@@ -7,8 +7,11 @@ import {
   genGlossChoice,
   genGlossMatch,
   genRecall,
+  genSpellPractice,
+  genSpellTransfer,
   isGeneratedFamily,
 } from "./generatedItems.ts";
+import { t } from "../i18n/index.ts";
 import { exercisesForTask } from "./taskExercises.ts";
 
 const pack = loadSamplePack();
@@ -111,5 +114,40 @@ describe("assessment items", () => {
     expect(ex.template).toBe("suitcase");
     expect(ex.pairs).toHaveLength(4);
     expect(ex.senseIds).toEqual(ex.pairs.map((p) => p.senseId));
+  });
+});
+
+describe("genSpellPractice and genSpellTransfer", () => {
+  const cat = "double_missing" as const;
+  const practice = genSpellPractice(sense, cat, own);
+  const transfer = genSpellTransfer(sense, cat, own);
+
+  it("builds typed recall items with generated ids and the spell family", () => {
+    expect(practice.id).toBe(`gen:spell-practice:${cat}:${sense.id}`);
+    expect(transfer.id).toBe(`gen:spell-transfer:${cat}:${sense.id}`);
+    for (const ex of [practice, transfer]) {
+      expect(ex.kind).toBe("typed");
+      expect(ex.familyId).toBe(`${sense.id}-gen-spell`);
+      expect(ex.evidenceType).toBe("recall");
+      expect(ex.template).toBe("word_factory");
+      expect(ex.senseIds).toEqual([sense.id]);
+      expect(ex.cue).toBe(sense.gloss);
+      expect(ex.acceptedAnswers).toContain(sense.lemma);
+      expect(grade(ex, { kind: "typed", text: sense.lemma })).toBe("correct");
+    }
+  });
+
+  it("gives the first letter and letter count only in practice", () => {
+    expect(practice.prompt).toContain(`"${sense.lemma[0]}"`);
+    expect(practice.prompt).toContain(String([...sense.lemma].length));
+    expect(transfer.prompt).toContain(sense.pos);
+    expect(transfer.prompt).not.toContain(t("games.recall.first"));
+    expect(transfer.prompt).not.toContain(t("games.recall.count"));
+    expect(transfer.prompt).not.toContain(`"${sense.lemma[0]}"`);
+  });
+
+  it("makes the spell family ignored by the delayed-check rule", () => {
+    expect(isGeneratedFamily(practice.familyId)).toBe(true);
+    expect(isGeneratedFamily(transfer.familyId)).toBe(true);
   });
 });
