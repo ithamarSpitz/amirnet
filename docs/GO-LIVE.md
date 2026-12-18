@@ -58,6 +58,12 @@ Stop here if anything fails. Do not continue to the remote steps.
    ```
    Check: `select jobname, schedule, active from cron.job;` lists `purge-expired-drafts`
    with `*/5 * * * *` and `active = true`.
+   Also schedule the spelling-detail purge (per-word spelling-error rows older than 30 days
+   are folded into per-learning-day counts and deleted):
+   ```
+   select cron.schedule('purge-spelling-details', '17 3 * * *', 'select public.purge_spelling_details()');
+   ```
+   Check: `cron.job` lists `purge-spelling-details` with `17 3 * * *` and `active = true`.
 
 ## 3. Auth settings in the dashboard
 

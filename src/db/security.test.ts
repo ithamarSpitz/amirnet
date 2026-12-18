@@ -42,6 +42,22 @@ async function seed(user: string, slot: string) {
   await t.asUser(user, "select public.complete_plan_task($1, 't1')", [
     plan[0]!.id,
   ]);
+  const slot2 = `${plan[0]!.id}:t1|x`;
+  const wrong = await t.asUser<{ id: string }>(
+    user,
+    "select public.allocate_opportunity($1,$2,$3,$4,$5,$6,$7,$8) as id",
+    [slot2, 1, "item-2", 1, "recall", "practice", "fam-2", ["s3"]],
+  );
+  await t.asUser(user, "select * from public.submit_attempt($1,$2,$3,$4,$5)", [
+    wrong[0]!.id,
+    randomUUID(),
+    "incorrect",
+    null,
+    false,
+  ]);
+  await t.asUser(user, "select public.record_spelling_error($1, array['vowel'], false)", [
+    wrong[0]!.id,
+  ]);
   await t.asUser(user, "select * from public.record_unlock('switzerland')");
   const sim = await t.asUser<{ session_id: string }>(
     user,
@@ -185,7 +201,13 @@ describe("functions", () => {
 
 describe("isolation", () => {
   it("closes exactly the draft tables to direct select", () => {
-    expect(closedTables).toEqual(["draft_keys", "draft_versions", "drafts"]);
+    expect(closedTables).toEqual([
+      "draft_keys",
+      "draft_versions",
+      "drafts",
+      "spelling_error_counts",
+      "spelling_errors",
+    ]);
   });
 
   it("splits every table and view between the two learners", async () => {

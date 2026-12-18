@@ -13,6 +13,10 @@ import {
   type OpportunityInput,
   type PlanAttempt,
   type SeenFamily,
+  type SpellingErrorCount,
+  type SpellingErrorRow,
+  type SpellingErrors,
+  type SpellingSource,
   type Settings,
   type StoredPlan,
   type StoredTask,
@@ -28,11 +32,30 @@ const PLAN_KINDS: readonly string[] = [
   "simulation_obligation",
   "same_day_recall",
   "day_assessment",
+  "spelling_practice",
+  "spelling_transfer",
 ] satisfies TaskKind[];
 const OUTCOMES = ["correct", "incorrect", "uncertain", "pending", "invalid_item", "assisted"];
 const CONFIDENCES = ["knew", "hesitated", "guessed"];
 const COUNTRIES = ["switzerland", "england", "italy", "japan"];
 const MAX_INT = 2147483647;
+const SPELLING_CATEGORIES: readonly string[] = [
+  "double_missing",
+  "double_extra",
+  "ie_ei",
+  "vowel",
+  "silent_letter",
+  "ending_suffix",
+  "consonant_sound",
+  "phonetic",
+  "transposition",
+  "keyboard_slip",
+  "other",
+];
+const SPELLING_TTL_MS = 720 * 3600 * 1000;
+
+type SpellingRecord = SpellingErrorRow & { createdAt: Date };
+type CountKey = Omit<SpellingErrorCount, "n">;
 
 type Opportunity = OpportunityInput & { id: string; localDay: string };
 type Attempt = {
@@ -119,7 +142,11 @@ function copySettings(s: Settings): Settings {
   return { ...s, setupCompletedAt: new Date(s.setupCompletedAt) };
 }
 
-export function createMemoryStore(options: { now: () => Date }): LearningStore {
+export type MemoryStore = LearningStore & {
+  purgeSpellingDetails(): Promise<number>;
+};
+
+export function createMemoryStore(options: { now: () => Date }): MemoryStore {
   const now = (): Date => {
     let d: Date;
     try {
@@ -135,6 +162,34 @@ export function createMemoryStore(options: { now: () => Date }): LearningStore {
   const opportunities: Opportunity[] = [];
   const attempts: Attempt[] = [];
   const unlocks: UnlockEntry[] = [];
+  const spelling: SpellingRecord[] = [];
+  const folded = new Map<string, SpellingErrorCount>();
+
+  const countKey = (k: CountKey): string =>
+    [k.planId, k.source, k.aided, k.typo, k.category].join("\u0000");
+  const isExpired = (r: SpellingRecord, at: Date): boolean =>
+    at.getTime() >= r.createdAt.getTime() + SPELLING_TTL_MS;
+  // Per-learning-day counts for rows: `all` counts rows, each category the rows holding it.
+  function addCounts(
+    into: Map<string, SpellingErrorCount>,
+    rows: SpellingRecord[],
+  ): void {
+    for (const r of rows) {
+      for (const category of ["all", ...r.categories]) {
+        const key: CountKey = {
+          planId: r.planId,
+          source: r.source,
+          aided: r.aided,
+          typo: r.typo,
+          category,
+        };
+        const k = countKey(key);
+        const cur = into.get(k);
+        if (cur) cur.n += 1;
+        else into.set(k, { ...key, n: 1 });
+      }
+    }
+  }
 
   const today = (): string => localDay(now());
 
@@ -264,6 +319,7 @@ export function createMemoryStore(options: { now: () => Date }): LearningStore {
         const o = opportunities.find((x) => x.id === a.opportunityId);
         if (!o || !o.taskSlotId.startsWith(prefix)) continue;
         out.push({
+          opportunityId: o.id,
           taskSlotId: o.taskSlotId,
           itemId: o.itemId,
           familyId: o.familyId,
@@ -277,6 +333,99 @@ export function createMemoryStore(options: { now: () => Date }): LearningStore {
         });
       }
       return out;
+    },
+
+    async recordSpellingError(e) {
+      if (typeof e !== "object" || e === null)
+        throw bad("input must be an object");
+      const opportunityId = parseUuid(e.opportunityId);
+      if (opportunityId === null) throw bad("opportunityId must be a uuid");
+      if (
+        !Array.isArray(e.categories) ||
+        e.categories.length === 0 ||
+        e.categories.some(
+          (c) => typeof c !== "string" || !SPELLING_CATEGORIES.includes(c),
+        ) ||
+        typeof e.typo !== "boolean"
+      ) {
+        throw bad(
+          "categories must be a non-empty list of known ids and typo a boolean",
+        );
+      }
+      const o = opportunities.find((x) => x.id === opportunityId);
+      if (!o) throw new StoreError("not_found");
+      const a = attempts.find((x) => x.opportunityId === o.id);
+      if (!a) throw new StoreError("not_found");
+      if (a.outcome !== "incorrect" || o.evidenceType !== "recall") {
+        throw bad("only a wrong recall answer has spelling errors");
+      }
+      const colon = o.taskSlotId.indexOf(":");
+      const head = colon < 0 ? null : parseUuid(o.taskSlotId.slice(0, colon));
+      const plan = head === null ? undefined : plans.find((p) => p.id === head);
+      if (!plan) throw new StoreError("not_found");
+      if (now().getTime() >= a.submittedAt.getTime() + SPELLING_TTL_MS) {
+        throw new StoreError("expired");
+      }
+      if (spelling.some((r) => r.opportunityId === o.id)) return;
+      const source: SpellingSource = o.itemId.startsWith("gen:spell-practice:")
+        ? "spell_practice"
+        : o.itemId.startsWith("gen:spell-transfer:")
+          ? "spell_transfer"
+          : "study";
+      spelling.push({
+        opportunityId: o.id,
+        senseId: o.senseIds[0]!,
+        planId: plan.id,
+        localDay: plan.localDay,
+        source,
+        aided: a.aided,
+        categories: [...new Set(e.categories)].sort(),
+        typo: e.typo,
+        createdAt: new Date(a.submittedAt),
+      });
+    },
+
+    async listSpellingErrors(): Promise<SpellingErrors> {
+      const at = now();
+      const seqOf = (planId: string): number =>
+        plans.find((p) => p.id === planId)?.seq ?? 0;
+      const recent = spelling
+        .filter((r) => !isExpired(r, at))
+        .sort((x, y) => seqOf(x.planId) - seqOf(y.planId))
+        .map((r) => ({
+          opportunityId: r.opportunityId,
+          senseId: r.senseId,
+          planId: r.planId,
+          localDay: r.localDay,
+          source: r.source,
+          aided: r.aided,
+          categories: [...r.categories],
+          typo: r.typo,
+        }));
+      const merged = new Map<string, SpellingErrorCount>();
+      for (const [k, c] of folded) merged.set(k, { ...c });
+      addCounts(
+        merged,
+        spelling.filter((r) => isExpired(r, at)),
+      );
+      const counts = [...merged.values()].sort(
+        (x, y) =>
+          seqOf(x.planId) - seqOf(y.planId) ||
+          x.source.localeCompare(y.source) ||
+          Number(x.aided) - Number(y.aided) ||
+          Number(x.typo) - Number(y.typo) ||
+          x.category.localeCompare(y.category),
+      );
+      return { recent, counts };
+    },
+
+    /** Test hook: fold every expired row into the counts and delete it; returns the number. */
+    async purgeSpellingDetails() {
+      const at = now();
+      const gone = spelling.filter((r) => isExpired(r, at));
+      addCounts(folded, gone);
+      for (const r of gone) spelling.splice(spelling.indexOf(r), 1);
+      return gone.length;
     },
 
     async listSeenFamilies(): Promise<SeenFamily[]> {

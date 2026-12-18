@@ -10,6 +10,7 @@ const NOW = new Date("2027-01-10T10:00:00Z");
 
 function att(task: string, itemId: string, senseIds: string[], outcome: "correct" | "incorrect" = "correct"): PlanAttempt {
   return {
+    opportunityId: `opp-${task}-${itemId}`,
     taskSlotId: `${P}:${task}|${itemId}`,
     itemId,
     familyId: `fam-${itemId}`,

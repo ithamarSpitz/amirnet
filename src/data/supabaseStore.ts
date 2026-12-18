@@ -6,6 +6,7 @@ import type { UnlockEntry } from "../core/gate";
 import {
   StoreError,
   type LearningStore,
+  type SpellingSource,
   type StoredPlan,
   type StoreErrorCode,
 } from "./learningStore";
@@ -177,6 +178,7 @@ export function createSupabaseStore(client: DbClient): LearningStore {
     listPlanAttempts: (planId) =>
       rpc("list_plan_attempts", { p_plan_id: planId }, (d) =>
         asRows(d).map((r) => ({
+          opportunityId: String(r.opportunity_id),
           taskSlotId: String(r.task_slot_id),
           itemId: String(r.item_id),
           familyId: String(r.family_id),
@@ -189,6 +191,44 @@ export function createSupabaseStore(client: DbClient): LearningStore {
           submittedAt: toDate(r.submitted_at),
         })),
       ),
+
+    recordSpellingError: (e) =>
+      rpc(
+        "record_spelling_error",
+        {
+          p_opportunity_id: e.opportunityId,
+          p_categories: e.categories,
+          p_typo: e.typo,
+        },
+        () => undefined,
+      ),
+
+    listSpellingErrors: () =>
+      rpc("list_spelling_errors", undefined, (d) => {
+        const r = asRow(d);
+        return {
+          recent: asRows(r.recent).map((x) => ({
+            opportunityId: String(x.opportunityId),
+            senseId: String(x.senseId),
+            planId: String(x.planId),
+            localDay: String(x.localDay),
+            source: x.source as SpellingSource,
+            aided: Boolean(x.aided),
+            categories: Array.isArray(x.categories)
+              ? x.categories.map(String)
+              : [],
+            typo: Boolean(x.typo),
+          })),
+          counts: asRows(r.counts).map((x) => ({
+            planId: String(x.planId),
+            source: x.source as SpellingSource,
+            aided: Boolean(x.aided),
+            typo: Boolean(x.typo),
+            category: String(x.category),
+            n: Number(x.n),
+          })),
+        };
+      }),
 
     listSeenFamilies: () =>
       rpc("list_seen_families", undefined, (d) =>

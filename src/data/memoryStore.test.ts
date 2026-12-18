@@ -305,3 +305,166 @@ describe("learning days", () => {
     ]);
   });
 });
+
+describe("spelling errors", () => {
+  async function wrong(
+    s: ReturnType<typeof setup>,
+    o: {
+      item?: string;
+      outcome?: "incorrect" | "correct";
+      evidence?: "recall" | "comprehension";
+      ordinal?: number;
+      aided?: boolean;
+      slot?: string;
+      plan?: string;
+    } = {},
+  ) {
+    const plan =
+      o.plan ??
+      (await s.store
+        .startLearningDay(0, [{ id: "t", kind: "due_review", minutes: 1 }])
+        .catch(async () => (await s.store.getCurrentPlan())!.id));
+    const id = await s.store.allocateOpportunity({
+      ...opp,
+      taskSlotId: o.slot ?? `${plan}:t|x`,
+      attemptOrdinal: o.ordinal ?? 1,
+      itemId: o.item ?? "item-1",
+      evidenceType: o.evidence ?? "recall",
+      senseIds: ["s1", "s2"],
+    });
+    await s.store.submitAttempt({
+      opportunityId: id,
+      operationId: crypto.randomUUID(),
+      outcome: o.outcome ?? "incorrect",
+      confidence: null,
+      aided: o.aided ?? false,
+    });
+    return { id, plan };
+  }
+  const rec = (
+    s: ReturnType<typeof setup>,
+    id: string,
+    categories = ["vowel", "phonetic"],
+    typo = false,
+  ) => s.store.recordSpellingError({ opportunityId: id, categories, typo });
+
+  it("fills source, sense, plan and aided on the server side", async () => {
+    const s = setup();
+    const a = await wrong(s, { ordinal: 1, aided: true });
+    const b = await wrong(s, { ordinal: 2, item: "gen:spell-practice:x" });
+    const c = await wrong(s, { ordinal: 3, item: "gen:spell-transfer:y" });
+    await rec(s, a.id, ["phonetic", "vowel", "vowel"]);
+    await rec(s, b.id);
+    await rec(s, c.id);
+    const { recent, counts } = await s.store.listSpellingErrors();
+    expect(recent.map((r) => r.source).sort()).toEqual([
+      "spell_practice",
+      "spell_transfer",
+      "study",
+    ]);
+    const first = recent.find((r) => r.opportunityId === a.id)!;
+    expect(first).toMatchObject({
+      senseId: "s1",
+      planId: a.plan,
+      aided: true,
+      localDay: "2027-01-10",
+      categories: ["phonetic", "vowel"],
+    });
+    expect(counts).toEqual([]);
+  });
+
+  it("is idempotent", async () => {
+    const s = setup();
+    const a = await wrong(s);
+    await rec(s, a.id);
+    await rec(s, a.id, ["other"], true);
+    const { recent } = await s.store.listSpellingErrors();
+    expect(recent).toHaveLength(1);
+    expect(recent[0]!.categories).toEqual(["phonetic", "vowel"]);
+  });
+
+  it("refuses bad inputs", async () => {
+    const s = setup();
+    const ok = await wrong(s);
+    const right = await wrong(s, { ordinal: 2, outcome: "correct" });
+    const comp = await wrong(s, { ordinal: 3, evidence: "comprehension" });
+    const noPlan = await wrong(s, { ordinal: 4, slot: "diagnosis|1" });
+    const noAttempt = await s.store.allocateOpportunity({
+      ...opp,
+      taskSlotId: `${ok.plan}:t|y`,
+    });
+    const code = (p: Promise<unknown>) =>
+      p.then(
+        () => "ok",
+        (e: StoreError) => e.code,
+      );
+    expect(await code(rec(s, MISSING))).toBe("not_found");
+    expect(await code(rec(s, noAttempt))).toBe("not_found");
+    expect(await code(rec(s, noPlan.id))).toBe("not_found");
+    expect(await code(rec(s, right.id))).toBe("invalid_input");
+    expect(await code(rec(s, comp.id))).toBe("invalid_input");
+    expect(await code(rec(s, ok.id, ["nope"]))).toBe("invalid_input");
+    expect(await code(rec(s, ok.id, []))).toBe("invalid_input");
+  });
+
+  it("expires 720 hours after the attempt, even when recorded late", async () => {
+    const s = setup();
+    const a = await wrong(s);
+    s.set("2027-02-08T09:59:59Z"); // 719h59m59s later
+    await rec(s, a.id);
+    expect((await s.store.listSpellingErrors()).recent).toHaveLength(1);
+    s.set("2027-02-09T10:00:00Z");
+    const r = await s.store.listSpellingErrors();
+    expect(r.recent).toEqual([]);
+    expect(r.counts.find((c) => c.category === "all")!.n).toBe(1);
+    expect(r.counts.find((c) => c.category === "vowel")!.n).toBe(1);
+    const b = await wrong(s, { ordinal: 2 });
+    s.set("2027-03-12T10:00:00Z");
+    await expect(rec(s, b.id)).rejects.toMatchObject({ code: "expired" });
+  });
+
+  it("refuses to record an attempt already 720 hours old", async () => {
+    const s = setup();
+    const a = await wrong(s);
+    s.set("2027-02-09T10:00:00Z");
+    await expect(rec(s, a.id)).rejects.toMatchObject({ code: "expired" });
+  });
+
+  it("purge folds, merges into counts and deletes", async () => {
+    const s = setup();
+    const a = await wrong(s, { ordinal: 1 });
+    const b = await wrong(s, { ordinal: 2 });
+    await rec(s, a.id);
+    await rec(s, b.id, ["vowel"]);
+    s.set("2027-02-09T10:00:00Z");
+    const before = await s.store.listSpellingErrors();
+    expect(await s.store.purgeSpellingDetails()).toBe(2);
+    expect(await s.store.purgeSpellingDetails()).toBe(0);
+    const after = await s.store.listSpellingErrors();
+    expect(after).toEqual(before);
+    expect(after.counts.find((c) => c.category === "all")!.n).toBe(2);
+    expect(after.counts.find((c) => c.category === "vowel")!.n).toBe(2);
+    expect(after.counts.find((c) => c.category === "phonetic")!.n).toBe(1);
+    // A later batch merges into the existing counts.
+    const c = await wrong(s, { ordinal: 3 });
+    await rec(s, c.id, ["vowel"]);
+    s.set("2027-03-12T10:00:00Z");
+    expect(await s.store.purgeSpellingDetails()).toBe(1);
+    const merged = await s.store.listSpellingErrors();
+    expect(merged.counts.find((x) => x.category === "all")!.n).toBe(3);
+    expect(JSON.stringify(merged)).not.toContain(a.id);
+  });
+
+  it("listPlanAttempts carries the opportunity id; plans accept spelling kinds", async () => {
+    const s = setup();
+    const a = await wrong(s);
+    expect((await s.store.listPlanAttempts(a.plan))[0]!.opportunityId).toBe(
+      a.id,
+    );
+    const p = await s.store.startLearningDay(1, [
+      { id: "p", kind: "spelling_practice", minutes: 3 },
+      { id: "q", kind: "spelling_transfer", minutes: 3 },
+    ]);
+    expect((await s.store.getPlanBySeq(2))!.id).toBe(p);
+  });
+});

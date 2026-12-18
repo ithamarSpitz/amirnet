@@ -309,3 +309,96 @@ describe("error mapping", () => {
     expect(await code(submit(fake({ error: { message: "boom", code: "XX000" } })))).toBe("unknown");
   });
 });
+
+describe("spelling errors", () => {
+  it("recordSpellingError calls the RPC with the three inputs only", async () => {
+    const f = fake({ data: null });
+    await createSupabaseStore(f.client).recordSpellingError({
+      opportunityId: "o1",
+      categories: ["vowel", "phonetic"],
+      typo: false,
+    });
+    expect(f.calls).toEqual([
+      {
+        kind: "rpc",
+        name: "record_spelling_error",
+        args: {
+          p_opportunity_id: "o1",
+          p_categories: ["vowel", "phonetic"],
+          p_typo: false,
+        },
+      },
+    ]);
+  });
+
+  it("listSpellingErrors maps rows and counts", async () => {
+    const row = {
+      opportunityId: "o1",
+      senseId: "s1",
+      planId: "p1",
+      localDay: "2027-01-10",
+      source: "spell_practice",
+      aided: true,
+      categories: ["vowel"],
+      typo: false,
+    };
+    const count = {
+      planId: "p1",
+      source: "study",
+      aided: false,
+      typo: true,
+      category: "all",
+      n: 3,
+    };
+    const f = fake({ data: { recent: [row], counts: [count] } });
+    const r = await createSupabaseStore(f.client).listSpellingErrors();
+    expect(f.calls).toEqual([
+      { kind: "rpc", name: "list_spelling_errors", args: undefined },
+    ]);
+    expect(r).toEqual({ recent: [row], counts: [count] });
+  });
+
+  it("listPlanAttempts maps opportunityId", async () => {
+    const f = fake({
+      data: [
+        {
+          opportunity_id: "o9",
+          task_slot_id: "p:x",
+          item_id: "i",
+          family_id: "f",
+          sense_ids: ["s"],
+          evidence_type: "recall",
+          phase: "practice",
+          outcome: "incorrect",
+          confidence: null,
+          aided: false,
+          submitted_at: TS,
+        },
+      ],
+    });
+    const [a] = await createSupabaseStore(f.client).listPlanAttempts("p");
+    expect(a!.opportunityId).toBe("o9");
+  });
+
+  it("maps the error codes", async () => {
+    for (const code of [
+      "not_found",
+      "expired",
+      "invalid_input",
+      "not_authenticated",
+    ]) {
+      const f = fake({ error: { message: code } });
+      await expect(
+        createSupabaseStore(f.client).recordSpellingError({
+          opportunityId: "o",
+          categories: ["other"],
+          typo: false,
+        }),
+      ).rejects.toMatchObject({ code });
+    }
+    const f = fake({ error: { code: "P0001", message: "boom" } });
+    await expect(
+      createSupabaseStore(f.client).listSpellingErrors(),
+    ).rejects.toBeInstanceOf(StoreError);
+  });
+});
