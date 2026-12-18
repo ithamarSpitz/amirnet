@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from "vitest";
 import type { Exercise } from "../content/exercise";
 import { createMemoryStore } from "../data/memoryStore";
-import { StoreError, type LearningStore } from "../data/learningStore";
+import { StoreError, type LearningStore, type SpellingErrorRow } from "../data/learningStore";
 import { finishTask, recordAnswer } from "./attempt";
 import { planToday, startNextLearningDay } from "./planToday";
 import { evaluateSense } from "../core/mastery";
@@ -576,5 +576,105 @@ describe("planned games", () => {
       if (ids.includes("s1")) expect(a.tasks.findIndex((x) => x.taskId === g)).toBeGreaterThan(lastRecall);
     }
     expect(a.tasks.at(-1)?.taskId).toBe("assess");
+  });
+});
+
+describe("planned games and spelling practice", () => {
+  const LEMMAS: Record<string, string> = {
+    a: "committee",
+    b: "accommodate",
+    c: "address",
+    d: "success",
+    e: "occurrence",
+  };
+  const others = ["table", "river", "jump", "run", "quick", "tall", "slowly", "often"];
+  const pos = ["noun", "verb", "adjective", "adverb"];
+  const sensesById = new Map(
+    [
+      ...Object.entries(LEMMAS).map(([id, lemma], i) => ({ id, lemma, pos: pos[i % 4] as string })),
+      ...others.map((lemma, i) => ({ id: `w${i}`, lemma, pos: pos[i % 4] as string })),
+    ].map((s) => [s.id, { ...s, gloss: `g-${s.lemma}`, example: `Yesterday the ${s.lemma} was here with us today` }]),
+  );
+  const senseOf = (id: string) => sensesById.get(id);
+  const lemmaOf = (id: string) => LEMMAS[id];
+
+  it("plans no game on a sense of the day's spelling tasks, while games are still planned", async () => {
+    const { store, advance } = setup();
+    // Other senses are studied too (earlier, so the spelling words are the most recent), so games have words besides the spelling ones.
+    for (const [i] of others.entries()) {
+      const opp = await store.allocateOpportunity({
+        taskSlotId: `old:learn:w${i}|i${i}`,
+        attemptOrdinal: 1,
+        itemId: `i${i}`,
+        itemVersion: 1,
+        evidenceType: "comprehension",
+        phase: "initial",
+        familyId: `f${i}`,
+        senseIds: [`w${i}`],
+      });
+      await store.submitAttempt({
+        opportunityId: opp,
+        operationId: crypto.randomUUID(),
+        outcome: "correct",
+        confidence: "knew",
+        aided: false,
+      });
+    }
+    const rows: SpellingErrorRow[] = [];
+    let seq = 0;
+    for (const ids of [Object.keys(LEMMAS), Object.keys(LEMMAS)]) {
+      const planId = await store.startLearningDay(
+        seq,
+        ids.map((s) => ({ id: `learn:${s}`, kind: "unassigned_new_sense" as const, minutes: 6 })),
+      );
+      seq += 1;
+      for (const s of ids) {
+        const opp = await store.allocateOpportunity({
+          taskSlotId: `${planId}:learn:${s}|r-${s}`,
+          attemptOrdinal: 1,
+          itemId: `r-${s}`,
+          itemVersion: 1,
+          evidenceType: "recall",
+          phase: "initial",
+          familyId: `fam-${s}`,
+          senseIds: [s],
+        });
+        await store.submitAttempt({
+          opportunityId: opp,
+          operationId: crypto.randomUUID(),
+          outcome: "correct",
+          confidence: "knew",
+          aided: false,
+        });
+        await store.completeTask(planId, `learn:${s}`);
+      }
+      await store.markDayAssessed(planId);
+      for (const s of seq === 1 ? ["a", "b"] : ["c"]) {
+        rows.push({
+          opportunityId: `e${seq}-${s}`,
+          senseId: s,
+          planId,
+          localDay: "2026-12-10",
+          source: "study" as const,
+          aided: false,
+          categories: ["double_missing"],
+          typo: false,
+        });
+      }
+      advance(24 * HOUR);
+    }
+    store.listSpellingErrors = async () => ({ recent: rows, counts: [] });
+    const plan = await planToday(store, [], () => true, undefined, lemmaOf, senseOf);
+    const spelling = plan.tasks.filter((x) => x.kind === "spelling_practice" || x.kind === "spelling_transfer");
+    expect(spelling.length).toBeGreaterThan(0);
+    const spellingSenses = new Set(
+      spelling.flatMap((x) => (/^(?:spell|transfer):[a-z_]+:(.+)$/.exec(x.taskId)?.[1] ?? "").split("+")),
+    );
+    expect(spellingSenses.size).toBeGreaterThan(0);
+    const games = plan.tasks.filter((x) => x.kind === "game");
+    expect(games.length).toBeGreaterThan(0);
+    for (const g of games) {
+      for (const id of g.taskId.split(":")[2]!.split("+")) expect(spellingSenses.has(id)).toBe(false);
+    }
   });
 });

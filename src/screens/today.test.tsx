@@ -5,6 +5,7 @@ import {
   render,
   screen,
   waitFor,
+  within,
 } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { createMemoryStore } from "../data/memoryStore.ts";
@@ -85,6 +86,7 @@ describe("Today", () => {
     render(
       <Today
         store={store}
+        countryId="switzerland"
         senseIds={SENSES}
         fatigue={null}
         onFatigue={onFatigue}
@@ -103,6 +105,7 @@ describe("Today", () => {
     render(
       <Today
         store={store}
+        countryId="switzerland"
         senseIds={SENSES}
         fatigue="normal"
         onFatigue={vi.fn()}
@@ -114,6 +117,7 @@ describe("Today", () => {
     expect(plan.tasks.length).toBeGreaterThan(0);
     const total = plan.tasks.reduce((s, x) => s + x.minutes, 0);
     expect(screen.getAllByRole("listitem")).toHaveLength(plan.tasks.length);
+    expect(document.querySelectorAll("li")).toHaveLength(plan.tasks.length);
     expect(screen.getByText(`${t("today.remaining")} ${total}`)).toBeTruthy();
   });
 
@@ -133,7 +137,7 @@ describe("Today", () => {
       },
     };
     render(
-      <Today store={store} senseIds={SENSES} fatigue="normal" onFatigue={vi.fn()} />,
+      <Today store={store} countryId="switzerland" senseIds={SENSES} fatigue="normal" onFatigue={vi.fn()} />,
     );
     await screen.findByText(t("today.plan.explain"));
     const expected = [...plan.tasks]
@@ -144,7 +148,7 @@ describe("Today", () => {
       );
     const shown = screen
       .getAllByRole("listitem")
-      .map((li) => li.textContent ?? "");
+      .map((li) => li.querySelector(".today-task-sub")?.textContent ?? "");
     expect(shown).toEqual(expected);
   });
 
@@ -157,7 +161,7 @@ describe("Today", () => {
     );
     await store.completeTask(plan.id, first!.taskId);
     render(
-      <Today store={store} senseIds={SENSES} fatigue="normal" onFatigue={vi.fn()} />,
+      <Today store={store} countryId="switzerland" senseIds={SENSES} fatigue="normal" onFatigue={vi.fn()} />,
     );
     await screen.findByText(t("today.plan.explain"));
     expect(screen.getAllByText(new RegExp(t("today.done")))).toHaveLength(1);
@@ -181,7 +185,7 @@ describe("Today", () => {
       },
     };
     render(
-      <Today store={store} senseIds={SENSES} fatigue="normal" onFatigue={vi.fn()} />,
+      <Today store={store} countryId="switzerland" senseIds={SENSES} fatigue="normal" onFatigue={vi.fn()} />,
     );
     expect((await screen.findByRole("alert")).textContent).toBe(
       t("today.offline"),
@@ -198,11 +202,12 @@ describe("Today", () => {
     for (const x of plan.tasks) await store.completeTask(plan.id, x.taskId);
     await store.markDayAssessed(plan.id);
     render(
-      <Today store={store} senseIds={SENSES} fatigue="normal" onFatigue={vi.fn()} />,
+      <Today store={store} countryId="switzerland" senseIds={SENSES} fatigue="normal" onFatigue={vi.fn()} />,
     );
     await screen.findByText(t("today.plan.explain"));
     expect(screen.getByText(t("today.complete"))).toBeTruthy();
-    expect(screen.getAllByRole("link").map((l) => l.getAttribute("href"))).toEqual(["#report"]);
+    const actions = screen.getAllByRole("link").map((l) => l.getAttribute("href")).filter((h) => h !== "#journal");
+    expect(actions).toEqual(["#report"]);
     expect(screen.queryByText(t("today.nextDay"))).toBeNull();
   });
 });
@@ -219,7 +224,7 @@ describe("Today same-day recall placement", () => {
 
   it("places recalls with the app content when no lookup is passed (exposure rule)", async () => {
     const store = mk();
-    render(<Today store={store} senseIds={IDS} fatigue="normal" onFatigue={vi.fn()} />);
+    render(<Today store={store} countryId="switzerland" senseIds={IDS} fatigue="normal" onFatigue={vi.fn()} />);
     await screen.findByText(t("today.plan.explain"));
     const plan = (await store.getCurrentPlan())!;
     const ids = [...plan.tasks].sort((a, b) => a.position - b.position).map((x) => x.taskId);
@@ -252,7 +257,7 @@ describe("Today and the day's assessment", () => {
   it("shows the assessment as the remaining task until it is done", async () => {
     const { store, plan } = await studied();
     for (const x of plan.tasks) if (x.taskId !== "assess") await store.completeTask(plan.id, x.taskId);
-    render(<Today store={store} senseIds={SENSES} fatigue="normal" onFatigue={vi.fn()} />);
+    render(<Today store={store} countryId="switzerland" senseIds={SENSES} fatigue="normal" onFatigue={vi.fn()} />);
     await screen.findByText(t("today.plan.explain"));
     const link = screen.getByRole("link", { name: t("today.assessment.start") });
     expect(link.getAttribute("href")).toBe("#assessment");
@@ -264,7 +269,7 @@ describe("Today and the day's assessment", () => {
   it("keeps offering the assessment when its task is done but the day is not marked", async () => {
     const { store, plan } = await studied();
     for (const x of plan.tasks) await store.completeTask(plan.id, x.taskId);
-    render(<Today store={store} senseIds={SENSES} fatigue="normal" onFatigue={vi.fn()} />);
+    render(<Today store={store} countryId="switzerland" senseIds={SENSES} fatigue="normal" onFatigue={vi.fn()} />);
     await screen.findByText(t("today.plan.explain"));
     expect(screen.getByRole("link", { name: t("today.assessment.start") })).toBeTruthy();
     expect(screen.queryByText(t("today.complete"))).toBeNull();
@@ -276,8 +281,72 @@ describe("Today and the day's assessment", () => {
     await store.startLearningDay(0, [{ id: "rev:x", kind: "due_review", minutes: 3 }]);
     const plan = (await store.getCurrentPlan())!;
     await store.completeTask(plan.id, "rev:x");
-    render(<Today store={store} senseIds={[]} fatigue="normal" onFatigue={vi.fn()} />);
+    render(<Today store={store} countryId="switzerland" senseIds={[]} fatigue="normal" onFatigue={vi.fn()} />);
     await screen.findByText(t("today.complete"));
     expect((await store.getCurrentPlan())!.assessedAt).not.toBeNull();
+  });
+});
+
+describe("Today dashboard", () => {
+  const country = t("journal.country.switzerland");
+
+  it("shows only the country in the hero before the fatigue answer, with no action or plan", () => {
+    render(<Today store={mk()} countryId="switzerland" senseIds={SENSES} fatigue={null} onFatigue={vi.fn()} />);
+    const eyebrow = document.querySelector(".today-hero-eyebrow")!.textContent!;
+    expect(eyebrow).toContain(country);
+    expect(eyebrow).not.toContain(t("today.day"));
+    expect(screen.queryByRole("link")).toBeNull();
+    expect(screen.queryByText(t("today.plan.title"))).toBeNull();
+    const guide = document.querySelector(".today-guide") as HTMLElement;
+    expect(within(guide).getAllByRole("button")).toHaveLength(4);
+    expect(within(guide).getByText(t("today.fatigue.question"))).toBeTruthy();
+  });
+
+  it("shows the country and learning day, the stats and the hero link after the answer", async () => {
+    const store = mk();
+    render(<Today store={store} countryId="england" senseIds={SENSES} fatigue="tired" onFatigue={vi.fn()} />);
+    await screen.findByText(t("today.plan.explain"));
+    const plan = (await store.getCurrentPlan())!;
+    const eyebrow = document.querySelector(".today-hero-eyebrow")!.textContent!;
+    expect(eyebrow).toContain(t("journal.country.england"));
+    expect(eyebrow).toContain(`${t("today.day")} ${plan.seq}`);
+    const total = plan.tasks.reduce((n, x) => n + x.minutes, 0);
+    expect(screen.getByText(`${t("today.remaining")} ${total}`)).toBeTruthy();
+    expect(screen.getByText(`0 / ${plan.tasks.length}`)).toBeTruthy();
+    const guide = document.querySelector(".today-guide") as HTMLElement;
+    expect(within(guide).getByText(`${t("today.fatigue.shown")} ${t("today.fatigue.tired")}`)).toBeTruthy();
+    expect(within(guide).queryAllByRole("button")).toHaveLength(0);
+    const hero = document.querySelector(".today-hero") as HTMLElement;
+    expect(within(hero).getByRole("link", { name: t("today.start") })).toBeTruthy();
+    expect(screen.getAllByRole("link").map((l) => l.getAttribute("href"))).toContain("#journal");
+    const items = screen.getAllByRole("listitem");
+    expect(items[0]!.textContent).toContain(t("today.next"));
+    expect(items[1]!.textContent).not.toContain(t("today.next"));
+  });
+
+  it("puts the assessment and report links in the hero", async () => {
+    const { planToday } = await import("../learning/planToday.ts");
+    const store = mk();
+    const plan = await planToday(store, SENSES);
+    for (const x of plan.tasks) if (x.taskId !== "assess") await store.completeTask(plan.id, x.taskId);
+    render(<Today store={store} countryId="switzerland" senseIds={SENSES} fatigue="normal" onFatigue={vi.fn()} />);
+    await screen.findByText(t("today.plan.explain"));
+    const hero = document.querySelector(".today-hero") as HTMLElement;
+    expect(within(hero).getByRole("link", { name: t("today.assessment.start") })).toBeTruthy();
+    cleanup();
+    await store.completeTask(plan.id, "assess");
+    await store.markDayAssessed(plan.id);
+    render(<Today store={store} countryId="switzerland" senseIds={SENSES} fatigue="normal" onFatigue={vi.fn()} />);
+    await screen.findByText(t("today.complete"));
+    const hero2 = document.querySelector(".today-hero") as HTMLElement;
+    expect(within(hero2).getByRole("link", { name: t("today.report") })).toBeTruthy();
+  });
+
+  it("renders the illustrations hidden from assistive technology", async () => {
+    render(<Today store={mk()} countryId="switzerland" senseIds={SENSES} fatigue="normal" onFatigue={vi.fn()} />);
+    await screen.findByText(t("today.plan.explain"));
+    const svgs = document.querySelectorAll("svg");
+    expect(svgs.length).toBeGreaterThanOrEqual(3);
+    for (const svg of svgs) expect(svg.getAttribute("aria-hidden")).toBe("true");
   });
 });

@@ -492,6 +492,7 @@ function SignedIn({
         body = (
           <Today
             store={store}
+            countryId={currentCountry}
             senseIds={senseIds}
             playable={playable}
             fatigue={fatigue}
