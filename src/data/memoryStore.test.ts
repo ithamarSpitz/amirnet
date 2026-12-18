@@ -467,4 +467,15 @@ describe("spelling errors", () => {
     ]);
     expect((await s.store.getPlanBySeq(2))!.id).toBe(p);
   });
+
+  it("plans accept the game kind and refuse unknown kinds", async () => {
+    const s = setup();
+    const p = await s.store.startLearningDay(0, [
+      { id: "g", kind: "game", minutes: 4 },
+    ]);
+    expect((await s.store.getPlanBySeq(1))!.id).toBe(p);
+    await expect(
+      s.store.startLearningDay(0, [{ id: "x", kind: "nope" as never, minutes: 1 }]),
+    ).rejects.toThrow();
+  });
 });

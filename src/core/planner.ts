@@ -13,7 +13,8 @@ export type TaskKind =
   | "same_day_recall"
   | "day_assessment"
   | "spelling_practice"
-  | "spelling_transfer";
+  | "spelling_transfer"
+  | "game";
 
 export type PlanTask = {
   id: string;

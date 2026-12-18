@@ -34,6 +34,7 @@ const PLAN_KINDS: readonly string[] = [
   "day_assessment",
   "spelling_practice",
   "spelling_transfer",
+  "game",
 ] satisfies TaskKind[];
 const OUTCOMES = ["correct", "incorrect", "uncertain", "pending", "invalid_item", "assisted"];
 const CONFIDENCES = ["knew", "hesitated", "guessed"];
