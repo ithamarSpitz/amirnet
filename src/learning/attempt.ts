@@ -2,6 +2,7 @@ import type { Exercise, Response } from "../content/exercise";
 import type { Confidence } from "../core/fsrs";
 import { grade } from "../core/grading";
 import type { LearningStore } from "../data/learningStore";
+import { classifySpelling } from "./spelling";
 
 export type AnswerInput = {
   taskId: string;
@@ -67,7 +68,42 @@ export async function recordAnswer(
     confidence: input.confidence,
     aided: input.aided,
   });
+  // Spelling categories of a wrong typed recall answer (learning-day slots only). Never
+  // awaited by the caller's result: a failure retries once and is then dropped silently.
+  if (
+    outcome === "incorrect" &&
+    exercise.kind === "typed" &&
+    exercise.evidenceType === "recall" &&
+    input.response.kind === "typed" &&
+    isPlanSlot(input.taskId)
+  ) {
+    const d = classifySpelling(exercise.acceptedAnswers, input.response.text);
+    if (d !== null && d.kind === "spelling") {
+      void keepSpelling(store, opportunityId, d.categories, d.typo);
+    }
+  }
   return { outcome, submittedAt };
+}
+
+const PLAN_SLOT = /^[^:|]+:/;
+function isPlanSlot(taskId: string): boolean {
+  return PLAN_SLOT.test(taskId);
+}
+
+async function keepSpelling(
+  store: LearningStore,
+  opportunityId: string,
+  categories: string[],
+  typo: boolean,
+): Promise<void> {
+  for (let i = 0; i < 2; i++) {
+    try {
+      await store.recordSpellingError({ opportunityId, categories, typo });
+      return;
+    } catch {
+      // retry once, then drop silently
+    }
+  }
 }
 
 /** Mark a task done; call only after every recordAnswer for the task resolved. */

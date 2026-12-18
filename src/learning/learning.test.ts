@@ -1,4 +1,4 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 import type { Exercise } from "../content/exercise";
 import { createMemoryStore } from "../data/memoryStore";
 import { StoreError, type LearningStore } from "../data/learningStore";
@@ -410,5 +410,88 @@ describe("same-day recall evidence", () => {
       operationId: crypto.randomUUID(),
     });
     expect((await evaluate(store)).state).not.toBe("initial_evidence");
+  });
+});
+
+describe("recordAnswer spelling errors", () => {
+  const SECRET = "recieve";
+  const recall = { ...typed("sp-r", "fam-sp", "s1", "recall"), acceptedAnswers: ["receive"] } as Exercise & {
+    kind: "typed";
+  };
+
+  function fakeStore(over: Partial<Record<string, unknown>> = {}) {
+    const calls = { record: [] as unknown[][] };
+    const store = {
+      allocateOpportunity: async () => "opp-1",
+      submitAttempt: async () => ({ id: "a1", submittedAt: new Date(0) }),
+      recordSpellingError: async (...args: unknown[]) => {
+        calls.record.push(args);
+      },
+      ...over,
+    } as unknown as LearningStore;
+    return { store, calls };
+  }
+
+  const flush = () => new Promise<void>((r) => setTimeout(r, 0));
+
+  function answer(store: LearningStore, over: Partial<Parameters<typeof recordAnswer>[1]> = {}) {
+    return recordAnswer(store, {
+      taskId: "plan-1:recall:s1",
+      attemptOrdinal: 1,
+      exercise: recall,
+      phase: "initial",
+      response: { kind: "typed", text: SECRET },
+      confidence: null,
+      aided: false,
+      operationId: crypto.randomUUID(),
+      ...over,
+    });
+  }
+
+  it("records the categories of a wrong typed recall answer once, with the opportunity id", async () => {
+    const { store, calls } = fakeStore();
+    const r = await answer(store);
+    await flush();
+    expect(r.outcome).toBe("incorrect");
+    expect(calls.record).toEqual([[{ opportunityId: "opp-1", categories: ["ie_ei"], typo: false }]]);
+  });
+
+  it("records nothing for a correct answer, an unrelated answer, comprehension or Diagnosis", async () => {
+    const { store, calls } = fakeStore();
+    await answer(store, { response: { kind: "typed", text: "receive" } });
+    await answer(store, { response: { kind: "typed", text: "zzzzzzzz" } });
+    await answer(store, { exercise: { ...recall, evidenceType: "comprehension" } });
+    await answer(store, { taskId: "diagnosis" });
+    await flush();
+    expect(calls.record).toEqual([]);
+  });
+
+  it("still resolves the answer when recording fails, after one retry", async () => {
+    let n = 0;
+    const { store } = fakeStore({
+      recordSpellingError: async () => {
+        n++;
+        throw new StoreError("offline");
+      },
+    });
+    const r = await answer(store);
+    await flush();
+    expect(r.outcome).toBe("incorrect");
+    expect(n).toBe(2);
+  });
+
+  it("never hands the answer text to a store call or a log", async () => {
+    const logs = (["log", "warn", "error", "info", "debug"] as const).map((m) => vi.spyOn(console, m));
+    const { store, calls } = fakeStore({
+      recordSpellingError: async (...args: unknown[]) => {
+        calls.record.push(args);
+        throw new StoreError("offline");
+      },
+    });
+    await answer(store);
+    await flush();
+    expect(JSON.stringify(calls.record)).not.toContain(SECRET);
+    for (const l of logs) expect(JSON.stringify(l.mock.calls)).not.toContain(SECRET);
+    vi.restoreAllMocks();
   });
 });
