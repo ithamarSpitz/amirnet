@@ -6,5 +6,13 @@
   "nav.writing": "כתיבה",
   "nav.simulation": "סימולציה",
   "nav.readiness": "מוכנות",
-  "nav.progress": "התקדמות"
+  "nav.progress": "התקדמות",
+  "nav.section.daily": "יומי",
+  "nav.section.learning": "למידה",
+  "nav.section.library": "הספרייה האישית",
+  "nav.section.measure": "מדידה",
+  "nav.more": "עוד",
+  "nav.skip": "דלגו לתוכן הראשי",
+  "nav.bottom": "ניווט תחתון",
+  "nav.version": "גרסה 0.3"
 }

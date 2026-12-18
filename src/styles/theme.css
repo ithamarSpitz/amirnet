@@ -1,0 +1,93 @@
+/* Design tokens of the approved prototype v0.3 (docs/design/prototype-v03.css).
+   Switzerland is the default; the other countries override it by data-country.
+   --sideactive (Switzerland, Italy) is darkened so nav text keeps 4.5:1. */
+:root {
+  --ink: #213c4b;
+  --muted: #586976;
+  --green: #176c83;
+  --green2: #dff5f7;
+  --bg: #f5fbff;
+  --white: #fffefa;
+  --line: #dce8ee;
+  --gold: #ef9b3c;
+  --shadow: 0 8px 24px #17455b0c;
+  --side: #164f68;
+  --sideactive: #1f7189;
+  --sidelight: #e4f5ff;
+  --sidehover: #246580;
+  --hero1: #176b85;
+  --hero2: #289eb1;
+  --sun: #ffce66;
+  --accent: #f9aa52;
+  --paper: #fff8e7;
+  --soft: #e8f7fb;
+  --mountain: #9ad4dc;
+  --mountain2: #4fa4b6;
+  --navtext: #f2f7fa;
+  --link: var(--green);
+  --danger: #a4161a;
+  --danger-soft: #fdecec;
+}
+
+:root[data-country="england"] {
+  --ink: #30394d;
+  --muted: #626779;
+  --green: #584c9d;
+  --green2: #eeeaff;
+  --bg: #f8f7ff;
+  --line: #e5e0f1;
+  --gold: #db9c33;
+  --side: #423b79;
+  --sideactive: #6756ac;
+  --sidehover: #574a91;
+  --hero1: #584c9d;
+  --hero2: #8c75ce;
+  --sun: #ffd778;
+  --accent: #f5a1b2;
+  --paper: #fff9e9;
+  --soft: #f0ecff;
+  --mountain: #c5b8ed;
+  --mountain2: #9a89d5;
+}
+
+:root[data-country="italy"] {
+  --ink: #38483a;
+  --muted: #647363;
+  --green: #397441;
+  --green2: #e6f5dd;
+  --bg: #f9fcf2;
+  --line: #e0e9d8;
+  --gold: #e39b39;
+  --side: #315b3d;
+  --sideactive: #3f7545;
+  --sidehover: #427249;
+  --hero1: #397441;
+  --hero2: #76a65c;
+  --sun: #ffe18a;
+  --accent: #f3a07b;
+  --paper: #fff7df;
+  --soft: #eef7e4;
+  --mountain: #c1dda3;
+  --mountain2: #8ab779;
+}
+
+:root[data-country="japan"] {
+  --ink: #493444;
+  --muted: #775d71;
+  --green: #a13f71;
+  --green2: #fbe6ef;
+  --bg: #fff7fa;
+  --line: #f0dce7;
+  --gold: #e99a42;
+  --side: #793759;
+  --sideactive: #a94b7c;
+  --sidehover: #914369;
+  --hero1: #a13f71;
+  --hero2: #db80a3;
+  --sun: #ffdc84;
+  --accent: #f5adb9;
+  --paper: #fff7ea;
+  --soft: #fbe9f1;
+  --mountain: #eab6cf;
+  --mountain2: #cf87b1;
+}
