@@ -893,7 +893,7 @@
       "skill": "vocabulary",
       "template": "word_factory",
       "kind": "typed",
-      "prompt": "At the station office you can ___ a ticket for the glacier train. (to get something by asking or paying) Starts with \"o\".",
+      "prompt": "After her permit request was approved, the traveller went to the station office to ___ the document. (to get something that you requested) Starts with \"o\".",
       "acceptedAnswers": [
         "obtain"
       ]
@@ -995,7 +995,7 @@
       "passage": null,
       "prompt": "The ___ of snow was uneven: the north slope was buried, but the south slope was almost bare.",
       "options": [
-        "collection",
+        "colour",
         "temperature",
         "distribution",
         "density"
@@ -1101,7 +1101,7 @@
       "prompt": "What was true of the only path that fitted the guide's parameters?",
       "options": [
         "It met all of the guide's conditions.",
-        "It was the steepest route.",
+        "It crossed the steep ridge.",
         "It was longer than ten kilometres.",
         "It ended after dark."
       ],
@@ -1231,7 +1231,7 @@
       "options": [
         "stable",
         "dynamic",
-        "empty",
+        "quiet",
         "narrow"
       ],
       "correctIndex": 1,
@@ -1259,7 +1259,7 @@
         "Quiet and sleepy, as in the journal.",
         "Empty in the evening.",
         "Full of energy and change.",
-        "Closed for the season."
+        "Lively but unchanged since the journal was written."
       ],
       "correctIndex": 2,
       "evidence": {
@@ -1305,12 +1305,12 @@
       "template": "cafe",
       "kind": "choice",
       "passage": null,
-      "prompt": "More visitors came, and the old inn grew busy. This immediate change was the tunnel's ___.",
+      "prompt": "More visitors came, and the old inn grew busy. This immediate change showed the tunnel's ___.",
       "options": [
-        "entrance near the village",
-        "construction below the mountain",
+        "planned purpose",
+        "estimated cost",
         "impact on village life",
-        "location beside the old road"
+        "opening date"
       ],
       "correctIndex": 2,
       "evidence": null
@@ -1383,12 +1383,12 @@
       "template": "cafe",
       "kind": "choice",
       "passage": null,
-      "prompt": "When asked to name his area of expertise, Herr Keller replied, \"Watch repair is my ___.\"",
+      "prompt": "Which sentence uses \"domain\" to mean an area of expertise?",
       "options": [
-        "method",
-        "schedule",
-        "workshop",
-        "domain"
+        "The castle and its fields formed the duke's domain.",
+        "The website moved to a new internet domain.",
+        "The document belongs to the public domain.",
+        "Watch repair is Herr Keller's domain."
       ],
       "correctIndex": 3,
       "evidence": null
@@ -1539,10 +1539,10 @@
       "template": "cafe",
       "kind": "choice",
       "passage": null,
-      "prompt": "The map key says that a small triangle represents a mountain peak. Which sentence correctly uses \"denote\" to express that relationship?",
+      "prompt": "The map key says, \"A small triangle denotes a mountain peak.\" What does that sentence mean?",
       "options": [
         "The triangle measures the height of a mountain peak.",
-        "The triangle denotes a mountain peak.",
+        "The triangle represents a mountain peak.",
         "The triangle outlines the route around a mountain peak.",
         "The triangle warns that a mountain peak is closed."
       ],
@@ -1649,9 +1649,9 @@
       "passage": "A notice on the station wall said that the lake path was closed. It was signed by the cantonal authority. The notice explained that this official body had the legal authority to close public paths for safety. Hikers must use the road until further notice.",
       "prompt": "What do the two uses of \"authority\" refer to?",
       "options": [
-        "The first means the station staff; the second means a suggested route.",
+        "The first means legal power to act; the second means expertise on a subject.",
         "The first means an official body; the second means its legal power to act.",
-        "The first means legal power; the second means a group of hikers.",
+        "The first means legal power; the second means an official body.",
         "Both mean expertise gained through extensive study."
       ],
       "correctIndex": 1,
@@ -1698,7 +1698,7 @@
       "template": "cafe",
       "kind": "choice",
       "passage": null,
-      "prompt": "Monthly rainfall is plotted as a line on the ___.",
+      "prompt": "Monthly rainfall totals for January through December are plotted against the months as a line on the ___.",
       "options": [
         "map",
         "calendar",
@@ -1884,7 +1884,7 @@
       "prompt": "What can climbing too fast cause, according to the doctor?",
       "options": [
         "Hunger and thirst.",
-        "Better night vision.",
+        "A cough and fever.",
         "Headaches and tiredness.",
         "Loss of voice."
       ],
@@ -2014,7 +2014,7 @@
       "options": [
         "project",
         "schedule",
-        "route",
+        "record",
         "discourse"
       ],
       "correctIndex": 3,
@@ -2093,7 +2093,7 @@
         "stimulus",
         "landmark",
         "timekeeper",
-        "ornament"
+        "decoration"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -2168,7 +2168,7 @@
       "passage": null,
       "prompt": "The booking app follows a fixed sequence of calculations—an ___—to compare routes and find the cheapest one.",
       "options": [
-        "alphabet",
+        "account",
         "algorithm",
         "archive",
         "argument"
@@ -2244,12 +2244,12 @@
       "template": "cafe",
       "kind": "choice",
       "passage": null,
-      "prompt": "The substance in the train's brake system could be poured and could flow through narrow pipes. In physical terms, it was a ___.",
+      "prompt": "At room temperature, the substance in the train's brake system was neither a solid nor a gas: it could be poured and flow through narrow pipes. In physical terms, it was a ___.",
       "options": [
         "solid",
-        "mechanism",
+        "gas",
         "fluid",
-        "surface"
+        "crystal"
       ],
       "correctIndex": 2,
       "evidence": null
@@ -2509,7 +2509,7 @@
       "options": [
         "The textile machines.",
         "Only the chimney.",
-        "A glass hotel roof.",
+        "The stone walls.",
         "The river wheel."
       ],
       "correctIndex": 1,
@@ -2715,7 +2715,7 @@
       "passage": null,
       "prompt": "Rather than replaying a recording, an interactive computer ___ recalculates and imitates how a real avalanche would move whenever a trainee changes the conditions.",
       "options": [
-        "tutorial",
+        "archive",
         "database",
         "recording",
         "simulation"
@@ -2791,7 +2791,7 @@
       "template": "cafe",
       "kind": "choice",
       "passage": null,
-      "prompt": "Historians use the noun ___ for the government or system of rule that imposed these strict border controls.",
+      "prompt": "Historians use the noun ___ for a government or system of rule that enforces strict border controls.",
       "options": [
         "regime",
         "region",
@@ -2822,7 +2822,7 @@
       "options": [
         "She had lost them earlier.",
         "The government of the time controlled crossings strictly.",
-        "The town was a tourist attraction.",
+        "Her papers were valid for only one checkpoint.",
         "The border office was closed for lunch."
       ],
       "correctIndex": 1,
@@ -2952,7 +2952,7 @@
         "emotional",
         "anecdotal",
         "empirical",
-        "imaginary"
+        "theoretical"
       ],
       "correctIndex": 2,
       "evidence": null
@@ -3259,7 +3259,7 @@
       "template": "cafe",
       "kind": "choice",
       "passage": null,
-      "prompt": "After examining the traveller's ankle, the mountain doctor's ___ was clear: a sprain, not a fracture.",
+      "prompt": "The mountain doctor examined the traveller's ankle. The doctor's ___ was clear: a sprain, not a fracture.",
       "options": [
         "advice",
         "prescription",
@@ -3372,7 +3372,7 @@
         "A student card.",
         "Her passport.",
         "A train ticket.",
-        "A photograph of the hotel."
+        "A health-insurance card."
       ],
       "correctIndex": 0,
       "evidence": {
@@ -3500,7 +3500,7 @@
       "options": [
         "causes the snow to deepen",
         "correlates with the depth of snow",
-        "is measured in the same units as snow depth",
+        "is counted before snow depth is measured",
         "remains constant as snow depth changes"
       ],
       "correctIndex": 1,
