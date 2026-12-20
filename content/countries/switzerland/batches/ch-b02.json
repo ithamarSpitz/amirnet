@@ -5,8 +5,52 @@
   "review_status": "passed",
   "excluded_by_review": [
     {
+      "id": "ch-b02-amaze-v-1",
+      "finding": "sweep6-2026-12-20-ch-b02-ch-b02-amaze-v-1: The Hebrew feedback incorrectly describes boredom as the opposite of surprise."
+    },
+    {
+      "id": "ch-b02-forest-n-1",
+      "finding": "sweep6-2026-12-20-ch-b02-ch-b02-forest-n-1: The nearby lake is an implausible explanation for why the forest was dark."
+    },
+    {
+      "id": "ch-b02-forest-n-3",
+      "finding": "sweep6-2026-12-20-ch-b02-ch-b02-forest-n-3: “Forestland” also satisfies the prefix, definition and sentence, but only “forest” is accepted."
+    },
+    {
+      "id": "ch-b02-label-n-1",
+      "finding": "sweep6-2026-12-20-ch-b02-ch-b02-label-n-1: Directions from the village to the mountain are an implausible distractor for information on a honey jar label."
+    },
+    {
+      "id": "ch-b02-root-n-3",
+      "finding": "sweep6-2026-12-20-ch-b02-ch-b02-root-n-3: “Rootlets” also satisfies the prefix, plural requirement and water-absorption clue, but is rejected."
+    },
+    {
+      "id": "ch-b02-channel-n-1",
+      "finding": "sweep6-2026-12-20-ch-b02-ch-b02-channel-n-1: Switching the map she was reading is an implausible distractor for changing channels to watch a weather forecast."
+    },
+    {
+      "id": "ch-b02-channel-n-2-1",
+      "finding": "sweep6-2026-12-20-ch-b02-ch-b02-channel-n-2-1: The sentence incorrectly makes melting snow the subject of “carried water down to the lake” instead of the channel."
+    },
+    {
+      "id": "ch-b02-investigate-v-1",
+      "finding": "sweep6-2026-12-20-ch-b02-ch-b02-investigate-v-1: Looking for a window cleaner is an implausible explanation for a museum guard investigating a bell at night."
+    },
+    {
+      "id": "ch-b02-resident-n-2",
+      "finding": "sweep6-2026-12-20-ch-b02-ch-b02-resident-n-2: “Resider” is also a valid noun for someone who lives in a particular place and satisfies the prefix."
+    },
+    {
+      "id": "ch-b02-resident-n-3",
+      "finding": "sweep6-2026-12-20-ch-b02-ch-b02-resident-n-3: “Residers” also satisfies the prefix, plural requirement and definition, but is rejected."
+    },
+    {
       "id": "ch-b02-provision-n-1",
-      "finding": "sweep-claude-2026-12-17-ch-b02-ch-b02-provision-n-1: The passage mixes tenses (\"The mountain hut was far from any shop\" but \"The provision of food... is done by helicopter\"), so it is grammatically inconsistent; \"is done\" is also stiff."
+      "finding": "sweep6-2026-12-20-ch-b02-ch-b02-provision-n-1: The passage shifts without justification from past tense “was far” to present tense “is done” when describing the same situation."
+    },
+    {
+      "id": "ch-b02-concentrate-v-1",
+      "finding": "sweep6-2026-12-20-ch-b02-ch-b02-concentrate-v-1: Being unable to afford or carry the book is an implausible consequence of noise on the train."
     }
   ],
   "source": {

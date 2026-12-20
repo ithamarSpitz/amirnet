@@ -5,8 +5,52 @@
   "review_status": "passed",
   "excluded_by_review": [
     {
+      "id": "ch-b04-theme-n-1",
+      "finding": "sweep6-2026-12-20-ch-b04-ch-b04-theme-n-1: The misplaced “five-letter” clue describes the exhibition’s theme, “life in the mountains,” rather than the missing word."
+    },
+    {
+      "id": "ch-b04-judgment-n-3",
+      "finding": "sweep6-2026-12-20-ch-b04-ch-b04-judgment-n-3: Eyesight and hearing are implausible distractors for an explicitly described decision-making ability."
+    },
+    {
+      "id": "ch-b04-odd-adj-2-3",
+      "finding": "sweep6-2026-12-20-ch-b04-ch-b04-odd-adj-2-3: Being prime is also a defensible explanation because 17 is greater than two and every prime greater than two is odd."
+    },
+    {
+      "id": "ch-b04-approve-v-3",
+      "finding": "sweep6-2026-12-20-ch-b04-ch-b04-approve-v-3: Losing or forgetting the plan are implausible interpretations of approving it."
+    },
+    {
+      "id": "ch-b04-elect-v-3",
+      "finding": "sweep6-2026-12-20-ch-b04-ch-b04-elect-v-3: Being born in the village is an implausible explanation of how Anna became mayor."
+    },
+    {
+      "id": "ch-b04-atmosphere-n-3",
+      "finding": "sweep6-2026-12-20-ch-b04-ch-b04-atmosphere-n-3: An exact temperature of thirty degrees and a hut too crowded to enter are implausible interpretations of the quoted phrase."
+    },
+    {
+      "id": "ch-b04-comparison-n-3",
+      "finding": "sweep6-2026-12-20-ch-b04-ch-b04-comparison-n-3: A questionnaire could also be used to establish that visitor numbers declined, so the keyed answer is not unique."
+    },
+    {
       "id": "ch-b04-rely-v-2",
-      "finding": "sweep-agy-2026-12-15: The prompt states \"five letters,\" but the accepted answer \"relies\" has six letters."
+      "finding": "sweep6-2026-12-20-ch-b04-ch-b04-rely-v-2: The prompt specifies five letters, but the accepted answer “relies” has six."
+    },
+    {
+      "id": "ch-b04-succeed-v-2-3",
+      "finding": "sweep6-2026-12-20-ch-b04-ch-b04-succeed-v-2-3: Living in the same house and defeating a reigning father in an election are implausible distractors for royal succession."
+    },
+    {
+      "id": "ch-b04-permit-v-3",
+      "finding": "sweep6-2026-12-20-ch-b04-ch-b04-permit-v-3: The staff-only camera borrowing rule is an implausible interpretation of the prohibition."
+    },
+    {
+      "id": "ch-b04-seriously-adv-3",
+      "finding": "sweep6-2026-12-20-ch-b04-ch-b04-seriously-adv-3: The Hebrew feedback treats nobody hearing the guide as an established fact, although the prompt says nothing about audibility."
+    },
+    {
+      "id": "ch-b04-wild-adj-3",
+      "finding": "sweep6-2026-12-20-ch-b04-ch-b04-wild-adj-3: Brown coats and eating the guide’s food are implausible explanations of why the goats were wild."
     }
   ],
   "source": {

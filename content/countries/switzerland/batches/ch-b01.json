@@ -5,12 +5,72 @@
   "review_status": "passed",
   "excluded_by_review": [
     {
+      "id": "ch-b01-asset-n-3",
+      "finding": "sweep6-2026-12-20-ch-b01-ch-b01-asset-n-3: “A new railway” is an implausible distractor for a small museum’s most valuable possession."
+    },
+    {
+      "id": "ch-b01-finger-n-1",
+      "finding": "sweep6-2026-12-20-ch-b01-ch-b01-finger-n-1: “Forefinger” also satisfies the definition, pointing example and initial-letter clue but is not accepted."
+    },
+    {
+      "id": "ch-b01-finger-n-2",
+      "finding": "sweep6-2026-12-20-ch-b01-ch-b01-finger-n-2: The knee and toenail distractors are implausible body parts for pointing at a mountain in this context."
+    },
+    {
+      "id": "ch-b01-explore-v-2",
+      "finding": "sweep6-2026-12-20-ch-b01-ch-b01-explore-v-2: “Sold things in the market” is an implausible interpretation of exploring a valley."
+    },
+    {
+      "id": "ch-b01-explore-v-3",
+      "finding": "sweep6-2026-12-20-ch-b01-ch-b01-explore-v-3: The evidence establishes that Tom explored the village but does not establish that he walked, as the key specifies."
+    },
+    {
+      "id": "ch-b01-leadership-n-2",
+      "finding": "sweep6-2026-12-20-ch-b01-ch-b01-leadership-n-2: “Buying tickets” is an implausible meaning of leadership when guiding a group across a mountain pass."
+    },
+    {
+      "id": "ch-b01-leadership-n-3",
+      "finding": "sweep6-2026-12-20-ch-b01-ch-b01-leadership-n-3: Describing the snowfall afterward is an implausible reason for the village to thank Elena in this rescue scenario."
+    },
+    {
+      "id": "ch-b01-commitment-n-2",
+      "finding": "sweep6-2026-12-20-ch-b01-ch-b01-commitment-n-2: Wanting to sell the shop and working only on Sundays are arbitrary, implausible interpretations of professional commitment."
+    },
+    {
+      "id": "ch-b01-hire-v-3",
+      "finding": "sweep6-2026-12-20-ch-b01-ch-b01-hire-v-3: Borrowing money from the owner does not plausibly explain how Luca obtained employment at the shop."
+    },
+    {
+      "id": "ch-b01-hole-n-1",
+      "finding": "sweep6-2026-12-20-ch-b01-ch-b01-hole-n-1: “Be careful, there is a ___ in the path” contains a comma splice between independent clauses."
+    },
+    {
+      "id": "ch-b01-threaten-v-2",
+      "finding": "sweep6-2026-12-20-ch-b01-ch-b01-threaten-v-2: The fame distractor is implausible, and the Hebrew feedback misleadingly implies that a storm cannot threaten a village if it ultimately passes without damage."
+    },
+    {
       "id": "ch-b01-threaten-v-3",
-      "finding": "sweep-agy-2026-12-15: The prompt (\"What danger did the mayor warn about?\") is mismatched with the options, which are all bare-infinitive verb phrases and three of which do not describe dangers."
+      "finding": "sweep6-2026-12-20-ch-b01-ch-b01-threaten-v-3: The bare-infinitive answers do not grammatically answer the question about a danger, and none of the three distractors describes a danger."
+    },
+    {
+      "id": "ch-b01-division-n-2",
+      "finding": "sweep6-2026-12-20-ch-b01-ch-b01-division-n-2: “It warms them” is an implausible interpretation of a mountain range forming a natural division."
+    },
+    {
+      "id": "ch-b01-secure-v-2-3",
+      "finding": "sweep6-2026-12-20-ch-b01-ch-b01-secure-v-2-3: The passage inexplicably switches from queuing at a ticket office to obtaining a hotel room, creating an incoherent transaction."
+    },
+    {
+      "id": "ch-b01-bright-adj-2-3",
+      "finding": "sweep6-2026-12-20-ch-b01-ch-b01-bright-adj-2-3: Wearing a lamp on her coat is an implausible reason for the guide to call Mara a bright student."
+    },
+    {
+      "id": "ch-b01-bond-n-2-3",
+      "finding": "sweep6-2026-12-20-ch-b01-ch-b01-bond-n-2-3: Free admission to government museums is an implausible benefit of purchasing a government bond."
     },
     {
       "id": "ch-b01-chain-n-2-2",
-      "finding": "sweep-agy-2026-12-15: The distractor \"A family that visits hotels\" is implausible as a meaning of \"chain\" or as the buyer of a hotel."
+      "finding": "sweep6-2026-12-20-ch-b01-ch-b01-chain-n-2-2: “A family that visits hotels” is an implausible meaning of chain, and its Hebrew feedback confuses the selling family with the proposed buyer."
     }
   ],
   "source": {

@@ -5,8 +5,60 @@
   "review_status": "passed",
   "excluded_by_review": [
     {
+      "id": "ch-b03-brand-n-2",
+      "finding": "sweep6-2026-12-20-ch-b03-ch-b03-brand-n-2: “The famous weight under which the company sells every chocolate bar” is an implausible distractor."
+    },
+    {
+      "id": "ch-b03-combination-n-3",
+      "finding": "sweep6-2026-12-20-ch-b03-ch-b03-combination-n-3: Turning three numbered keys simultaneously is an implausible opening mechanism for an ordinary cupboard."
+    },
+    {
       "id": "ch-b03-abuse-n-3",
-      "finding": "sweep-agy-2026-12-15: The Hebrew feedback for the correct option mistranslates \"the mayor\" as \"[Hebrew word]\" (\"[Hebrew word]\", literally \"from the head\" / \"off the top of one's head\") instead of \"[Hebrew word]\" or \"[Hebrew word]\"."
+      "finding": "sweep6-2026-12-20-ch-b03-ch-b03-abuse-n-3: The Hebrew feedback translates “the mayor” as “[Hebrew word]” instead of “[Hebrew word]” or “[Hebrew word]”."
+    },
+    {
+      "id": "ch-b03-ice-n-2",
+      "finding": "sweep6-2026-12-20-ch-b03-ch-b03-ice-n-2: The Hebrew feedback misleadingly uses uncountability and compatibility with “with” to justify the key, although all four options share those properties."
+    },
+    {
+      "id": "ch-b03-definitely-adv-1",
+      "finding": "sweep6-2026-12-20-ch-b03-ch-b03-definitely-adv-1: “Definitively” also satisfies the initial-letter clue and can express certainty in this sentence."
+    },
+    {
+      "id": "ch-b03-session-n-2",
+      "finding": "sweep6-2026-12-20-ch-b03-ch-b03-session-n-2: “Course” is also defensible because a drawing course can consist of a single hour of guided instruction."
+    },
+    {
+      "id": "ch-b03-grade-n-2",
+      "finding": "sweep6-2026-12-20-ch-b03-ch-b03-grade-n-2: “Her final position was 90%” is an implausible distractor because a position in a ranking ordinarily requires an ordinal value."
+    },
+    {
+      "id": "ch-b03-nevertheless-adv-1",
+      "finding": "sweep6-2026-12-20-ch-b03-ch-b03-nevertheless-adv-1: The sole accepted answer is lowercase “nevertheless” even though it begins a new sentence and requires capitalization."
+    },
+    {
+      "id": "ch-b03-predict-v-1",
+      "finding": "sweep6-2026-12-20-ch-b03-ch-b03-predict-v-1: “Presage” also begins with “pre” and can mean to foretell what will happen, but is excluded from the accepted answers."
+    },
+    {
+      "id": "ch-b03-rent-v-3",
+      "finding": "sweep6-2026-12-20-ch-b03-ch-b03-rent-v-3: Making skis himself from old wood is an implausible distractor in the ski-rental scenario."
+    },
+    {
+      "id": "ch-b03-shot-n-2-3",
+      "finding": "sweep6-2026-12-20-ch-b03-ch-b03-shot-n-2-3: “The ferry was cancelled again” presupposes an earlier cancellation, although the first crossing was full."
+    },
+    {
+      "id": "ch-b03-principal-n-2-2",
+      "finding": "sweep6-2026-12-20-ch-b03-ch-b03-principal-n-2-2: The Hebrew teacher feedback incorrectly combines the singular subject “[Hebrew word]” with the plural predicate “[Hebrew word]”."
+    },
+    {
+      "id": "ch-b03-rent-n-2-3",
+      "finding": "sweep6-2026-12-20-ch-b03-ch-b03-rent-n-2-3: “One payment after the winter ended” cannot constitute the regular payment requested by the question."
+    },
+    {
+      "id": "ch-b03-appearance-n-2-3",
+      "finding": "sweep6-2026-12-20-ch-b03-ch-b03-appearance-n-2-3: A scheduled band beginning its usual set is an implausible explanation for the crowd’s surprise."
     }
   ],
   "source": {
