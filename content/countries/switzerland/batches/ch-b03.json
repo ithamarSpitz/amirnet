@@ -621,12 +621,12 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "Complete: \"Alpine Star is the famous ___ under which the company sells every chocolate bar.\"",
+      "prompt": "Customers recognize the Alpine Star name on every chocolate bar. Complete: \"Alpine Star is the company's famous ___.\"",
       "options": [
         "flavour",
         "ingredient",
         "brand",
-        "weight"
+        "recipe"
       ],
       "correctIndex": 2,
       "evidence": null
@@ -887,7 +887,7 @@
         "By entering the right three numbers.",
         "With a small silver key from his desk.",
         "With a note from the watchmaker.",
-        "By turning three numbered keys at the same time."
+        "By entering any three numbers."
       ],
       "correctIndex": 0,
       "evidence": {
@@ -1223,7 +1223,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "I am ___ coming back to this village next summer. (adverb, without any doubt; starts with def)",
+      "prompt": "I am ___ coming back to this village next summer. (adverb, without any doubt; starts with definite)",
       "acceptedAnswers": [
         "definitely"
       ]
@@ -1323,7 +1323,7 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "Visitors book a single one-hour period of guided drawing practice. Complete: \"They book a drawing ___.\"",
+      "prompt": "Visitors reserve a single one-hour appointment for guided drawing practice rather than enrolling in a series of classes. Complete: \"They book a drawing ___.\"",
       "options": [
         "exhibition",
         "session",
@@ -1405,7 +1405,7 @@
       "options": [
         "grade",
         "rank",
-        "position",
+        "pass mark",
         "attendance"
       ],
       "correctIndex": 0,
@@ -1459,7 +1459,7 @@
       "kind": "typed",
       "prompt": "The path was steep and icy. ___, we reached the top before noon. (adverb, in spite of that; starts with nev)",
       "acceptedAnswers": [
-        "nevertheless"
+        "Nevertheless"
       ]
     },
     {
@@ -1535,7 +1535,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Scientists cannot ___ exactly when the next storm will arrive. (verb, say what will happen; starts with pre)",
+      "prompt": "Scientists cannot ___ exactly when the next storm will arrive. (verb, say what will happen; starts with pred)",
       "acceptedAnswers": [
         "predict"
       ]
@@ -1979,7 +1979,7 @@
         "He bought them at the shop.",
         "A friend gave them to him as a gift.",
         "He paid to use them for a time.",
-        "He made them himself from old wood."
+        "He borrowed them from the shop for free."
       ],
       "correctIndex": 2,
       "evidence": {
@@ -2133,7 +2133,7 @@
       "prompt": "What happened on their second attempt?",
       "options": [
         "They found two seats on the ferry.",
-        "The ferry was cancelled again that day.",
+        "The ferry was cancelled because of bad weather.",
         "They were refused again by the crew.",
         "They gave up and went home by train."
       ],
@@ -2447,7 +2447,7 @@
         "Nine hundred francs a month",
         "Nine hundred francs every week",
         "A separate electricity bill each month",
-        "One payment after the winter ended"
+        "A building maintenance fee each month"
       ],
       "correctIndex": 0,
       "evidence": {
@@ -2524,7 +2524,7 @@
       "options": [
         "A famous violinist came and performed.",
         "The festival moved to another village.",
-        "The scheduled band began its usual set.",
+        "The well-known violinist left without performing.",
         "The crowd was asked to perform two songs."
       ],
       "correctIndex": 0,
