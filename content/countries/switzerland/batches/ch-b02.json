@@ -631,7 +631,7 @@
       "passage": "The path left the village and entered a dark forest. Tall pine trees stood so close together that little light reached the ground. After an hour the travellers came out beside a quiet lake.",
       "prompt": "Why was the forest dark?",
       "options": [
-        "The lake was nearby.",
+        "Thick fog blocked the sunlight.",
         "The trees stood very close together.",
         "It was already night.",
         "Clouds covered the sky."
@@ -679,7 +679,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Deer and foxes live in the ___ above the village. (starts with fore; a large area of trees)",
+      "prompt": "Deer and foxes live in the ___ above the village. (starts with fore; six letters; a large area of trees)",
       "acceptedAnswers": [
         "forest"
       ]
@@ -705,7 +705,7 @@
       "options": [
         "The product's name, weight, and ingredients",
         "The shop's opening hours and address",
-        "Directions from the village to the mountain",
+        "The beekeeper's name and phone number",
         "The date by which the honey should be used"
       ],
       "correctIndex": 0,
@@ -817,7 +817,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Strong ___ held the old tree on the steep hill. (starts with roo; plural; the parts of a plant that absorb water from the soil)",
+      "prompt": "The exposed ___ were each as thick as a person's arm. (starts with roo; plural; underground plant parts that absorb water)",
       "acceptedAnswers": [
         "roots"
       ]
@@ -984,7 +984,7 @@
       "options": [
         "The television station she was watching",
         "The room she was staying in",
-        "The map she was reading",
+        "The language used in the broadcast",
         "The television's volume setting"
       ],
       "correctIndex": 0,
@@ -1048,18 +1048,18 @@
         "attribution": "AmirNet"
       },
       "kind": "choice",
-      "passage": "The old canal ran through the village in a narrow channel of stone. In spring, melting snow filled the channel and carried water down to the lake. Children sailed paper boats along it.",
+      "passage": "The old canal ran through the village in a narrow channel of stone. In spring, water from melting snow filled the channel, and the channel carried it down to the lake. Children sailed paper boats along it.",
       "prompt": "What filled the channel in spring?",
       "options": [
         "Rainwater flowing down the hills",
         "Water pumped from the factory",
         "Water diverted from a nearby river",
-        "Melting snow"
+        "Water from melting snow"
       ],
       "correctIndex": 3,
       "evidence": {
         "start": 68,
-        "end": 146
+        "end": 121
       }
     },
     {
@@ -1124,7 +1124,7 @@
       "prompt": "Why did the guard walk down the hall?",
       "options": [
         "He wanted to close the museum early.",
-        "He was looking for the window cleaner.",
+        "He was making his usual round before locking the doors.",
         "He wanted to find out why the bell rang.",
         "He was taking the cat home."
       ],
@@ -1567,7 +1567,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (starts with res): a person who lives in a particular place is a ___ of that place.",
+      "prompt": "Type the word (starts with res; eight letters): a person who lives in a particular place is a ___ of that place.",
       "acceptedAnswers": [
         "resident"
       ]
@@ -1588,7 +1588,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Only ___ may park in front of the old houses. (starts with res; plural; people who live in this area)",
+      "prompt": "Only ___ may park in front of the old houses. (starts with res; nine letters; people who live in this area)",
       "acceptedAnswers": [
         "residents"
       ]
@@ -1609,7 +1609,7 @@
         "attribution": "AmirNet"
       },
       "kind": "choice",
-      "passage": "The mountain hut was far from any shop. The provision of food for walkers is done by helicopter once a week. Without it, the hut would have to close.",
+      "passage": "The mountain hut is far from any shop. The provision of food for walkers relies on a helicopter delivery once a week. Without it, the hut would have to close.",
       "prompt": "How does the hut get its food?",
       "options": [
         "Walkers bring it every day.",
@@ -1619,8 +1619,8 @@
       ],
       "correctIndex": 3,
       "evidence": {
-        "start": 40,
-        "end": 108
+        "start": 39,
+        "end": 117
       }
     },
     {
@@ -1753,10 +1753,10 @@
       "passage": null,
       "prompt": "\"I could not concentrate on my book because the train was so noisy.\" What does the writer mean?",
       "options": [
-        "Could not afford the book",
-        "Could not carry the book",
+        "Could not hear the next-stop announcement",
+        "Could not discuss the book with another passenger",
         "Could not keep their attention on the book",
-        "Could not find the book"
+        "Could not listen to an audiobook without headphones"
       ],
       "correctIndex": 2,
       "evidence": null
