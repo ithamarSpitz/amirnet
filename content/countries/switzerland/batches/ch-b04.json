@@ -608,7 +608,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The five-letter ___ of the exhibition is life in the mountains. (starts with th; the central subject)",
+      "prompt": "The ___ of the exhibition is life in the mountains. (five letters, starts with th; the central subject)",
       "acceptedAnswers": [
         "theme"
       ]
@@ -728,9 +728,9 @@
       "prompt": "Her ability to make a wise decision after considering the danger showed good ___.",
       "options": [
         "judgment",
-        "balance",
-        "eyesight",
-        "hearing"
+        "timing",
+        "preparation",
+        "manners"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -867,7 +867,7 @@
       "options": [
         "It is greater than ten.",
         "It cannot be divided evenly by two.",
-        "It is a prime number.",
+        "It has an even number of digits.",
         "It has two digits."
       ],
       "correctIndex": 1,
@@ -937,10 +937,10 @@
       "passage": null,
       "prompt": "The council approved the plan. What happened?",
       "options": [
-        "The council lost the plan.",
+        "The council reviewed the plan but postponed its decision.",
         "The council changed the plan completely.",
         "The council officially accepted the plan.",
-        "The council forgot about the plan."
+        "The council asked the planners to submit it again."
       ],
       "correctIndex": 2,
       "evidence": null
@@ -1150,7 +1150,7 @@
         "She was appointed without a vote.",
         "People voted for her.",
         "She inherited the position from a relative.",
-        "She was born in the village."
+        "She took charge temporarily while the mayor was away."
       ],
       "correctIndex": 1,
       "evidence": null
@@ -1213,18 +1213,18 @@
         "attribution": "AmirNet"
       },
       "kind": "choice",
-      "passage": "We arrived at the mountain hut after dark. Inside, a fire was burning and people were singing quietly. The atmosphere was so warm that I forgot how tired I was.",
+      "passage": "We arrived at the mountain hut after dark. Inside, the fire had gone out and the air was cold, but everyone welcomed us, shared soup, and sang quietly. The atmosphere was so warm that I forgot how tired I was.",
       "prompt": "What does the writer mean by \"the atmosphere was so warm\"?",
       "options": [
-        "The air inside was exactly thirty degrees.",
-        "The weather outside was hot.",
+        "The air inside was pleasantly heated.",
+        "The weather outside had become mild.",
         "The hut felt friendly and comfortable.",
-        "The hut was too crowded to enter."
+        "The hut felt tense and unfriendly."
       ],
       "correctIndex": 2,
       "evidence": {
         "start": 43,
-        "end": 102
+        "end": 209
       }
     },
     {
@@ -1427,11 +1427,11 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "The report uses a ___ to show that fewer tourists came this summer than last summer.",
+      "prompt": "By placing last summer's visitor total beside this summer's total, the report makes a ___ that shows the decline.",
       "options": [
         "comparison",
         "forecast",
-        "total for this summer alone",
+        "single total",
         "questionnaire"
       ],
       "correctIndex": 0,
@@ -1614,7 +1614,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The village ___ on tourists for most of its income. (five letters, starts with rel and ends with ies)",
+      "prompt": "The village ___ on tourists for most of its income. (six letters, starts with rel; means depends)",
       "acceptedAnswers": [
         "relies"
       ]
@@ -1849,8 +1849,8 @@
       "prompt": "The prince succeeded his father as king. What happened?",
       "options": [
         "He advised his father while he ruled.",
-        "He lived in the same house.",
-        "He defeated his father in an election.",
+        "He became king alongside his father.",
+        "He governed temporarily while his father was abroad.",
         "He became king after his father."
       ],
       "correctIndex": 3,
@@ -2064,7 +2064,7 @@
         "Cameras must be used.",
         "Cameras cost extra money.",
         "You are not allowed to bring cameras in.",
-        "Only staff members may borrow cameras."
+        "Cameras are allowed if they are kept switched off."
       ],
       "correctIndex": 2,
       "evidence": null
@@ -2204,7 +2204,7 @@
       "options": [
         "With exaggerated amusement",
         "In a whisper",
-        "Without being heard",
+        "With complete certainty",
         "With sincere concern"
       ],
       "correctIndex": 3,
@@ -2273,8 +2273,8 @@
       "options": [
         "They lived free and moved quickly away from people.",
         "They belonged to the farmer.",
-        "They ate the guide's food.",
-        "Their coats were brown."
+        "They were active early in the morning.",
+        "They lived above the village."
       ],
       "correctIndex": 0,
       "evidence": {
