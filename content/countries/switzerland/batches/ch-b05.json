@@ -780,10 +780,10 @@
       "passage": "The old watch factory was close to shutting down in 1950. Then an investor from Geneva put a large amount of money into it and asked for a share of the profits. The workers kept their jobs.",
       "prompt": "What did the investor do?",
       "options": [
-        "He bought watches from the factory every week",
-        "He worked as a watchmaker in the factory",
-        "He gave money to the factory and wanted a share of the profits",
-        "He closed the factory and sold the building"
+        "The investor bought watches from the factory every week",
+        "The investor worked as a watchmaker in the factory",
+        "The investor gave money to the factory and wanted a share of the profits",
+        "The investor closed the factory and sold the building"
       ],
       "correctIndex": 2,
       "evidence": {
@@ -1076,7 +1076,7 @@
       "options": [
         "By letting the wind fill a large sail",
         "By turning the key of an engine",
-        "By pulling it along the shore with a rope",
+        "By using a paddle on one side of the boat",
         "By pulling two oars through the water"
       ],
       "correctIndex": 3,
@@ -1149,7 +1149,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The key would not turn in the ___ of the old wooden door. (noun, starts with l: a device that secures a door against being opened)",
+      "prompt": "The locksmith picked the ___ so we could open the old wooden door. (noun, starts with l: a device that secures a door against being opened)",
       "acceptedAnswers": [
         "lock"
       ]
@@ -1417,11 +1417,11 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "When the new railway line opened, the village had music, cake and fireworks to ___ the opening. Which word fits?",
+      "prompt": "When the new railway line opened, the village had music, cake and fireworks to ___ the opening—that is, to show happiness about it. Which word fits?",
       "options": [
         "criticize",
         "celebrate",
-        "investigate",
+        "announce",
         "mourn"
       ],
       "correctIndex": 1,
@@ -1518,7 +1518,7 @@
         "He had lost his map.",
         "He saw a rare animal.",
         "He was tired and breathing hard on the steep path.",
-        "His sister was angry."
+        "He needed to wait for his sister to catch up."
       ],
       "correctIndex": 2,
       "evidence": {
