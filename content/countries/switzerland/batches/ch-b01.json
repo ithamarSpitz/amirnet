@@ -506,7 +506,7 @@
         "A journal from 1890",
         "A large garden",
         "A collection of paintings",
-        "A new railway"
+        "A set of antique coins"
       ],
       "correctIndex": 0,
       "evidence": {
@@ -608,7 +608,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word: one of the five parts at the end of your hand; you use one to point at a place on the map. (starts with “f”)",
+      "prompt": "Type the general word: any of the four long parts at the end of your hand, not including the thumb. You can use one to point at a place on a map. (starts with “f”)",
       "acceptedAnswers": [
         "finger"
       ]
@@ -633,8 +633,8 @@
       "prompt": "In the sentence ‘He pointed at the mountain with one finger,’ what is a finger?",
       "options": [
         "One of the parts extending from a hand",
-        "The joint in the middle of a leg",
-        "The nail at the end of a toe",
+        "One of the toes extending from a foot",
+        "The wrist joining a hand to an arm",
         "The whole hand from wrist to fingertips"
       ],
       "correctIndex": 0,
@@ -790,7 +790,7 @@
       "options": [
         "Slept in a hotel",
         "Investigated the place to learn about it",
-        "Sold things in the market",
+        "Followed the main road without looking around",
         "Drew a map from memory at home"
       ],
       "correctIndex": 1,
@@ -816,7 +816,7 @@
       "prompt": "How did Tom learn about the village?",
       "options": [
         "He asked the baker",
-        "He walked around it",
+        "He explored its lanes and lake shore",
         "He read a guidebook",
         "He took a boat to town"
       ],
@@ -867,7 +867,7 @@
       "prompt": "Under the leadership of an old guide, the group crossed the pass. What does leadership mean here?",
       "options": [
         "carrying heavy bags",
-        "buying tickets",
+        "being the oldest person in the group",
         "guiding and directing others",
         "following another person's directions"
       ],
@@ -896,7 +896,7 @@
         "She built a new road",
         "She guided the group safely",
         "She found the rope",
-        "She described the snowfall afterward"
+        "She cleared the snow from the road"
       ],
       "correctIndex": 1,
       "evidence": {
@@ -944,10 +944,10 @@
       "passage": null,
       "prompt": "The watchmaker's commitment to his work is clear. What does this say about him?",
       "options": [
-        "He wants to sell the shop",
+        "He has promised one customer a lower price",
         "He gives his work serious time and effort",
         "He gives up whenever the work becomes difficult",
-        "He works only on Sundays"
+        "He is talented at identifying rare watches"
       ],
       "correctIndex": 1,
       "evidence": null
@@ -1518,7 +1518,7 @@
       "prompt": "How did Luca come to work in the shop?",
       "options": [
         "He bought the shop",
-        "He borrowed money from the owner",
+        "He volunteered to help without being employed",
         "The owner gave him a job",
         "He paid the owner for lessons"
       ],
@@ -1544,7 +1544,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word: an empty opening in something solid. Be careful, there is a ___ in the path, and you could fall in. (4 letters, starts with “ho”)",
+      "prompt": "Type the word: an empty opening in something solid. Be careful: there is a ___ in the path, and you could fall in. (4 letters, starts with “ho”)",
       "acceptedAnswers": [
         "hole"
       ]
@@ -2036,10 +2036,10 @@
       "passage": null,
       "prompt": "The storm threatens the small village. What does this mean?",
       "options": [
-        "The storm will make it famous",
+        "The village is warning nearby towns about the storm",
         "The storm may cause harm to it",
         "The storm has already ended",
-        "The storm may pass near it without damage"
+        "The storm is expected to pass far from it"
       ],
       "correctIndex": 1,
       "evidence": null
@@ -2063,12 +2063,12 @@
       "passage": "The river grew higher every hour. The mayor warned that the water might threaten the old bridge. \"We must move the boats now,\" he said, and everyone hurried to the shore.",
       "prompt": "What danger did the mayor warn about?",
       "options": [
-        "Make the bridge famous",
-        "Flow safely beneath the bridge",
-        "Clean the river",
-        "Put the old bridge in danger"
+        "Too many visitors standing on the old bridge",
+        "Damage to the old bridge from the rising water",
+        "Pollution caused by repairs to the bridge",
+        "Boats blocking access to the shore"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "evidence": {
         "start": 34,
         "end": 96
@@ -2116,7 +2116,7 @@
       "options": [
         "It joins them",
         "It lies above them",
-        "It warms them",
+        "It marks a route through both of them",
         "It separates them"
       ],
       "correctIndex": 3,
@@ -2294,18 +2294,18 @@
         "attribution": "AmirNet"
       },
       "kind": "choice",
-      "passage": "Tourists crowded the ticket office on the first sunny day. Kai waited in line for two hours, and finally secured the last room in the village. He was very happy, because the other hotels were all full.",
+      "passage": "Tourists crowded the village hotel reception desk on the first sunny day. Kai waited in line for two hours and finally secured the last room there. He was very happy because the other hotels were all full.",
       "prompt": "What did Kai get after waiting?",
       "options": [
-        "A train ticket",
+        "A table in the restaurant",
         "A free breakfast",
         "A map",
         "The last room"
       ],
       "correctIndex": 3,
       "evidence": {
-        "start": 59,
-        "end": 142
+        "start": 74,
+        "end": 147
       }
     },
     {
@@ -2375,7 +2375,7 @@
       "passage": "Mara studied the complicated railway map for only a minute. She found the shortest route before anyone else, so the guide called her a bright student.",
       "prompt": "Why did the guide call Mara bright?",
       "options": [
-        "She wore a lamp on her coat",
+        "She brought a new map for the group",
         "She quickly solved a difficult problem",
         "She painted the map in vivid colors",
         "She had travelled farther than the guide"
@@ -2453,7 +2453,7 @@
       "passage": "The museum needed a safe place for its savings. Its director bought a government bond, which would repay the money with interest after ten years. He kept the certificate beside the journal.",
       "prompt": "What did the director expect from the bond?",
       "options": [
-        "Free entry to government museums",
+        "A larger profit than from every other investment",
         "Repayment with interest after ten years",
         "Protection from every possible fall in value",
         "Immediate repayment whenever it was requested"
@@ -2507,7 +2507,7 @@
         "A row of metal rings",
         "A company that supplies furniture to hotels",
         "A business group whose name is used by many hotels",
-        "A family that visits hotels"
+        "A travel agency that books rooms at many hotels"
       ],
       "correctIndex": 2,
       "evidence": null
