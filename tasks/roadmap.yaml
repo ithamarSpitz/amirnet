@@ -569,6 +569,33 @@ sprints:
         file: tasks/sprint-14g-grammar/08-grammar-planning.md
         stage: 3
         depends_on: [S14g-T1, S14g-T9]
+  sprint-14c-exclusion-fixes:
+    name: Switzerland - fix the 90 items held back by the 2026-12-20 Codex re-sweep
+    tasks:
+      S14C-T1:
+        file: tasks/sprint-14c-exclusion-fixes/01-fix-ch-b01.md
+        stage: 1
+        depends_on: []
+      S14C-T2:
+        file: tasks/sprint-14c-exclusion-fixes/02-fix-ch-b02.md
+        stage: 1
+        depends_on: []
+      S14C-T3:
+        file: tasks/sprint-14c-exclusion-fixes/03-fix-ch-b03.md
+        stage: 1
+        depends_on: []
+      S14C-T4:
+        file: tasks/sprint-14c-exclusion-fixes/04-fix-ch-b04.md
+        stage: 1
+        depends_on: []
+      S14C-T5:
+        file: tasks/sprint-14c-exclusion-fixes/05-fix-ch-b05.md
+        stage: 1
+        depends_on: []
+      S14C-T6:
+        file: tasks/sprint-14c-exclusion-fixes/06-fix-ch-b06.md
+        stage: 1
+        depends_on: []
   sprint-14-content-italy:
     name: Italy - six content batches and the story
     tasks:
