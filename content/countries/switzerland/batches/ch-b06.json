@@ -5,116 +5,16 @@
   "review_status": "passed",
   "excluded_by_review": [
     {
-      "id": "ch-b06-obtain-v-1",
-      "finding": "sweep6-2026-12-20-ch-b06-ch-b06-obtain-v-1: “Order” also starts with “o” and fits both the ticket-buying context and the definition."
-    },
-    {
-      "id": "ch-b06-distribution-n-2",
-      "finding": "sweep6-2026-12-20-ch-b06-ch-b06-distribution-n-2: “Collection” can also mean accumulation of snow, making it defensible despite the Hebrew feedback treating it exclusively as an assortment."
-    },
-    {
-      "id": "ch-b06-parameter-n-3",
-      "finding": "sweep6-2026-12-20-ch-b06-ch-b06-parameter-n-3: The Hebrew feedback incorrectly treats avoiding a particular steep ridge as ruling out the steepest available route."
-    },
-    {
-      "id": "ch-b06-dynamic-adj-2",
-      "finding": "sweep6-2026-12-20-ch-b06-ch-b06-dynamic-adj-2: The distractor “empty” produces the ungrammatical phrase “a empty place.”"
-    },
-    {
-      "id": "ch-b06-dynamic-adj-3",
-      "finding": "sweep6-2026-12-20-ch-b06-ch-b06-dynamic-adj-3: “Closed for the season” is an implausible description of an entire city such as Basel."
-    },
-    {
       "id": "ch-b06-impact-n-2",
-      "finding": "sweep6-2026-12-20-ch-b06-ch-b06-impact-n-2: The distractors equate an immediate change in visitor numbers with a tunnel’s physical entrance, construction or location, making them semantically implausible."
-    },
-    {
-      "id": "ch-b06-domain-n-2",
-      "finding": "sweep6-2026-12-20-ch-b06-ch-b06-domain-n-2: “Watch repair is my schedule” and “Watch repair is my workshop” are implausible responses to a question about expertise."
-    },
-    {
-      "id": "ch-b06-denote-v-2",
-      "finding": "sweep6-2026-12-20-ch-b06-ch-b06-denote-v-2: Only the keyed sentence contains the requested verb “denote,” so none of the distractors constitutes an alternative use of that verb."
-    },
-    {
-      "id": "ch-b06-authority-n-3",
-      "finding": "sweep6-2026-12-20-ch-b06-ch-b06-authority-n-3: The Hebrew feedback calls the third option a reversal, although it substitutes hikers for the official body, and “suggested route” is an implausible meaning of “authority.”"
-    },
-    {
-      "id": "ch-b06-graph-n-2",
-      "finding": "sweep6-2026-12-20-ch-b06-ch-b06-graph-n-2: Monthly rainfall can also be plotted as a line on a map using an isohyet, and the Hebrew feedback assumes a time axis that the stem never specifies."
-    },
-    {
-      "id": "ch-b06-induce-v-3",
-      "finding": "sweep6-2026-12-20-ch-b06-ch-b06-induce-v-3: “Better night vision” is an implausible physiological consequence of climbing too quickly."
-    },
-    {
-      "id": "ch-b06-interval-n-3",
-      "finding": "sweep6-2026-12-20-ch-b06-ch-b06-interval-n-3: The Hebrew feedback uses the last downhill train to explain departures from the valley station, conflating different services."
-    },
-    {
-      "id": "ch-b06-discourse-n-2",
-      "finding": "sweep6-2026-12-20-ch-b06-ch-b06-discourse-n-2: “The public route about the new road” is not an idiomatic English construction."
-    },
-    {
-      "id": "ch-b06-discourse-n-3",
-      "finding": "sweep6-2026-12-20-ch-b06-ch-b06-discourse-n-3: The Hebrew feedback incorrectly treats everyone being permitted to speak as proof that someone actually spoke."
-    },
-    {
-      "id": "ch-b06-stimulus-n-2",
-      "finding": "sweep6-2026-12-20-ch-b06-ch-b06-stimulus-n-2: The distractor “ornament” produces the ungrammatical phrase “a ornament.”"
-    },
-    {
-      "id": "ch-b06-algorithm-n-2",
-      "finding": "sweep6-2026-12-20-ch-b06-ch-b06-algorithm-n-2: “Alphabet” is an implausible designation for a fixed sequence of route-comparison calculations."
-    },
-    {
-      "id": "ch-b06-fluid-n-2",
-      "finding": "sweep6-2026-12-20-ch-b06-ch-b06-fluid-n-2: “Mechanism” and “surface” are implausible alternatives when classifying a substance by its physical state."
-    },
-    {
-      "id": "ch-b06-fluid-n-3",
-      "finding": "sweep6-2026-12-20-ch-b06-ch-b06-fluid-n-3: The Hebrew feedback claims the passage establishes that door closure is independent of brake fluid, although doors are never discussed."
-    },
-    {
-      "id": "ch-b06-transformation-n-3",
-      "finding": "sweep6-2026-12-20-ch-b06-ch-b06-transformation-n-3: The passage describes the mill’s disappearance without identifying what it became, and a glass hotel roof is an implausible surviving component of the textile mill."
-    },
-    {
-      "id": "ch-b06-simulation-n-2",
-      "finding": "sweep6-2026-12-20-ch-b06-ch-b06-simulation-n-2: An interactive computer tutorial can also recalculate and display avalanche movement in response to trainee input, so the keyed answer is not uniquely established."
+      "finding": "sweep-claude-2026-12-21-fixcheck-ch-b06-ch-b06-impact-n-2: The stem never mentions a tunnel or a village, so \"the tunnel's\" has no referent and the Hebrew claim that the sentence describes changes the tunnel caused is unsupported. \"planned purpose\" (bringing visitors) is also arguably defensible."
     },
     {
       "id": "ch-b06-regime-n-2",
-      "finding": "sweep6-2026-12-20-ch-b06-ch-b06-regime-n-2: “These strict border controls” has no established referent in the standalone sentence."
-    },
-    {
-      "id": "ch-b06-regime-n-3",
-      "finding": "sweep6-2026-12-20-ch-b06-ch-b06-regime-n-3: The town being a tourist attraction is an implausible explanation for having to present border documents three times."
-    },
-    {
-      "id": "ch-b06-empirical-adj-2",
-      "finding": "sweep6-2026-12-20-ch-b06-ch-b06-empirical-adj-2: “Imaginary evidence” is an implausible thing for a doctor seeking careful measurements to request."
-    },
-    {
-      "id": "ch-b06-diagnosis-n-2",
-      "finding": "sweep6-2026-12-20-ch-b06-ch-b06-diagnosis-n-2: The opening participial phrase dangles, grammatically making the diagnosis itself the examiner of the traveller’s ankle."
-    },
-    {
-      "id": "ch-b06-identification-n-3",
-      "finding": "sweep6-2026-12-20-ch-b06-ch-b06-identification-n-3: A photograph of the hotel is an implausible document to present as proof of personal identity."
-    },
-    {
-      "id": "ch-b06-correlate-v-2",
-      "finding": "sweep6-2026-12-20-ch-b06-ch-b06-correlate-v-2: Measuring tourist numbers in the same units as snow depth is a dimensionally nonsensical distractor."
-    },
-    {
-      "id": "ch-b06-correlate-v-3",
-      "finding": "sweep6-2026-12-20-ch-b06-ch-b06-correlate-v-3: The Hebrew feedback “[Hebrew word]” uses masculine agreement for the feminine plural noun “[Hebrew word].”"
+      "finding": "sweep-claude-2026-12-21-fixcheck-ch-b06-ch-b06-regime-n-2: The definition is misleading because its restrictive clause (\"that enforces strict border controls\") suggests \"regime\" only means a government that controls borders."
     },
     {
       "id": "ch-b06-developmental-adj-3",
-      "finding": "sweep6-2026-12-20-ch-b06-ch-b06-developmental-adj-3: The Hebrew feedback “[Hebrew word], [Hebrew word]” is garbled and fails to explain coherently why the stages cannot end before sitting begins."
+      "finding": "sweep-claude-2026-12-21-fixcheck-ch-b06-ch-b06-developmental-adj-3: The distractor \"They skip the crawling stage entirely\" makes no sense, because \"they\" refers to the stages, and stages cannot skip a stage."
     }
   ],
   "source": {

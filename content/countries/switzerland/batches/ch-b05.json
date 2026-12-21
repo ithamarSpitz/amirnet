@@ -5,32 +5,8 @@
   "review_status": "passed",
   "excluded_by_review": [
     {
-      "id": "ch-b05-association-n-2",
-      "finding": "sweep6-2026-12-20-ch-b05-ch-b05-association-n-2: The Hebrew feedback says members used the boats, whereas the passage establishes only that they were entitled to use them."
-    },
-    {
-      "id": "ch-b05-investor-n-2",
-      "finding": "sweep6-2026-12-20-ch-b05-ch-b05-investor-n-2: All four options assume the investor was male, although the passage never specifies the investor's gender."
-    },
-    {
-      "id": "ch-b05-row-v-2",
-      "finding": "sweep6-2026-12-20-ch-b05-ch-b05-row-v-2: Pulling a boat along the shore is an implausible distractor for moving it across the lake."
-    },
-    {
       "id": "ch-b05-lock-n-1",
-      "finding": "sweep6-2026-12-20-ch-b05-ch-b05-lock-n-1: “Lockset” also satisfies the initial-letter clue, definition and sentence, but only “lock” is accepted."
-    },
-    {
-      "id": "ch-b05-expectation-n-2",
-      "finding": "sweep6-2026-12-20-ch-b05-ch-b05-expectation-n-2: The Hebrew feedback incorrectly treats taking a photograph as proof that the traveller wanted to take one."
-    },
-    {
-      "id": "ch-b05-celebrate-v-2",
-      "finding": "sweep6-2026-12-20-ch-b05-ch-b05-celebrate-v-2: Using music, cake and fireworks to investigate a railway opening is an implausible distractor."
-    },
-    {
-      "id": "ch-b05-breath-n-2",
-      "finding": "sweep6-2026-12-20-ch-b05-ch-b05-breath-n-2: The angry-sister distractor has no plausible connection to Tom's decision to sit down in the passage."
+      "finding": "sweep-claude-2026-12-21-fixcheck-ch-b05-ch-b05-lock-n-1: The previous finding is still not fixed. There is still no length clue, so \"lockset\" (and arguably \"latch\") fit the sentence and the definition, but only \"lock\" is accepted."
     }
   ],
   "source": {
