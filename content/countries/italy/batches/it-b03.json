@@ -1,0 +1,2262 @@
+{
+  "batchId": "it-b03",
+  "countryId": "italy",
+  "version": 1,
+  "review_status": "pending_cross_provider",
+  "source": {
+    "list": "NGSL 1.2",
+    "ranks": [
+      1772,
+      1793
+    ]
+  },
+  "coverage": [
+    {
+      "rank": 1772,
+      "lemma": "equally",
+      "status": "included",
+      "senseIds": [
+        "equally-adv"
+      ]
+    },
+    {
+      "rank": 1773,
+      "lemma": "expose",
+      "status": "included",
+      "senseIds": [
+        "expose-v"
+      ]
+    },
+    {
+      "rank": 1774,
+      "lemma": "alive",
+      "status": "included",
+      "senseIds": [
+        "alive-adj"
+      ]
+    },
+    {
+      "rank": 1775,
+      "lemma": "shut",
+      "status": "included",
+      "senseIds": [
+        "shut-v"
+      ]
+    },
+    {
+      "rank": 1776,
+      "lemma": "victory",
+      "status": "included",
+      "senseIds": [
+        "victory-n"
+      ]
+    },
+    {
+      "rank": 1777,
+      "lemma": "resolve",
+      "status": "included",
+      "senseIds": [
+        "resolve-v"
+      ]
+    },
+    {
+      "rank": 1778,
+      "lemma": "critic",
+      "status": "included",
+      "senseIds": [
+        "critic-n"
+      ]
+    },
+    {
+      "rank": 1779,
+      "lemma": "variable",
+      "status": "included",
+      "senseIds": [
+        "variable-adj"
+      ]
+    },
+    {
+      "rank": 1780,
+      "lemma": "enormous",
+      "status": "included",
+      "senseIds": [
+        "enormous-adj"
+      ]
+    },
+    {
+      "rank": 1781,
+      "lemma": "sweet",
+      "status": "included",
+      "senseIds": [
+        "sweet-adj"
+      ]
+    },
+    {
+      "rank": 1782,
+      "lemma": "permanent",
+      "status": "included",
+      "senseIds": [
+        "permanent-adj"
+      ]
+    },
+    {
+      "rank": 1783,
+      "lemma": "emotion",
+      "status": "included",
+      "senseIds": [
+        "emotion-n"
+      ]
+    },
+    {
+      "rank": 1784,
+      "lemma": "pursue",
+      "status": "included",
+      "senseIds": [
+        "pursue-v"
+      ]
+    },
+    {
+      "rank": 1785,
+      "lemma": "tall",
+      "status": "included",
+      "senseIds": [
+        "tall-adj"
+      ]
+    },
+    {
+      "rank": 1786,
+      "lemma": "urge",
+      "status": "included",
+      "senseIds": [
+        "urge-v"
+      ]
+    },
+    {
+      "rank": 1787,
+      "lemma": "enemy",
+      "status": "included",
+      "senseIds": [
+        "enemy-n"
+      ]
+    },
+    {
+      "rank": 1788,
+      "lemma": "appoint",
+      "status": "included",
+      "senseIds": [
+        "appoint-v"
+      ]
+    },
+    {
+      "rank": 1789,
+      "lemma": "milk",
+      "status": "included",
+      "senseIds": [
+        "milk-n"
+      ]
+    },
+    {
+      "rank": 1790,
+      "lemma": "talent",
+      "status": "included",
+      "senseIds": [
+        "talent-n"
+      ]
+    },
+    {
+      "rank": 1791,
+      "lemma": "smell",
+      "status": "included",
+      "senseIds": [
+        "smell-n"
+      ]
+    },
+    {
+      "rank": 1792,
+      "lemma": "prior",
+      "status": "included",
+      "senseIds": [
+        "prior-adj"
+      ]
+    },
+    {
+      "rank": 1793,
+      "lemma": "priority",
+      "status": "included",
+      "senseIds": [
+        "priority-n"
+      ]
+    }
+  ],
+  "senses": [
+    {
+      "id": "equally-adv",
+      "lemma": "equally",
+      "pos": "adverb",
+      "example": "Mira divided the market bread equally among the four travellers."
+    },
+    {
+      "id": "expose-v",
+      "lemma": "expose",
+      "pos": "verb",
+      "example": "The librarian opened the case to expose a faded map beneath the cloth."
+    },
+    {
+      "id": "alive-adj",
+      "lemma": "alive",
+      "pos": "adjective",
+      "example": "The gardener found that the old lemon tree was still alive after the winter frost."
+    },
+    {
+      "id": "shut-v",
+      "lemma": "shut",
+      "pos": "verb",
+      "example": "The station master shut the waiting-room windows before the storm."
+    },
+    {
+      "id": "victory-n",
+      "lemma": "victory",
+      "pos": "noun",
+      "example": "The old journal described the hill town's victory in a historic race."
+    },
+    {
+      "id": "resolve-v",
+      "lemma": "resolve",
+      "pos": "verb",
+      "example": "Mira used the timetable to resolve the confusion about the last train."
+    },
+    {
+      "id": "critic-n",
+      "lemma": "critic",
+      "pos": "noun",
+      "example": "A local critic praised the new exhibition of coastal paintings."
+    },
+    {
+      "id": "variable-adj",
+      "lemma": "variable",
+      "pos": "adjective",
+      "example": "Spring weather by the lake is variable, changing from sun to rain quickly."
+    },
+    {
+      "id": "enormous-adj",
+      "lemma": "enormous",
+      "pos": "adjective",
+      "example": "An enormous stone table filled the centre of the old map room."
+    },
+    {
+      "id": "sweet-adj",
+      "lemma": "sweet",
+      "pos": "adjective",
+      "example": "The peaches at the village market were soft and sweet."
+    },
+    {
+      "id": "permanent-adj",
+      "lemma": "permanent",
+      "pos": "adjective",
+      "example": "The library gave the maps a permanent home in a dry upper room."
+    },
+    {
+      "id": "emotion-n",
+      "lemma": "emotion",
+      "pos": "noun",
+      "example": "Mira felt a strong emotion when she recognised the handwriting in the journal."
+    },
+    {
+      "id": "pursue-v",
+      "lemma": "pursue",
+      "pos": "verb",
+      "example": "She decided to pursue the journal's clue through the olive groves."
+    },
+    {
+      "id": "tall-adj",
+      "lemma": "tall",
+      "pos": "adjective",
+      "example": "A tall bell tower guided Mira back toward the hill town."
+    },
+    {
+      "id": "urge-v",
+      "lemma": "urge",
+      "pos": "verb",
+      "example": "Dark clouds led the farmer to urge the travellers to leave the grove."
+    },
+    {
+      "id": "enemy-n",
+      "lemma": "enemy",
+      "pos": "noun",
+      "example": "The old map showed where an enemy army had approached the hill town."
+    },
+    {
+      "id": "appoint-v",
+      "lemma": "appoint",
+      "pos": "verb",
+      "example": "The university will appoint a historian to care for the map collection."
+    },
+    {
+      "id": "milk-n",
+      "lemma": "milk",
+      "pos": "noun",
+      "example": "At the market, Mira bought fresh milk from a mountain farm."
+    },
+    {
+      "id": "talent-n",
+      "lemma": "talent",
+      "pos": "noun",
+      "example": "The young artist had a talent for drawing buildings from memory."
+    },
+    {
+      "id": "smell-n",
+      "lemma": "smell",
+      "pos": "noun",
+      "example": "The warm smell of bread drifted across the village square."
+    },
+    {
+      "id": "prior-adj",
+      "lemma": "prior",
+      "pos": "adjective",
+      "example": "Prior experience with old handwriting helped Mira read the note."
+    },
+    {
+      "id": "priority-n",
+      "lemma": "priority",
+      "pos": "noun",
+      "example": "Finding shelter became Mira's first priority as the summer storm approached."
+    }
+  ],
+  "rules": [],
+  "exercises": [
+    {
+      "id": "it-b03-equally-adv-1",
+      "version": 1,
+      "familyId": "equally-adv-f1",
+      "senseIds": [
+        "equally-adv"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Mira and Luca were ___ surprised by the enormous map. (adverb, starts with e: to the same degree)",
+      "acceptedAnswers": [
+        "equally"
+      ]
+    },
+    {
+      "id": "it-b03-equally-adv-2",
+      "version": 1,
+      "familyId": "equally-adv-f2",
+      "senseIds": [
+        "equally-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Four friends paid equally for the boat. How did they pay?",
+      "options": [
+        "Each paid the same amount.",
+        "One friend paid everything.",
+        "Two friends paid more than the others.",
+        "The guide paid for them."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b03-equally-adv-3",
+      "version": 1,
+      "familyId": "equally-adv-f3",
+      "senseIds": [
+        "equally-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The baker cut the round loaf into six pieces and shared them equally among the six guests. Mira wrapped her piece in a cloth for the train.",
+      "prompt": "What does equally suggest about the way the loaf was shared?",
+      "options": [
+        "Only Mira received bread.",
+        "Every guest received the same amount.",
+        "The baker kept half of it.",
+        "The pieces had different sizes."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 0,
+        "end": 90
+      }
+    },
+    {
+      "id": "it-b03-expose-v-1",
+      "version": 1,
+      "familyId": "expose-v-f1",
+      "senseIds": [
+        "expose-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The curator lifted the cover to ___ the hidden map. (verb, starts with e: make visible)",
+      "acceptedAnswers": [
+        "expose"
+      ]
+    },
+    {
+      "id": "it-b03-expose-v-2",
+      "version": 1,
+      "familyId": "expose-v-f2",
+      "senseIds": [
+        "expose-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which action would expose a painting that is under a sheet?",
+      "options": [
+        "Locking the gallery door",
+        "Turning off the lights",
+        "Removing the sheet",
+        "Writing its title in a notebook"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "it-b03-expose-v-3",
+      "version": 1,
+      "familyId": "expose-v-f3",
+      "senseIds": [
+        "expose-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "A loose board fell from the archive wall and exposed a narrow doorway behind it. The librarian brought a lamp to examine the opening.",
+      "prompt": "What happened when the board fell?",
+      "options": [
+        "A doorway became visible.",
+        "The lamp stopped working.",
+        "The librarian closed the archive.",
+        "A map fell through the floor."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 80
+      }
+    },
+    {
+      "id": "it-b03-alive-adj-1",
+      "version": 1,
+      "familyId": "alive-adj-f1",
+      "senseIds": [
+        "alive-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The old olive tree is still ___ and produces fruit each year. (adjective, starts with a: living, not dead)",
+      "acceptedAnswers": [
+        "alive"
+      ]
+    },
+    {
+      "id": "it-b03-alive-adj-2",
+      "version": 1,
+      "familyId": "alive-adj-f2",
+      "senseIds": [
+        "alive-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The rescued bird was weak but alive. What does alive mean here?",
+      "options": [
+        "living rather than dead",
+        "completely healthy again",
+        "unable to move at all",
+        "safe inside a cage"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b03-alive-adj-3",
+      "version": 1,
+      "familyId": "alive-adj-f3",
+      "senseIds": [
+        "alive-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The gardener feared that frost had killed the lemon tree, but new green leaves appeared in spring. He showed the leaves to Mira with relief.",
+      "prompt": "What did the new leaves prove?",
+      "options": [
+        "The tree needed to be replaced.",
+        "The tree was still alive.",
+        "The fruit was ready to pick.",
+        "The frost would return soon."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 0,
+        "end": 98
+      }
+    },
+    {
+      "id": "it-b03-shut-v-1",
+      "version": 1,
+      "familyId": "shut-v-f1",
+      "senseIds": [
+        "shut-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Please ___ the window before the rain enters. (verb, starts with s: close)",
+      "acceptedAnswers": [
+        "shut"
+      ]
+    },
+    {
+      "id": "it-b03-shut-v-2",
+      "version": 1,
+      "familyId": "shut-v-f2",
+      "senseIds": [
+        "shut-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The wind was blowing papers around, so Mira ___ the library door.",
+      "options": [
+        "opened",
+        "shut",
+        "unlocked",
+        "examined"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "it-b03-shut-v-3",
+      "version": 1,
+      "familyId": "shut-v-f3",
+      "senseIds": [
+        "shut-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "When thunder reached the lake, the boatman shut every cabin window tightly. A minute later, heavy rain struck the glass.",
+      "prompt": "What did the boatman do before the heavy rain?",
+      "options": [
+        "He opened the cabin windows.",
+        "He left one window open.",
+        "He closed all the cabin windows.",
+        "He waited until the rain started."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 0,
+        "end": 120
+      }
+    },
+    {
+      "id": "it-b03-victory-n-1",
+      "version": 1,
+      "familyId": "victory-n-f1",
+      "senseIds": [
+        "victory-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Winning the village boat race was a great ___ for the young team. (noun, starts with v: success in a contest)",
+      "acceptedAnswers": [
+        "victory"
+      ]
+    },
+    {
+      "id": "it-b03-victory-n-2",
+      "version": 1,
+      "familyId": "victory-n-f2",
+      "senseIds": [
+        "victory-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which event is a victory?",
+      "options": [
+        "A runner wins the town race.",
+        "A match is delayed by rain.",
+        "A team begins its first practice.",
+        "A referee explains the rules."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b03-victory-n-3",
+      "version": 1,
+      "familyId": "victory-n-f3",
+      "senseIds": [
+        "victory-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "After losing for five years, the hill town's team finally won the regional cycling race. Bells rang to celebrate the long-awaited victory.",
+      "prompt": "Why did the town ring its bells?",
+      "options": [
+        "The race had been cancelled.",
+        "The team had won the race.",
+        "A new bicycle shop opened.",
+        "The team began training."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 0,
+        "end": 138
+      }
+    },
+    {
+      "id": "it-b03-resolve-v-1",
+      "version": 1,
+      "familyId": "resolve-v-f1",
+      "senseIds": [
+        "resolve-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The station clerk helped us ___ the problem with our tickets. (verb, starts with r: solve or settle)",
+      "acceptedAnswers": [
+        "resolve"
+      ]
+    },
+    {
+      "id": "it-b03-resolve-v-2",
+      "version": 1,
+      "familyId": "resolve-v-f2",
+      "senseIds": [
+        "resolve-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "What would resolve a disagreement about the route?",
+      "options": [
+        "Ignoring the other travellers' views",
+        "Postponing the discussion until tomorrow",
+        "Checking the official map together",
+        "Describing the problem in a diary"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "it-b03-resolve-v-3",
+      "version": 1,
+      "familyId": "resolve-v-f3",
+      "senseIds": [
+        "resolve-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Two timetables showed different departure times, so the clerk called the next station. His call resolved the confusion: the train would leave at six.",
+      "prompt": "What was the result of the clerk's call?",
+      "options": [
+        "The confusion about the departure time continued.",
+        "The clerk's call cleared up the confusion about the departure time.",
+        "The next station closed.",
+        "The timetables were both correct."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 0,
+        "end": 149
+      }
+    },
+    {
+      "id": "it-b03-critic-n-1",
+      "version": 1,
+      "familyId": "critic-n-f1",
+      "senseIds": [
+        "critic-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "A newspaper ___ wrote a detailed judgment of the art exhibition. (noun, starts with c: person who reviews art or performances)",
+      "acceptedAnswers": [
+        "critic"
+      ]
+    },
+    {
+      "id": "it-b03-critic-n-2",
+      "version": 1,
+      "familyId": "critic-n-f2",
+      "senseIds": [
+        "critic-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "What is a theatre critic expected to do?",
+      "options": [
+        "Repair the stage lights",
+        "Sell tickets at the entrance",
+        "Judge and write about performances",
+        "Act in every new play"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "it-b03-critic-n-3",
+      "version": 1,
+      "familyId": "critic-n-f3",
+      "senseIds": [
+        "critic-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "A local critic reviewed the map exhibition for the town newspaper and praised its clear labels. The curator pinned the review beside the entrance.",
+      "prompt": "What did the critic do?",
+      "options": [
+        "She reviewed the exhibition for a newspaper.",
+        "She drew the maps in the exhibition.",
+        "She printed new labels for the curator.",
+        "She sold newspapers at the entrance."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 95
+      }
+    },
+    {
+      "id": "it-b03-variable-adj-1",
+      "version": 1,
+      "familyId": "variable-adj-f1",
+      "senseIds": [
+        "variable-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Lake weather is ___; it can change several times in one day. (adjective, starts with v: likely to change)",
+      "acceptedAnswers": [
+        "variable"
+      ]
+    },
+    {
+      "id": "it-b03-variable-adj-2",
+      "version": 1,
+      "familyId": "variable-adj-f2",
+      "senseIds": [
+        "variable-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which schedule is variable?",
+      "options": [
+        "It has remained unchanged for ten years.",
+        "Its times change from week to week.",
+        "It is printed in large letters.",
+        "It lists every station on the coast."
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "it-b03-variable-adj-3",
+      "version": 1,
+      "familyId": "variable-adj-f3",
+      "senseIds": [
+        "variable-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Boat times are variable in summer: some days the last boat leaves at seven, and on others it leaves at nine. Mira checked the board each evening.",
+      "prompt": "Why did Mira check the board each evening?",
+      "options": [
+        "The departure time could change.",
+        "The last boat always left at nine.",
+        "The boats stopped running in summer.",
+        "The boats ran only in the morning."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 145
+      }
+    },
+    {
+      "id": "it-b03-enormous-adj-1",
+      "version": 1,
+      "familyId": "enormous-adj-f1",
+      "senseIds": [
+        "enormous-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "An ___ oak, far larger than the other trees, shaded the square. (adjective, starts with e: extremely large)",
+      "acceptedAnswers": [
+        "enormous"
+      ]
+    },
+    {
+      "id": "it-b03-enormous-adj-2",
+      "version": 1,
+      "familyId": "enormous-adj-f2",
+      "senseIds": [
+        "enormous-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which phrase is closest in meaning to an enormous library?",
+      "options": [
+        "a very old library",
+        "an extremely large library",
+        "a recently closed library",
+        "a library across the road"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "it-b03-enormous-adj-3",
+      "version": 1,
+      "familyId": "enormous-adj-f3",
+      "senseIds": [
+        "enormous-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "An enormous map covered the entire wall from floor to ceiling. Mira had to cross the room to see its opposite edge.",
+      "prompt": "What does the passage show about the map?",
+      "options": [
+        "It was extremely large.",
+        "It showed only one village.",
+        "It was hidden in a drawer.",
+        "It had been cut in half."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 62
+      }
+    },
+    {
+      "id": "it-b03-sweet-adj-1",
+      "version": 1,
+      "familyId": "sweet-adj-f1",
+      "senseIds": [
+        "sweet-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The ripe peach was soft and ___. (adjective, five letters, starts with s: tasting like sugar)",
+      "acceptedAnswers": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "it-b03-sweet-adj-2",
+      "version": 1,
+      "familyId": "sweet-adj-f2",
+      "senseIds": [
+        "sweet-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which food is described as sweet?",
+      "options": [
+        "Olives with a salty taste",
+        "Lemons with a sour taste",
+        "Peppers with a hot taste",
+        "Figs with a taste like sugar"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "it-b03-sweet-adj-3",
+      "version": 1,
+      "familyId": "sweet-adj-f3",
+      "senseIds": [
+        "sweet-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The market seller offered Mira two melons; she chose the one with the sweeter, sugar-like taste. She carried it to the lake for lunch.",
+      "prompt": "Why did Mira choose that melon?",
+      "options": [
+        "It tasted more sugary.",
+        "It was the smallest fruit.",
+        "It had no smell.",
+        "It was already cut."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 96
+      }
+    },
+    {
+      "id": "it-b03-permanent-adj-1",
+      "version": 1,
+      "familyId": "permanent-adj-f1",
+      "senseIds": [
+        "permanent-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The temporary sign was replaced by a ___ stone marker that would remain there. (adjective, starts with p: lasting indefinitely)",
+      "acceptedAnswers": [
+        "permanent"
+      ]
+    },
+    {
+      "id": "it-b03-permanent-adj-2",
+      "version": 1,
+      "familyId": "permanent-adj-f2",
+      "senseIds": [
+        "permanent-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which arrangement is permanent?",
+      "options": [
+        "A stall opens for one morning.",
+        "A bridge is built to remain for decades.",
+        "A train stops for five minutes.",
+        "A painting is borrowed for a week."
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "it-b03-permanent-adj-3",
+      "version": 1,
+      "familyId": "permanent-adj-f3",
+      "senseIds": [
+        "permanent-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The maps had travelled between rooms for years, but the renovated archive would be their permanent home. They would remain there for future generations.",
+      "prompt": "How would the renovated archive change the maps' situation?",
+      "options": [
+        "It would give them a lasting home.",
+        "It would send them to another town each year.",
+        "It would display them for one afternoon.",
+        "It would return them to their owners."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 152
+      }
+    },
+    {
+      "id": "it-b03-emotion-n-1",
+      "version": 1,
+      "familyId": "emotion-n-f1",
+      "senseIds": [
+        "emotion-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Joy is a powerful ___ that can make someone smile. (noun, starts with e: feeling)",
+      "acceptedAnswers": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "it-b03-emotion-n-2",
+      "version": 1,
+      "familyId": "emotion-n-f2",
+      "senseIds": [
+        "emotion-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which of these is an emotion?",
+      "options": [
+        "A feeling of joy",
+        "A pain in the knee",
+        "A fever after the rain",
+        "A cut on the hand"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b03-emotion-n-3",
+      "version": 1,
+      "familyId": "emotion-n-f3",
+      "senseIds": [
+        "emotion-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Mira recognised her grandfather's handwriting and felt a sudden emotion: joy mixed with surprise. She read the note twice before speaking.",
+      "prompt": "What emotion did Mira feel?",
+      "options": [
+        "Anger mixed with fear",
+        "Boredom with the note",
+        "Joy mixed with surprise",
+        "Regret about the journey"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 0,
+        "end": 97
+      }
+    },
+    {
+      "id": "it-b03-pursue-v-1",
+      "version": 1,
+      "familyId": "pursue-v-f1",
+      "senseIds": [
+        "pursue-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Mira chose to ___ her goal of finding the lost map. (verb, starts with p: continue trying to achieve)",
+      "acceptedAnswers": [
+        "pursue"
+      ]
+    },
+    {
+      "id": "it-b03-pursue-v-2",
+      "version": 1,
+      "familyId": "pursue-v-f2",
+      "senseIds": [
+        "pursue-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "If Luca pursues a career in history, what does he do?",
+      "options": [
+        "He avoids learning about history.",
+        "He works toward becoming a historian.",
+        "He lends his books to a historian.",
+        "He describes a career he has abandoned."
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "it-b03-pursue-v-3",
+      "version": 1,
+      "familyId": "pursue-v-f3",
+      "senseIds": [
+        "pursue-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Although the first clue led nowhere, Mira continued to pursue the mystery by interviewing farmers. One farmer remembered the journal's symbol.",
+      "prompt": "How did Mira pursue the mystery?",
+      "options": [
+        "She stopped asking about it.",
+        "She hid the journal from the farmers.",
+        "She continued investigating it.",
+        "She invented a different symbol."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 0,
+        "end": 98
+      }
+    },
+    {
+      "id": "it-b03-tall-adj-1",
+      "version": 1,
+      "familyId": "tall-adj-f1",
+      "senseIds": [
+        "tall-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The ___ tower rose high above every roof in the village. (adjective, starts with t: high in height)",
+      "acceptedAnswers": [
+        "tall"
+      ]
+    },
+    {
+      "id": "it-b03-tall-adj-2",
+      "version": 1,
+      "familyId": "tall-adj-f2",
+      "senseIds": [
+        "tall-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which building is tall?",
+      "options": [
+        "A tower that rises far above nearby roofs",
+        "A cottage with one low room",
+        "A house that is wider than the square",
+        "A station built below the road"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b03-tall-adj-3",
+      "version": 1,
+      "familyId": "tall-adj-f3",
+      "senseIds": [
+        "tall-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The tall cypress trees rose above the farmhouse roof and could be seen from the lake. Mira used them as a landmark.",
+      "prompt": "Why were the cypress trees useful as a landmark?",
+      "options": [
+        "They grew below the farmhouse.",
+        "They were high enough to be seen from far away.",
+        "They changed colour every hour.",
+        "They stood inside the library."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 0,
+        "end": 115
+      }
+    },
+    {
+      "id": "it-b03-urge-v-1",
+      "version": 1,
+      "familyId": "urge-v-f1",
+      "senseIds": [
+        "urge-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The guide will ___ us to return before the storm. (verb, starts with u: strongly advise)",
+      "acceptedAnswers": [
+        "urge"
+      ]
+    },
+    {
+      "id": "it-b03-urge-v-2",
+      "version": 1,
+      "familyId": "urge-v-f2",
+      "senseIds": [
+        "urge-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The ranger urged the walkers to leave the hill. What did the ranger do?",
+      "options": [
+        "Strongly advised them to leave",
+        "Allowed them to stay on the hill",
+        "Asked whether they planned to leave",
+        "Mentioned that leaving was one choice"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b03-urge-v-3",
+      "version": 1,
+      "familyId": "urge-v-f3",
+      "senseIds": [
+        "urge-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The farmer saw lightning beyond the grove and urged Mira to take the covered road at once. She followed his advice before the rain began.",
+      "prompt": "What did the farmer urge Mira to do?",
+      "options": [
+        "Wait under an olive tree",
+        "Return to the lake",
+        "Take the covered road immediately",
+        "Continue through the open grove"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 0,
+        "end": 90
+      }
+    },
+    {
+      "id": "it-b03-enemy-n-1",
+      "version": 1,
+      "familyId": "enemy-n-f1",
+      "senseIds": [
+        "enemy-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "In the old story, the invading king was the town's ___. (noun, starts with e: hostile opponent)",
+      "acceptedAnswers": [
+        "enemy"
+      ]
+    },
+    {
+      "id": "it-b03-enemy-n-2",
+      "version": 1,
+      "familyId": "enemy-n-f2",
+      "senseIds": [
+        "enemy-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Who is an enemy?",
+      "options": [
+        "A trusted companion",
+        "A hostile opponent",
+        "A neutral visitor",
+        "A helpful guide"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "it-b03-enemy-n-3",
+      "version": 1,
+      "familyId": "enemy-n-f3",
+      "senseIds": [
+        "enemy-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The old map marked the northern army as the town's enemy because it had attacked the walls twice. A blue line showed the town's allies to the south.",
+      "prompt": "Why was the northern army called an enemy?",
+      "options": [
+        "It had defended the town.",
+        "It had attacked the town.",
+        "It had traded with the town.",
+        "It had drawn the map."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 0,
+        "end": 97
+      }
+    },
+    {
+      "id": "it-b03-appoint-v-1",
+      "version": 1,
+      "familyId": "appoint-v-f1",
+      "senseIds": [
+        "appoint-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The council will ___ a new director to lead the museum. (verb, starts with a: officially choose for a position)",
+      "acceptedAnswers": [
+        "appoint"
+      ]
+    },
+    {
+      "id": "it-b03-appoint-v-2",
+      "version": 1,
+      "familyId": "appoint-v-f2",
+      "senseIds": [
+        "appoint-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "If a university appoints Elena as head librarian, what happens?",
+      "options": [
+        "It officially gives her that position.",
+        "It asks her to visit the library once.",
+        "It invites her to apply for the position.",
+        "It thanks her publicly for her work."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b03-appoint-v-3",
+      "version": 1,
+      "familyId": "appoint-v-f3",
+      "senseIds": [
+        "appoint-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The council appointed Professor Bianchi to direct the archive for five years. She began her new official role on Monday.",
+      "prompt": "What position did Professor Bianchi receive?",
+      "options": [
+        "Market manager",
+        "Train conductor",
+        "Archive director",
+        "Town critic"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 0,
+        "end": 77
+      }
+    },
+    {
+      "id": "it-b03-milk-n-1",
+      "version": 1,
+      "familyId": "milk-n-f1",
+      "senseIds": [
+        "milk-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The farmer poured fresh ___ from the cow into a metal jug. (noun, starts with m: white drink produced by mammals)",
+      "acceptedAnswers": [
+        "milk"
+      ]
+    },
+    {
+      "id": "it-b03-milk-n-2",
+      "version": 1,
+      "familyId": "milk-n-f2",
+      "senseIds": [
+        "milk-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which product is milk?",
+      "options": [
+        "A white liquid from a cow",
+        "Flour ground from wheat",
+        "Oil pressed from olives",
+        "Juice squeezed from lemons"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b03-milk-n-3",
+      "version": 1,
+      "familyId": "milk-n-f3",
+      "senseIds": [
+        "milk-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "At dawn, the farmer brought milk from his cows to the village café in cold metal containers. The cook used some in the morning coffee.",
+      "prompt": "Where did the milk come from?",
+      "options": [
+        "From olive trees",
+        "From the farmer's cows",
+        "From the lake",
+        "From ground wheat"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 0,
+        "end": 92
+      }
+    },
+    {
+      "id": "it-b03-talent-n-1",
+      "version": 1,
+      "familyId": "talent-n-f1",
+      "senseIds": [
+        "talent-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Her natural ___ for drawing was clear even when she was a child. (noun, starts with t: natural ability)",
+      "acceptedAnswers": [
+        "talent"
+      ]
+    },
+    {
+      "id": "it-b03-talent-n-2",
+      "version": 1,
+      "familyId": "talent-n-f2",
+      "senseIds": [
+        "talent-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which statement describes a talent?",
+      "options": [
+        "Paolo has a natural ability to play music.",
+        "Paolo borrowed a violin for one day.",
+        "Paolo arrived after the concert ended.",
+        "Paolo read the concert timetable."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b03-talent-n-3",
+      "version": 1,
+      "familyId": "talent-n-f3",
+      "senseIds": [
+        "talent-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Without measuring, Sofia could draw the lake buildings in exact proportion after seeing them once. Her teacher recognised her unusual talent for drawing.",
+      "prompt": "What was Sofia's talent?",
+      "options": [
+        "Remembering train times",
+        "Drawing buildings accurately",
+        "Growing olives quickly",
+        "Repairing old boats"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 0,
+        "end": 153
+      }
+    },
+    {
+      "id": "it-b03-smell-n-1",
+      "version": 1,
+      "familyId": "smell-n-f1",
+      "senseIds": [
+        "smell-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "What is that funny ___ in the kitchen? (noun, starts with sm: something you notice with your nose)",
+      "acceptedAnswers": [
+        "smell"
+      ]
+    },
+    {
+      "id": "it-b03-smell-n-2",
+      "version": 1,
+      "familyId": "smell-n-f2",
+      "senseIds": [
+        "smell-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "What is a smell?",
+      "options": [
+        "A sound heard through a wall",
+        "An odour noticed with the nose",
+        "A colour seen in bright light",
+        "A surface felt by the hand"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "it-b03-smell-n-3",
+      "version": 1,
+      "familyId": "smell-n-f3",
+      "senseIds": [
+        "smell-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "A rich smell of garlic and tomatoes drifted from the café kitchen into the square. Mira followed the odour to find lunch.",
+      "prompt": "What guided Mira to the café?",
+      "options": [
+        "The sound of a bell",
+        "A painted sign",
+        "The smell of cooking",
+        "A trail on the map"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 0,
+        "end": 121
+      }
+    },
+    {
+      "id": "it-b03-prior-adj-1",
+      "version": 1,
+      "familyId": "prior-adj-f1",
+      "senseIds": [
+        "prior-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The archive required ___ approval before Mira could photograph the map. (adjective, five letters, starts with p: given beforehand)",
+      "acceptedAnswers": [
+        "prior"
+      ]
+    },
+    {
+      "id": "it-b03-prior-adj-2",
+      "version": 1,
+      "familyId": "prior-adj-f2",
+      "senseIds": [
+        "prior-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "What does prior experience mean?",
+      "options": [
+        "Experience expected next year",
+        "Experience gained earlier",
+        "Experience shared equally",
+        "Experience that is unnecessary"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "it-b03-prior-adj-3",
+      "version": 1,
+      "familyId": "prior-adj-f3",
+      "senseIds": [
+        "prior-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Because of her prior work in another archive, Elena already knew how to handle fragile paper. On her first day, she showed Mira the safe method.",
+      "prompt": "Why did Elena know how to handle fragile paper?",
+      "options": [
+        "She had done similar work before.",
+        "Mira taught her that morning.",
+        "She had never entered an archive.",
+        "The paper was not actually fragile."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 93
+      }
+    },
+    {
+      "id": "it-b03-priority-n-1",
+      "version": 1,
+      "familyId": "priority-n-f1",
+      "senseIds": [
+        "priority-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Buying train tickets is our top ___ today. (noun, starts with p: the thing that matters most and comes first)",
+      "acceptedAnswers": [
+        "priority"
+      ]
+    },
+    {
+      "id": "it-b03-priority-n-2",
+      "version": 1,
+      "familyId": "priority-n-f2",
+      "senseIds": [
+        "priority-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "If safety is the guide's priority, what matters most to her?",
+      "options": [
+        "Finishing the tour quickly",
+        "Keeping the group safe",
+        "Selling the oldest map",
+        "Choosing the cheapest café"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "it-b03-priority-n-3",
+      "version": 1,
+      "familyId": "priority-n-f3",
+      "senseIds": [
+        "priority-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "With floodwater entering the storehouse, the librarian made moving the oldest maps her top priority. She left the modern books on their high shelves.",
+      "prompt": "What did the librarian decide was most important?",
+      "options": [
+        "Buying new shelves",
+        "Moving the oldest maps",
+        "Reading the modern books",
+        "Closing the village market"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 0,
+        "end": 100
+      }
+    },
+    {
+      "id": "it-b03-equally-adv-4",
+      "version": 1,
+      "familyId": "equally-adv-f4",
+      "senseIds": [
+        "equally-adv",
+        "expose-v",
+        "alive-adj",
+        "shut-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "in the same amount or degree",
+          "senseId": "equally-adv"
+        },
+        {
+          "english": "to make something visible",
+          "senseId": "expose-v"
+        },
+        {
+          "english": "living rather than dead",
+          "senseId": "alive-adj"
+        },
+        {
+          "english": "to close something",
+          "senseId": "shut-v"
+        }
+      ]
+    },
+    {
+      "id": "it-b03-victory-n-4",
+      "version": 1,
+      "familyId": "victory-n-f4",
+      "senseIds": [
+        "victory-n",
+        "resolve-v",
+        "critic-n",
+        "variable-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "success in a contest or struggle",
+          "senseId": "victory-n"
+        },
+        {
+          "english": "to solve or settle a problem",
+          "senseId": "resolve-v"
+        },
+        {
+          "english": "a person who judges creative work",
+          "senseId": "critic-n"
+        },
+        {
+          "english": "likely to change",
+          "senseId": "variable-adj"
+        }
+      ]
+    },
+    {
+      "id": "it-b03-enormous-adj-4",
+      "version": 1,
+      "familyId": "enormous-adj-f4",
+      "senseIds": [
+        "enormous-adj",
+        "sweet-adj",
+        "permanent-adj",
+        "emotion-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "extremely large",
+          "senseId": "enormous-adj"
+        },
+        {
+          "english": "having a taste like sugar",
+          "senseId": "sweet-adj"
+        },
+        {
+          "english": "intended to last indefinitely",
+          "senseId": "permanent-adj"
+        },
+        {
+          "english": "a strong feeling",
+          "senseId": "emotion-n"
+        }
+      ]
+    },
+    {
+      "id": "it-b03-pursue-v-4",
+      "version": 1,
+      "familyId": "pursue-v-f4",
+      "senseIds": [
+        "pursue-v",
+        "tall-adj",
+        "urge-v",
+        "enemy-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "to continue trying to achieve something",
+          "senseId": "pursue-v"
+        },
+        {
+          "english": "high in height",
+          "senseId": "tall-adj"
+        },
+        {
+          "english": "to advise someone strongly",
+          "senseId": "urge-v"
+        },
+        {
+          "english": "a hostile opponent",
+          "senseId": "enemy-n"
+        }
+      ]
+    },
+    {
+      "id": "it-b03-appoint-v-4",
+      "version": 1,
+      "familyId": "appoint-v-f4",
+      "senseIds": [
+        "appoint-v",
+        "milk-n",
+        "talent-n",
+        "smell-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "to choose someone officially for a position",
+          "senseId": "appoint-v"
+        },
+        {
+          "english": "a white liquid produced by mammals",
+          "senseId": "milk-n"
+        },
+        {
+          "english": "a natural ability",
+          "senseId": "talent-n"
+        },
+        {
+          "english": "an odour noticed with the nose",
+          "senseId": "smell-n"
+        }
+      ]
+    },
+    {
+      "id": "it-b03-prior-adj-4",
+      "version": 1,
+      "familyId": "prior-adj-f4",
+      "senseIds": [
+        "prior-adj",
+        "priority-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "existing or happening earlier",
+          "senseId": "prior-adj"
+        },
+        {
+          "english": "the concern treated as most important",
+          "senseId": "priority-n"
+        }
+      ]
+    }
+  ]
+}
