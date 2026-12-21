@@ -31,15 +31,15 @@ verification:
 
 Italy has its story: an opening, four chapters that group the six content batches
 into short learning stations, and a closing summary for the saved journal page. It waits
-for cross-provider review like the batches.
+for an independent review like the batches.
 
 ## Background
 
 DEC-08 in `docs/decisions.md`: one fixed story; an old English-language travel journal
 leads the learner through the countries; each country has an opening, 3–5 chapters of
 short learning stations, a summary task, a gate test and a saved journal page. Story
-progress never depends on score. DEC-29/DEC-30: content stays hidden until a different
-provider's review passes. S05-T2 defined the story format and `content/countries/england/story.json` is a
+progress never depends on score. DEC-29/DEC-30: content stays hidden until an independent review
+(a separate session, DEC-38) passes. S05-T2 defined the story format and `content/countries/england/story.json` is a
 worked example; S14-T1..T6 wrote batches `it-b01`..`it-b06`
 in `content/countries/italy/batches/` with Hebrew titles in `he/`. Read them to
 build the chapters. `countryPackProblems("italy")` in

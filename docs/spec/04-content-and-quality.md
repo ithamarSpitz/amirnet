@@ -110,7 +110,7 @@ and test items → signing the version manifest → build.
   reviewer is available without payment, that is a blocker, not a proven free service.
 
 > **Amended by DEC-29 (user decision 2026-12-10, `docs/decisions.md`).** Content is written by harness coder agents and
-> checked by the harness's independent reviewer (a different provider from the writer)
+> checked by the harness's independent reviewer (a separate session; provider does not matter, DEC-38)
 > plus the deterministic validators. That replaces qualified human QA; the "no reviewer
 > = blocker" rule above no longer applies.
 - Licence of every list, dictionary, voice and image is stored; no copying official

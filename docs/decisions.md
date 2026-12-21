@@ -80,16 +80,14 @@ Format: decision — one-line rationale. Spec references in brackets.
   written by harness coder agents at build time, one batch of words per task brief, from
   the free licensed lists (NGSL 1.2, NAWL 1.2; licences recorded in the pack manifest).
   Every content task has `review: true`, and the harness's independent reviewer must be
-  a different provider from the writer. That review plus the deterministic validators
+  a separate session from the writer (DEC-38: provider does not matter). That review plus the deterministic validators
   (S01-T10 content validator, sample-pack checks) replaces the spec's "qualified human
   QA", editor-throughput measurement and person-hour budget. The rule "no reliable
   reviewer = blocker" is removed. The in-app "report a problem" flag stays: a flagged
   item is withdrawn without counting as a learning failure. No AI runs in the app: content
   is generated offline and committed as data (DEC-04 holds). — The harness review
-  prefers another provider but falls back to the writer's own provider when no other
-  has quota (agent-harness `harness/routing.py`, review phase), so after every content
-  sprint the run log is checked and any content task reviewed by its own writer's
-  provider is re-reviewed before release. [§4.3, §13, §13.5, App. A]
+  runs in a separate session (DEC-38); no re-review is needed when the reviewer's
+  provider is the writer's. [§4.3, §13, §13.5, App. A]
 - **DEC-30 Word selection and review gating (2026-12-11, operator for the user).** The
   mandatory pool (DEC-07, about 600 entries) is NGSL 1.2 ranks 1501–1950 (450 entries)
   plus about 150 NAWL 1.2 entries, split by rank across the four countries. Switzerland:
@@ -100,12 +98,11 @@ Format: decision — one-line rationale. Spec references in brackets.
   sense ids) or excluded with a reason (too basic or technical for the exam, offensive,
   or a duplicate). Source files and licence (CC BY-SA 4.0): `content/sources/`. Every
   batch and story file carries `review_status`: it is `pending_cross_provider` when
-  written and becomes `passed` only after a different provider's review passes; the app
+  written and becomes `passed` only after an independent review (a separate session, DEC-38) passes; the app
   shows only `passed` content (pending content only with
   `VITE_SHOW_PENDING_CONTENT=true`, for local checks) and falls back to the sample pack
   when none has passed. Audio (DEC-13) and images (DEC-14) come in a later sprint. —
-  Ranks above 1500 match the exam's intermediate-to-advanced level; the review gate
-  enforces DEC-29 when the writer's provider had to review its own work.
+  Ranks above 1500 match the exam's intermediate-to-advanced level.
 
 - **DEC-31 Simulations v1 scope (2026-12-11, operator-approved).** Sprint 7
   builds the six core sections only (23 questions, 39 minutes). Experimental sections
@@ -153,9 +150,8 @@ Format: decision — one-line rationale. Spec references in brackets.
 - **DEC-34 Reviewer independence, amending DEC-29 and DEC-30 (2026-12-15, user decision
   via the operator).** The user's rule is a coder plus a separate viewer; "different
   provider" was the operator's stricter reading. The user's words on the Codex reset
-  credit: "We wont reset codex now. Continue your work". From now on: the reviewer is a
-  different provider whenever one has quota; otherwise the writer's own provider reviews
-  in a separate session (a fresh agent process, never the implementing session or
+  credit: "We wont reset codex now. Continue your work". From now on (amended by
+  DEC-38: provider does not matter): the reviewer works in a separate session (a fresh agent process, never the implementing session or
   attempt resumed). The run guard stops any review that is the implementer's own
   session or attempt. `review_status: passed` may follow either kind of review; the
   field name `pending_cross_provider` stays. Sprint 8 (from S08-T1's Journal fix) and
@@ -205,8 +201,8 @@ Format: decision — one-line rationale. Spec references in brackets.
   its own evidence unit `rule:<ruleId>` (mastery and spaced checks as for senses); it is
   never a pack sense, so the vocabulary gate, dictionary and word counts do not change.
   Rule examples are correct sentences only, so games may reuse them. Each item passes
-  the DEC-32 gate: Codex writes the units and Claude sweeps every item (cross-provider,
-  DEC-34). The gate's grammar condition stays met in this sprint; making it real is a
+  the DEC-32 gate: Codex writes the units and an independent session sweeps every item (DEC-38).
+  The gate's grammar condition stays met in this sprint; making it real is a
   later decision. Run: Codex implements, Claude reviews in a separate session, from
   2026-12-20 11:39 after the Codex re-sweep of the six ch batches; Claude stays under
   the 70% weekly guard until 2026-12-22 00:00.
@@ -246,8 +242,19 @@ Format: decision — one-line rationale. Spec references in brackets.
   and a rewrite each take one of the 10 places; if a set ends first, the next step and
   the remaining gap carry to the next set, also on the next day; an item dropped by 03
   is replaced to keep 10 questions, the longest-waiting word first, never shortening the
-  3-question gap. Run: Codex implements, Claude reviews in a separate session after
-  2026-12-22 00:00 (DEC-34).
+  3-question gap. Run: any provider implements or reviews; the review is always a separate
+  session (DEC-38).
+- **DEC-38 Reviewer independence is per session, not per provider, amending DEC-29,
+  DEC-30 and DEC-34 (2026-12-21, user decision via the operator).** The user's words: "I
+  don't think there is a problem with any agent reviewing its own job. I mean, if it's
+  the same agent, it's a problem, but if it's the same provider, I don't think there is
+  any problem." The "different provider" rule was the operator's reading, not the
+  user's, and is removed everywhere. The reviewer must be a separate session or run (a
+  fresh agent process, never the implementing session or attempt resumed); which
+  provider implements or reviews does not matter, and no provider is preferred, required
+  or blocked for review on that ground. The run guard keeps only the same-session and
+  same-attempt stop. `review_status: passed` follows any such review; the field value
+  `pending_cross_provider` keeps its name for compatibility.
 
 ## Technology
 
@@ -346,8 +353,8 @@ Format: decision — one-line rationale. Spec references in brackets.
 ## Deliberate deviations and risks to report
 
 - **RISK-01** Content QA by harness agents (DEC-29) has no human linguist in the loop.
-  Mitigation: a writer and an independent reviewer (another provider when one has
-  quota, otherwise a separate session of the same provider, DEC-34), the
+  Mitigation: a writer and an independent reviewer (a separate session of any
+  provider, DEC-38), the
   deterministic validators, and the learner's "report a problem" flag, which withdraws an
   item without counting as a learning failure.
 - **RISK-02** 2026-12-26 is very unlikely for a QA-complete four-country route; the

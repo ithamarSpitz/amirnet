@@ -58,7 +58,7 @@ re-count review already in t. The assumptions never permit cutting quality contr
 
 > **Amended by DEC-29 (user decision 2026-12-10, `docs/decisions.md`).** The person-hour budget below is historical.
 > Content is produced as harness batches (a batch of words per brief from NGSL/NAWL),
-> written by coder agents and reviewed by an independent reviewer of another provider;
+> written by coder agents and reviewed by an independent reviewer in a separate session (any provider, DEC-38);
 > capacity is measured in harness runs, not person-hours.
 
 Rounded to the nearest person-hour. The middle column for 1,200 means about 87 work

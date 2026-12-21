@@ -43,7 +43,7 @@ editor-throughput measurement.** Both are central blockers not solved by site co
 alone.
 
 > **Amended by DEC-29 (user decision 2026-12-10, `docs/decisions.md`).** Editor throughput is no longer a blocker;
-> content QA is the harness's independent cross-provider review plus validators. The
+> content QA is the harness's independent review (a separate session, DEC-38) plus validators. The
 > writing-evaluation blocker is unaffected (writing is practice only, DEC-05).
 
 ## A.4 Extra acceptance tests — all NOT RUN in the product
