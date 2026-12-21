@@ -1,0 +1,1665 @@
+{
+  "batchId": "it-b05",
+  "countryId": "italy",
+  "version": 1,
+  "review_status": "pending_cross_provider",
+  "source": {
+    "list": "NGSL 1.2",
+    "ranks": [
+      1816,
+      1837
+    ]
+  },
+  "coverage": [
+    {
+      "rank": 1816,
+      "lemma": "salary",
+      "status": "included",
+      "senseIds": [
+        "salary-n"
+      ]
+    },
+    {
+      "rank": 1817,
+      "lemma": "illustrate",
+      "status": "included",
+      "senseIds": [
+        "illustrate-v"
+      ]
+    },
+    {
+      "rank": 1818,
+      "lemma": "imply",
+      "status": "included",
+      "senseIds": [
+        "imply-v"
+      ]
+    },
+    {
+      "rank": 1819,
+      "lemma": "breakfast",
+      "status": "included",
+      "senseIds": [
+        "breakfast-n"
+      ]
+    },
+    {
+      "rank": 1820,
+      "lemma": "temporary",
+      "status": "included",
+      "senseIds": [
+        "temporary-adj"
+      ]
+    },
+    {
+      "rank": 1821,
+      "lemma": "liberal",
+      "status": "included",
+      "senseIds": [
+        "liberal-adj"
+      ]
+    },
+    {
+      "rank": 1822,
+      "lemma": "lake",
+      "status": "included",
+      "senseIds": [
+        "lake-n"
+      ]
+    },
+    {
+      "rank": 1823,
+      "lemma": "qualify",
+      "status": "included",
+      "senseIds": [
+        "qualify-v",
+        "qualify-v-2"
+      ]
+    },
+    {
+      "rank": 1824,
+      "lemma": "competitive",
+      "status": "included",
+      "senseIds": [
+        "competitive-adj"
+      ]
+    },
+    {
+      "rank": 1825,
+      "lemma": "truly",
+      "status": "included",
+      "senseIds": [
+        "truly-adv"
+      ]
+    },
+    {
+      "rank": 1826,
+      "lemma": "hi",
+      "status": "excluded",
+      "reason": "too_basic"
+    },
+    {
+      "rank": 1827,
+      "lemma": "yellow",
+      "status": "included",
+      "senseIds": [
+        "yellow-adj"
+      ]
+    },
+    {
+      "rank": 1828,
+      "lemma": "habit",
+      "status": "included",
+      "senseIds": [
+        "habit-n"
+      ]
+    },
+    {
+      "rank": 1829,
+      "lemma": "disk",
+      "status": "included",
+      "senseIds": [
+        "disk-n"
+      ]
+    },
+    {
+      "rank": 1830,
+      "lemma": "core",
+      "status": "included",
+      "senseIds": [
+        "core-n"
+      ]
+    },
+    {
+      "rank": 1831,
+      "lemma": "emotional",
+      "status": "included",
+      "senseIds": [
+        "emotional-adj"
+      ]
+    },
+    {
+      "rank": 1832,
+      "lemma": "aircraft",
+      "status": "included",
+      "senseIds": [
+        "aircraft-n"
+      ]
+    },
+    {
+      "rank": 1833,
+      "lemma": "self",
+      "status": "included",
+      "senseIds": [
+        "self-n"
+      ]
+    },
+    {
+      "rank": 1834,
+      "lemma": "metal",
+      "status": "included",
+      "senseIds": [
+        "metal-n"
+      ]
+    },
+    {
+      "rank": 1835,
+      "lemma": "existence",
+      "status": "included",
+      "senseIds": [
+        "existence-n"
+      ]
+    },
+    {
+      "rank": 1836,
+      "lemma": "bone",
+      "status": "included",
+      "senseIds": [
+        "bone-n"
+      ]
+    },
+    {
+      "rank": 1837,
+      "lemma": "panel",
+      "status": "included",
+      "senseIds": [
+        "panel-n",
+        "panel-n-2"
+      ]
+    }
+  ],
+  "senses": [
+    {
+      "id": "salary-n",
+      "lemma": "salary",
+      "pos": "noun",
+      "example": "The museum offered Lucia a modest salary for cataloguing the old maps."
+    },
+    {
+      "id": "illustrate-v",
+      "lemma": "illustrate",
+      "pos": "verb",
+      "example": "A drawing in the journal illustrates how the harbour once looked."
+    },
+    {
+      "id": "imply-v",
+      "lemma": "imply",
+      "pos": "verb",
+      "example": "The faded note seems to imply that another map is hidden near the lake."
+    },
+    {
+      "id": "breakfast-n",
+      "lemma": "breakfast",
+      "pos": "noun",
+      "example": "We ate breakfast at a harbour café before the first train."
+    },
+    {
+      "id": "temporary-adj",
+      "lemma": "temporary",
+      "pos": "adjective",
+      "example": "A temporary footbridge crossed the stream while workers repaired the stone bridge."
+    },
+    {
+      "id": "liberal-adj",
+      "lemma": "liberal",
+      "pos": "adjective",
+      "example": "The liberal professor welcomed interpretations that differed from her own."
+    },
+    {
+      "id": "lake-n",
+      "lemma": "lake",
+      "pos": "noun",
+      "example": "The journal's next clue pointed to a quiet lake below the mountains."
+    },
+    {
+      "id": "qualify-v",
+      "lemma": "qualify",
+      "pos": "verb",
+      "example": "After passing the local history exam, Marco qualified to lead tours of the archive."
+    },
+    {
+      "id": "qualify-v-2",
+      "lemma": "qualify",
+      "pos": "verb",
+      "example": "The historian qualified her claim by noting that part of the record was missing."
+    },
+    {
+      "id": "competitive-adj",
+      "lemma": "competitive",
+      "pos": "adjective",
+      "example": "The village market is competitive, so sellers work hard to offer good prices."
+    },
+    {
+      "id": "truly-adv",
+      "lemma": "truly",
+      "pos": "adverb",
+      "example": "I was truly grateful when a farmer returned my lost journal."
+    },
+    {
+      "id": "yellow-adj",
+      "lemma": "yellow",
+      "pos": "adjective",
+      "example": "A yellow umbrella marked the journal seller's stall in the market."
+    },
+    {
+      "id": "habit-n",
+      "lemma": "habit",
+      "pos": "noun",
+      "example": "Checking the next train before leaving the guesthouse became a useful habit."
+    },
+    {
+      "id": "disk-n",
+      "lemma": "disk",
+      "pos": "noun",
+      "example": "The librarian saved a digital copy of the map on an external disk."
+    },
+    {
+      "id": "core-n",
+      "lemma": "core",
+      "pos": "noun",
+      "example": "At the core of the journal's story was a promise to preserve the maps."
+    },
+    {
+      "id": "emotional-adj",
+      "lemma": "emotional",
+      "pos": "adjective",
+      "example": "The farewell at the station was emotional, and both friends struggled to speak."
+    },
+    {
+      "id": "aircraft-n",
+      "lemma": "aircraft",
+      "pos": "noun",
+      "example": "A small aircraft crossed the sky above the olive groves."
+    },
+    {
+      "id": "self-n",
+      "lemma": "self",
+      "pos": "noun",
+      "example": "Travelling alone gave Lucia time to understand her changing sense of self."
+    },
+    {
+      "id": "metal-n",
+      "lemma": "metal",
+      "pos": "noun",
+      "example": "The old map chest had a heavy metal lock."
+    },
+    {
+      "id": "existence-n",
+      "lemma": "existence",
+      "pos": "noun",
+      "example": "A letter in the archive confirmed the existence of a forgotten ferry route."
+    },
+    {
+      "id": "bone-n",
+      "lemma": "bone",
+      "pos": "noun",
+      "example": "After the fall, an X-ray showed a small crack in a bone in his wrist."
+    },
+    {
+      "id": "panel-n",
+      "lemma": "panel",
+      "pos": "noun",
+      "example": "A panel of three historians examined the journal before it entered the collection."
+    },
+    {
+      "id": "panel-n-2",
+      "lemma": "panel",
+      "pos": "noun",
+      "example": "A carved wooden panel covered the lower part of the library door."
+    }
+  ],
+  "rules": [],
+  "exercises": [
+    {
+      "id": "it-b05-salary-n-1",
+      "version": 1,
+      "familyId": "salary-n-f1",
+      "senseIds": [
+        "salary-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The library pays her a monthly ___. (noun, starts with s: regular pay for work)",
+      "acceptedAnswers": [
+        "salary"
+      ]
+    },
+    {
+      "id": "it-b05-salary-n-2",
+      "version": 1,
+      "familyId": "salary-n-f2",
+      "senseIds": [
+        "salary-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The journal led Lucia to a small university library in the hill town. The library offered her a fixed monthly salary to catalogue its collection of old maps. She accepted the job for the summer.",
+      "prompt": "What did the library offer Lucia?",
+      "options": [
+        "Regular monthly pay for her work",
+        "A refund for her train ticket",
+        "Free ownership of the old maps",
+        "A prize for finding the journal"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 70,
+        "end": 157
+      }
+    },
+    {
+      "id": "it-b05-illustrate-v-1",
+      "version": 1,
+      "familyId": "illustrate-v-f1",
+      "senseIds": [
+        "illustrate-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The guide used a sketch to ___ the route. (verb, starts with i: make an idea clear with an example or picture)",
+      "acceptedAnswers": [
+        "illustrate"
+      ]
+    },
+    {
+      "id": "it-b05-illustrate-v-2",
+      "version": 1,
+      "familyId": "illustrate-v-f2",
+      "senseIds": [
+        "illustrate-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "For visitors, the librarian drew the old canal beside the new road to ___ how the town had changed.",
+      "options": [
+        "illustrate",
+        "measure",
+        "predict",
+        "plan"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b05-imply-v-1",
+      "version": 1,
+      "familyId": "imply-v-f1",
+      "senseIds": [
+        "imply-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The innkeeper's note is polite, but what its words ___ is clear: late guests are not welcome. (verb, 5 letters, starts with i: mean something without saying it directly)",
+      "acceptedAnswers": [
+        "imply"
+      ]
+    },
+    {
+      "id": "it-b05-imply-v-2",
+      "version": 1,
+      "familyId": "imply-v-f2",
+      "senseIds": [
+        "imply-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "At the lake, the air was still warm. The journal never stated that a storm was certain, but its warning about sudden black clouds implied that one might be approaching. Lucia decided to return to the village.",
+      "prompt": "What did the warning about black clouds imply?",
+      "options": [
+        "A storm might be approaching",
+        "The storm had already passed",
+        "The journal had stated that a storm was certain",
+        "The weather would stay warm and clear"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 37,
+        "end": 168
+      }
+    },
+    {
+      "id": "it-b05-breakfast-n-1",
+      "version": 1,
+      "familyId": "breakfast-n-f1",
+      "senseIds": [
+        "breakfast-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "We ate ___ before leaving early in the morning. (noun, starts with b: the first meal of the day)",
+      "acceptedAnswers": [
+        "breakfast"
+      ]
+    },
+    {
+      "id": "it-b05-breakfast-n-2",
+      "version": 1,
+      "familyId": "breakfast-n-f2",
+      "senseIds": [
+        "breakfast-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "As the sun rose over the harbour, Lucia had bread, fruit and coffee for ___ before the first coastal train of the day.",
+      "options": [
+        "breakfast",
+        "lunch",
+        "dinner",
+        "dessert"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b05-temporary-adj-1",
+      "version": 1,
+      "familyId": "temporary-adj-f1",
+      "senseIds": [
+        "temporary-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The market moved to a ___ location for two weeks. (adjective, starts with t: lasting only a limited time)",
+      "acceptedAnswers": [
+        "temporary"
+      ]
+    },
+    {
+      "id": "it-b05-temporary-adj-2",
+      "version": 1,
+      "familyId": "temporary-adj-f2",
+      "senseIds": [
+        "temporary-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Summer rain damaged the old stone bridge outside the village. Workers built a temporary wooden crossing that would remain only until the stone bridge was repaired. The market road stayed open.",
+      "prompt": "What will happen to the wooden crossing?",
+      "options": [
+        "It will be needed only until the stone bridge is repaired",
+        "It will replace the stone bridge permanently",
+        "It will stay for many years, even after the repair",
+        "It will close the market road at once"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 62,
+        "end": 163
+      }
+    },
+    {
+      "id": "it-b05-liberal-adj-1",
+      "version": 1,
+      "familyId": "liberal-adj-f1",
+      "senseIds": [
+        "liberal-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The professor was ___ and welcomed opposing views. (adjective, starts with l: open to different ideas and ways of living)",
+      "acceptedAnswers": [
+        "liberal"
+      ]
+    },
+    {
+      "id": "it-b05-liberal-adj-2",
+      "version": 1,
+      "familyId": "liberal-adj-f2",
+      "senseIds": [
+        "liberal-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Professor Bianchi invited students to challenge her interpretation and listened respectfully. Her approach was ___.",
+      "options": [
+        "liberal",
+        "secretive",
+        "rigid",
+        "careless"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b05-lake-n-1",
+      "version": 1,
+      "familyId": "lake-n-f1",
+      "senseIds": [
+        "lake-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "A wide ___ lay between the village and the mountains. (noun, starts with l: a large area of water surrounded by land)",
+      "acceptedAnswers": [
+        "lake"
+      ]
+    },
+    {
+      "id": "it-b05-lake-n-2",
+      "version": 1,
+      "familyId": "lake-n-f2",
+      "senseIds": [
+        "lake-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The water was surrounded by hills on every side, and none of it flowed to the sea. Lucia rowed slowly across the ___.",
+      "options": [
+        "lake",
+        "river",
+        "harbour",
+        "canal"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b05-qualify-v-1",
+      "version": 1,
+      "familyId": "qualify-v-f1",
+      "senseIds": [
+        "qualify-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Passing the exam will ___ her to guide visitors. (verb, starts with q: make someone eligible by meeting requirements)",
+      "acceptedAnswers": [
+        "qualify"
+      ]
+    },
+    {
+      "id": "it-b05-qualify-v-2",
+      "version": 1,
+      "familyId": "qualify-v-f2",
+      "senseIds": [
+        "qualify-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Marco wanted to lead visitors through the university archive. He completed a course and passed the local history exam, which qualified him to work as an official guide. His first tour began on Monday.",
+      "prompt": "Why was Marco allowed to work as an official guide?",
+      "options": [
+        "He met the requirements by completing the course and passing the exam",
+        "He owned the university archive",
+        "He had found the oldest map in Italy",
+        "He promised to work without a salary"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 62,
+        "end": 168
+      }
+    },
+    {
+      "id": "it-b05-qualify-v-2-1",
+      "version": 1,
+      "familyId": "qualify-v-2-f1",
+      "senseIds": [
+        "qualify-v-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The writer had to ___ his claim by adding an important limitation. (verb, starts with q: make a statement less absolute)",
+      "acceptedAnswers": [
+        "qualify"
+      ]
+    },
+    {
+      "id": "it-b05-qualify-v-2-2",
+      "version": 1,
+      "familyId": "qualify-v-2-f2",
+      "senseIds": [
+        "qualify-v-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The historian first said, “The route was used every day.” She then ___ the claim by adding, “except during winter storms.”",
+      "options": [
+        "qualified",
+        "proved",
+        "exaggerated",
+        "strengthened"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b05-competitive-adj-1",
+      "version": 1,
+      "familyId": "competitive-adj-f1",
+      "senseIds": [
+        "competitive-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Several shops compete for travellers, making the market ___. (adjective, starts with c: involving strong competition)",
+      "acceptedAnswers": [
+        "competitive"
+      ]
+    },
+    {
+      "id": "it-b05-competitive-adj-2",
+      "version": 1,
+      "familyId": "competitive-adj-f2",
+      "senseIds": [
+        "competitive-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Five cafés around the square lowered their prices and improved their menus to attract the same visitors. The local café business was ___.",
+      "options": [
+        "competitive",
+        "relaxed",
+        "traditional",
+        "isolated"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b05-truly-adv-1",
+      "version": 1,
+      "familyId": "truly-adv-f1",
+      "senseIds": [
+        "truly-adv"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "I was ___ thankful for the villager's help. (adverb, starts with t: genuinely or really)",
+      "acceptedAnswers": [
+        "truly"
+      ]
+    },
+    {
+      "id": "it-b05-truly-adv-2",
+      "version": 1,
+      "familyId": "truly-adv-f2",
+      "senseIds": [
+        "truly-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Lucia's thanks were completely sincere: she was ___ grateful to the bookseller who found her lost journal.",
+      "options": [
+        "truly",
+        "slightly",
+        "barely",
+        "partly"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b05-yellow-adj-1",
+      "version": 1,
+      "familyId": "yellow-adj-f1",
+      "senseIds": [
+        "yellow-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "She followed the ___ signs. (adjective, starts with y: having the colour of ripe lemons)",
+      "acceptedAnswers": [
+        "yellow"
+      ]
+    },
+    {
+      "id": "it-b05-yellow-adj-2",
+      "version": 1,
+      "familyId": "yellow-adj-f2",
+      "senseIds": [
+        "yellow-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The journal said to look for a stall under an umbrella the colour of ripe lemons. Which umbrella should Lucia choose?",
+      "options": [
+        "The yellow umbrella",
+        "The blue umbrella",
+        "The black umbrella",
+        "The white umbrella"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b05-habit-n-1",
+      "version": 1,
+      "familyId": "habit-n-f1",
+      "senseIds": [
+        "habit-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Writing in the journal every evening became a ___. (noun, starts with h: something you do regularly, almost without thinking)",
+      "acceptedAnswers": [
+        "habit"
+      ]
+    },
+    {
+      "id": "it-b05-habit-n-2",
+      "version": 1,
+      "familyId": "habit-n-f2",
+      "senseIds": [
+        "habit-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Every morning, Lucia checked the train timetable before breakfast, even when she was not travelling. This repeated behaviour had become a ___.",
+      "options": [
+        "habit",
+        "rarity",
+        "accident",
+        "surprise"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b05-disk-n-1",
+      "version": 1,
+      "familyId": "disk-n-f1",
+      "senseIds": [
+        "disk-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "She copied the scanned maps onto a flat, round ___ and posted it to the archive. (noun, starts with d: a flat, round object that stores computer data)",
+      "acceptedAnswers": [
+        "disc",
+        "disk"
+      ]
+    },
+    {
+      "id": "it-b05-disk-n-2",
+      "version": 1,
+      "familyId": "disk-n-f2",
+      "senseIds": [
+        "disk-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The librarian copied the scanned maps onto a ___ so that the archive could keep a safe backup.",
+      "options": [
+        "disk",
+        "scanner",
+        "cable",
+        "keyboard"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b05-core-n-1",
+      "version": 1,
+      "familyId": "core-n-f1",
+      "senseIds": [
+        "core-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Scientists say the Earth has a hot metal ___ at its middle. (noun, starts with c, four letters: the innermost part)",
+      "acceptedAnswers": [
+        "core"
+      ]
+    },
+    {
+      "id": "it-b05-core-n-2",
+      "version": 1,
+      "familyId": "core-n-f2",
+      "senseIds": [
+        "core-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The final page described many ports, trains and villages. Yet the core of its message was simple: old maps should be preserved so future travellers could learn from them. Lucia copied that sentence into her notebook.",
+      "prompt": "What was the central message of the final page?",
+      "options": [
+        "Old maps should be preserved for future travellers",
+        "Every traveller should avoid slow trains",
+        "Village markets should sell fewer maps",
+        "The journal should remain hidden forever"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 58,
+        "end": 170
+      }
+    },
+    {
+      "id": "it-b05-emotional-adj-1",
+      "version": 1,
+      "familyId": "emotional-adj-f1",
+      "senseIds": [
+        "emotional-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Their goodbye was ___; both were close to tears. (adjective, starts with e: showing strong feelings)",
+      "acceptedAnswers": [
+        "emotional"
+      ]
+    },
+    {
+      "id": "it-b05-emotional-adj-2",
+      "version": 1,
+      "familyId": "emotional-adj-f2",
+      "senseIds": [
+        "emotional-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "At the station, Marco's voice shook and Lucia had tears in her eyes as they said goodbye. This display of strong feeling made the farewell ___.",
+      "options": [
+        "emotional",
+        "formal",
+        "routine",
+        "casual"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b05-aircraft-n-1",
+      "version": 1,
+      "familyId": "aircraft-n-f1",
+      "senseIds": [
+        "aircraft-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The old airfield above the harbour welcomes every kind of ___, from gliders to helicopters. (noun, starts with a: the general word for any flying machine)",
+      "acceptedAnswers": [
+        "aircraft"
+      ]
+    },
+    {
+      "id": "it-b05-aircraft-n-2",
+      "version": 1,
+      "familyId": "aircraft-n-f2",
+      "senseIds": [
+        "aircraft-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "A low sound crossed the olive grove. Lucia looked up and saw a small aircraft with two wings flying toward the coast; its pilot waved as it passed. The sound soon faded.",
+      "prompt": "What did Lucia see above the olive grove?",
+      "options": [
+        "A flying vehicle with a pilot",
+        "A train entering a tunnel",
+        "A boat crossing the lake",
+        "A large bird flying toward the coast"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 37,
+        "end": 147
+      }
+    },
+    {
+      "id": "it-b05-self-n-1",
+      "version": 1,
+      "familyId": "self-n-f1",
+      "senseIds": [
+        "self-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The quiet journey helped her understand her ___. (noun, starts with s: her own identity and character)",
+      "acceptedAnswers": [
+        "self"
+      ]
+    },
+    {
+      "id": "it-b05-self-n-2",
+      "version": 1,
+      "familyId": "self-n-f2",
+      "senseIds": [
+        "self-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Lucia no longer tried to please everyone. Writing in the journal each night, she slowly discovered her true ___: the person she really was.",
+      "options": [
+        "self",
+        "talent",
+        "purpose",
+        "home"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b05-metal-n-1",
+      "version": 1,
+      "familyId": "metal-n-f1",
+      "senseIds": [
+        "metal-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The gate was made of ___. (noun, starts with m: a hard material such as iron)",
+      "acceptedAnswers": [
+        "metal"
+      ]
+    },
+    {
+      "id": "it-b05-metal-n-2",
+      "version": 1,
+      "familyId": "metal-n-f2",
+      "senseIds": [
+        "metal-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The blacksmith repaired the iron gate. Iron is a type of ___.",
+      "options": [
+        "metal",
+        "stone",
+        "wood",
+        "glass"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b05-existence-n-1",
+      "version": 1,
+      "familyId": "existence-n-f1",
+      "senseIds": [
+        "existence-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The document proved the ___ of the old route. (noun, starts with e: the fact that something is real or present)",
+      "acceptedAnswers": [
+        "existence"
+      ]
+    },
+    {
+      "id": "it-b05-existence-n-2",
+      "version": 1,
+      "familyId": "existence-n-f2",
+      "senseIds": [
+        "existence-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Researchers had doubted that the old ferry route was real. A dated ticket showed that the route had operated and proved its ___.",
+      "options": [
+        "existence",
+        "popularity",
+        "profitability",
+        "safety"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b05-bone-n-1",
+      "version": 1,
+      "familyId": "bone-n-f1",
+      "senseIds": [
+        "bone-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The doctor examined a broken ___ in his wrist. (noun, starts with b: a hard part of the skeleton)",
+      "acceptedAnswers": [
+        "bone"
+      ]
+    },
+    {
+      "id": "it-b05-bone-n-2",
+      "version": 1,
+      "familyId": "bone-n-f2",
+      "senseIds": [
+        "bone-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "After Paolo fell, the doctor took an X-ray. The picture showed a crack in a ___ in his wrist.",
+      "options": [
+        "bone",
+        "tendon",
+        "muscle",
+        "vein"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b05-panel-n-1",
+      "version": 1,
+      "familyId": "panel-n-f1",
+      "senseIds": [
+        "panel-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "A ___ of experts evaluated the maps. (noun, starts with p: a group chosen to discuss or judge something)",
+      "acceptedAnswers": [
+        "panel"
+      ]
+    },
+    {
+      "id": "it-b05-panel-n-2",
+      "version": 1,
+      "familyId": "panel-n-f2",
+      "senseIds": [
+        "panel-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The university wanted an independent decision about the maps. A panel of three historians examined the paper, the ink and the travel dates before recommending that the maps enter the collection. The director accepted their recommendation.",
+      "prompt": "Who examined the maps and made the recommendation?",
+      "options": [
+        "A group of three historians",
+        "The university director alone",
+        "A pair of local librarians",
+        "One visiting scientist"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 62,
+        "end": 194
+      }
+    },
+    {
+      "id": "it-b05-panel-n-2-1",
+      "version": 1,
+      "familyId": "panel-n-2-f1",
+      "senseIds": [
+        "panel-n-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "One square ___ of the old library door was cracked, so the carpenter cut a new one to fit inside the carved frame. (noun, starts with p: a flat, framed section set into a door or wall)",
+      "acceptedAnswers": [
+        "panel"
+      ]
+    },
+    {
+      "id": "it-b05-panel-n-2-2",
+      "version": 1,
+      "familyId": "panel-n-2-f2",
+      "senseIds": [
+        "panel-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The carpenter removed a flat wooden section that formed part of the door. What did she remove?",
+      "options": [
+        "A flat wooden panel",
+        "The metal door handle",
+        "A hinge at the door's edge",
+        "The lock beside the keyhole"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b05-salary-n-3",
+      "version": 1,
+      "familyId": "salary-n-f3",
+      "senseIds": [
+        "salary-n",
+        "illustrate-v",
+        "imply-v",
+        "breakfast-n",
+        "temporary-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "regular pay for work",
+          "senseId": "salary-n"
+        },
+        {
+          "english": "to make an idea clear with an example or picture",
+          "senseId": "illustrate-v"
+        },
+        {
+          "english": "to suggest something without saying it directly",
+          "senseId": "imply-v"
+        },
+        {
+          "english": "the first meal of the day",
+          "senseId": "breakfast-n"
+        },
+        {
+          "english": "lasting for only a limited time",
+          "senseId": "temporary-adj"
+        }
+      ]
+    },
+    {
+      "id": "it-b05-liberal-adj-3",
+      "version": 1,
+      "familyId": "liberal-adj-f3",
+      "senseIds": [
+        "liberal-adj",
+        "lake-n",
+        "qualify-v",
+        "qualify-v-2",
+        "competitive-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "open to different ideas and ways of living",
+          "senseId": "liberal-adj"
+        },
+        {
+          "english": "a large area of water surrounded by land",
+          "senseId": "lake-n"
+        },
+        {
+          "english": "to meet the requirements for a role",
+          "senseId": "qualify-v"
+        },
+        {
+          "english": "to make a claim less absolute",
+          "senseId": "qualify-v-2"
+        },
+        {
+          "english": "involving strong competition",
+          "senseId": "competitive-adj"
+        }
+      ]
+    },
+    {
+      "id": "it-b05-truly-adv-3",
+      "version": 1,
+      "familyId": "truly-adv-f3",
+      "senseIds": [
+        "truly-adv",
+        "yellow-adj",
+        "habit-n",
+        "disk-n",
+        "core-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "genuinely or really",
+          "senseId": "truly-adv"
+        },
+        {
+          "english": "having the colour of ripe lemons",
+          "senseId": "yellow-adj"
+        },
+        {
+          "english": "something done regularly",
+          "senseId": "habit-n"
+        },
+        {
+          "english": "a medium or device for storing digital data",
+          "senseId": "disk-n"
+        },
+        {
+          "english": "the central and most important part",
+          "senseId": "core-n"
+        }
+      ]
+    },
+    {
+      "id": "it-b05-emotional-adj-3",
+      "version": 1,
+      "familyId": "emotional-adj-f3",
+      "senseIds": [
+        "emotional-adj",
+        "aircraft-n",
+        "self-n",
+        "metal-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "showing strong feelings",
+          "senseId": "emotional-adj"
+        },
+        {
+          "english": "a vehicle that flies",
+          "senseId": "aircraft-n"
+        },
+        {
+          "english": "a person's own identity and character",
+          "senseId": "self-n"
+        },
+        {
+          "english": "a hard material such as iron",
+          "senseId": "metal-n"
+        }
+      ]
+    },
+    {
+      "id": "it-b05-existence-n-3",
+      "version": 1,
+      "familyId": "existence-n-f3",
+      "senseIds": [
+        "existence-n",
+        "bone-n",
+        "panel-n",
+        "panel-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "the fact that something is real or present",
+          "senseId": "existence-n"
+        },
+        {
+          "english": "a hard part of the skeleton",
+          "senseId": "bone-n"
+        },
+        {
+          "english": "a group chosen to discuss or judge something",
+          "senseId": "panel-n"
+        },
+        {
+          "english": "a flat section forming part of a surface",
+          "senseId": "panel-n-2"
+        }
+      ]
+    }
+  ]
+}
