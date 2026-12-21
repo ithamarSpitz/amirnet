@@ -1,0 +1,344 @@
+{
+  "batchId": "it-b01",
+  "countryId": "italy",
+  "version": 1,
+  "review_status": "pending_cross_provider",
+  "source": { "list": "NGSL 1.2", "ranks": [1726, 1748] },
+  "coverage": [
+    { "rank": 1726, "lemma": "properly", "status": "included", "senseIds": ["properly-adv"] },
+    { "rank": 1727, "lemma": "ancient", "status": "included", "senseIds": ["ancient-adj"] },
+    { "rank": 1728, "lemma": "coast", "status": "included", "senseIds": ["coast-n"] },
+    { "rank": 1729, "lemma": "ill", "status": "included", "senseIds": ["ill-adj"] },
+    { "rank": 1730, "lemma": "kick", "status": "included", "senseIds": ["kick-v"] },
+    { "rank": 1731, "lemma": "closely", "status": "included", "senseIds": ["closely-adv"] },
+    { "rank": 1732, "lemma": "multiple", "status": "included", "senseIds": ["multiple-adj"] },
+    { "rank": 1733, "lemma": "yield", "status": "included", "senseIds": ["yield-v", "yield-v-2"] },
+    { "rank": 1734, "lemma": "via", "status": "included", "senseIds": ["via-prep"] },
+    { "rank": 1735, "lemma": "legislation", "status": "included", "senseIds": ["legislation-n"] },
+    { "rank": 1736, "lemma": "county", "status": "included", "senseIds": ["county-n"] },
+    { "rank": 1737, "lemma": "unlike", "status": "included", "senseIds": ["unlike-prep"] },
+    { "rank": 1738, "lemma": "mobile", "status": "included", "senseIds": ["mobile-adj"] },
+    { "rank": 1739, "lemma": "assistant", "status": "included", "senseIds": ["assistant-n"] },
+    { "rank": 1740, "lemma": "implement", "status": "included", "senseIds": ["implement-v", "implement-n-2"] },
+    { "rank": 1741, "lemma": "chart", "status": "included", "senseIds": ["chart-n"] },
+    { "rank": 1742, "lemma": "attach", "status": "included", "senseIds": ["attach-v"] },
+    { "rank": 1743, "lemma": "hell", "status": "included", "senseIds": ["hell-n"] },
+    { "rank": 1744, "lemma": "everywhere", "status": "included", "senseIds": ["everywhere-adv"] },
+    { "rank": 1745, "lemma": "advise", "status": "included", "senseIds": ["advise-v"] },
+    { "rank": 1746, "lemma": "household", "status": "included", "senseIds": ["household-n"] },
+    { "rank": 1747, "lemma": "acknowledge", "status": "included", "senseIds": ["acknowledge-v"] },
+    { "rank": 1748, "lemma": "reward", "status": "included", "senseIds": ["reward-n"] }
+  ],
+  "senses": [
+    { "id": "properly-adv", "lemma": "properly", "pos": "adverb", "example": "The harbour clock had stopped, so it did not show the time properly." },
+    { "id": "ancient-adj", "lemma": "ancient", "pos": "adjective", "example": "The journal described an ancient road above the Italian coast." },
+    { "id": "coast-n", "lemma": "coast", "pos": "noun", "example": "Our slow train followed the coast beside the blue sea." },
+    { "id": "ill-adj", "lemma": "ill", "pos": "adjective", "example": "Paolo felt ill after the rough boat journey." },
+    { "id": "kick-v", "lemma": "kick", "pos": "verb", "example": "A child accidentally kicked a ball under the market stall." },
+    { "id": "closely-adv", "lemma": "closely", "pos": "adverb", "example": "Mira looked closely at the faded marks on the old map." },
+    { "id": "multiple-adj", "lemma": "multiple", "pos": "adjective", "example": "Multiple paths led from the hill town to the lake." },
+    { "id": "yield-v", "lemma": "yield", "pos": "verb", "example": "These olive trees yield plenty of fruit each autumn." },
+    { "id": "yield-v-2", "lemma": "yield", "pos": "verb", "example": "Drivers must yield to people crossing the narrow village street." },
+    { "id": "via-prep", "lemma": "via", "pos": "preposition", "example": "We reached the lake via a small town in the hills." },
+    { "id": "legislation-n", "lemma": "legislation", "pos": "noun", "example": "New legislation protects the ancient buildings near the university." },
+    { "id": "county-n", "lemma": "county", "pos": "noun", "example": "The English journal compared the Italian province with a county at home." },
+    { "id": "unlike-prep", "lemma": "unlike", "pos": "preposition", "example": "Unlike the busy harbour, the hill village was quiet at noon." },
+    { "id": "mobile-adj", "lemma": "mobile", "pos": "adjective", "example": "The library uses a mobile shelf that can be moved across the room." },
+    { "id": "assistant-n", "lemma": "assistant", "pos": "noun", "example": "The librarian's assistant brought us a box of old maps." },
+    { "id": "implement-v", "lemma": "implement", "pos": "verb", "example": "The town will implement a plan to protect the lake from waste." },
+    { "id": "implement-n-2", "lemma": "implement", "pos": "noun", "example": "The farmer used a long wooden implement to gather olives." },
+    { "id": "chart-n", "lemma": "chart", "pos": "noun", "example": "A weather chart in the journal showed storms moving across the lake." },
+    { "id": "attach-v", "lemma": "attach", "pos": "verb", "example": "Mira used a clip to attach the train ticket to her journal page." },
+    { "id": "hell-n", "lemma": "hell", "pos": "noun", "example": "The traveller called the stormy night at sea hell." },
+    { "id": "everywhere-adv", "lemma": "everywhere", "pos": "adverb", "example": "After the summer storm, wet leaves lay everywhere in the square." },
+    { "id": "advise-v", "lemma": "advise", "pos": "verb", "example": "The station worker advised us to take the earlier coastal train." },
+    { "id": "household-n", "lemma": "household", "pos": "noun", "example": "Every household in the village brought food to the evening market." },
+    { "id": "acknowledge-v", "lemma": "acknowledge", "pos": "verb", "example": "The curator acknowledged that one date on the map was wrong." },
+    { "id": "reward-n", "lemma": "reward", "pos": "noun", "example": "A view of the lake was our reward for climbing the steep path." }
+  ],
+  "rules": [],
+  "exercises": [
+    {
+      "id": "it-b01-properly-adv-1", "version": 1, "familyId": "properly-adv-f1", "senseIds": ["properly-adv"], "evidenceType": "recall", "skill": "vocabulary", "template": "word_factory",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "typed",
+      "prompt": "The station clock is working ___ now; it shows the correct time. (adverb, starts with p: in the correct way)", "acceptedAnswers": ["properly"]
+    },
+    {
+      "id": "it-b01-properly-adv-2", "version": 1, "familyId": "properly-adv-f2", "senseIds": ["properly-adv"], "evidenceType": "comprehension", "skill": "vocabulary", "template": "cafe",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "choice", "passage": null,
+      "prompt": "The ticket machine is working properly. What does this mean?", "options": ["It works in the correct way.", "It works only at night.", "It works more loudly than before.", "It works without electricity."], "correctIndex": 0, "evidence": null
+    },
+    {
+      "id": "it-b01-ancient-adj-1", "version": 1, "familyId": "ancient-adj-f1", "senseIds": ["ancient-adj"], "evidenceType": "recall", "skill": "vocabulary", "template": "word_factory",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "typed",
+      "prompt": "The town gate is ___; it was built nearly two thousand years ago. (adjective, starts with a: extremely old)", "acceptedAnswers": ["ancient"]
+    },
+    {
+      "id": "it-b01-ancient-adj-2", "version": 1, "familyId": "ancient-adj-f2", "senseIds": ["ancient-adj"], "evidenceType": "comprehension", "skill": "reading", "template": "archive",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "choice",
+      "passage": "The journal mentions a stone bridge built by the Romans. Although it has been repaired, its oldest parts have stood for almost two thousand years.",
+      "prompt": "Why can the bridge be called ancient?", "options": ["It is extremely old.", "It is closed to travellers.", "It was built last summer.", "It is the longest bridge in Italy."], "correctIndex": 0, "evidence": { "start": 0, "end": 146 }
+    },
+    {
+      "id": "it-b01-coast-n-1", "version": 1, "familyId": "coast-n-f1", "senseIds": ["coast-n"], "evidenceType": "recall", "skill": "vocabulary", "template": "word_factory",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "typed",
+      "prompt": "From the train we saw the ___ beside the blue sea. (noun, starts with c: land beside the sea)", "acceptedAnswers": ["coast"]
+    },
+    {
+      "id": "it-b01-coast-n-2", "version": 1, "familyId": "coast-n-f2", "senseIds": ["coast-n"], "evidenceType": "comprehension", "skill": "reading", "template": "archive",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "choice",
+      "passage": "For an hour, the railway ran between steep hills and the sea. Through the window, Mira watched waves break against the land below.",
+      "prompt": "Where was the train travelling?", "options": ["Along the coast", "Across a desert", "Beside a large lake", "Through a valley far from the sea"], "correctIndex": 0, "evidence": { "start": 0, "end": 130 }
+    },
+    {
+      "id": "it-b01-ill-adj-1", "version": 1, "familyId": "ill-adj-f1", "senseIds": ["ill-adj"], "evidenceType": "recall", "skill": "vocabulary", "template": "word_factory",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "typed",
+      "prompt": "Luca felt ___ and stayed in his room. (adjective, starts with i: sick)", "acceptedAnswers": ["ill"]
+    },
+    {
+      "id": "it-b01-ill-adj-2", "version": 1, "familyId": "ill-adj-f2", "senseIds": ["ill-adj"], "evidenceType": "comprehension", "skill": "vocabulary", "template": "cafe",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "choice", "passage": null,
+      "prompt": "Giulia is too ill to visit the market. What does ill mean here?", "options": ["Sick", "Busy", "Late", "Nervous"], "correctIndex": 0, "evidence": null
+    },
+    {
+      "id": "it-b01-kick-v-1", "version": 1, "familyId": "kick-v-f1", "senseIds": ["kick-v"], "evidenceType": "recall", "skill": "vocabulary", "template": "word_factory",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "typed",
+      "prompt": "Use your foot to ___ the ball back across the square. (verb, starts with k: hit with the foot)", "acceptedAnswers": ["kick"]
+    },
+    {
+      "id": "it-b01-kick-v-2", "version": 1, "familyId": "kick-v-f2", "senseIds": ["kick-v"], "evidenceType": "comprehension", "skill": "vocabulary", "template": "cafe",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "choice", "passage": null,
+      "prompt": "Which action is a kick?", "options": ["Hitting a ball with your foot", "Catching a ball with both hands", "Rolling a ball down a hill", "Throwing a ball over a wall"], "correctIndex": 0, "evidence": null
+    },
+    {
+      "id": "it-b01-closely-adv-1", "version": 1, "familyId": "closely-adv-f1", "senseIds": ["closely-adv"], "evidenceType": "recall", "skill": "vocabulary", "template": "word_factory",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "typed",
+      "prompt": "Examine the tiny writing ___. (adverb formed from close, starts with c: with great attention to detail)", "acceptedAnswers": ["closely"]
+    },
+    {
+      "id": "it-b01-closely-adv-2", "version": 1, "familyId": "closely-adv-f2", "senseIds": ["closely-adv"], "evidenceType": "comprehension", "skill": "vocabulary", "template": "cafe",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "choice", "passage": null,
+      "prompt": "The librarian studied the map closely. What does closely mean here?", "options": ["With careful attention", "Without noticing the details", "In a quick, careless way", "Only by reading its title"], "correctIndex": 0, "evidence": null
+    },
+    {
+      "id": "it-b01-multiple-adj-1", "version": 1, "familyId": "multiple-adj-f1", "senseIds": ["multiple-adj"], "evidenceType": "recall", "skill": "vocabulary", "template": "word_factory",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "typed",
+      "prompt": "The market has ___ entrances. (adjective, starts with m and ends with -ple: more than one)", "acceptedAnswers": ["multiple"]
+    },
+    {
+      "id": "it-b01-multiple-adj-2", "version": 1, "familyId": "multiple-adj-f2", "senseIds": ["multiple-adj"], "evidenceType": "comprehension", "skill": "vocabulary", "template": "cafe",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "choice", "passage": null,
+      "prompt": "The village has multiple wells. What does multiple mean?", "options": ["More than one", "No longer in use", "Hidden underground", "Owned by one family"], "correctIndex": 0, "evidence": null
+    },
+    {
+      "id": "it-b01-yield-v-1", "version": 1, "familyId": "yield-v-f1", "senseIds": ["yield-v"], "evidenceType": "recall", "skill": "vocabulary", "template": "word_factory",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "typed",
+      "prompt": "Healthy olive trees ___ more fruit after a wet spring. (verb, starts with y: produce)", "acceptedAnswers": ["yield"]
+    },
+    {
+      "id": "it-b01-yield-v-2", "version": 1, "familyId": "yield-v-f2", "senseIds": ["yield-v"], "evidenceType": "comprehension", "skill": "vocabulary", "template": "cafe",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "choice", "passage": null,
+      "prompt": "A farm near the village yields five tonnes of tomatoes each summer. What does yields mean here?", "options": ["Produces", "Purchases", "Stores", "Exports"], "correctIndex": 0, "evidence": null
+    },
+    {
+      "id": "it-b01-yield-v-2-1", "version": 1, "familyId": "yield-v-2-f1", "senseIds": ["yield-v-2"], "evidenceType": "recall", "skill": "vocabulary", "template": "word_factory",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "typed",
+      "prompt": "At this sign, drivers must ___. (verb, starts with y: let other road users go first)", "acceptedAnswers": ["yield"]
+    },
+    {
+      "id": "it-b01-yield-v-2-2", "version": 1, "familyId": "yield-v-2-f2", "senseIds": ["yield-v-2"], "evidenceType": "comprehension", "skill": "vocabulary", "template": "cafe",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "choice", "passage": null,
+      "prompt": "A cyclist yields to a bus at the junction. What does the cyclist do?", "options": ["Lets the bus go first", "Races the bus through the junction", "Makes the bus stop and wait", "Follows the bus along its route"], "correctIndex": 0, "evidence": null
+    },
+    {
+      "id": "it-b01-via-prep-1", "version": 1, "familyId": "via-prep-f1", "senseIds": ["via-prep"], "evidenceType": "recall", "skill": "vocabulary", "template": "word_factory",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "typed",
+      "prompt": "We travelled to the lake ___ Parma. (preposition, starts with v: by way of that city)", "acceptedAnswers": ["via"]
+    },
+    {
+      "id": "it-b01-via-prep-2", "version": 1, "familyId": "via-prep-f2", "senseIds": ["via-prep"], "evidenceType": "comprehension", "skill": "vocabulary", "template": "cafe",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "choice", "passage": null,
+      "prompt": "We returned to the harbour via the market. Which route did we take?", "options": ["We passed through the market on the way.", "We took a direct road that bypassed the market.", "We passed through the station instead of the market.", "We turned back at the market without reaching the harbour."], "correctIndex": 0, "evidence": null
+    },
+    {
+      "id": "it-b01-legislation-n-1", "version": 1, "familyId": "legislation-n-f1", "senseIds": ["legislation-n"], "evidenceType": "recall", "skill": "vocabulary", "template": "word_factory",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "typed",
+      "prompt": "Parliament passed new ___ to protect historic buildings. (uncountable noun, starts with l and ends with -tion: a body of laws made by a governing authority)", "acceptedAnswers": ["legislation"]
+    },
+    {
+      "id": "it-b01-legislation-n-2", "version": 1, "familyId": "legislation-n-f2", "senseIds": ["legislation-n"], "evidenceType": "comprehension", "skill": "reading", "template": "archive",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "choice",
+      "passage": "Builders once replaced old village houses without permission. A law passed in 1998 now requires official approval before any historic outer wall is changed.",
+      "prompt": "What did the legislation do?", "options": ["It introduced a legal approval requirement.", "It paid builders to replace every old house.", "It turned private houses into libraries.", "It removed official control of building work."], "correctIndex": 0, "evidence": { "start": 0, "end": 156 }
+    },
+    {
+      "id": "it-b01-county-n-1", "version": 1, "familyId": "county-n-f1", "senseIds": ["county-n"], "evidenceType": "recall", "skill": "vocabulary", "template": "word_factory",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "typed",
+      "prompt": "The English journal calls the region a ___. (noun, starts with c: an administrative area containing several towns)", "acceptedAnswers": ["county"]
+    },
+    {
+      "id": "it-b01-county-n-2", "version": 1, "familyId": "county-n-f2", "senseIds": ["county-n"], "evidenceType": "comprehension", "skill": "reading", "template": "archive",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "choice",
+      "passage": "The journal's English map groups twelve towns under one local council. The shaded boundary around those towns marks the county.",
+      "prompt": "What is the county on this map?", "options": ["An administrative area containing the twelve towns", "A road joining all twelve town centres", "A single building used by the council", "A lake shared by the twelve towns"], "correctIndex": 0, "evidence": { "start": 0, "end": 127 }
+    },
+    {
+      "id": "it-b01-unlike-prep-1", "version": 1, "familyId": "unlike-prep-f1", "senseIds": ["unlike-prep"], "evidenceType": "recall", "skill": "vocabulary", "template": "word_factory",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "typed",
+      "prompt": "___ the crowded coast, the hill village was quiet. (preposition, starts with u: different from)", "acceptedAnswers": ["unlike"]
+    },
+    {
+      "id": "it-b01-unlike-prep-2", "version": 1, "familyId": "unlike-prep-f2", "senseIds": ["unlike-prep"], "evidenceType": "comprehension", "skill": "vocabulary", "template": "cafe",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "choice", "passage": null,
+      "prompt": "Unlike the old map, the new map shows the railway. What does unlike signal?", "options": ["A difference between the maps", "The exact age of both maps", "The place where both maps were printed", "A similarity between the maps"], "correctIndex": 0, "evidence": null
+    },
+    {
+      "id": "it-b01-mobile-adj-1", "version": 1, "familyId": "mobile-adj-f1", "senseIds": ["mobile-adj"], "evidenceType": "recall", "skill": "vocabulary", "template": "word_factory",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "typed",
+      "prompt": "The hill town has no bank of its own, but a ___ bank in a small van parks in the square every Friday. (adjective, starts with m: travelling from place to place, as in a ___ phone)", "acceptedAnswers": ["mobile"]
+    },
+    {
+      "id": "it-b01-mobile-adj-2", "version": 1, "familyId": "mobile-adj-f2", "senseIds": ["mobile-adj"], "evidenceType": "comprehension", "skill": "vocabulary", "template": "cafe",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "choice", "passage": null,
+      "prompt": "The library runs a mobile book service, taking shelves of books to a different village each week. What makes the service mobile?", "options": ["It travels between villages.", "It operates from one permanent room.", "It serves villages only by mail.", "It asks readers to travel to the main library."], "correctIndex": 0, "evidence": null
+    },
+    {
+      "id": "it-b01-assistant-n-1", "version": 1, "familyId": "assistant-n-f1", "senseIds": ["assistant-n"], "evidenceType": "recall", "skill": "vocabulary", "template": "word_factory",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "typed",
+      "prompt": "The librarian's ___ found the missing chart. (noun formed from assist, starts with a: a person who helps with work)", "acceptedAnswers": ["assistant"]
+    },
+    {
+      "id": "it-b01-assistant-n-2", "version": 1, "familyId": "assistant-n-f2", "senseIds": ["assistant-n"], "evidenceType": "comprehension", "skill": "vocabulary", "template": "cafe",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "choice", "passage": null,
+      "prompt": "What is an assistant?", "options": ["A person who helps someone with their work", "A person who is in charge of a team", "A customer who buys an object", "A person who owns the business"], "correctIndex": 0, "evidence": null
+    },
+    {
+      "id": "it-b01-implement-v-1", "version": 1, "familyId": "implement-v-f1", "senseIds": ["implement-v"], "evidenceType": "recall", "skill": "vocabulary", "template": "word_factory",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "typed",
+      "prompt": "Next month the council will ___ its new recycling plan. (verb, starts with i and ends with -ment: put into action)", "acceptedAnswers": ["implement"]
+    },
+    {
+      "id": "it-b01-implement-v-2", "version": 1, "familyId": "implement-v-f2", "senseIds": ["implement-v"], "evidenceType": "comprehension", "skill": "vocabulary", "template": "cafe",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "choice", "passage": null,
+      "prompt": "The town will implement the lake protection plan. What will it do?", "options": ["Put the plan into action", "Translate the plan into English", "Hide the plan from residents", "Compare the plan with an old map"], "correctIndex": 0, "evidence": null
+    },
+    {
+      "id": "it-b01-implement-n-2-1", "version": 1, "familyId": "implement-n-2-f1", "senseIds": ["implement-n-2"], "evidenceType": "recall", "skill": "vocabulary", "template": "word_factory",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "typed",
+      "prompt": "The farmer used a wooden ___ to gather olives. (noun, starts with i: a tool used for a task)", "acceptedAnswers": ["implement"]
+    },
+    {
+      "id": "it-b01-implement-n-2-2", "version": 1, "familyId": "implement-n-2-f2", "senseIds": ["implement-n-2"], "evidenceType": "comprehension", "skill": "vocabulary", "template": "cafe",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "choice", "passage": null,
+      "prompt": "Before work began, the farmer picked up the implement beside the olive baskets and used it to pull olives from the branches. What did implement mean here?", "options": ["A tool used for the job", "A worker hired for the job", "A schedule for the job", "The crop produced by the job"], "correctIndex": 0, "evidence": null
+    },
+    {
+      "id": "it-b01-chart-n-1", "version": 1, "familyId": "chart-n-f1", "senseIds": ["chart-n"], "evidenceType": "recall", "skill": "vocabulary", "template": "word_factory",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "typed",
+      "prompt": "The weather ___ showed rainfall for each month. (noun, starts with c: a diagram that presents data)", "acceptedAnswers": ["chart"]
+    },
+    {
+      "id": "it-b01-chart-n-2", "version": 1, "familyId": "chart-n-f2", "senseIds": ["chart-n"], "evidenceType": "comprehension", "skill": "vocabulary", "template": "cafe",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "choice", "passage": null,
+      "prompt": "Which item is a chart?", "options": ["A diagram comparing rainfall in different months", "A paragraph describing one rainy afternoon", "A ticket for a boat across the lake", "A wooden tool for collecting olives"], "correctIndex": 0, "evidence": null
+    },
+    {
+      "id": "it-b01-attach-v-1", "version": 1, "familyId": "attach-v-f1", "senseIds": ["attach-v"], "evidenceType": "recall", "skill": "vocabulary", "template": "word_factory",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "typed",
+      "prompt": "Use this pin to ___ the note to the map. (verb, starts with a: fasten one thing to another)", "acceptedAnswers": ["attach"]
+    },
+    {
+      "id": "it-b01-attach-v-2", "version": 1, "familyId": "attach-v-f2", "senseIds": ["attach-v"], "evidenceType": "comprehension", "skill": "vocabulary", "template": "cafe",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "choice", "passage": null,
+      "prompt": "Mira attached the ticket to her journal page. What did she do?", "options": ["Fastened the ticket to the page", "Copied every word from the ticket", "Placed the ticket loosely between the pages", "Tore the ticket into small pieces"], "correctIndex": 0, "evidence": null
+    },
+    {
+      "id": "it-b01-hell-n-1", "version": 1, "familyId": "hell-n-f1", "senseIds": ["hell-n"], "evidenceType": "recall", "skill": "vocabulary", "template": "word_factory",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "typed",
+      "prompt": "The journal called the violent night at sea ___. (noun, starts with h: an extremely unpleasant experience)", "acceptedAnswers": ["hell"]
+    },
+    {
+      "id": "it-b01-hell-n-2", "version": 1, "familyId": "hell-n-f2", "senseIds": ["hell-n"], "evidenceType": "comprehension", "skill": "vocabulary", "template": "cafe",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "choice", "passage": null,
+      "prompt": "After hours of thunder, flooding, and fear, the traveller said, ‘That night was hell.’ What did the traveller mean?", "options": ["The night was an extremely unpleasant experience.", "The night was uncomfortable but mostly manageable.", "The night was exciting rather than frightening.", "The night became peaceful as soon as the rain began."], "correctIndex": 0, "evidence": null
+    },
+    {
+      "id": "it-b01-everywhere-adv-1", "version": 1, "familyId": "everywhere-adv-f1", "senseIds": ["everywhere-adv"], "evidenceType": "recall", "skill": "vocabulary", "template": "word_factory",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "typed",
+      "prompt": "After the storm, wet leaves lay ___ in the square. (adverb, starts with e: in every place)", "acceptedAnswers": ["everywhere"]
+    },
+    {
+      "id": "it-b01-everywhere-adv-2", "version": 1, "familyId": "everywhere-adv-f2", "senseIds": ["everywhere-adv"], "evidenceType": "comprehension", "skill": "vocabulary", "template": "cafe",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "choice", "passage": null,
+      "prompt": "After the wind, leaves were everywhere in the courtyard. Where were they?", "options": ["In all parts of the courtyard", "In one pile beside the gate", "Across only the eastern half", "Along a narrow path through the centre"], "correctIndex": 0, "evidence": null
+    },
+    {
+      "id": "it-b01-advise-v-1", "version": 1, "familyId": "advise-v-f1", "senseIds": ["advise-v"], "evidenceType": "recall", "skill": "vocabulary", "template": "word_factory",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "typed",
+      "prompt": "I would ___ you to carry water on the hill path. (verb, starts with a: recommend what someone should do)", "acceptedAnswers": ["advise"]
+    },
+    {
+      "id": "it-b01-advise-v-2", "version": 1, "familyId": "advise-v-f2", "senseIds": ["advise-v"], "evidenceType": "comprehension", "skill": "vocabulary", "template": "cafe",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "choice", "passage": null,
+      "prompt": "The guide advised us to leave before the storm. What did the guide do?", "options": ["Recommended that we leave early", "Ordered us to stay outdoors", "Promised that no storm would come", "Asked us where the storm began"], "correctIndex": 0, "evidence": null
+    },
+    {
+      "id": "it-b01-household-n-1", "version": 1, "familyId": "household-n-f1", "senseIds": ["household-n"], "evidenceType": "recall", "skill": "vocabulary", "template": "word_factory",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "typed",
+      "prompt": "Every ___ received a market notice. (collective noun, starts with h and ends with -hold: all the people living together in one home)", "acceptedAnswers": ["household"]
+    },
+    {
+      "id": "it-b01-household-n-2", "version": 1, "familyId": "household-n-f2", "senseIds": ["household-n"], "evidenceType": "comprehension", "skill": "reading", "template": "archive",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "choice",
+      "passage": "Four people share the yellow house: two parents, their daughter, and her grandfather. The market survey counts them together as one household.",
+      "prompt": "What does one household refer to here?", "options": ["All four people who live in the house", "Only the two parents", "Everyone who visits the market", "All the houses on the street"], "correctIndex": 0, "evidence": { "start": 0, "end": 142 }
+    },
+    {
+      "id": "it-b01-acknowledge-v-1", "version": 1, "familyId": "acknowledge-v-f1", "senseIds": ["acknowledge-v"], "evidenceType": "recall", "skill": "vocabulary", "template": "word_factory",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "typed",
+      "prompt": "The writer had to ___ that the map contained an error. (verb, starts with a and ends with -ledge: recognize as true)", "acceptedAnswers": ["acknowledge"]
+    },
+    {
+      "id": "it-b01-acknowledge-v-2", "version": 1, "familyId": "acknowledge-v-f2", "senseIds": ["acknowledge-v"], "evidenceType": "comprehension", "skill": "reading", "template": "archive",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "choice",
+      "passage": "The curator first defended the date printed beside the map. After checking the archive, she acknowledged that the correct date was ten years earlier.",
+      "prompt": "What did the curator acknowledge?", "options": ["The printed date was wrong.", "The map belonged in another library.", "The archive had closed ten years earlier.", "The map had never been checked."], "correctIndex": 0, "evidence": { "start": 0, "end": 149 }
+    },
+    {
+      "id": "it-b01-reward-n-1", "version": 1, "familyId": "reward-n-f1", "senseIds": ["reward-n"], "evidenceType": "recall", "skill": "vocabulary", "template": "word_factory",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "typed",
+      "prompt": "The lake view was our ___ after the difficult climb. (noun, starts with r: something pleasant received for an effort)", "acceptedAnswers": ["reward"]
+    },
+    {
+      "id": "it-b01-reward-n-2", "version": 1, "familyId": "reward-n-f2", "senseIds": ["reward-n"], "evidenceType": "comprehension", "skill": "reading", "template": "archive",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "choice",
+      "passage": "A farmer lost his journal near the olive grove. He offered fifty euros to anyone who found it and brought it back.",
+      "prompt": "What was the reward?", "options": ["Fifty euros for returning the journal", "A map showing where the journal was lost", "Permission to pick olives in the grove", "A written description of the journal"], "correctIndex": 0, "evidence": { "start": 0, "end": 114 }
+    },
+    {
+      "id": "it-b01-properly-adv-3", "version": 1, "familyId": "properly-adv-f3", "senseIds": ["properly-adv", "ancient-adj", "coast-n", "ill-adj", "kick-v"], "evidenceType": "comprehension", "skill": "vocabulary", "template": "suitcase",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "match",
+      "pairs": [{ "english": "in the correct way", "senseId": "properly-adv" }, { "english": "extremely old", "senseId": "ancient-adj" }, { "english": "land beside the sea", "senseId": "coast-n" }, { "english": "sick or unwell", "senseId": "ill-adj" }, { "english": "to hit with the foot", "senseId": "kick-v" }]
+    },
+    {
+      "id": "it-b01-closely-adv-3", "version": 1, "familyId": "closely-adv-f3", "senseIds": ["closely-adv", "multiple-adj", "yield-v", "yield-v-2", "via-prep"], "evidenceType": "comprehension", "skill": "vocabulary", "template": "suitcase",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "match",
+      "pairs": [{ "english": "with careful attention", "senseId": "closely-adv" }, { "english": "more than one", "senseId": "multiple-adj" }, { "english": "to produce a result or crop", "senseId": "yield-v" }, { "english": "to let another road user go first", "senseId": "yield-v-2" }, { "english": "by way of a place", "senseId": "via-prep" }]
+    },
+    {
+      "id": "it-b01-legislation-n-3", "version": 1, "familyId": "legislation-n-f3", "senseIds": ["legislation-n", "county-n", "unlike-prep", "mobile-adj", "assistant-n"], "evidenceType": "comprehension", "skill": "vocabulary", "template": "suitcase",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "match",
+      "pairs": [{ "english": "laws made by a governing body", "senseId": "legislation-n" }, { "english": "an administrative area containing towns", "senseId": "county-n" }, { "english": "different from", "senseId": "unlike-prep" }, { "english": "able to be moved", "senseId": "mobile-adj" }, { "english": "a person who helps with work", "senseId": "assistant-n" }]
+    },
+    {
+      "id": "it-b01-implement-v-3", "version": 1, "familyId": "implement-v-f3", "senseIds": ["implement-v", "implement-n-2", "chart-n", "attach-v", "hell-n"], "evidenceType": "comprehension", "skill": "vocabulary", "template": "suitcase",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "match",
+      "pairs": [{ "english": "to put a plan into action", "senseId": "implement-v" }, { "english": "a tool used for a task", "senseId": "implement-n-2" }, { "english": "a diagram that presents information", "senseId": "chart-n" }, { "english": "to fasten one thing to another", "senseId": "attach-v" }, { "english": "an extremely unpleasant experience", "senseId": "hell-n" }]
+    },
+    {
+      "id": "it-b01-everywhere-adv-3", "version": 1, "familyId": "everywhere-adv-f3", "senseIds": ["everywhere-adv", "advise-v", "household-n", "acknowledge-v", "reward-n"], "evidenceType": "comprehension", "skill": "vocabulary", "template": "suitcase",
+      "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "match",
+      "pairs": [{ "english": "in every place", "senseId": "everywhere-adv" }, { "english": "to recommend what someone should do", "senseId": "advise-v" }, { "english": "people living together in one home", "senseId": "household-n" }, { "english": "to accept that something is true", "senseId": "acknowledge-v" }, { "english": "something valuable received for an effort", "senseId": "reward-n" }]
+    }
+  ]
+}
