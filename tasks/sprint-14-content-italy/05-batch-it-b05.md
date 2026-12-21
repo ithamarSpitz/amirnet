@@ -84,7 +84,7 @@ Entries in this batch (rank lemma): 1816 salary, 1817 illustrate, 1818 imply, 18
 ## Acceptance criteria
 
 1. Both files exist and parse; `review_status` is `pending_cross_provider`.
-2. `coverage` lists every rank 1636–1658 exactly once with the CSV lemma.
+2. `coverage` lists every rank 1816–1837 exactly once with the CSV lemma.
 3. `countryPackProblems("italy")` returns no problem (its test passes).
 4. Every included sense has 3+ families, a typed recall and a choice comprehension.
 5. The English batch file contains no Hebrew characters; `npm run check:hebrew` passes.
