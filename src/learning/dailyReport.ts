@@ -35,6 +35,8 @@ export function parseSlot(planId: string, slot: string): ParsedSlot | null {
   if (task.startsWith("game:")) return { task, kind: "game", round: 0 };
   if (task === "assess") return { task, kind: "assessment", round: 0 };
   if (task.startsWith("recall:")) return { task, kind: "recall", round: 0 };
+  // Practice-set items that are not a planned slot (helper, rewrite, filler, replacement).
+  if (task === "set") return { task, kind: "practice", round: 0 };
   const m = /^practice(\d+)$/.exec(task);
   if (m) return { task, kind: "practice", round: Number(m[1]) };
   return { task, kind: "task", round: 0 };

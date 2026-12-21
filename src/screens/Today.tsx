@@ -6,7 +6,8 @@ import {
 } from "../data/learningStore.ts";
 import { planCurrent, type Playable, type SenseOf, type ShowsWord } from "../learning/planToday.ts";
 import type { LemmaOf } from "../learning/spellingPractice.ts";
-import { sensesShownBy } from "../learning/taskExercises.ts";
+import { isSetTask, sensesShownBy } from "../learning/taskExercises.ts";
+import { PRACTICE_SET_SIZE } from "../learning/practiceSet.ts";
 import { loadCountryPack } from "../content/countryPack.ts";
 import { ROUTE } from "../content/route.ts";
 import { loadSamplePack, type SamplePack } from "../content/samplePack.ts";
@@ -103,7 +104,7 @@ export function contentShows(): ShowsWord {
 
 type Load =
   | { status: "loading" }
-  | { status: "ready"; plan: StoredPlan }
+  | { status: "ready"; plan: StoredPlan; answered: number }
   | { status: "error"; offline: boolean };
 
 export function Today({ store, countryId, senseIds, playable, shows, fatigue, onFatigue }: Props) {
@@ -124,9 +125,18 @@ export function Today({ store, countryId, senseIds, playable, shows, fatigue, on
         }
         return plan;
       })
+      .then(async (plan) => {
+        // Answers given in practice sets so far name the current set ("set k").
+        const attempts = await store.listPlanAttempts(plan.id);
+        const answered = attempts.filter((a) => {
+          const task = a.taskSlotId.slice(plan.id.length + 1).split("|")[0] ?? "";
+          return a.taskSlotId.startsWith(`${plan.id}:`) && (task === "set" || isSetTask(task));
+        }).length;
+        return { plan, answered };
+      })
       .then(
-      (plan) => {
-        if (!cancelled) setLoad({ status: "ready", plan });
+      ({ plan, answered }) => {
+        if (!cancelled) setLoad({ status: "ready", plan, answered });
       },
       (err: unknown) => {
         if (cancelled) return;
@@ -143,7 +153,7 @@ export function Today({ store, countryId, senseIds, playable, shows, fatigue, on
 
   const chosen = FATIGUE.find((f) => f.id === fatigue);
   const ready = fatigue !== null && load.status === "ready" ? load.plan : null;
-  const view = ready ? summarize(ready) : null;
+  const view = ready && load.status === "ready" ? summarize(ready, load.answered) : null;
   const country = t(`journal.country.${countryId}`);
 
   return (
@@ -178,7 +188,8 @@ export function Today({ store, countryId, senseIds, playable, shows, fatigue, on
   );
 }
 
-type Tasks = StoredPlan["tasks"];
+type Row = { taskId: string; kind: string; status: string; minutes: number; position: number; setNumber?: number };
+type Tasks = Row[];
 type View = {
   seq: number;
   tasks: Tasks;
@@ -189,8 +200,55 @@ type View = {
   action: "assessment" | "play" | "report" | "none";
 };
 
-function summarize(plan: StoredPlan): View {
-  const tasks = [...plan.tasks].sort((a, b) => a.position - b.position);
+/** Learn, check, recall and spelling tasks are shown as completed sets plus the current set. */
+function collapseSets(raw: StoredPlan["tasks"], answered: number): Tasks {
+  const rows: Tasks = [];
+  const setTasks = raw.filter((x) => isSetTask(x.taskId));
+  const firstSet = setTasks[0];
+  const setMinutes = setTasks.reduce((sum, x) => sum + x.minutes, 0);
+  const fullSets = Math.floor(answered / PRACTICE_SET_SIZE);
+  const partial = answered % PRACTICE_SET_SIZE;
+  const hasPending = setTasks.some((x) => x.status !== "done");
+  const doneRows = fullSets + (!hasPending && (partial > 0 || answered === 0) ? 1 : 0);
+  // Plan estimates are per task, not per generated question. Until every set task is
+  // done, keep the whole estimate on the current set instead of pretending to split it.
+  const completedMinutes = hasPending ? 0 : setMinutes;
+  const doneMinuteBase = doneRows === 0 ? 0 : Math.floor(completedMinutes / doneRows);
+  const doneMinuteRemainder = doneRows === 0 ? 0 : completedMinutes % doneRows;
+  let insertedSets = false;
+  for (const x of raw) {
+    if (!isSetTask(x.taskId)) {
+      rows.push(x);
+      continue;
+    }
+    if (!insertedSets && firstSet) {
+      insertedSets = true;
+      for (let i = 0; i < doneRows; i++) {
+        rows.push({
+          taskId: `set:${i + 1}`,
+          kind: "practice_set",
+          status: "done",
+          minutes: doneMinuteBase + (i < doneMinuteRemainder ? 1 : 0),
+          position: firstSet.position,
+          setNumber: i + 1,
+        });
+      }
+      if (hasPending) rows.push({
+        taskId: "set",
+        kind: "practice_set",
+        status: "pending",
+        minutes: setMinutes,
+        position: firstSet.position,
+        setNumber: fullSets + 1,
+      });
+    }
+  }
+  return rows;
+}
+
+function summarize(plan: StoredPlan, answered: number): View {
+  const raw = [...plan.tasks].sort((a, b) => a.position - b.position);
+  const tasks = collapseSets(raw, answered);
   const pending = tasks.filter((x) => x.status === "pending");
   const next = pending[0];
   const remaining = pending.reduce((sum, x) => sum + x.minutes, 0);
@@ -201,6 +259,11 @@ function summarize(plan: StoredPlan): View {
     (next?.kind === "day_assessment" || (!next && plan.assessedAt === null));
   const action = tasks.length === 0 ? "none" : assessmentOpen ? "assessment" : next ? "play" : "report";
   return { seq: plan.seq, tasks, next, remaining, planned, doneCount: tasks.length - pending.length, action };
+}
+
+function rowLabel(x: Row): string {
+  const label = t(`today.kind.${x.kind}`);
+  return x.setNumber === undefined ? label : label.replace("{k}", String(x.setNumber));
 }
 
 function Hero({ country, view }: { country: string; view: View | null }) {
@@ -229,7 +292,9 @@ function Hero({ country, view }: { country: string; view: View | null }) {
               view.action === "assessment"
                 ? routeToHash({ name: "assessment" })
                 : view.action === "play" && view.next
-                  ? routeToHash({ name: "play", taskId: view.next.taskId })
+                  ? routeToHash(
+                      view.next.taskId === "set" ? { name: "set" } : { name: "play", taskId: view.next.taskId },
+                    )
                   : routeToHash({ name: "report", seq: null })
             }
           >
@@ -306,9 +371,9 @@ function PlanView({
                 {i + 1}
               </span>
               <div className="today-task-text">
-                <strong>{t(`today.kind.${x.kind}`)}</strong>
+                <strong>{rowLabel(x)}</strong>
                 <small className="today-task-sub">
-                  {t(`today.kind.${x.kind}`)} · {x.minutes} {t("today.minutes")}
+                  {rowLabel(x)} · {x.minutes} {t("today.minutes")}
                 </small>
               </div>
               {x.status === "done" ? (

@@ -14,6 +14,8 @@ export type AnswerInput = {
   confidence: Confidence | null;
   aided: boolean;
   operationId: string;
+  /** Replaces the item part of the slot (`<taskId>|<itemSlot>`); default is the exercise id. */
+  itemSlot?: string;
 };
 
 const MAX_REMEMBERED = 500;
@@ -44,7 +46,7 @@ export async function recordAnswer(
 ): Promise<{ outcome: "correct" | "incorrect"; submittedAt: Date }> {
   const { exercise } = input;
   const outcome = grade(exercise, input.response);
-  const slot = `${input.taskId}|${exercise.id}`;
+  const slot = `${input.taskId}|${input.itemSlot ?? exercise.id}`;
   const prior = allocated.get(input.operationId);
   let opportunityId: string;
   if (prior && prior.slot === slot && prior.ordinal === input.attemptOrdinal) {

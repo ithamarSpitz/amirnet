@@ -44,6 +44,27 @@ async function answerTyped() {
   fireEvent.click(await screen.findByText(t("games.confidence.knew")));
 }
 
+const progress = (n: number) => t("play.set.progress").replace("{n}", String(n)).replace("{m}", "10");
+
+/** Any question: start, answer (first option, or a typed guess), say "knew" if asked, continue. */
+async function answerAny() {
+  fireEvent.click(await screen.findByText(t("games.start")));
+  const typed = screen.queryByLabelText(t("games.typed.label"));
+  if (typed) {
+    fireEvent.change(typed, { target: { value: "x" } });
+    fireEvent.click(screen.getByText(t("games.typed.submit")));
+  } else {
+    const first = screen.getAllByRole("listitem").map((li) => li.querySelector("button")).find((b) => b);
+    fireEvent.click(first!);
+  }
+  await waitFor(() => {
+    if (!screen.queryByText(t("games.confidence.knew")) && !screen.queryByText(t("games.continue"))) throw new Error("wait");
+  });
+  const knew = screen.queryByText(t("games.confidence.knew"));
+  if (knew) fireEvent.click(knew);
+  fireEvent.click(await screen.findByText(t("games.continue")));
+}
+
 describe("Play", () => {
   it("shows content missing and calls no write method", async () => {
     const store = await makeStore(["learn:nope"]);
@@ -62,7 +83,7 @@ describe("Play", () => {
     const store = await makeStore();
     render(<Play store={store} pack={pack} taskId={TASK} onDone={() => {}} />);
     fireEvent.click(await screen.findByText(t("games.start")));
-    expect(screen.getByText(t("games.progress").replace("{n}", "1").replace("{m}", "2"))).toBeTruthy();
+    expect(screen.getByText(progress(1))).toBeTruthy();
     expect(screen.getByText(t(`journal.country.${pack.countryId}`))).toBeTruthy();
     const options = screen.getAllByRole("listitem").map((li) => li.querySelector("button"));
     expect(options.length).toBeGreaterThan(1);
@@ -81,11 +102,13 @@ describe("Play", () => {
     fireEvent.click(await screen.findByText(t("games.continue")));
     expect(await taskStatus(store)).toBe("pending");
     await answerTyped();
-    fireEvent.click(await screen.findByText(t("games.continue")));
-    await screen.findByText(t("play.complete"));
-    expect(submit).toHaveBeenCalledTimes(2);
+    // The task is finished when its last item is saved; the set goes on with the next question.
+    await screen.findByText(t("games.continue"));
     expect(await taskStatus(store)).toBe("done");
-    fireEvent.click(screen.getByText(t("play.backToday")));
+    fireEvent.click(screen.getByText(t("games.continue")));
+    await screen.findByText(progress(3));
+    expect(submit).toHaveBeenCalledTimes(2);
+    fireEvent.click(screen.getByText(t("games.exit")));
     expect(onDone).toHaveBeenCalledTimes(1);
   });
 
@@ -106,7 +129,7 @@ describe("Play", () => {
     expect(await taskStatus(store)).toBe("pending");
     fireEvent.click(screen.getByText(t("games.retry")));
     fireEvent.click(await screen.findByText(t("games.continue")));
-    await screen.findByText(t("play.complete"));
+    await screen.findByText(progress(3));
     expect(await taskStatus(store)).toBe("done");
   });
 });
@@ -156,7 +179,7 @@ describe("Play after a reload of a learning task", () => {
     render(<Play store={store} pack={pack} taskId={TASK} onDone={() => {}} />);
     await answerTyped();
     fireEvent.click(await screen.findByText(t("games.continue")));
-    await screen.findByText(t("play.complete"));
+    await screen.findByText(progress(3));
     expect(submit).toHaveBeenCalledTimes(2);
     expect(await taskStatus(store)).toBe("done");
   });
@@ -197,7 +220,7 @@ describe("Play across learning days", () => {
     fireEvent.click(await screen.findByText(t("games.continue")));
     await answerTyped();
     fireEvent.click(await screen.findByText(t("games.continue")));
-    await screen.findByText(t("play.complete"));
+    await screen.findByText(progress(3));
     cleanup();
     const day1 = (await store.getCurrentPlan())!;
     await store.startLearningDay(day1.seq, [{ id: TASK, kind: "unassigned_new_sense", minutes: 6 }]);
@@ -241,7 +264,7 @@ describe("Play across learning days", () => {
     // Only the second exercise (typed) is offered; the practiced one is skipped.
     await answerTyped();
     fireEvent.click(await screen.findByText(t("games.continue")));
-    await screen.findByText(t("play.complete"));
+    await screen.findByText(progress(3));
     expect(alloc).toHaveBeenCalledTimes(1);
     expect(alloc.mock.calls[0]![0].itemId).not.toBe(ex.id);
   });
@@ -257,7 +280,7 @@ describe("Play same-day recall", () => {
     fireEvent.click(await screen.findByText(t("games.continue")));
     await answerTyped();
     fireEvent.click(await screen.findByText(t("games.continue")));
-    await screen.findByText(t("play.complete"));
+    await screen.findByText(progress(3));
     const events = await store.listEvidenceEvents();
     expect(events.map((e) => e.evidenceType)).toEqual(["comprehension"]);
     expect((await store.listSeenFamilies()).length).toBe(2);
@@ -274,23 +297,25 @@ describe("Play same-day recall", () => {
     fireEvent.click(screen.getByText(t("games.typed.submit")));
     fireEvent.click(await screen.findByText(t("games.confidence.knew")));
     fireEvent.click(await screen.findByText(t("games.continue")));
-    await screen.findByText(t("play.complete"));
+    await screen.findByText(progress(2));
     const events = await store.listEvidenceEvents();
     expect(events.map((e) => [e.phase, e.evidenceType, e.itemFamilyId])).toEqual([
       ["initial", "recall", "remote-gen-recall"],
     ]);
   });
 
-  it("offers an unrelated task first when the next recall's word was just shown", async () => {
-    const store = await makeStore(["learn:remote", "recall:remote", "check:other"]);
+  it("asks an unrelated task before the recall of the word just shown", async () => {
+    const store = await makeStore(["learn:remote", "recall:remote", "learn:despite"]);
     render(<Play store={store} pack={pack} taskId={TASK} onDone={() => {}} />);
     await answerChoice();
     fireEvent.click(await screen.findByText(t("games.continue")));
     await answerTyped();
     fireEvent.click(await screen.findByText(t("games.continue")));
-    await screen.findByText(t("play.complete"));
-    const next = await screen.findByText(t("games.nextTask"));
-    expect(next.getAttribute("href")).toContain("check%3Aother");
+    await screen.findByText(progress(3));
+    fireEvent.click(await screen.findByText(t("games.start")));
+    // The other word's choice comes first, not the typed recall of "remote".
+    expect(screen.queryByLabelText(t("games.typed.label"))).toBeNull();
+    expect(screen.getAllByRole("listitem").length).toBeGreaterThan(1);
   });
 });
 
@@ -305,13 +330,17 @@ describe("Play before the day's assessment", () => {
     return store;
   }
 
-  it("goes straight to the assessment after the last task, never rendering a done message", async () => {
+  async function finishSet(answered: number) {
+    for (let i = answered; i < 10; i++) await answerAny();
+  }
+
+  it("goes straight to the assessment after the set that finished the last task, never rendering a done message", async () => {
     const store = await withAssess([TASK]);
     const onAssessment = vi.fn();
     const onDone = vi.fn();
     const seen: string[] = [];
     const observer = new MutationObserver(() => {
-      if (document.body.textContent?.includes(t("play.complete"))) seen.push("complete");
+      if (document.body.textContent?.includes(t("play.set.done"))) seen.push("complete");
     });
     observer.observe(document.body, { childList: true, subtree: true, characterData: true });
     render(<Play store={store} pack={pack} taskId={TASK} onDone={onDone} onAssessment={onAssessment} />);
@@ -319,28 +348,35 @@ describe("Play before the day's assessment", () => {
     fireEvent.click(await screen.findByText(t("games.continue")));
     await answerTyped();
     fireEvent.click(await screen.findByText(t("games.continue")));
+    expect(onAssessment).not.toHaveBeenCalled();
+    await finishSet(2);
     await waitFor(() => expect(onAssessment).toHaveBeenCalledTimes(1));
     observer.disconnect();
     expect(seen).toEqual([]);
-    expect(screen.queryByText(t("play.complete"))).toBeNull();
+    expect(screen.queryByText(t("play.set.done"))).toBeNull();
     expect(onDone).not.toHaveBeenCalled();
     expect(await taskStatus(store)).toBe("done");
     expect((await store.getCurrentPlan())!.tasks.find((x) => x.taskId === "assess")?.status).toBe("pending");
   });
 
-  it("still shows the completion when another task is pending before the assessment", async () => {
-    const store = await withAssess([TASK, "learn:despite"]);
+  it("ends the set with a summary when a game is still pending before the assessment", async () => {
+    const store = await withAssess([TASK, "game:tiles:aa+bb+cc"]);
     const onAssessment = vi.fn();
-    render(<Play store={store} pack={pack} taskId={TASK} onDone={() => {}} onAssessment={onAssessment} />);
+    const onDone = vi.fn();
+    render(<Play store={store} pack={pack} taskId={TASK} onDone={onDone} onAssessment={onAssessment} />);
     await answerChoice();
     fireEvent.click(await screen.findByText(t("games.continue")));
     await answerTyped();
     fireEvent.click(await screen.findByText(t("games.continue")));
-    await screen.findByText(t("play.complete"));
+    await finishSet(2);
+    await screen.findByText(t("play.set.done"));
+    expect(screen.queryByText(t("games.start"))).toBeNull();
     expect(onAssessment).not.toHaveBeenCalled();
+    fireEvent.click(screen.getByText(t("play.backToday")));
+    expect(onDone).toHaveBeenCalledTimes(1);
   });
 
-  it("never offers the assessment as the next task while a blocked recall is pending", async () => {
+  it("asks the recall of a word before the assessment can open", async () => {
     const store = await withAssess([TASK, "recall:remote"]);
     const onAssessment = vi.fn();
     render(<Play store={store} pack={pack} taskId={TASK} onDone={() => {}} onAssessment={onAssessment} />);
@@ -348,9 +384,12 @@ describe("Play before the day's assessment", () => {
     fireEvent.click(await screen.findByText(t("games.continue")));
     await answerTyped();
     fireEvent.click(await screen.findByText(t("games.continue")));
-    await screen.findByText(t("play.complete"));
-    expect(screen.queryByText(t("games.nextTask"))).toBeNull();
+    await screen.findByText(progress(3));
+    // The recall is the third question; the assessment is not offered yet.
     expect(onAssessment).not.toHaveBeenCalled();
+    expect((await store.getCurrentPlan())!.tasks.find((x) => x.taskId === "recall:remote")?.status).toBe("pending");
+    fireEvent.click(await screen.findByText(t("games.start")));
+    await screen.findByLabelText(t("games.typed.label"));
   });
 
   it("records the sentences it shows for the learning day", async () => {
@@ -588,5 +627,144 @@ describe("Play game tasks", () => {
     fireEvent.click(screen.getByRole("button", { name: t("games.check") }));
     await screen.findByText(t("games.continue"));
     expect(wasShown(senses.aa!.example, listShown(plan.id), "cat")).toBe(true);
+  });
+});
+
+describe("Play practice sets", () => {
+  const remote = pack.senses.find((x) => x.id === "remote")!;
+
+  it("resumes at question 5 after exit, saves every answer, and ends after the 10th feedback", async () => {
+    const store = await makeStore();
+    const onDone = vi.fn();
+    render(<Play store={store} pack={pack} taskId="set" onDone={onDone} />);
+    await screen.findByText(progress(1));
+    await answerChoice();
+    fireEvent.click(await screen.findByText(t("games.continue")));
+    await screen.findByText(progress(2));
+    await answerTyped();
+    fireEvent.click(await screen.findByText(t("games.continue")));
+    await answerAny();
+    await answerAny();
+    await screen.findByText(progress(5));
+    expect(await store.listPlanAttempts((await store.getCurrentPlan())!.id)).toHaveLength(4);
+    fireEvent.click(screen.getByText(t("games.exit")));
+    expect(onDone).toHaveBeenCalledTimes(1);
+    cleanup();
+
+    render(<Play store={store} pack={pack} taskId="set" onDone={onDone} />);
+    await screen.findByText(progress(5));
+    for (let i = 5; i < 10; i++) await answerAny();
+    fireEvent.click(await screen.findByText(t("games.start")));
+    fireEvent.click(screen.getAllByRole("listitem").map((li) => li.querySelector("button")).find((b) => b)!);
+    await waitFor(() => {
+      if (!screen.queryByText(t("games.confidence.knew")) && !screen.queryByText(t("games.continue"))) throw new Error("wait");
+    });
+    expect(screen.getByText(progress(10))).toBeTruthy();
+    const knew = screen.queryByText(t("games.confidence.knew"));
+    if (knew) fireEvent.click(knew);
+    fireEvent.click(await screen.findByText(t("games.continue")));
+    await screen.findByText(t("play.set.done"));
+    expect(screen.queryByText(t("games.start"))).toBeNull();
+    expect(await store.listPlanAttempts((await store.getCurrentPlan())!.id)).toHaveLength(10);
+    fireEvent.click(screen.getByText(t("play.backToday")));
+    expect(onDone).toHaveBeenCalledTimes(2);
+  });
+
+  it("opens the current set from an old task link", async () => {
+    const store = await makeStore();
+    render(<Play store={store} pack={pack} taskId="learn:remote" onDone={() => {}} />);
+    await screen.findByText(progress(1));
+  });
+
+  it("brings the helper with the English word after two wrong writings, then other words, then the rewrite", async () => {
+    const store = await makeStore(["learn:remote", "learn:despite", "recall:remote"]);
+    render(<Play store={store} pack={pack} taskId="set" onDone={() => {}} />);
+    // Planned questions: remote x2, despite x2 and the recall of remote; the typed ones are wrong.
+    for (let i = 0; i < 5; i++) await answerAny();
+    await screen.findByText(progress(6));
+    fireEvent.click(await screen.findByText(t("games.start")));
+    expect(screen.getByText(t("play.helper.prompt"))).toBeTruthy();
+    expect(screen.getAllByText("remote").length).toBeGreaterThan(0);
+    fireEvent.click(screen.getAllByRole("listitem").map((li) => li.querySelector("button")).find((b) => b)!);
+    fireEvent.click(await screen.findByText(t("games.confidence.knew")));
+    fireEvent.click(await screen.findByText(t("games.continue")));
+    for (let i = 0; i < 3; i++) await answerAny();
+    await screen.findByText(progress(10));
+    fireEvent.click(await screen.findByText(t("games.start")));
+    await screen.findByLabelText(t("games.typed.label"));
+    expect(screen.getByText(remote.gloss)).toBeTruthy();
+    const planId = (await store.getCurrentPlan())!.id;
+    const tags = (await store.listPlanAttempts(planId))
+      .map((a) => a.taskSlotId)
+      .filter((x) => x.startsWith(`${planId}:set|`))
+      .map((x) => x.slice(`${planId}:set|`.length).split(":")[0]);
+    expect(tags).toEqual(["helper", "filler", "filler", "filler"]);
+  });
+
+  it("asks no more writing of a word written correctly at the end of one set, in the next set and after a reload", async () => {
+    const second = pack.senses[1]!;
+    const PRACTICE = `spell:silent_letter:remote+${second.id}`;
+    const TRANSFER = `transfer:silent_letter:remote+${second.id}`;
+    const store = await makeStore(["recall:remote", PRACTICE, TRANSFER]);
+    const planId = (await store.getCurrentPlan())!.id;
+    const { genGlossChoice } = await import("../learning/generatedItems.ts");
+    // Set 1: eight fillers, then two correct writings of "remote" at the end.
+    const filler = genGlossChoice(second, pack.senses);
+    for (let i = 1; i <= 8; i++) {
+      await recordAnswer(store, {
+        taskId: `${planId}:set`,
+        itemSlot: `filler:${filler.id}`,
+        attemptOrdinal: i,
+        exercise: filler,
+        phase: "practice",
+        response: { kind: "choice", index: 0 },
+        confidence: null,
+        aided: false,
+        operationId: crypto.randomUUID(),
+      });
+    }
+    const typedCorrect = async (taskId: string, ex: ReturnType<typeof exercisesForTask>[number]) => {
+      if (ex.exercise.kind !== "typed") throw new Error("typed expected");
+      await recordAnswer(store, {
+        taskId: `${planId}:${taskId}`,
+        attemptOrdinal: 1,
+        exercise: ex.exercise,
+        phase: ex.phase,
+        response: { kind: "typed", text: ex.exercise.acceptedAnswers[0]! },
+        confidence: "knew",
+        aided: false,
+        operationId: crypto.randomUUID(),
+      });
+    };
+    await typedCorrect("recall:remote", exercisesForTask("recall:remote", pack.exercises, [], pack.senses)[0]!);
+    const practice = exercisesForTask(PRACTICE, pack.exercises, [], pack.senses);
+    await typedCorrect(PRACTICE, practice[0]!);
+
+    const alloc = vi.spyOn(store, "allocateOpportunity");
+    const transferRemote = exercisesForTask(TRANSFER, pack.exercises, [], pack.senses)[0]!.exercise.id;
+    async function typedAnswer() {
+      fireEvent.click(await screen.findByText(t("games.start")));
+      const input = await screen.findByLabelText(t("games.typed.label"));
+      fireEvent.change(input, { target: { value: "anything" } });
+      fireEvent.click(screen.getByText(t("games.typed.submit")));
+      fireEvent.click(await screen.findByText(t("games.confidence.knew")));
+      fireEvent.click(await screen.findByText(t("games.continue")));
+    }
+    render(<Play store={store} pack={pack} taskId="set" onDone={() => {}} />);
+    // The second word's practice (its rule card first), then its transfer; never the first word's.
+    fireEvent.click(await screen.findByText(t("spelling.rule.continue")));
+    await typedAnswer();
+    await typedAnswer();
+    await screen.findByText(progress(3));
+    expect(alloc.mock.calls.map((c) => c[0].itemId)).not.toContain(transferRemote);
+    expect(await store.getCurrentPlan().then((p) => p!.tasks.find((x) => x.taskId === TRANSFER)?.status)).toBe("done");
+    cleanup();
+
+    // After a reload the state comes from the saved answers only.
+    render(<Play store={store} pack={pack} taskId="set" onDone={() => {}} />);
+    await screen.findByText(progress(3));
+    fireEvent.click(await screen.findByText(t("games.start")));
+    expect(screen.queryByLabelText(t("games.typed.label"))).toBeNull();
+    expect(alloc.mock.calls.map((c) => c[0].itemId)).not.toContain(transferRemote);
   });
 });

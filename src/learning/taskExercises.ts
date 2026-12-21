@@ -103,3 +103,10 @@ export function sensesShownBy(taskId: string, exercises: Exercise[], senses: Gen
   if (kind === "learn" && !shown.includes(own)) shown.push(own);
   return shown;
 }
+
+const SET_PREFIXES = ["learn:", "check:", "recall:", "spell:", "transfer:"];
+
+/** Plan tasks that are played inside the practice sets (learn, check, recall, spelling). */
+export function isSetTask(taskId: string): boolean {
+  return SET_PREFIXES.some((p) => taskId.startsWith(p));
+}

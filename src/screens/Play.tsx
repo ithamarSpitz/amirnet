@@ -18,7 +18,18 @@ import type { SenseOf } from "../learning/planToday.ts";
 import { contentSenses } from "./Today.tsx";
 import { loadSpellingAnalysis, makeSpellingNote, type PatternStatus } from "../learning/spellingPatterns.ts";
 import { exerciseTexts, recordShown } from "../learning/shownSentences.ts";
-import { exercisesForTask, sensesShownBy, type TaskExercise } from "../learning/taskExercises.ts";
+import { exercisesForTask, isSetTask, sensesShownBy, type TaskExercise } from "../learning/taskExercises.ts";
+import {
+  buildPracticeSet,
+  PRACTICE_SET_SIZE,
+  type PlannedPracticeQuestion,
+  type PracticeAnswer,
+  type PracticeQuestion,
+  type PracticeSetResult,
+  type PracticeSource,
+} from "../learning/practiceSet.ts";
+import type { Exercise } from "../content/exercise.ts";
+import type { GenSense } from "../learning/generatedItems.ts";
 import { parseSpellingTask } from "../learning/spellingPractice.ts";
 
 type Props = {
@@ -42,7 +53,23 @@ type Load =
 
 const NO_FALLBACK: SamplePack[] = [];
 
-export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, senseOf, onDone, onAssessment }: Props) {
+/** Games play alone; every other task is played inside the practice set. */
+export function Play(props: Props) {
+  if (props.taskId === "set" || isSetTask(props.taskId)) {
+    return (
+      <SetPlay
+        store={props.store}
+        pack={props.pack}
+        fallbackPacks={props.fallbackPacks ?? NO_FALLBACK}
+        onDone={props.onDone}
+        onAssessment={props.onAssessment}
+      />
+    );
+  }
+  return <TaskPlay {...props} />;
+}
+
+function TaskPlay({ store, pack, fallbackPacks = NO_FALLBACK, taskId, senseOf, onDone, onAssessment }: Props) {
   const [load, setLoad] = useState<Load>({ status: "loading" });
   const [attempt, setAttempt] = useState(0);
   const [index, setIndex] = useState(0);
@@ -401,6 +428,441 @@ export function Play({ store, pack, fallbackPacks = NO_FALLBACK, taskId, senseOf
       feedbackRule={spelling?.kind === "practice" ? t(`spelling.rule.${spelling.category}.short`) : undefined}
       onResult={onResult}
       onFinish={() => setIndex((i) => i + 1)}
+      onExit={onDone}
+    />
+  );
+}
+
+// ---- Practice set (DEC-37 item 01) -------------------------------------------------
+
+type SetProps = {
+  store: LearningStore;
+  pack: SamplePack;
+  fallbackPacks: SamplePack[];
+  onDone(): void;
+  onAssessment?(): void;
+};
+
+type SetSession = {
+  day: string;
+  planId: string;
+  questions: PlannedPracticeQuestion[];
+  packOf: Map<string, SamplePack>;
+  allSenses: GenSense[];
+  today: GenSense[];
+  studied: GenSense[];
+  answers: PracticeAnswer[];
+  /** Answers already given per slot, so a repeated helper, rewrite or filler gets a new ordinal. */
+  ordinals: Map<string, number>;
+  /** Plan set tasks not yet finished. */
+  open: Set<string>;
+};
+
+type SetLoad =
+  | { status: "loading" }
+  | { status: "missing" }
+  | { status: "error" }
+  | { status: "ready"; session: SetSession; result: PracticeSetResult; unlocked: boolean };
+
+type SetView =
+  | { mode: "question"; question: PracticeQuestion; n: number }
+  | { mode: "ended"; correct: number; total: number; empty: boolean };
+
+function kindOfItem(itemId: string, known: Map<string, Exercise["kind"]>): Exercise["kind"] {
+  const k = known.get(itemId);
+  if (k) return k;
+  return /^gen:(recall|cloze|rewrite|spell)/.test(itemId) ? "typed" : "choice";
+}
+
+function buildResult(s: SetSession, continueAfterSetEnd: boolean): PracticeSetResult {
+  return buildPracticeSet({
+    questions: s.questions,
+    currentHistory: s.answers,
+    meaningCandidates: { today: s.today, studied: s.studied },
+    continueAfterSetEnd,
+  });
+}
+
+function SetPlay({ store, pack, fallbackPacks, onDone, onAssessment }: SetProps) {
+  const [attempt, setAttempt] = useState(0);
+  const [load, setLoad] = useState<SetLoad>({ status: "loading" });
+  const [view, setView] = useState<SetView | null>(null);
+  const [saveKey, setSaveKey] = useState(0);
+  const [patterns, setPatterns] = useState<PatternStatus[] | null>(null);
+  const operationIds = useRef(new Map<string, string>());
+  const [unlocked, setUnlocked] = useState(false);
+  const [rulesSeen, setRulesSeen] = useState<string[]>([]);
+
+  /** Finish every plan task whose items are all answered or dropped; then check the unlock gate. */
+  async function finishCompleted(s: SetSession, result: PracticeSetResult) {
+    const finished = new Set([...result.done, ...result.dropped]);
+    let any = false;
+    for (const taskId of [...s.open]) {
+      const own = s.questions.filter((q) => q.taskId === taskId);
+      if (own.length === 0 || !own.every((q) => finished.has(q))) continue;
+      await finishTask(store, s.planId, taskId);
+      s.open.delete(taskId);
+      any = true;
+    }
+    if (!any) return;
+    const [unlocks, events, now] = await Promise.all([store.listUnlocks(), store.listEvidenceEvents(), store.serverNow()]);
+    const senseResults: Record<string, ReturnType<typeof evaluateSense>> = {};
+    for (const sense of pack.senses) {
+      const r = evaluateSense(events.filter((e) => e.senseId === sense.id), now);
+      if (r.state !== "unseen") senseResults[sense.id] = r;
+    }
+    const gate = evaluateGate({
+      countryId: pack.countryId,
+      mandatorySenseIds: pack.senses.map((x) => x.id),
+      senseResults,
+      conditions: { grammar: true, skills: true, story: true },
+      unlockLog: unlocks,
+    });
+    if (gate.eligible && !gate.alreadyUnlocked) {
+      await store.recordUnlock(pack.countryId);
+      setUnlocked(true);
+    }
+  }
+
+  useEffect(() => {
+    let cancelled = false;
+    setLoad({ status: "loading" });
+    (async (): Promise<SetLoad> => {
+      const day = localDay(await store.serverNow());
+      const plan = await store.getCurrentPlan();
+      if (!plan) return { status: "missing" };
+      const [events, seen, attempts, now] = await Promise.all([
+        store.listEvidenceEvents(),
+        store.listSeenFamilies(),
+        store.listPlanAttempts(plan.id),
+        store.serverNow(),
+      ]);
+      const planned = plan.tasks.filter((x) => isSetTask(x.taskId)).sort((a, b) => a.position - b.position);
+      if (planned.length === 0) return { status: "missing" };
+      const packs = [pack, ...fallbackPacks];
+      const merged = { ...pack, senses: packs.flatMap((p) => p.senses) };
+      // A same-day recall is not asked straight after a task that just showed its word.
+      const tasks: typeof planned = [];
+      const queue = [...planned];
+      while (queue.length > 0) {
+        const last = tasks[tasks.length - 1];
+        const shown = last ? shownBy(last.taskId) : [];
+        const at = queue.findIndex((x) => !(x.taskId.startsWith("recall:") && shown.includes(x.taskId.slice(7))));
+        tasks.push(queue.splice(at === -1 ? 0 : at, 1)[0]!);
+      }
+      function shownBy(taskId: string): string[] {
+        return packs.flatMap((p) => sensesShownBy(taskId, p.exercises, merged.senses));
+      }
+      const questions: PlannedPracticeQuestion[] = [];
+      const packOf = new Map<string, SamplePack>();
+      const open = new Set<string>();
+      const finishNow: string[] = [];
+      for (const task of tasks) {
+        const prefix = `${plan.id}:${task.taskId}|`;
+        const own = attempts.filter((a) => a.taskSlotId.startsWith(prefix));
+        if (task.status === "pending") open.add(task.taskId);
+        if (task.status === "done" && own.length === 0) continue;
+        if (task.taskId.startsWith("check:")) {
+          // A delayed check is playable only while due and unanswered; otherwise it completes.
+          const ev = evaluateSense(events.filter((e) => e.senseId === task.taskId.slice(6)), now);
+          const dueAt = ev.nextCheckEarliest;
+          const answered =
+            dueAt !== null &&
+            events.some(
+              (e) =>
+                e.senseId === task.taskId.slice(6) &&
+                e.phase === "delayed" &&
+                e.submittedAt.getTime() >= dueAt.getTime() &&
+                localDay(e.submittedAt) === day,
+            );
+          const due = ev.state === "delayed_due" && dueAt !== null && now.getTime() >= dueAt.getTime() && !answered;
+          if (!due || own.length > 0) {
+            if (task.status === "pending") finishNow.push(task.taskId);
+            continue;
+          }
+        }
+        const sources = parseSpellingTask(task.taskId) ? [merged] : packs;
+        for (const source of sources) {
+          const items = exercisesForTask(task.taskId, source.exercises, seen, source.senses);
+          if (items.length === 0) continue;
+          for (const it of items) {
+            questions.push({ taskId: task.taskId, exercise: it.exercise, phase: it.phase });
+            if (source === merged) {
+              const owner = packs.find((p) => p.exercises.some((e) => e.id === it.exercise.id));
+              if (owner) packOf.set(it.exercise.id, owner);
+            } else packOf.set(it.exercise.id, source);
+          }
+          break;
+        }
+      }
+      for (const id of finishNow) {
+        await finishTask(store, plan.id, id);
+        open.delete(id);
+      }
+
+      const kinds = new Map<string, Exercise["kind"]>(packs.flatMap((p) => p.exercises).map((e) => [e.id, e.kind]));
+      const ordinals = new Map<string, number>();
+      const used = new Set<number>();
+      const ordered = attempts
+        .map((a, i) => ({ a, i }))
+        .sort((x, y) => x.a.submittedAt.getTime() - y.a.submittedAt.getTime() || x.i - y.i);
+      const answers: PracticeAnswer[] = [];
+      for (const { a } of ordered) {
+        if (!a.taskSlotId.startsWith(`${plan.id}:`)) continue;
+        const rest = a.taskSlotId.slice(plan.id.length + 1);
+        const bar = rest.indexOf("|");
+        const task = bar === -1 ? rest : rest.slice(0, bar);
+        if (task !== "set" && !isSetTask(task)) continue;
+        ordinals.set(a.taskSlotId, (ordinals.get(a.taskSlotId) ?? 0) + 1);
+        let source: PracticeSource = "planned";
+        let taskId: string | undefined = task;
+        if (task === "set") {
+          const tag = rest.slice(bar + 1).split(":")[0] as PracticeSource;
+          source = tag;
+          taskId = undefined;
+          if (tag === "replacement") {
+            const at = questions.findIndex((q, qi) => !used.has(qi) && q.exercise.id === a.itemId);
+            if (at >= 0) {
+              used.add(at);
+              taskId = questions[at]!.taskId;
+            }
+          }
+        }
+        answers.push({
+          taskId,
+          itemId: a.itemId,
+          senseIds: a.senseIds,
+          exerciseKind: kindOfItem(a.itemId, kinds),
+          evidenceType: a.evidenceType,
+          phase: a.phase,
+          outcome: a.outcome,
+          confidence: a.confidence,
+          aided: a.aided,
+          source,
+        });
+      }
+
+      const byId = new Map<string, GenSense>(packs.flatMap((p) => p.senses).map((x) => [x.id, x]));
+      const todayIds = [...new Set(questions.flatMap((q) => q.exercise.senseIds))];
+      const today = todayIds.map((id) => byId.get(id)).filter((x): x is GenSense => x !== undefined);
+      const studied = [...new Set(events.map((e) => e.senseId))]
+        .filter((id) => !todayIds.includes(id))
+        .map((id) => byId.get(id))
+        .filter((x): x is GenSense => x !== undefined);
+      const session: SetSession = {
+        day, planId: plan.id, questions, packOf, allSenses: [...byId.values()], today, studied, answers, ordinals, open,
+      };
+      // Open tasks but nothing playable and nothing answered: the content is missing.
+      if (questions.length === 0 && answers.length === 0 && open.size > 0) return { status: "missing" };
+      const result = buildResult(session, true);
+      await finishCompleted(session, result);
+      return { status: "ready", session, result, unlocked: false };
+    })().then(
+      (l) => {
+        if (cancelled) return;
+        setLoad(l);
+        if (l.status === "ready") {
+          setView(
+            l.result.nextQuestion
+              ? { mode: "question", question: l.result.nextQuestion, n: l.result.positionNumber }
+              : { mode: "ended", correct: 0, total: 0, empty: true },
+          );
+        }
+      },
+      () => {
+        if (!cancelled) setLoad({ status: "error" });
+      },
+    );
+    return () => {
+      cancelled = true;
+    };
+  }, [store, pack, fallbackPacks, attempt]);
+
+  const readyPlan = load.status === "ready" ? load.session.planId : "";
+  useEffect(() => {
+    if (readyPlan === "") return;
+    let cancelled = false;
+    const lemmas = new Map([pack, ...fallbackPacks].flatMap((p) => p.senses).map((x) => [x.id, x.lemma]));
+    loadSpellingAnalysis(store, (id) => lemmas.get(id)).then(
+      (p) => {
+        if (!cancelled) setPatterns(p);
+      },
+      () => {
+        if (!cancelled) setPatterns(null);
+      },
+    );
+    return () => {
+      cancelled = true;
+    };
+  }, [store, pack, fallbackPacks, readyPlan]);
+
+  const shownExercise = view?.mode === "question" ? view.question.exercise : undefined;
+  useEffect(() => {
+    if (shownExercise && load.status === "ready") recordShown(load.session.planId, exerciseTexts(shownExercise));
+  }, [shownExercise?.id, readyPlan]);
+
+  if (load.status === "loading") return <p role="status">{t("play.loading")}</p>;
+  if (load.status === "missing") return <p role="alert">{t("play.missing")}</p>;
+  if (load.status === "error") {
+    return (
+      <div role="alert">
+        <p>{t("play.error")}</p>
+        <button type="button" onClick={() => setAttempt((n) => n + 1)}>
+          {t("play.retry")}
+        </button>
+      </div>
+    );
+  }
+  const session = load.session;
+  if (view === null) return <p role="status">{t("play.loading")}</p>;
+
+  if (view.mode === "ended") {
+    return (
+      <section className="card scene">
+        <p role="status" className="verdict">{t(view.empty ? "play.set.empty" : "play.set.done")}</p>
+        {!view.empty && <span hidden>{t("play.complete")}</span>}
+        {!view.empty && (
+          <p>
+            {t("play.set.score")
+              .replace("{c}", String(view.correct))
+              .replace("{n}", String(view.total))}
+          </p>
+        )}
+        {unlocked && <p role="status">{t("play.unlocked")}</p>}
+        <button type="button" onClick={onDone}>
+          {t("play.backToday")}
+        </button>
+      </section>
+    );
+  }
+
+  const q = view.question;
+  const planned = q.source === "planned" || q.source === "replacement";
+  const source = session.packOf.get(q.exercise.id) ?? pack;
+  const glosses = new Map(session.allSenses.map((x) => [x.id, x.gloss]));
+  const spelling = parseSpellingTask(q.taskId);
+  const slotTask = planned ? `${session.planId}:${q.taskId}` : `${session.planId}:set`;
+  const itemSlot = q.source === "planned" ? undefined : `${q.source}:${q.exercise.id}`;
+  const slot = `${slotTask}|${itemSlot ?? q.exercise.id}`;
+
+  if (spelling?.kind === "practice" && !rulesSeen.includes(spelling.category)) {
+    return (
+      <section className="card scene">
+        <button type="button" className="secondary" onClick={onDone}>
+          {t("games.exit")}
+        </button>
+        <h2 lang="he" dir="rtl">
+          {t(`spelling.rule.${spelling.category}.title`)}
+        </h2>
+        <p lang="he" dir="rtl">
+          {t(`spelling.rule.${spelling.category}.body`)}
+        </p>
+        <button type="button" onClick={() => setRulesSeen((r) => [...r, spelling.category])}>
+          {t("spelling.rule.continue")}
+        </button>
+      </section>
+    );
+  }
+
+  async function onResult(r: GameResult) {
+    const ordinal = q.source === "planned" ? 1 : (session.ordinals.get(slot) ?? 0) + 1;
+    const opKey = `${slot}#${ordinal}`;
+    let operationId = operationIds.current.get(opKey);
+    if (operationId === undefined) {
+      operationId = crypto.randomUUID();
+      operationIds.current.set(opKey, operationId);
+    }
+    const aided = r.aided || q.aided;
+    let outcome: "correct" | "incorrect";
+    try {
+      ({ outcome } = await recordAnswer(store, {
+        taskId: slotTask,
+        itemSlot,
+        attemptOrdinal: ordinal,
+        exercise: q.exercise,
+        phase: q.phase,
+        response: r.response,
+        confidence: r.confidence,
+        aided,
+        operationId,
+      }));
+    } catch (e) {
+      // Answered already (another tab or before a reload): the first answer stands.
+      if (e instanceof StoreError && e.code === "already_answered") {
+        setAttempt((n) => n + 1);
+        return new Promise<void>(() => {});
+      }
+      throw e;
+    }
+    // Keep the answer once; a retry after a failed task finish must not add it again.
+    if (!session.answers.some((a) => (a as PracticeAnswer & { key?: string }).key === opKey)) {
+      session.ordinals.set(slot, ordinal);
+      const answer: PracticeAnswer & { key: string } = {
+        key: opKey,
+        taskId: planned ? q.taskId : undefined,
+        itemId: q.exercise.id,
+        senseIds: q.exercise.senseIds,
+        exerciseKind: q.exercise.kind,
+        evidenceType: q.exercise.evidenceType,
+        phase: q.phase,
+        outcome,
+        confidence: r.confidence,
+        aided,
+        source: q.source,
+      };
+      session.answers.push(answer);
+    }
+    await finishCompleted(session, buildResult(session, false));
+  }
+
+  async function advance() {
+    const result = buildResult(session, false);
+    if (result.status === "question" && result.nextQuestion) {
+      setSaveKey((n) => n + 1);
+      setView({ mode: "question", question: result.nextQuestion, n: result.positionNumber });
+      return;
+    }
+    // The last task before the day's assessment: straight to it.
+    try {
+      const after = await store.getCurrentPlan();
+      if (after && after.id === session.planId && onAssessment) {
+        const open = after.tasks.filter((x) => x.status === "pending");
+        if (open.length > 0 && open.every((x) => x.kind === "day_assessment")) {
+          onAssessment();
+          return;
+        }
+      }
+    } catch {
+      // fall through to the summary
+    }
+    const total = session.answers.length === 0 ? 0 : ((session.answers.length - 1) % PRACTICE_SET_SIZE) + 1;
+    const inSet = session.answers.slice(session.answers.length - total);
+    setView({
+      mode: "ended",
+      correct: inSet.filter((a) => a.outcome === "correct").length,
+      total,
+      empty: total === 0,
+    });
+  }
+
+  return (
+    <GameShell
+      key={`${saveKey}:${q.source}:${q.exercise.id}`}
+      exercise={q.exercise}
+      askConfidence
+      glossFor={(id) => glosses.get(id) ?? ""}
+      shuffleSeed={attemptSeed(slotTask, q.exercise.id, (session.ordinals.get(slot) ?? 0) + 1, session.day)}
+      explanations={source.explanations[q.exercise.id] ?? null}
+      eyebrow={t(`journal.country.${pack.countryId}`)}
+      progress={t("play.set.progress")
+        .replace("{n}", String(view.n))
+        .replace("{m}", String(PRACTICE_SET_SIZE))}
+      spellingNote={q.taskId.startsWith("transfer:") ? undefined : makeSpellingNote(patterns)}
+      hints={q.source === "planned" && spelling?.kind !== "transfer"}
+      showCorrect={spelling !== null}
+      feedbackRule={spelling?.kind === "practice" ? t(`spelling.rule.${spelling.category}.short`) : undefined}
+      onResult={onResult}
+      onFinish={() => void advance()}
       onExit={onDone}
     />
   );
