@@ -1,0 +1,2149 @@
+{
+  "batchId": "it-b02",
+  "countryId": "italy",
+  "version": 1,
+  "review_status": "pending_cross_provider",
+  "source": {
+    "list": "NGSL 1.2",
+    "ranks": [
+      1749,
+      1771
+    ]
+  },
+  "coverage": [
+    {
+      "rank": 1749,
+      "lemma": "east",
+      "status": "included",
+      "senseIds": [
+        "east-n"
+      ]
+    },
+    {
+      "rank": 1750,
+      "lemma": "hat",
+      "status": "included",
+      "senseIds": [
+        "hat-n"
+      ]
+    },
+    {
+      "rank": 1751,
+      "lemma": "academic",
+      "status": "included",
+      "senseIds": [
+        "academic-adj",
+        "academic-n"
+      ]
+    },
+    {
+      "rank": 1752,
+      "lemma": "voter",
+      "status": "included",
+      "senseIds": [
+        "voter-n"
+      ]
+    },
+    {
+      "rank": 1753,
+      "lemma": "meanwhile",
+      "status": "included",
+      "senseIds": [
+        "meanwhile-adv"
+      ]
+    },
+    {
+      "rank": 1754,
+      "lemma": "furthermore",
+      "status": "included",
+      "senseIds": [
+        "furthermore-adv"
+      ]
+    },
+    {
+      "rank": 1755,
+      "lemma": "accuse",
+      "status": "included",
+      "senseIds": [
+        "accuse-v"
+      ]
+    },
+    {
+      "rank": 1756,
+      "lemma": "scientific",
+      "status": "included",
+      "senseIds": [
+        "scientific-adj"
+      ]
+    },
+    {
+      "rank": 1757,
+      "lemma": "wage",
+      "status": "included",
+      "senseIds": [
+        "wage-n",
+        "wage-v"
+      ]
+    },
+    {
+      "rank": 1758,
+      "lemma": "absence",
+      "status": "included",
+      "senseIds": [
+        "absence-n"
+      ]
+    },
+    {
+      "rank": 1759,
+      "lemma": "construct",
+      "status": "included",
+      "senseIds": [
+        "construct-v",
+        "construct-n"
+      ]
+    },
+    {
+      "rank": 1760,
+      "lemma": "remark",
+      "status": "included",
+      "senseIds": [
+        "remark-n",
+        "remark-v"
+      ]
+    },
+    {
+      "rank": 1761,
+      "lemma": "medicine",
+      "status": "included",
+      "senseIds": [
+        "medicine-n",
+        "medicine-n-2"
+      ]
+    },
+    {
+      "rank": 1762,
+      "lemma": "professor",
+      "status": "included",
+      "senseIds": [
+        "professor-n"
+      ]
+    },
+    {
+      "rank": 1763,
+      "lemma": "rare",
+      "status": "included",
+      "senseIds": [
+        "rare-adj"
+      ]
+    },
+    {
+      "rank": 1764,
+      "lemma": "intention",
+      "status": "included",
+      "senseIds": [
+        "intention-n"
+      ]
+    },
+    {
+      "rank": 1765,
+      "lemma": "dozen",
+      "status": "included",
+      "senseIds": [
+        "dozen-n"
+      ]
+    },
+    {
+      "rank": 1766,
+      "lemma": "settlement",
+      "status": "included",
+      "senseIds": [
+        "settlement-n",
+        "settlement-n-2"
+      ]
+    },
+    {
+      "rank": 1767,
+      "lemma": "gap",
+      "status": "included",
+      "senseIds": [
+        "gap-n"
+      ]
+    },
+    {
+      "rank": 1768,
+      "lemma": "widely",
+      "status": "included",
+      "senseIds": [
+        "widely-adv"
+      ]
+    },
+    {
+      "rank": 1769,
+      "lemma": "minimum",
+      "status": "included",
+      "senseIds": [
+        "minimum-n"
+      ]
+    },
+    {
+      "rank": 1770,
+      "lemma": "northern",
+      "status": "included",
+      "senseIds": [
+        "northern-adj"
+      ]
+    },
+    {
+      "rank": 1771,
+      "lemma": "estate",
+      "status": "included",
+      "senseIds": [
+        "estate-n",
+        "estate-n-2"
+      ]
+    }
+  ],
+  "senses": [
+    {
+      "id": "east-n",
+      "lemma": "east",
+      "pos": "noun",
+      "example": "At dawn, the traveller saw a brightening sky in the east beyond the harbour."
+    },
+    {
+      "id": "hat-n",
+      "lemma": "hat",
+      "pos": "noun",
+      "example": "She held her straw hat as the sea wind crossed the platform."
+    },
+    {
+      "id": "academic-adj",
+      "lemma": "academic",
+      "pos": "adjective",
+      "example": "The old university library kept academic journals beside the travel maps."
+    },
+    {
+      "id": "academic-n",
+      "lemma": "academic",
+      "pos": "noun",
+      "example": "A local academic helped the traveller read the faded notes in the journal."
+    },
+    {
+      "id": "voter-n",
+      "lemma": "voter",
+      "pos": "noun",
+      "example": "Each voter entered the village hall alone to choose a representative."
+    },
+    {
+      "id": "meanwhile-adv",
+      "lemma": "meanwhile",
+      "pos": "adverb",
+      "example": "The traveller studied the map; meanwhile, the stationmaster checked the slow train."
+    },
+    {
+      "id": "furthermore-adv",
+      "lemma": "furthermore",
+      "pos": "adverb",
+      "example": "The lake path was short; furthermore, it offered a clear view of the mountains."
+    },
+    {
+      "id": "accuse-v",
+      "lemma": "accuse",
+      "pos": "verb",
+      "example": "A merchant accused a boy of taking a map, but the map was later found under the counter."
+    },
+    {
+      "id": "scientific-adj",
+      "lemma": "scientific",
+      "pos": "adjective",
+      "example": "The lake survey used scientific methods to measure the water's quality."
+    },
+    {
+      "id": "wage-n",
+      "lemma": "wage",
+      "pos": "noun",
+      "example": "The porter saved part of his weekly wage for a journey north."
+    },
+    {
+      "id": "wage-v",
+      "lemma": "wage",
+      "pos": "verb",
+      "example": "The villagers waged a long campaign to protect the olive grove."
+    },
+    {
+      "id": "absence-n",
+      "lemma": "absence",
+      "pos": "noun",
+      "example": "In the guide's absence, the traveller followed the journal's old map."
+    },
+    {
+      "id": "construct-v",
+      "lemma": "construct",
+      "pos": "verb",
+      "example": "Workers used local stone to construct a bridge over the narrow stream."
+    },
+    {
+      "id": "construct-n",
+      "lemma": "construct",
+      "pos": "noun",
+      "example": "The professor explained that social class is a construct used to organise complex evidence."
+    },
+    {
+      "id": "remark-n",
+      "lemma": "remark",
+      "pos": "noun",
+      "example": "The stationmaster's remark about the storm made the passengers check the sky."
+    },
+    {
+      "id": "remark-v",
+      "lemma": "remark",
+      "pos": "verb",
+      "example": "The traveller remarked that the lake looked silver before the storm."
+    },
+    {
+      "id": "medicine-n",
+      "lemma": "medicine",
+      "pos": "noun",
+      "example": "The pharmacist gave the traveller medicine for her cough."
+    },
+    {
+      "id": "medicine-n-2",
+      "lemma": "medicine",
+      "pos": "noun",
+      "example": "Her sister studies medicine at the old university."
+    },
+    {
+      "id": "professor-n",
+      "lemma": "professor",
+      "pos": "noun",
+      "example": "The professor showed the class a rare map from the university archive."
+    },
+    {
+      "id": "rare-adj",
+      "lemma": "rare",
+      "pos": "adjective",
+      "example": "The library owns a rare map of the coast, one of only three known copies."
+    },
+    {
+      "id": "intention-n",
+      "lemma": "intention",
+      "pos": "noun",
+      "example": "Her intention was to reach the lake before the summer storm began."
+    },
+    {
+      "id": "dozen-n",
+      "lemma": "dozen",
+      "pos": "noun",
+      "example": "The traveller bought a dozen figs at the village market."
+    },
+    {
+      "id": "settlement-n",
+      "lemma": "settlement",
+      "pos": "noun",
+      "example": "After weeks of discussion, the farmers and the town reached a settlement over the path."
+    },
+    {
+      "id": "settlement-n-2",
+      "lemma": "settlement",
+      "pos": "noun",
+      "example": "A small settlement grew beside the lake where fishing boats could land."
+    },
+    {
+      "id": "gap-n",
+      "lemma": "gap",
+      "pos": "noun",
+      "example": "A gap in the stone wall revealed a narrow path into the olive grove."
+    },
+    {
+      "id": "widely-adv",
+      "lemma": "widely",
+      "pos": "adverb",
+      "example": "The professor's book on old maps is widely read across Italy."
+    },
+    {
+      "id": "minimum-n",
+      "lemma": "minimum",
+      "pos": "noun",
+      "example": "The library requires a minimum of two days to prepare a rare map for viewing."
+    },
+    {
+      "id": "northern-adj",
+      "lemma": "northern",
+      "pos": "adjective",
+      "example": "The journal described a northern village near the foot of the Alps."
+    },
+    {
+      "id": "estate-n",
+      "lemma": "estate",
+      "pos": "noun",
+      "example": "The old estate included a villa, olive groves, and fields above the lake."
+    },
+    {
+      "id": "estate-n-2",
+      "lemma": "estate",
+      "pos": "noun",
+      "example": "The lawyer listed the house, savings, and paintings that formed the writer's estate."
+    }
+  ],
+  "rules": [],
+  "exercises": [
+    {
+      "id": "it-b02-east-n-1",
+      "version": 1,
+      "familyId": "east-n-f1",
+      "senseIds": [
+        "east-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (noun, starts with e: direction where the sun rises): At sunrise, the sky in the ___ turned orange.",
+      "acceptedAnswers": [
+        "east"
+      ]
+    },
+    {
+      "id": "it-b02-east-n-2",
+      "version": 1,
+      "familyId": "east-n-f2",
+      "senseIds": [
+        "east-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The journal told the traveller to leave the harbour for a station to the east. She followed the morning sun and reached it before noon.",
+      "prompt": "Which direction did the traveller walk from the harbour?",
+      "options": [
+        "Toward the setting sun in the west",
+        "Toward the rising sun in the east",
+        "Toward the hills in the north",
+        "Toward the fishing village in the south"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 0,
+        "end": 135
+      }
+    },
+    {
+      "id": "it-b02-hat-n-1",
+      "version": 1,
+      "familyId": "hat-n-f1",
+      "senseIds": [
+        "hat-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (noun, starts with h: something worn on the head): He put on a wide ___ to protect his face from the sun.",
+      "acceptedAnswers": [
+        "hat"
+      ]
+    },
+    {
+      "id": "it-b02-hat-n-2",
+      "version": 1,
+      "familyId": "hat-n-f2",
+      "senseIds": [
+        "hat-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The market seller wore a straw hat in the hot sun. What was he wearing?",
+      "options": [
+        "A covering on his head",
+        "A bag over his shoulder",
+        "A belt around his waist",
+        "A scarf around his neck"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b02-academic-adj-1",
+      "version": 1,
+      "familyId": "academic-adj-f1",
+      "senseIds": [
+        "academic-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (adjective, starts with a: related to study or education): The professor used the map for an ___ study of coastal trade.",
+      "acceptedAnswers": [
+        "academic"
+      ]
+    },
+    {
+      "id": "it-b02-academic-adj-2",
+      "version": 1,
+      "familyId": "academic-adj-f2",
+      "senseIds": [
+        "academic-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The hill town's library serves both tourists and university researchers. Its academic collection includes research journals, historical studies, and reference books.",
+      "prompt": "What is special about the library's academic collection?",
+      "options": [
+        "It consists mainly of children's stories",
+        "It contains materials used for scholarly study",
+        "It may be borrowed only during holidays",
+        "It is a private collection of travel souvenirs"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 73,
+        "end": 165
+      }
+    },
+    {
+      "id": "it-b02-academic-n-1",
+      "version": 1,
+      "familyId": "academic-n-f1",
+      "senseIds": [
+        "academic-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (noun, starts with a: a teacher or researcher at a university): The visiting ___ studies the history of Mediterranean ports.",
+      "acceptedAnswers": [
+        "academic"
+      ]
+    },
+    {
+      "id": "it-b02-academic-n-2",
+      "version": 1,
+      "familyId": "academic-n-f2",
+      "senseIds": [
+        "academic-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which person is an academic?",
+      "options": [
+        "A farmer who sells olives at the weekly market",
+        "A sailor who repairs fishing nets",
+        "A university researcher who studies old maps",
+        "A porter who carries luggage at the station"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "it-b02-voter-n-1",
+      "version": 1,
+      "familyId": "voter-n-f1",
+      "senseIds": [
+        "voter-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (noun, starts with v: a person who casts a vote): Every registered ___ may choose one candidate.",
+      "acceptedAnswers": [
+        "voter"
+      ]
+    },
+    {
+      "id": "it-b02-voter-n-2",
+      "version": 1,
+      "familyId": "voter-n-f2",
+      "senseIds": [
+        "voter-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The village hall opened at seven for the local election. Each voter showed an identity card, received a ballot, and chose one candidate in private. The market remained open across the square.",
+      "prompt": "Who is a voter in this passage?",
+      "options": [
+        "A person buying food in the market",
+        "A person choosing a candidate by ballot",
+        "A clerk counting the market stalls",
+        "A candidate speaking outside the hall"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 57,
+        "end": 147
+      }
+    },
+    {
+      "id": "it-b02-meanwhile-adv-1",
+      "version": 1,
+      "familyId": "meanwhile-adv-f1",
+      "senseIds": [
+        "meanwhile-adv"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (adverb, starts with m: at the same time): The guide bought the tickets; ___, we waited beside the train.",
+      "acceptedAnswers": [
+        "meanwhile"
+      ]
+    },
+    {
+      "id": "it-b02-meanwhile-adv-2",
+      "version": 1,
+      "familyId": "meanwhile-adv-f2",
+      "senseIds": [
+        "meanwhile-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The librarian searched upstairs. Meanwhile, the traveller read at a table. What does meanwhile show?",
+      "options": [
+        "The reading happened at the same time as the search",
+        "The reading caused the search to begin",
+        "The reading happened several years later",
+        "The search ended because the traveller left"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b02-furthermore-adv-1",
+      "version": 1,
+      "familyId": "furthermore-adv-f1",
+      "senseIds": [
+        "furthermore-adv"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (adverb, starts with f: in addition to what was just said): The inn was clean; ___, it was close to the station.",
+      "acceptedAnswers": [
+        "furthermore"
+      ]
+    },
+    {
+      "id": "it-b02-furthermore-adv-2",
+      "version": 1,
+      "familyId": "furthermore-adv-f2",
+      "senseIds": [
+        "furthermore-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The train is slow. Furthermore, it stops in every coastal village. What does furthermore do?",
+      "options": [
+        "It adds another fact about the train",
+        "It corrects the first statement",
+        "It gives the reason the train was built",
+        "It shows that the second fact happened earlier"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b02-accuse-v-1",
+      "version": 1,
+      "familyId": "accuse-v-f1",
+      "senseIds": [
+        "accuse-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (verb, starts with a: claim that someone did something wrong): The owner did not ___ anyone until he had checked the storeroom.",
+      "acceptedAnswers": [
+        "accuse"
+      ]
+    },
+    {
+      "id": "it-b02-accuse-v-2",
+      "version": 1,
+      "familyId": "accuse-v-f2",
+      "senseIds": [
+        "accuse-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "A silver pin disappeared from a market stall. The seller accused a young visitor of taking it, although no one had seen him touch the table. Minutes later, she found the pin inside an empty box.",
+      "prompt": "What did the seller do when she accused the visitor?",
+      "options": [
+        "She asked him to help search for the pin",
+        "She claimed that he had taken the pin",
+        "She offered to buy the pin from him",
+        "She warned him that thieves worked in the market"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 46,
+        "end": 140
+      }
+    },
+    {
+      "id": "it-b02-scientific-adj-1",
+      "version": 1,
+      "familyId": "scientific-adj-f1",
+      "senseIds": [
+        "scientific-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (adjective, starts with s: based on systematic study and evidence): The students collected water samples for a ___ investigation.",
+      "acceptedAnswers": [
+        "scientific"
+      ]
+    },
+    {
+      "id": "it-b02-scientific-adj-2",
+      "version": 1,
+      "familyId": "scientific-adj-f2",
+      "senseIds": [
+        "scientific-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which activity is scientific?",
+      "options": [
+        "Testing lake water with measured samples and recorded results",
+        "Painting the lake carefully from a hotel balcony",
+        "Reading an old village legend about the lake",
+        "Collecting lake stones because their colours are pretty"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b02-wage-n-1",
+      "version": 1,
+      "familyId": "wage-n-f1",
+      "senseIds": [
+        "wage-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (noun, starts with w: money paid regularly for work): The farm worker receives a weekly ___ every Friday.",
+      "acceptedAnswers": [
+        "wage"
+      ]
+    },
+    {
+      "id": "it-b02-wage-n-2",
+      "version": 1,
+      "familyId": "wage-n-f2",
+      "senseIds": [
+        "wage-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "A worker's wage rose from ten to twelve euros per hour. What rose?",
+      "options": [
+        "The length of the worker's daily shift",
+        "The hourly rate paid for the work",
+        "The number of days worked each week",
+        "The amount deducted from the worker's pay"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "it-b02-wage-v-1",
+      "version": 1,
+      "familyId": "wage-v-f1",
+      "senseIds": [
+        "wage-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (verb, starts with w: carry on a campaign or conflict): The residents plan to ___ a campaign against the new road.",
+      "acceptedAnswers": [
+        "wage"
+      ]
+    },
+    {
+      "id": "it-b02-wage-v-2",
+      "version": 1,
+      "familyId": "wage-v-f2",
+      "senseIds": [
+        "wage-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The town waged a campaign to save its library. What did the town do?",
+      "options": [
+        "It conducted an organised effort to save the library",
+        "It raised the librarians' wages",
+        "It voted to move the library to another building",
+        "It closed the library for repairs"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b02-absence-n-1",
+      "version": 1,
+      "familyId": "absence-n-f1",
+      "senseIds": [
+        "absence-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (noun, starts with a: the state of not being present): During the professor's ___, her assistant opened the library.",
+      "acceptedAnswers": [
+        "absence"
+      ]
+    },
+    {
+      "id": "it-b02-absence-n-2",
+      "version": 1,
+      "familyId": "absence-n-f2",
+      "senseIds": [
+        "absence-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Professor Riva normally opened the map room each morning. During her absence on Monday, her assistant welcomed the researchers and unlocked the cases. She returned on Tuesday.",
+      "prompt": "What does the professor's absence mean?",
+      "options": [
+        "She was away from the map room on Monday",
+        "She was working in the map room beside her assistant",
+        "She taught a class in the map room on Monday",
+        "She had closed the map room to researchers"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 58,
+        "end": 150
+      }
+    },
+    {
+      "id": "it-b02-construct-v-1",
+      "version": 1,
+      "familyId": "construct-v-f1",
+      "senseIds": [
+        "construct-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (verb, starts with c: build something from parts or materials): The villagers will ___ a wooden shelter beside the lake.",
+      "acceptedAnswers": [
+        "construct"
+      ]
+    },
+    {
+      "id": "it-b02-construct-v-2",
+      "version": 1,
+      "familyId": "construct-v-f2",
+      "senseIds": [
+        "construct-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Engineers will construct a footbridge across the stream. What will they do?",
+      "options": [
+        "Build a bridge from materials",
+        "Repair an old footbridge",
+        "Measure how deep the stream is",
+        "Close the path beside the stream"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b02-construct-n-1",
+      "version": 1,
+      "familyId": "construct-n-f1",
+      "senseIds": [
+        "construct-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (nine-letter noun, starts with c: an explanatory idea deliberately created by researchers): The paper labels the category a theoretical ___ rather than a directly observed object.",
+      "acceptedAnswers": [
+        "construct"
+      ]
+    },
+    {
+      "id": "it-b02-construct-n-2",
+      "version": 1,
+      "familyId": "construct-n-f2",
+      "senseIds": [
+        "construct-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "A scholar calls the category a theoretical construct. What is it?",
+      "options": [
+        "An idea created to help explain evidence",
+        "A physical sample collected during fieldwork",
+        "A result measured directly in an experiment",
+        "A proven law that can never be revised"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b02-remark-n-1",
+      "version": 1,
+      "familyId": "remark-n-f1",
+      "senseIds": [
+        "remark-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (noun, starts with r: a spoken or written comment): Her brief ___ about the broken clock made everyone look up.",
+      "acceptedAnswers": [
+        "remark"
+      ]
+    },
+    {
+      "id": "it-b02-remark-n-2",
+      "version": 1,
+      "familyId": "remark-n-f2",
+      "senseIds": [
+        "remark-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The guide made a brief remark about the heat before pointing back to the map. What did she do?",
+      "options": [
+        "She made a short comment in passing",
+        "She gave a long prepared lecture on climate",
+        "She asked the group a question about the map",
+        "She ordered the group to end the tour"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b02-remark-v-1",
+      "version": 1,
+      "familyId": "remark-v-f1",
+      "senseIds": [
+        "remark-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (verb, starts with r: say or write a comment): The librarian paused to ___ that the map was unusually rare.",
+      "acceptedAnswers": [
+        "remark"
+      ]
+    },
+    {
+      "id": "it-b02-remark-v-2",
+      "version": 1,
+      "familyId": "remark-v-f2",
+      "senseIds": [
+        "remark-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The professor remarked that the ink was fading. What did she do?",
+      "options": [
+        "She commented on the fading ink",
+        "She asked a student whether the ink was fading",
+        "She ordered a student to copy the page",
+        "She denied that the ink was fading"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b02-medicine-n-1",
+      "version": 1,
+      "familyId": "medicine-n-f1",
+      "senseIds": [
+        "medicine-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (uncountable noun, starts with m and ends with e: a substance used to treat illness): The doctor gave him some ___ for the fever.",
+      "acceptedAnswers": [
+        "medicine"
+      ]
+    },
+    {
+      "id": "it-b02-medicine-n-2",
+      "version": 1,
+      "familyId": "medicine-n-f2",
+      "senseIds": [
+        "medicine-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The pharmacist told Luca to take the medicine twice a day. What does medicine mean here?",
+      "options": [
+        "A drug intended to treat his illness",
+        "A test used to identify his illness",
+        "Advice about preventing future illness",
+        "A record of illnesses he had in the past"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b02-medicine-n-2-1",
+      "version": 1,
+      "familyId": "medicine-n-2-f1",
+      "senseIds": [
+        "medicine-n-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (noun, starts with m: the study and practice of treating illness): After six years of studying ___, she began work as a doctor.",
+      "acceptedAnswers": [
+        "medicine"
+      ]
+    },
+    {
+      "id": "it-b02-medicine-n-2-2",
+      "version": 1,
+      "familyId": "medicine-n-2-f2",
+      "senseIds": [
+        "medicine-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Giulia studies medicine at university because she wants to become a doctor. What does she study?",
+      "options": [
+        "The science and practice of treating illness",
+        "The study of plants and how they grow",
+        "The study of rocks and how mountains form",
+        "The chemistry of soil on farms"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b02-professor-n-1",
+      "version": 1,
+      "familyId": "professor-n-f1",
+      "senseIds": [
+        "professor-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (noun, starts with p: a senior teacher at a university): The history ___ teaches at the old university.",
+      "acceptedAnswers": [
+        "professor"
+      ]
+    },
+    {
+      "id": "it-b02-professor-n-2",
+      "version": 1,
+      "familyId": "professor-n-f2",
+      "senseIds": [
+        "professor-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Professor Conti teaches history at the university in the hill town. On Thursdays, she leads a seminar on old travel journals and advises graduate students. Her brother teaches at the village primary school.",
+      "prompt": "Why is Conti described as a professor?",
+      "options": [
+        "She sells old journals in the village market",
+        "She teaches and advises students at a university",
+        "She teaches young children at the primary school",
+        "She manages the library's map collection"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 0,
+        "end": 155
+      }
+    },
+    {
+      "id": "it-b02-rare-adj-1",
+      "version": 1,
+      "familyId": "rare-adj-f1",
+      "senseIds": [
+        "rare-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (adjective, starts with r: uncommon and difficult to find): The archive protects a ___ book that has only two surviving copies.",
+      "acceptedAnswers": [
+        "rare"
+      ]
+    },
+    {
+      "id": "it-b02-rare-adj-2",
+      "version": 1,
+      "familyId": "rare-adj-f2",
+      "senseIds": [
+        "rare-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Only three copies of this rare map are known to exist. What does rare mean here?",
+      "options": [
+        "Uncommon and difficult to find",
+        "Damaged and hard to read",
+        "Very old and drawn by hand",
+        "Detailed and carefully drawn"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b02-intention-n-1",
+      "version": 1,
+      "familyId": "intention-n-f1",
+      "senseIds": [
+        "intention-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (noun, starts with i: a plan or aim): I had every ___ of returning the map before sunset.",
+      "acceptedAnswers": [
+        "intention"
+      ]
+    },
+    {
+      "id": "it-b02-intention-n-2",
+      "version": 1,
+      "familyId": "intention-n-f2",
+      "senseIds": [
+        "intention-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Marco's intention is to reopen the village café next spring. What does intention mean?",
+      "options": [
+        "His plan or aim",
+        "His estimate of the reopening cost",
+        "His memory of the café last winter",
+        "His reason for closing the café last year"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b02-dozen-n-1",
+      "version": 1,
+      "familyId": "dozen-n-f1",
+      "senseIds": [
+        "dozen-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (noun, starts with d: a group of twelve): The baker packed a ___ rolls, exactly twelve in all.",
+      "acceptedAnswers": [
+        "dozen"
+      ]
+    },
+    {
+      "id": "it-b02-dozen-n-2",
+      "version": 1,
+      "familyId": "dozen-n-f2",
+      "senseIds": [
+        "dozen-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "A stall has a dozen baskets, and each basket has a label. How many baskets are there?",
+      "options": [
+        "Six",
+        "Ten",
+        "Twelve",
+        "Twenty"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "it-b02-settlement-n-1",
+      "version": 1,
+      "familyId": "settlement-n-f1",
+      "senseIds": [
+        "settlement-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (noun, starts with s: an agreement that ends a dispute): The two sides finally reached a ___ and ended the argument.",
+      "acceptedAnswers": [
+        "settlement"
+      ]
+    },
+    {
+      "id": "it-b02-settlement-n-2",
+      "version": 1,
+      "familyId": "settlement-n-f2",
+      "senseIds": [
+        "settlement-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Farmers wanted carts to use the old lake path, while walkers wanted it closed to vehicles. After three meetings, both groups accepted a settlement: carts could use the path only before eight in the morning. The protest then ended.",
+      "prompt": "What was the settlement?",
+      "options": [
+        "An agreement limiting when carts could use the path",
+        "A decision to ban carts from the path at all times",
+        "Permission for carts to use the path at any hour",
+        "An agreement allowing carts only after eight in the morning"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 91,
+        "end": 206
+      }
+    },
+    {
+      "id": "it-b02-settlement-n-2-1",
+      "version": 1,
+      "familyId": "settlement-n-2-f1",
+      "senseIds": [
+        "settlement-n-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (noun, starts with s: a small community where people establish homes): The remote ___ began as five houses near the lake.",
+      "acceptedAnswers": [
+        "settlement"
+      ]
+    },
+    {
+      "id": "it-b02-settlement-n-2-2",
+      "version": 1,
+      "familyId": "settlement-n-2-f2",
+      "senseIds": [
+        "settlement-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The settlement began with five families and now has forty houses, a school, and a market. What is it?",
+      "options": [
+        "A community where people live",
+        "An agreement that ended a dispute among the families",
+        "A temporary camp that moves to a new place each season",
+        "A market association whose members live elsewhere"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b02-gap-n-1",
+      "version": 1,
+      "familyId": "gap-n-f1",
+      "senseIds": [
+        "gap-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (noun, starts with g: an empty space or difference between things): The child slipped through a ___ between the market stalls.",
+      "acceptedAnswers": [
+        "gap"
+      ]
+    },
+    {
+      "id": "it-b02-gap-n-2",
+      "version": 1,
+      "familyId": "gap-n-f2",
+      "senseIds": [
+        "gap-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "There was a narrow gap between the two houses. What was there?",
+      "options": [
+        "An empty space separating the houses",
+        "A shared wall between the houses",
+        "A crack in the wall of one house",
+        "A small tunnel under both houses"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b02-widely-adv-1",
+      "version": 1,
+      "familyId": "widely-adv-f1",
+      "senseIds": [
+        "widely-adv"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (adverb, starts with w: by many people or over a large area): The discovery was ___ reported in newspapers across the country.",
+      "acceptedAnswers": [
+        "widely"
+      ]
+    },
+    {
+      "id": "it-b02-widely-adv-2",
+      "version": 1,
+      "familyId": "widely-adv-f2",
+      "senseIds": [
+        "widely-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The journal is widely known throughout northern Italy. What does widely mean?",
+      "options": [
+        "By many people across a large area",
+        "With the approval of every local expert",
+        "In extensive detail within the journal itself",
+        "For many years without interruption"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b02-minimum-n-1",
+      "version": 1,
+      "familyId": "minimum-n-f1",
+      "senseIds": [
+        "minimum-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (noun, starts with m: the smallest amount allowed or needed): A ___ of six passengers is needed before the boat will leave.",
+      "acceptedAnswers": [
+        "minimum"
+      ]
+    },
+    {
+      "id": "it-b02-minimum-n-2",
+      "version": 1,
+      "familyId": "minimum-n-f2",
+      "senseIds": [
+        "minimum-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The tour requires a minimum of six people. What is the smallest group that can take the tour?",
+      "options": [
+        "Four people",
+        "Five people",
+        "Six people",
+        "Twelve people"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "it-b02-northern-adj-1",
+      "version": 1,
+      "familyId": "northern-adj-f1",
+      "senseIds": [
+        "northern-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the eight-letter word (adjective, starts with n: located in or related to the north): Cooler winds reached the ___ shore of the lake.",
+      "acceptedAnswers": [
+        "northern"
+      ]
+    },
+    {
+      "id": "it-b02-northern-adj-2",
+      "version": 1,
+      "familyId": "northern-adj-f2",
+      "senseIds": [
+        "northern-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The train serves towns in the northern part of the region. Which towns does it serve?",
+      "options": [
+        "Towns in the north",
+        "Towns in the west",
+        "Towns in the east",
+        "Towns in the south"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b02-estate-n-1",
+      "version": 1,
+      "familyId": "estate-n-f1",
+      "senseIds": [
+        "estate-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (noun, starts with e: a large area of land with a substantial house): The hillside ___ includes a villa and several olive groves.",
+      "acceptedAnswers": [
+        "estate"
+      ]
+    },
+    {
+      "id": "it-b02-estate-n-2",
+      "version": 1,
+      "familyId": "estate-n-f2",
+      "senseIds": [
+        "estate-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The Bellini estate contains a villa, fields, and two olive groves. What is the estate?",
+      "options": [
+        "A large property with land and buildings",
+        "The villa building without its surrounding land",
+        "Only the olive groves and the crop they produce",
+        "A public region containing several unrelated towns"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b02-estate-n-2-1",
+      "version": 1,
+      "familyId": "estate-n-2-f1",
+      "senseIds": [
+        "estate-n-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (noun, starts with e: all the money and property left by someone who died): Her will divided her ___ among three relatives.",
+      "acceptedAnswers": [
+        "estate"
+      ]
+    },
+    {
+      "id": "it-b02-estate-n-2-2",
+      "version": 1,
+      "familyId": "estate-n-2-f2",
+      "senseIds": [
+        "estate-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "When the old map collector died, his will gave the library part of his estate. The gift included his savings, his apartment, and every map he owned. His bicycle went to a neighbour.",
+      "prompt": "What did the collector's estate include?",
+      "options": [
+        "Only the bicycle given to a neighbour",
+        "His money, apartment, and maps",
+        "Only the maps, without his savings or apartment",
+        "His apartment and bicycle, but none of his maps"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 0,
+        "end": 148
+      }
+    },
+    {
+      "id": "it-b02-east-n-3",
+      "version": 1,
+      "familyId": "east-n-f3",
+      "senseIds": [
+        "east-n",
+        "hat-n",
+        "academic-adj",
+        "academic-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "the direction where the sun rises",
+          "senseId": "east-n"
+        },
+        {
+          "english": "a shaped covering worn on the head",
+          "senseId": "hat-n"
+        },
+        {
+          "english": "related to education, study, or scholarly work",
+          "senseId": "academic-adj"
+        },
+        {
+          "english": "a teacher or researcher at a college or university",
+          "senseId": "academic-n"
+        }
+      ]
+    },
+    {
+      "id": "it-b02-voter-n-3",
+      "version": 1,
+      "familyId": "voter-n-f3",
+      "senseIds": [
+        "voter-n",
+        "meanwhile-adv",
+        "furthermore-adv",
+        "accuse-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "a person who votes in an election",
+          "senseId": "voter-n"
+        },
+        {
+          "english": "at the same time as another event",
+          "senseId": "meanwhile-adv"
+        },
+        {
+          "english": "in addition; used to add another supporting point",
+          "senseId": "furthermore-adv"
+        },
+        {
+          "english": "to say that someone has done something wrong or illegal",
+          "senseId": "accuse-v"
+        }
+      ]
+    },
+    {
+      "id": "it-b02-scientific-adj-3",
+      "version": 1,
+      "familyId": "scientific-adj-f3",
+      "senseIds": [
+        "scientific-adj",
+        "wage-n",
+        "wage-v",
+        "absence-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "connected with science or using its careful methods",
+          "senseId": "scientific-adj"
+        },
+        {
+          "english": "money paid regularly for work, especially by the hour or week",
+          "senseId": "wage-n"
+        },
+        {
+          "english": "to carry on a campaign, struggle, or war",
+          "senseId": "wage-v"
+        },
+        {
+          "english": "the state of being away or not present",
+          "senseId": "absence-n"
+        }
+      ]
+    },
+    {
+      "id": "it-b02-construct-v-3",
+      "version": 1,
+      "familyId": "construct-v-f3",
+      "senseIds": [
+        "construct-v",
+        "construct-n",
+        "remark-n",
+        "remark-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "to build or make something by joining parts",
+          "senseId": "construct-v"
+        },
+        {
+          "english": "an idea or model created to explain or organise information",
+          "senseId": "construct-n"
+        },
+        {
+          "english": "a comment that someone makes",
+          "senseId": "remark-n"
+        },
+        {
+          "english": "to say or write a comment about something",
+          "senseId": "remark-v"
+        }
+      ]
+    },
+    {
+      "id": "it-b02-medicine-n-3",
+      "version": 1,
+      "familyId": "medicine-n-f3",
+      "senseIds": [
+        "medicine-n",
+        "medicine-n-2",
+        "professor-n",
+        "rare-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "a substance used to treat or prevent illness",
+          "senseId": "medicine-n"
+        },
+        {
+          "english": "the science and practice of treating illness",
+          "senseId": "medicine-n-2"
+        },
+        {
+          "english": "a senior teacher or scholar at a university",
+          "senseId": "professor-n"
+        },
+        {
+          "english": "uncommon and not often found",
+          "senseId": "rare-adj"
+        }
+      ]
+    },
+    {
+      "id": "it-b02-intention-n-3",
+      "version": 1,
+      "familyId": "intention-n-f3",
+      "senseIds": [
+        "intention-n",
+        "dozen-n",
+        "settlement-n",
+        "settlement-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "a plan, aim, or purpose",
+          "senseId": "intention-n"
+        },
+        {
+          "english": "a group of twelve",
+          "senseId": "dozen-n"
+        },
+        {
+          "english": "an agreement that ends a dispute",
+          "senseId": "settlement-n"
+        },
+        {
+          "english": "a place where people establish a community",
+          "senseId": "settlement-n-2"
+        }
+      ]
+    },
+    {
+      "id": "it-b02-gap-n-3",
+      "version": 1,
+      "familyId": "gap-n-f3",
+      "senseIds": [
+        "gap-n",
+        "widely-adv",
+        "minimum-n",
+        "northern-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "an empty space or a separation between things",
+          "senseId": "gap-n"
+        },
+        {
+          "english": "by many people or over a large area",
+          "senseId": "widely-adv"
+        },
+        {
+          "english": "the smallest amount that is allowed, needed, or possible",
+          "senseId": "minimum-n"
+        },
+        {
+          "english": "located in or connected with the north",
+          "senseId": "northern-adj"
+        }
+      ]
+    },
+    {
+      "id": "it-b02-estate-n-3",
+      "version": 1,
+      "familyId": "estate-n-f3",
+      "senseIds": [
+        "estate-n",
+        "estate-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "a large area of land, often with a large house",
+          "senseId": "estate-n"
+        },
+        {
+          "english": "all the money and property left by someone who has died",
+          "senseId": "estate-n-2"
+        }
+      ]
+    }
+  ]
+}
