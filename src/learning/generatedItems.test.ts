@@ -6,7 +6,9 @@ import {
   genCloze,
   genGlossChoice,
   genGlossMatch,
+  genMeaningHelper,
   genRecall,
+  genRewrite,
   genSpellPractice,
   genSpellTransfer,
   isGeneratedFamily,
@@ -71,6 +73,31 @@ describe("genRecall", () => {
     const items = exercisesForTask(`recall:${sense.id}`, pack.exercises, [], pack.senses);
     expect(items.map((i) => [i.exercise.id, i.phase])).toEqual([[ex.id, "initial"]]);
     expect(exercisesForTask("recall:nope", pack.exercises, [], pack.senses)).toEqual([]);
+  });
+});
+
+describe("writing help items", () => {
+  it("builds the aided meaning helper with Hebrew gloss choices", () => {
+    const ex = genMeaningHelper(sense, pack.senses.slice(1));
+    expect(ex.id).toBe(`gen:helper:${sense.id}`);
+    expect(ex.familyId).toBe(`${sense.id}-gen-helper`);
+    expect(ex.kind).toBe("choice");
+    expect(ex.passage).toBe(sense.lemma);
+    expect(ex.options[ex.correctIndex]).toBe(sense.gloss);
+    expect(ex.options).toHaveLength(4);
+    expect(isGeneratedFamily(ex.familyId)).toBe(true);
+  });
+
+  it("builds an unaided rewrite without a first-letter or length hint", () => {
+    const ex = genRewrite(sense, own);
+    expect(ex.id).toBe(`gen:rewrite:${sense.id}`);
+    expect(ex.familyId).toBe(`${sense.id}-gen-rewrite`);
+    expect(ex.kind).toBe("typed");
+    expect(ex.cue).toBe(sense.gloss);
+    expect(ex.prompt).not.toContain(`"${sense.lemma[0]}"`);
+    expect(ex.prompt).not.toContain(String(sense.lemma.length));
+    expect(ex.acceptedAnswers).toContain(sense.lemma);
+    expect(isGeneratedFamily(ex.familyId)).toBe(true);
   });
 });
 

@@ -10,7 +10,7 @@ export type GenSense = { id: string; lemma: string; pos: string; gloss: string }
 export type ClozeSense = GenSense & { example: string };
 
 const GEN_RECALL_SUFFIX = "-gen-recall";
-const GEN_FAMILY = /-gen-(recall|cloze|gloss|match|spell|game)$/;
+const GEN_FAMILY = /-gen-(recall|cloze|gloss|match|spell|game|helper|rewrite)$/;
 
 /** Generated families are runtime-only; they never count as "seen" for the delayed-check rule. */
 export function isGeneratedFamily(familyId: string): boolean {
@@ -141,6 +141,54 @@ export function genGlossChoice(sense: GenSense, others: GenSense[]): ChoiceExerc
     options,
     correctIndex: 0,
     evidence: null,
+  };
+}
+
+/**
+ * The writing helper: show the English lemma and choose its Hebrew gloss. The caller
+ * records this practice item as aided; the exercise itself never supplies evidence.
+ */
+export function genMeaningHelper(sense: GenSense, others: GenSense[]): ChoiceExercise & Cued {
+  const options = [sense.gloss];
+  for (const other of others) {
+    if (options.length >= 4) break;
+    if (other.id !== sense.id && !options.includes(other.gloss)) options.push(other.gloss);
+  }
+  return {
+    id: `gen:helper:${sense.id}`,
+    version: 1,
+    familyId: `${sense.id}-gen-helper`,
+    senseIds: [sense.id],
+    evidenceType: "comprehension",
+    skill: "vocabulary",
+    template: "archive",
+    licence: LICENCE,
+    kind: "choice",
+    passage: sense.lemma,
+    prompt: t("play.helper.prompt"),
+    promptLang: "he",
+    options,
+    correctIndex: 0,
+    evidence: null,
+  };
+}
+
+/** A gloss-cued rewrite with no first-letter or length hint. */
+export function genRewrite(sense: GenSense, senseExercises: Exercise[] = []): TypedExercise & Cued {
+  return {
+    id: `gen:rewrite:${sense.id}`,
+    version: 1,
+    familyId: `${sense.id}-gen-rewrite`,
+    senseIds: [sense.id],
+    evidenceType: "recall",
+    skill: "vocabulary",
+    template: "word_factory",
+    licence: LICENCE,
+    kind: "typed",
+    prompt: t("games.recall.prompt"),
+    promptLang: "he",
+    cue: sense.gloss,
+    acceptedAnswers: acceptedAnswers(sense, senseExercises),
   };
 }
 

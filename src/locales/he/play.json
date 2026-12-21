@@ -13,5 +13,6 @@
   "play.finishing": "מסיימים ושומרים…",
   "play.complete": "המשימה הושלמה. כל הכבוד!",
   "play.unlocked": "נפתחה מדינה חדשה ביומן!",
-  "play.backToday": "חזרה להיום"
+  "play.backToday": "חזרה להיום",
+  "play.helper.prompt": "מה פירוש המילה באנגלית?"
 }
