@@ -14,5 +14,9 @@
   "play.complete": "המשימה הושלמה. כל הכבוד!",
   "play.unlocked": "נפתחה מדינה חדשה ביומן!",
   "play.backToday": "חזרה להיום",
+  "play.set.progress": "שאלה {n} מתוך {m}",
+  "play.set.done": "הסט הסתיים. כל הכבוד!",
+  "play.set.score": "{c} תשובות נכונות מתוך {n}",
+  "play.set.empty": "אין עוד שאלות לתרגול כרגע.",
   "play.helper.prompt": "מה פירוש המילה באנגלית?"
 }

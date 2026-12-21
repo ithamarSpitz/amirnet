@@ -7,6 +7,12 @@ describe("parseHash", () => {
     expect(parseHash("#journal")).toEqual({ name: "journal" });
     expect(parseHash("#progress")).toEqual({ name: "progress" });
     expect(parseHash("#play/abc%2F1")).toEqual({ name: "play", taskId: "abc/1" });
+    expect(parseHash("#play/game%3Atiles%3Aa%2Bb")).toEqual({ name: "play", taskId: "game:tiles:a+b" });
+    // Old task links for learn, check, recall and spelling tasks open the current set.
+    for (const id of ["learn:a", "check:a", "recall:a", "spell:silent_letter:a+b", "transfer:silent_letter:a+b"]) {
+      expect(parseHash(`#play/${encodeURIComponent(id)}`)).toEqual({ name: "set" });
+    }
+    expect(parseHash("#set")).toEqual({ name: "set" });
     expect(parseHash("#dictionary?q=rail%20way")).toEqual({ name: "dictionary", query: "rail way" });
     expect(parseHash("#signup")).toEqual({ name: "signup" });
     expect(parseHash("#writing")).toEqual({ name: "writing" });
@@ -29,6 +35,10 @@ describe("parseHash", () => {
 });
 
 describe("routeToHash", () => {
+  it("writes the set route", () => {
+    expect(routeToHash({ name: "set" })).toBe("#set");
+  });
+
   const all: Route[] = [
     { name: "today" },
     { name: "journal" },

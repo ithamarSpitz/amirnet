@@ -51,7 +51,7 @@ export type AuthProps = {
   signUp?: SignUpPort;
 };
 
-const NAV: { name: Exclude<Route["name"], "play" | "signup" | "assessment" | "practice" | "report">; key: string }[] =
+const NAV: { name: Exclude<Route["name"], "play" | "set" | "signup" | "assessment" | "practice" | "report">; key: string }[] =
   [
     { name: "today", key: "nav.today" },
     { name: "progress", key: "nav.progress" },
@@ -68,6 +68,7 @@ const NAV: { name: Exclude<Route["name"], "play" | "signup" | "assessment" | "pr
 // Routes outside the nav highlight the destination they belong to.
 const NAV_FOR_ROUTE: Record<string, string> = {
   play: "today",
+  set: "today",
   assessment: "today",
   practice: "today",
   report: "today",
@@ -439,6 +440,19 @@ function SignedIn({
             pack={pack}
             fallbackPacks={fallbackPacks}
             taskId={route.taskId}
+            onDone={goToday}
+            onAssessment={goAssessment}
+          />
+        );
+        break;
+      case "set":
+        body = (
+          <Play
+            key="set"
+            store={playStore}
+            pack={pack}
+            fallbackPacks={fallbackPacks}
+            taskId="set"
             onDone={goToday}
             onAssessment={goAssessment}
           />

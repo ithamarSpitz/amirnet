@@ -1,3 +1,5 @@
+import { isSetTask } from "../learning/taskExercises.ts";
+
 export type Route =
   | { name: "today" }
   | { name: "journal" }
@@ -8,6 +10,7 @@ export type Route =
   | { name: "diagnosis" }
   | { name: "writing" }
   | { name: "play"; taskId: string }
+  | { name: "set" }
   | { name: "assessment" }
   | { name: "practice" }
   | { name: "report"; seq: number | null }
@@ -34,6 +37,7 @@ function parse(hash: string): Route {
     case "signup":
     case "assessment":
     case "practice":
+    case "set":
       return { name: path };
     case "report":
       return { name: "report", seq: null };
@@ -53,7 +57,9 @@ function parse(hash: string): Route {
     const taskId = decodeURIComponent(path.slice("play/".length));
     // The day's assessment is not a Play task; its own screen takes over.
     if (taskId === "assess") return { name: "assessment" };
-    return taskId === "" ? TODAY : { name: "play", taskId };
+    if (taskId === "") return TODAY;
+    // Old task links for learn, check, recall and spelling tasks open the current set.
+    return isSetTask(taskId) ? { name: "set" } : { name: "play", taskId };
   }
   return TODAY;
 }

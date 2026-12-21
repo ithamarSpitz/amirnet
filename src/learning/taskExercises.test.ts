@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { loadSamplePack } from "../content/samplePack.ts";
 import { createMemoryStore } from "../data/memoryStore.ts";
 import type { SeenFamily } from "../data/learningStore.ts";
-import { exercisesForTask, sensesShownBy } from "./taskExercises.ts";
+import { exercisesForTask, isSetTask, sensesShownBy } from "./taskExercises.ts";
 
 const pack = loadSamplePack();
 const sense = pack.senses[0]!.id;
@@ -79,5 +79,14 @@ describe("game tasks", () => {
   it("shows every sense of the game and has no exercises", () => {
     expect(sensesShownBy("game:memory:x+y+z+w", pack.exercises, pack.senses)).toEqual(["x", "y", "z", "w"]);
     expect(exercisesForTask("game:memory:x+y+z+w", pack.exercises, [])).toEqual([]);
+  });
+});
+
+describe("isSetTask", () => {
+  it("is true for learn, check, recall and spelling tasks only", () => {
+    for (const id of ["learn:a", "check:a", "recall:a", "spell:silent_letter:a+b", "transfer:silent_letter:a+b"]) {
+      expect(isSetTask(id)).toBe(true);
+    }
+    for (const id of ["game:tiles:a+b", "assess", "set", "sim:1"]) expect(isSetTask(id)).toBe(false);
   });
 });

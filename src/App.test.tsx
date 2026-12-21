@@ -466,7 +466,7 @@ describe("App", () => {
     const seen: string[] = [];
     const observer = new MutationObserver(() => {
       const text = document.body.textContent ?? "";
-      if (text.includes(t("play.complete"))) seen.push("done message");
+      if (text.includes(t("play.complete")) || text.includes(t("play.set.done"))) seen.push("done message");
     });
     observer.observe(document.body, { childList: true, subtree: true, characterData: true });
     window.location.hash = "#play/learn%3Aremote";
@@ -480,6 +480,13 @@ describe("App", () => {
     fireEvent.click(screen.getByText(t("games.typed.submit")));
     fireEvent.click(await screen.findByText(t("games.confidence.knew")));
     fireEvent.click(await screen.findByText(t("games.continue")));
+    // The set goes on with filler questions up to ten; the assessment opens after the last.
+    for (let i = 2; i < 10; i++) {
+      fireEvent.click(await screen.findByText(t("games.start")));
+      fireEvent.click(screen.getAllByRole("listitem").map((li) => li.querySelector("button")).find((b) => b)!);
+      fireEvent.click(await screen.findByText(t("games.confidence.knew")));
+      fireEvent.click(await screen.findByText(t("games.continue")));
+    }
     await screen.findByRole("heading", { name: t("assessment.title") });
     observer.disconnect();
     expect(window.location.hash).toBe("#assessment");

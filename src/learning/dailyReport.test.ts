@@ -75,6 +75,7 @@ describe("parseSlot", () => {
     expect(parseSlot(P, `${P}:learn:a|ex-a-c`)).toEqual({ task: "learn:a", kind: "task", round: 0 });
     expect(parseSlot(P, `${P}:recall:a|gen:recall:a`)?.kind).toBe("recall");
     expect(parseSlot(P, `${P}:assess|gen:cloze:a`)?.kind).toBe("assessment");
+    expect(parseSlot(P, `${P}:set|helper:gen:helper:a`)).toEqual({ task: "set", kind: "practice", round: 0 });
     expect(parseSlot(P, `${P}:practice3|gen:cloze:a`)).toEqual({ task: "practice3", kind: "practice", round: 3 });
     expect(parseSlot(P, "other:assess|x")).toBeNull();
   });

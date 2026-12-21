@@ -16,7 +16,7 @@ import { Setup } from "./Setup.tsx";
 import { Today } from "./Today.tsx";
 import { loadSamplePack } from "../content/samplePack.ts";
 import { planCurrent } from "../learning/planToday.ts";
-import { sensesShownBy } from "../learning/taskExercises.ts";
+import { isSetTask, sensesShownBy } from "../learning/taskExercises.ts";
 
 afterEach(cleanup);
 
@@ -85,6 +85,10 @@ function expectMinutes(total: number) {
   expect(el.querySelector(".today-stat-number")?.textContent).toBe(String(total));
 }
 
+/** Learn, check, recall and spelling tasks show as one practice-set row. */
+const rowCount = (tasks: { taskId: string }[]) =>
+  tasks.filter((x) => !isSetTask(x.taskId)).length + (tasks.some((x) => isSetTask(x.taskId)) ? 1 : 0);
+
 describe("Today", () => {
   it("asks fatigue when it is null and reports the chosen option", () => {
     const store = mk();
@@ -122,8 +126,9 @@ describe("Today", () => {
     const plan = (await store.getPlan("2026-12-11"))!;
     expect(plan.tasks.length).toBeGreaterThan(0);
     const total = plan.tasks.reduce((s, x) => s + x.minutes, 0);
-    expect(screen.getAllByRole("listitem")).toHaveLength(plan.tasks.length);
-    expect(document.querySelectorAll("li")).toHaveLength(plan.tasks.length);
+    expect(screen.getAllByRole("listitem")).toHaveLength(rowCount(plan.tasks));
+    expect(document.querySelectorAll("li")).toHaveLength(rowCount(plan.tasks));
+    expect(screen.getByText(t("today.kind.practice_set").replace("{k}", "1"), { selector: "strong" })).toBeTruthy();
     expectMinutes(total);
   });
 
@@ -141,7 +146,7 @@ describe("Today", () => {
     await screen.findByText(t("today.plan.explain"));
     const plan = (await store.getPlan("2026-12-11"))!;
     const ltr = screen.getByTestId("stat-tasks").querySelector('[dir="ltr"]');
-    expect(ltr?.textContent).toBe(`0 / ${plan.tasks.length}`);
+    expect(ltr?.textContent).toBe(`0 / ${rowCount(plan.tasks)}`);
   });
 
   it("renders tasks in position order even when the store returns them shuffled", async () => {
@@ -175,26 +180,59 @@ describe("Today", () => {
     expect(shown).toEqual(expected);
   });
 
-  it("marks done tasks and links to the next pending one", async () => {
+  it("links the hero to the current set while any set task is pending", async () => {
     const store = mk();
     const { planToday } = await import("../learning/planToday.ts");
     const plan = await planToday(store, SENSES);
-    const [first, second] = [...plan.tasks].sort(
-      (a, b) => a.position - b.position,
-    );
+    const [first] = [...plan.tasks].sort((a, b) => a.position - b.position);
     await store.completeTask(plan.id, first!.taskId);
     render(
       <Today store={store} countryId="switzerland" senseIds={SENSES} fatigue="normal" onFatigue={vi.fn()} />,
     );
     await screen.findByText(t("today.plan.explain"));
-    expect(screen.getAllByText(new RegExp(t("today.done")))).toHaveLength(1);
-    const total =
-      plan.tasks.reduce((s, x) => s + x.minutes, 0) - first!.minutes;
-    expectMinutes(total);
-    const link = screen.getByRole("link", { name: t("today.start") });
-    expect(link.getAttribute("href")).toBe(
-      `#play/${encodeURIComponent(second!.taskId)}`,
+    expect(screen.queryAllByText(new RegExp(t("today.done")))).toHaveLength(0);
+    // The set row stays pending as a whole, so its minutes still count.
+    expectMinutes(plan.tasks.reduce((s, x) => s + x.minutes, 0));
+    expect(screen.getByRole("link", { name: t("today.start") }).getAttribute("href")).toBe("#set");
+  });
+
+  it("marks the set done once all its tasks are done and moves on to the assessment", async () => {
+    const store = mk();
+    const { planToday } = await import("../learning/planToday.ts");
+    const plan = await planToday(store, SENSES);
+    for (const x of plan.tasks) if (isSetTask(x.taskId)) await store.completeTask(plan.id, x.taskId);
+    render(
+      <Today store={store} countryId="switzerland" senseIds={SENSES} fatigue="normal" onFatigue={vi.fn()} />,
     );
+    await screen.findByText(t("today.plan.explain"));
+    expect(screen.getAllByText(new RegExp(t("today.done")))).toHaveLength(1);
+    expect(screen.getByRole("link", { name: t("today.assessment.start") }).getAttribute("href")).toBe("#assessment");
+  });
+
+  it("names the set after the answers already given", async () => {
+    const store = mk();
+    const { planToday } = await import("../learning/planToday.ts");
+    const plan = await planToday(store, SENSES);
+    for (let i = 0; i < 10; i++) {
+      const opportunityId = await store.allocateOpportunity({
+        taskSlotId: `${plan.id}:set|filler:gen:gloss:s1`,
+        attemptOrdinal: i + 1,
+        itemId: "gen:gloss:s1",
+        itemVersion: 1,
+        evidenceType: "comprehension",
+        phase: "practice",
+        familyId: "s1-gen-gloss",
+        senseIds: ["s1"],
+      });
+      await store.submitAttempt({ opportunityId, operationId: crypto.randomUUID(), outcome: "correct", confidence: null, aided: false });
+    }
+    render(
+      <Today store={store} countryId="switzerland" senseIds={SENSES} fatigue="normal" onFatigue={vi.fn()} />,
+    );
+    await screen.findByText(t("today.plan.explain"));
+    expect(screen.getByText(t("today.kind.practice_set").replace("{k}", "1"), { selector: "strong" })).toBeTruthy();
+    expect(screen.getByText(new RegExp(t("today.done")))).toBeTruthy();
+    expect(screen.getAllByText(t("today.kind.practice_set").replace("{k}", "2"), { selector: "strong" })).toHaveLength(1);
   });
 
   it("shows offline message and recovers on retry", async () => {
@@ -335,7 +373,7 @@ describe("Today dashboard", () => {
     expect(eyebrow).toContain(`${t("today.day")} ${plan.seq}`);
     const total = plan.tasks.reduce((n, x) => n + x.minutes, 0);
     expectMinutes(total);
-    expect(screen.getByText(`0 / ${plan.tasks.length}`)).toBeTruthy();
+    expect(screen.getByText(`0 / ${rowCount(plan.tasks)}`)).toBeTruthy();
     const guide = document.querySelector(".today-guide") as HTMLElement;
     expect(within(guide).getByText(`${t("today.fatigue.shown")} ${t("today.fatigue.tired")}`)).toBeTruthy();
     expect(within(guide).queryAllByRole("button")).toHaveLength(0);

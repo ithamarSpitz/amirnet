@@ -176,6 +176,28 @@ describe("recordAnswer", () => {
     expect(r.submittedAt).toEqual(await store.serverNow());
   });
 
+  it("records a set item under its own slot, with a new ordinal for a repeat", async () => {
+    const { store } = setup();
+    const plan = { id: "plan1" };
+    const alloc = vi.spyOn(store, "allocateOpportunity");
+    for (const attemptOrdinal of [1, 2]) {
+      await recordAnswer(store, {
+        taskId: `${plan.id}:set`,
+        itemSlot: `rewrite:${bank[1]!.id}`,
+        attemptOrdinal,
+        exercise: bank[1]!,
+        phase: "practice",
+        response: { kind: "typed", text: "wrong" },
+        confidence: null,
+        aided: false,
+        operationId: crypto.randomUUID(),
+      });
+    }
+    const slots = alloc.mock.calls.map((c) => c[0].taskSlotId);
+    expect(slots).toEqual([`${plan.id}:set|rewrite:${bank[1]!.id}`, `${plan.id}:set|rewrite:${bank[1]!.id}`]);
+    expect(alloc.mock.calls.map((c) => c[0].attemptOrdinal)).toEqual([1, 2]);
+  });
+
   it("rejects offline and a retry records exactly one attempt", async () => {
     const { store } = setup();
     let offline = true;
