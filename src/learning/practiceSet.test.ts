@@ -421,3 +421,30 @@ describe("practice sets", () => {
     expect(resumed.nextQuestion?.exercise.senseIds).toEqual(["b"]);
   });
 });
+
+describe("skill practice writing", () => {
+  it("drops a focus writing item of a word whose streak reached 2 today, but keeps its meaning item", () => {
+    const first = planned(typed("a"), "recall:a:first");
+    const second = planned(typed("a"), "recall:a:second");
+    const focusWriting = planned(typed("a"), "focus:a+b+c");
+    const focusMeaning = planned(choice("a"), "focus:a+b+c");
+    const all = [first, second, focusWriting, focusMeaning];
+    const history = [answer(first), answer(second)];
+    const result = buildPracticeSet({ questions: all, currentHistory: history, meaningCandidates: senses });
+    expect(result.writingState.a?.writingComplete).toBe(true);
+    expect(result.dropped.map((q) => q.exercise.id)).toEqual([focusWriting.exercise.id]);
+    expect(result.nextQuestion?.exercise.id).toBe(focusMeaning.exercise.id);
+  });
+
+  it("keeps the focus writing item while the streak is below 2", () => {
+    const first = planned(typed("a"), "recall:a:first");
+    const focusWriting = planned(typed("a"), "focus:a+b+c");
+    const result = buildPracticeSet({
+      questions: [first, focusWriting],
+      currentHistory: [answer(first)],
+      meaningCandidates: senses,
+    });
+    expect(result.dropped).toEqual([]);
+    expect(result.nextQuestion?.taskId).toBe("focus:a+b+c");
+  });
+});

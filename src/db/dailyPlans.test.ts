@@ -214,3 +214,22 @@ describe("permissions", () => {
     );
   });
 });
+
+describe("skill practice task kind", () => {
+  it("accepts skill_practice and keeps refusing other kinds", async () => {
+    const u = await t.createUser("skill-practice@example.com");
+    const [r] = await save(u, [
+      { id: "focus:a+b+c", kind: "skill_practice", minutes: 3 },
+      { id: "t1", kind: "due_review", minutes: 3 },
+    ]);
+    expect(r!.id).toBeTruthy();
+    const rows = await t.asAdmin<{ kind: string }>(
+      "select kind from public.plan_tasks where plan_id = $1 order by position",
+      [r!.id],
+    );
+    expect(rows.map((x) => x.kind)).toEqual(["skill_practice", "due_review"]);
+    const v = await t.createUser("skill-practice-2@example.com");
+    await expect(save(v, [{ id: "x", kind: "not_a_kind", minutes: 1 }])).rejects.toThrow();
+    await expect(save(v, [{ id: "x", kind: "server_only_pending", minutes: 1 }])).rejects.toThrow();
+  });
+});

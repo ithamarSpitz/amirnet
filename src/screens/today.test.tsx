@@ -70,6 +70,7 @@ describe("task kind labels", () => {
       spelling_practice: true,
       spelling_transfer: true,
       game: true,
+      skill_practice: true,
     };
     for (const k of Object.keys(kinds)) {
       const label = t(`today.kind.${k}`);

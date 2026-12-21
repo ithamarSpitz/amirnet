@@ -90,3 +90,49 @@ describe("isSetTask", () => {
     for (const id of ["game:tiles:a+b", "assess", "set", "sim:1"]) expect(isSetTask(id)).toBe(false);
   });
 });
+
+describe("focus tasks", () => {
+  const gen = ["a", "b", "c"].map((id) => ({ id, lemma: `word${id}`, pos: "noun", gloss: `gloss ${id}` }));
+  const focusOf = (m: Record<string, [string, string]>) => (id: string) =>
+    ({ meaning: m[id]![0], spelling: m[id]![1] }) as never;
+
+  it("follows each word's statuses", () => {
+    const items = exercisesForTask(
+      "focus:a+b+c",
+      [],
+      [],
+      gen,
+      focusOf({
+        a: ["knows", "needs_practice"],
+        b: ["needs_practice", "knows"],
+        c: ["knows", "not_checked"],
+      }),
+    );
+    expect(items.map((x) => [x.exercise.senseIds[0], x.exercise.kind, x.exercise.id.split(":")[1]])).toEqual([
+      ["a", "typed", "recall"],
+      ["b", "choice", "gloss"],
+      ["c", "typed", "rewrite"],
+    ]);
+    expect(items.every((x) => x.phase === "practice")).toBe(true);
+  });
+
+  it("gives the independent item the gloss only, with no first letter or count", () => {
+    const [item] = exercisesForTask("focus:c", [], [], gen, focusOf({ c: ["knows", "not_checked"] }));
+    const e = item!.exercise;
+    expect(e.kind).toBe("typed");
+    if (e.kind === "typed") {
+      expect(e.prompt).not.toMatch(/"w"/);
+      expect(e.prompt).not.toMatch(/\d/);
+    }
+  });
+
+  it("gives words that know both skills no items", () => {
+    expect(exercisesForTask("focus:a", [], [], gen, focusOf({ a: ["knows", "knows"] }))).toEqual([]);
+  });
+
+  it("cannot be played when a word is missing, and counts as a set task", () => {
+    expect(exercisesForTask("focus:a+zzz", [], [], gen)).toEqual([]);
+    expect(isSetTask("focus:a+b+c")).toBe(true);
+    expect(sensesShownBy("focus:a+b+c", [], gen)).toEqual([]);
+  });
+});

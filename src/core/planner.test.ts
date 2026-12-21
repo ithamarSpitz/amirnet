@@ -345,3 +345,51 @@ describe("buildDailyPlan games", () => {
     expect(buildDailyPlan({ ...base, localDay: day, tasks: [] }).tasks).toEqual([]);
   });
 });
+
+describe("buildDailyPlan skill practice", () => {
+  const day = "2027-01-10";
+  const focus = (over: Partial<PlanTask> = {}) => t("skill_practice", 4, { id: "focus:a+b+c+d", ...over });
+  const learns = (count: number) =>
+    Array.from({ length: count }, (_, i) => t("unassigned_new_sense", 6, { id: `learn:s${i + 1}`, order: i }));
+  const run = (tasks: PlanTask[], skillPractice: PlanTask | null | undefined, requestedMinutes = 60) =>
+    buildDailyPlan({ ...base, localDay: day, requestedMinutes, tasks, skillPractice });
+  const ids = (plan: { tasks: PlanTask[] }) => plan.tasks.map((x) => x.id);
+
+  it("places it after the spelling tasks and before the assessment", () => {
+    const practice = t("spelling_practice", 4, { id: "spell:ie_ei:x+y" });
+    const plan = run([...learns(1), practice], focus());
+    expect(ids(plan)).toEqual(["learn:s1", "recall:s1", "spell:ie_ei:x+y", "focus:a+b+c+d", "assess"]);
+  });
+
+  it("plans none without a task", () => {
+    expect(ids(run(learns(1), null))).toEqual(["learn:s1", "recall:s1", "assess"]);
+    expect(ids(run(learns(1), undefined))).toEqual(["learn:s1", "recall:s1", "assess"]);
+  });
+
+  it("does not create an assessment for the focus task alone", () => {
+    expect(ids(run([], focus()))).toEqual(["focus:a+b+c+d"]);
+  });
+
+  it("is skipped when work is carried over", () => {
+    const carried = t("prior_learner_action", 5, { id: "check:x" });
+    const plan = run([carried], focus());
+    expect(ids(plan)).toEqual(["check:x", "assess"]);
+    expect(plan.deferred).toEqual([{ id: "focus:a+b+c+d", reason: "backlog" }]);
+  });
+
+  it("is skipped when an obligation did not fit", () => {
+    const due = [1, 2].map((i) => t("due_review", 8, { id: `r${i}`, dueAt: new Date(2027, 0, i) }));
+    expect(ids(run(due, focus(), 10))).toEqual(["r1"]);
+  });
+
+  it("is skipped when the budget is full, and fits when it is exactly met", () => {
+    const full = run(learns(1), focus(), 11);
+    expect(ids(full)).not.toContain("focus:a+b+c+d");
+    expect(full.deferred).toContainEqual({ id: "focus:a+b+c+d", reason: "over_budget" });
+    expect(ids(run(learns(1), focus(), 12))).toContain("focus:a+b+c+d");
+  });
+
+  it("counts its minutes in the budget", () => {
+    expect(run([], focus()).remainingMinutes).toBe(56);
+  });
+});

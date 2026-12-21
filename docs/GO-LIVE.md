@@ -44,7 +44,9 @@ Stop here if anything fails. Do not continue to the remote steps.
    supabase db push --dry-run
    ```
    Check: review the listed files. They must be exactly the files in
-   `supabase/migrations/` that are not yet applied, and nothing else.
+   `supabase/migrations/` that are not yet applied, and nothing else. The newest one,
+   `20261222000100_skill_practice.sql`, only widens the plan task kind check with
+   `skill_practice` (word-skill practice); it changes no data.
 3. Apply them. **Operator OK required** again, after reviewing the dry-run list (writes the live database):
    ```
    supabase db push
