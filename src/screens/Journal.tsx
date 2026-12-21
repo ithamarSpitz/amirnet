@@ -271,6 +271,7 @@ export function Journal({ store, packs }: Props) {
               <span style={{ width: `${mandatoryCount === 0 ? 0 : (verified / mandatoryCount) * 100}%` }} />
             </div>
             <p className="muted">{valueText}</p>
+            <p className="muted">{t("journal.conditions.meaningsNote")}</p>
             <ul className="conditions-list">
               {(["grammar", "skills", "story"] as const).map((name) => {
                 const unmet = active.missing.some((m) => m.unit === name);

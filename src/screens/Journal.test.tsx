@@ -217,7 +217,7 @@ describe("Journal", () => {
     expect(screen.queryByRole("progressbar")).toBeNull();
   });
 
-  it("shows the words bar with an accessible value and met / not met rows", async () => {
+  it("shows the meanings bar note with unchanged counts and met / not met rows", async () => {
     render(<Journal store={makeStore()} packs={packs} />);
     await screen.findByTestId("country-switzerland");
     const total = pack.senses.length;
@@ -227,6 +227,7 @@ describe("Journal", () => {
     expect(bar.getAttribute("aria-valuetext")).toBe(
       t("journal.conditions.wordsValue").replace("{done}", "0").replace("{total}", String(total)),
     );
+    expect(screen.getByText(t("journal.conditions.meaningsNote"))).toBeTruthy();
     for (const name of ["grammar", "skills", "story"]) {
       expect(screen.getByTestId(`condition-${name}`).textContent).toBe(
         `${t(`journal.conditions.${name}`)}: ${t("journal.conditions.met")}`,
