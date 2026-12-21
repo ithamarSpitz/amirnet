@@ -3,7 +3,7 @@ import type { Exercise } from "../content/exercise";
 import { createMemoryStore } from "../data/memoryStore";
 import { StoreError, type LearningStore, type SpellingErrorRow } from "../data/learningStore";
 import { finishTask, recordAnswer } from "./attempt";
-import { planToday, startNextLearningDay } from "./planToday";
+import { focusStatusesFor, planSkillPractice, planToday, startNextLearningDay, wordStatuses } from "./planToday";
 import { evaluateSense } from "../core/mastery";
 import { exercisesForTask, type TaskExercise } from "./taskExercises";
 
@@ -698,5 +698,137 @@ describe("planned games and spelling practice", () => {
     for (const g of games) {
       for (const id of g.taskId.split(":")[2]!.split("+")) expect(spellingSenses.has(id)).toBe(false);
     }
+  });
+});
+
+describe("skill practice planning", () => {
+  const ids = ["a", "b", "c", "d", "e", "f", "g", "h"];
+  const st = (meaning: "knows" | "needs_practice" | "not_checked", spelling: "knows" | "needs_practice" | "not_checked") =>
+    ({ meaning, spelling });
+  const plan = (statuses: [string, ReturnType<typeof st>][], excluded: string[] = []) =>
+    planSkillPractice({
+      statuses: new Map(statuses),
+      studied: ids,
+      excluded: new Set(excluded),
+      playable: () => true,
+    });
+
+  it("orders words by need and takes at most six", () => {
+    const task = plan([
+      ["a", st("knows", "not_checked")],
+      ["b", st("knows", "needs_practice")],
+      ["c", st("needs_practice", "needs_practice")],
+      ["d", st("needs_practice", "knows")],
+      ["e", st("knows", "knows")],
+      ["f", st("knows", "not_checked")],
+      ["g", st("knows", "not_checked")],
+      ["h", st("knows", "not_checked")],
+    ]);
+    expect(task).toMatchObject({ id: "focus:c+b+d+a+f+g", kind: "skill_practice", minutes: 6 });
+  });
+
+  it("plans nothing when every word knows both, or fewer than three need work", () => {
+    expect(plan(ids.map((id) => [id, st("knows", "knows")] as [string, ReturnType<typeof st>]))).toBeNull();
+    expect(plan([["a", st("knows", "needs_practice")], ["b", st("knows", "needs_practice")]])).toBeNull();
+  });
+
+  it("leaves out words learned or assessed in this plan", () => {
+    const all = ["a", "b", "c", "d"].map((id) => [id, st("knows", "needs_practice")] as [string, ReturnType<typeof st>]);
+    expect(plan(all, ["a"])?.id).toBe("focus:b+c+d");
+    expect(plan(all, ["a", "b"])).toBeNull();
+    expect(plan(all)?.id).toBe("focus:a+b+c+d");
+  });
+
+  it("offers a word with spelling known and meaning not checked, after the words that need work", () => {
+    const task = plan([
+      ["a", st("not_checked", "knows")],
+      ["b", st("knows", "needs_practice")],
+      ["c", st("knows", "needs_practice")],
+      ["d", st("knows", "needs_practice")],
+    ]);
+    expect(task?.id).toBe("focus:b+c+d+a");
+  });
+
+  it("counts an independent rewrite answer as spelling evidence", () => {
+    const at = new Date("2027-01-10T10:00:00Z");
+    const s = wordStatuses(
+      [
+        {
+          opportunityId: "o1",
+          taskSlotId: "p1:focus:a+b+c|gen:rewrite:a",
+          itemId: "gen:rewrite:a",
+          familyId: "a-gen-rewrite",
+          senseIds: ["a"],
+          evidenceType: "recall" as const,
+          phase: "practice" as const,
+          outcome: "incorrect" as const,
+          confidence: "knew" as const,
+          aided: false,
+          submittedAt: at,
+        },
+      ],
+      new Date(at.getTime() + 1000),
+    );
+    expect(s.get("a")?.spelling).toBe("needs_practice");
+  });
+
+  it("derives statuses from answers and ignores games and aided answers", () => {
+    const at = new Date("2027-01-10T10:00:00Z");
+    const answer = (n: number, itemId: string, over: Record<string, unknown> = {}) => ({
+      opportunityId: `o${n}`,
+      taskSlotId: `p1:learn:a|${itemId}`,
+      itemId,
+      familyId: "f",
+      senseIds: ["a"],
+      evidenceType: "recall" as const,
+      phase: "initial" as const,
+      outcome: "correct" as const,
+      confidence: "knew" as const,
+      aided: false,
+      submittedAt: new Date(at.getTime() + n),
+      ...over,
+    });
+    const s = wordStatuses(
+      [
+        answer(1, "gen:recall:a", { outcome: "incorrect" }),
+        answer(2, "gen:gloss:a"),
+        answer(3, "gen:recall:a", { taskSlotId: "p1:game:memory:a|x" }),
+      ],
+      new Date(at.getTime() + 1000),
+    );
+    expect(s.get("a")).toEqual({ meaning: "knows", spelling: "needs_practice" });
+  });
+
+  it("gives play the statuses a focus task was planned from, fixed for the day", async () => {
+    const { store, advance } = setup();
+    const answer = async (planId: string, n: number, itemId: string, outcome: "correct" | "incorrect") => {
+      const opp = await store.allocateOpportunity({
+        taskSlotId: `${planId}:learn:s1|${itemId}`,
+        attemptOrdinal: n,
+        itemId,
+        itemVersion: 1,
+        evidenceType: "recall",
+        phase: "initial",
+        familyId: `fam-${n}`,
+        senseIds: ["s1"],
+      });
+      await store.submitAttempt({ opportunityId: opp, operationId: crypto.randomUUID(), outcome, confidence: "knew", aided: false });
+    };
+    const day1 = await store.startLearningDay(0, [{ id: "learn:s1", kind: "unassigned_new_sense", minutes: 6 }]);
+    await answer(day1, 1, "gen:gloss:s1", "correct");
+    await answer(day1, 2, "gen:recall:s1", "incorrect");
+    await store.completeTask(day1, "learn:s1");
+    await store.markDayAssessed(day1);
+    advance(24 * HOUR);
+    const day2 = await store.startLearningDay(1, [{ id: "focus:s1+s2+s3", kind: "skill_practice", minutes: 3 }]);
+    advance(HOUR);
+    // A later answer today would make spelling known; the day's focus items do not change.
+    await answer(day2, 3, "gen:recall:s1", "correct");
+    const focusOf = await focusStatusesFor(store, day2);
+    expect(focusOf("s1")).toEqual({ meaning: "knows", spelling: "needs_practice" });
+    expect(focusOf("s2")).toBeUndefined();
+    const items = exercisesForTask("focus:s1", [], [], genSenses, focusOf);
+    expect(items.map((x) => x.exercise.id)).toEqual(["gen:recall:s1"]);
+    expect(await focusStatusesFor(store, crypto.randomUUID()).then((f) => f("s1"))).toBeUndefined();
   });
 });

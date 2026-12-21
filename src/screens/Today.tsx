@@ -42,6 +42,7 @@ const FATIGUE = [
 let contentShowsCache: ShowsWord | null = null;
 let contentLemmasCache: LemmaOf | null = null;
 let contentSensesCache: SenseOf | null = null;
+let contentItemKindsCache: ((id: string) => "choice" | "match" | "typed" | null) | undefined;
 
 /** Lemma by sense id over every pack the app can show (spelling tasks need the words). */
 export function contentLemmas(): LemmaOf {
@@ -55,6 +56,20 @@ export function contentLemmas(): LemmaOf {
   const lemmas = new Map(packs.flatMap((p) => p.senses).map((s) => [s.id, s.lemma]));
   contentLemmasCache = (id) => lemmas.get(id);
   return contentLemmasCache;
+}
+
+/** Exercise kind by item id over every pack the app can show (word-skill statuses). */
+export function contentItemKinds(): (id: string) => "choice" | "match" | "typed" | null {
+  if (contentItemKindsCache) return contentItemKindsCache;
+  const includePending = import.meta.env.VITE_SHOW_PENDING_CONTENT === "true";
+  const packs: SamplePack[] = [loadSamplePack()];
+  for (const id of ROUTE) {
+    const loaded = loadCountryPack(id, { includePending });
+    if (loaded) packs.push(loaded);
+  }
+  const kinds = new Map(packs.flatMap((p) => p.exercises).map((e) => [e.id, e.kind]));
+  contentItemKindsCache = (id) => kinds.get(id) ?? null;
+  return contentItemKindsCache;
 }
 
 /** Sense data (with example and gloss) by id over every pack the app can show (games). */
@@ -115,7 +130,7 @@ export function Today({ store, countryId, senseIds, playable, shows, fatigue, on
     if (fatigue === null) return;
     let cancelled = false;
     setLoad({ status: "loading" });
-    planCurrent(store, senseIds, playable, shows ?? contentShows(), contentLemmas(), contentSenses())
+    planCurrent(store, senseIds, playable, shows ?? contentShows(), contentLemmas(), contentSenses(), contentItemKinds())
       .then(async (plan) => {
         // A finished day with no study work has nothing to assess: it counts as assessed.
         const done = plan.tasks.length > 0 && plan.tasks.every((x) => x.status === "done");

@@ -3,12 +3,14 @@ import { evaluateSense } from "../core/mastery";
 import { loadSpellingInput, parseSpellingTask, planSpelling, type LemmaOf } from "./spellingPractice";
 import { GAME_MINUTES, planGameTaskId, type GameMechanic, type GameSkill } from "../games/gameTasks";
 import { attemptSeed } from "../games/shuffle";
+import { generatedItemKind, skillForKind, skillStatus, type SkillAnswer, type SkillStatus } from "./wordSkills";
 import type { ClozeSense } from "./generatedItems";
 import type { EvidenceEvent } from "../core/mastery";
 import { isServicePeriod, localDay } from "../core/time";
 import {
   StoreError,
   type LearningStore,
+  type PlanAttempt,
   type SeenFamily,
   type StoredPlan,
   type StoredTask,
@@ -32,6 +34,7 @@ const OWN_DAY_KINDS: readonly string[] = [
   "spelling_practice",
   "spelling_transfer",
   "game",
+  "skill_practice",
 ];
 
 /** Sense data by id over every pack the app can show (see `contentSenses`). */
@@ -42,6 +45,113 @@ function studiedSenseIds(events: EvidenceEvent[]): string[] {
   const latest = new Map<string, number>();
   for (const e of events) latest.set(e.senseId, Math.max(latest.get(e.senseId) ?? 0, e.submittedAt.getTime()));
   return [...latest.entries()].sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : 1)).map(([id]) => id);
+}
+
+export const SKILL_PRACTICE_MIN_WORDS = 3;
+export const SKILL_PRACTICE_MAX_WORDS = 6;
+
+/** Kind of a stored item from the shown packs; generated items resolve by their id. */
+export type ItemKindOf = (itemId: string) => "choice" | "match" | "typed" | null;
+
+export type WordStatuses = Map<string, { meaning: SkillStatus; spelling: SkillStatus }>;
+
+/** Meaning and spelling status of every word that has a practice-eligible answer. */
+export function wordStatuses(
+  attempts: PlanAttempt[],
+  now: Date,
+  itemKindOf?: ItemKindOf,
+): WordStatuses {
+  const bySense = new Map<string, { meaning: SkillAnswer[]; spelling: SkillAnswer[] }>();
+  for (const a of attempts) {
+    // Games and other non-lesson slots are not skill evidence.
+    const bar = a.taskSlotId.indexOf("|");
+    const colon = a.taskSlotId.indexOf(":");
+    const task = a.taskSlotId.slice(colon + 1, bar === -1 ? undefined : bar);
+    if (task.startsWith("game:")) continue;
+    // The independent check (`gen:rewrite:`) is a typed item, so it counts as spelling evidence.
+    const itemKind =
+      itemKindOf?.(a.itemId) ??
+      generatedItemKind(a.itemId) ??
+      (a.itemId.startsWith("gen:rewrite:") ? ("typed" as const) : null);
+    const skill = skillForKind(itemKind);
+    if (skill === null) continue;
+    const answer: SkillAnswer = {
+      opportunityId: a.opportunityId,
+      phase: a.phase,
+      outcome: a.outcome,
+      confidence: a.confidence,
+      aided: a.aided,
+      submittedAt: a.submittedAt,
+      itemKind,
+      itemValid: a.outcome !== "invalid_item",
+    };
+    for (const id of a.senseIds) {
+      let row = bySense.get(id);
+      if (!row) bySense.set(id, (row = { meaning: [], spelling: [] }));
+      row[skill].push(answer);
+    }
+  }
+  const out: WordStatuses = new Map();
+  for (const [id, row] of bySense) {
+    out.set(id, { meaning: skillStatus(row.meaning, now), spelling: skillStatus(row.spelling, now) });
+  }
+  return out;
+}
+
+/**
+ * The statuses a plan's focus task follows when played (pass as `focusOf` to
+ * `exercisesForTask`). They are read as of the plan's start, the statuses the task was
+ * planned from, so the items stay the same while the day is played (practice answers
+ * given today do not turn a word's independent check into another item mid-task).
+ */
+export async function focusStatusesFor(
+  store: LearningStore,
+  planId: string,
+  itemKindOf?: ItemKindOf,
+): Promise<(senseId: string) => { meaning: SkillStatus; spelling: SkillStatus } | undefined> {
+  const summaries = await store.listLearningDays();
+  const plan = summaries.find((d) => d.id === planId);
+  if (!plan) return () => undefined;
+  const attempts = (await Promise.all(summaries.map((d) => store.listPlanAttempts(d.id)))).flat();
+  const statuses = wordStatuses(attempts, plan.createdAt, itemKindOf);
+  return (senseId) => statuses.get(senseId);
+}
+
+/** The statuses of every word as of now (all answers so far), for playing a focus task. */
+export async function currentFocusStatuses(
+  store: LearningStore,
+  itemKindOf?: ItemKindOf,
+): Promise<(senseId: string) => { meaning: SkillStatus; spelling: SkillStatus } | undefined> {
+  const summaries = await store.listLearningDays();
+  const attempts = (await Promise.all(summaries.map((d) => store.listPlanAttempts(d.id)))).flat();
+  const statuses = wordStatuses(attempts, await store.serverNow(), itemKindOf);
+  return (senseId) => statuses.get(senseId);
+}
+
+/**
+ * The day's skill practice task: 3-6 studied words that need work, most in need first
+ * (needs/needs, then needs in one skill, then a spelling not checked yet). Words with
+ * both skills known, and words learned or assessed in this plan, are left out.
+ */
+export function planSkillPractice(input: {
+  statuses: WordStatuses;
+  /** Studied words, most recently studied first (also the tie-break). */
+  studied: string[];
+  excluded: ReadonlySet<string>;
+  playable: (senseId: string) => boolean;
+}): PlanTask | null {
+  const ranked: { id: string; tier: number; at: number }[] = [];
+  input.studied.forEach((id, at) => {
+    const st = input.statuses.get(id);
+    if (!st || input.excluded.has(id) || !input.playable(id)) return;
+    if (st.meaning === "knows" && st.spelling === "knows") return;
+    const needs = (st.meaning === "needs_practice" ? 1 : 0) + (st.spelling === "needs_practice" ? 1 : 0);
+    ranked.push({ id, tier: needs === 2 ? 0 : needs === 1 ? 1 : 2, at });
+  });
+  ranked.sort((a, b) => a.tier - b.tier || a.at - b.at);
+  const ids = ranked.slice(0, SKILL_PRACTICE_MAX_WORDS).map((r) => r.id);
+  if (ids.length < SKILL_PRACTICE_MIN_WORDS) return null;
+  return { id: `focus:${ids.join("+")}`, kind: "skill_practice", minutes: ids.length, dueAt: null, order: 0 };
 }
 
 const MECHANICS: Record<GameSkill, [GameMechanic, GameMechanic]> = {
@@ -114,6 +224,7 @@ async function buildNextTasks(
   lemmaOf?: LemmaOf,
   senseOf?: SenseOf,
   seq = 0,
+  itemKindOf?: ItemKindOf,
 ): Promise<{ id: string; kind: PlanTask["kind"]; minutes: number }[]> {
   const now = await store.serverNow();
   const day = localDay(now);
@@ -188,6 +299,31 @@ async function buildNextTasks(
     }
   }
 
+  // Word-skill practice (DEC-37 item 04); a failed read plans the day without it.
+  let skillPractice: PlanTask | null = null;
+  if (senseOf) {
+    try {
+      const summaries = await store.listLearningDays();
+      const attempts = (await Promise.all(summaries.map((d) => store.listPlanAttempts(d.id)))).flat();
+      const openSenses = new Set(senseIds);
+      const excluded = new Set<string>();
+      for (const t of tasks) {
+        const m = /^(?:learn|check|recall):(.+)$/.exec(t.id);
+        if (m) excluded.add(m[1] as string);
+      }
+      skillPractice = planSkillPractice({
+        statuses: wordStatuses(attempts, now, itemKindOf),
+        studied: studiedSenseIds(events),
+        excluded,
+        // Play reads a focus task from one pack at a time: only words of the open pack
+        // (whose data is also found) are offered, so the task can always be built.
+        playable: (id) => openSenses.has(id) && senseOf(id) !== undefined,
+      });
+    } catch {
+      // plan without skill practice
+    }
+  }
+
   let gameFor: ReturnType<typeof makeGameFor> | undefined;
   if (senseOf) {
     const spellingSenses = new Set<string>();
@@ -207,6 +343,7 @@ async function buildNextTasks(
     dueSpelling,
     seq,
     gameFor,
+    skillPractice,
   });
   return plan.tasks.map((t) => ({ id: t.id, kind: t.kind, minutes: t.minutes }));
 }
@@ -220,8 +357,11 @@ async function startAfter(
   shows?: ShowsWord,
   lemmaOf?: LemmaOf,
   senseOf?: SenseOf,
+  itemKindOf?: ItemKindOf,
 ): Promise<StoredPlan> {
-  const tasks = await buildNextTasks(store, senseIds, playable, carried, shows, lemmaOf, senseOf, afterSeq + 1);
+  const tasks = await buildNextTasks(
+    store, senseIds, playable, carried, shows, lemmaOf, senseOf, afterSeq + 1, itemKindOf,
+  );
   await store.startLearningDay(afterSeq, tasks);
   const saved = await store.getPlanBySeq(afterSeq + 1);
   if (!saved) throw new Error("saved plan could not be read back");
@@ -240,15 +380,16 @@ export async function planCurrent(
   shows?: ShowsWord,
   lemmaOf?: LemmaOf,
   senseOf?: SenseOf,
+  itemKindOf?: ItemKindOf,
 ): Promise<StoredPlan> {
   const now = await store.serverNow();
   const current = await store.getCurrentPlan();
-  if (!current) return startAfter(store, 0, senseIds, playable, [], shows, lemmaOf, senseOf);
+  if (!current) return startAfter(store, 0, senseIds, playable, [], shows, lemmaOf, senseOf, itemKindOf);
   if (current.localDay === localDay(now)) return current;
   // A day whose study tasks are done but whose assessment is open stays current across
   // midnight: the assessment (session `day:<planId>`) must be finished first.
   if (hasOpenAssessment(current)) return current;
-  return startAfter(store, current.seq, senseIds, playable, current.tasks, shows, lemmaOf, senseOf);
+  return startAfter(store, current.seq, senseIds, playable, current.tasks, shows, lemmaOf, senseOf, itemKindOf);
 }
 
 /** Alias kept for callers that still use the old name. */
@@ -266,9 +407,10 @@ export async function startNextLearningDay(
   shows?: ShowsWord,
   lemmaOf?: LemmaOf,
   senseOf?: SenseOf,
+  itemKindOf?: ItemKindOf,
 ): Promise<StoredPlan> {
   const current = await store.getCurrentPlan();
-  if (!current) return startAfter(store, 0, senseIds, playable, [], shows, lemmaOf, senseOf);
+  if (!current) return startAfter(store, 0, senseIds, playable, [], shows, lemmaOf, senseOf, itemKindOf);
   if (!isFinished(current)) throw new StoreError("out_of_order", "current learning day is unfinished");
-  return startAfter(store, current.seq, senseIds, playable, [], shows, lemmaOf, senseOf);
+  return startAfter(store, current.seq, senseIds, playable, [], shows, lemmaOf, senseOf, itemKindOf);
 }

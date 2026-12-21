@@ -14,7 +14,8 @@ export type TaskKind =
   | "day_assessment"
   | "spelling_practice"
   | "spelling_transfer"
-  | "game";
+  | "game"
+  | "skill_practice";
 
 export type PlanTask = {
   id: string;
@@ -37,6 +38,8 @@ export type DailyPlanInput = {
   dueSpelling?: string;
   /** Learning day number; with `gameFor` it drives the game alternation. */
   seq?: number;
+  /** The day's word-skill practice task (DEC-37 item 04), or null/absent for none. */
+  skillPractice?: PlanTask | null;
   /**
    * A game task of one skill, or null when the data does not allow it. `learnSenseIds`
    * are the senses of the learn tasks that are still in the plan; a game may use one only
@@ -338,15 +341,28 @@ export function buildDailyPlan(input: DailyPlanInput): DailyPlan {
       addedTransfer.push(t);
     } else deferred.push({ id: t.id, reason: "over_budget" });
   }
+  // Word-skill practice: like a transfer, only on a quiet day and only when it fits.
+  const addedSkill: PlanTask[] = [];
+  if (input.skillPractice) {
+    const t = input.skillPractice;
+    if (!quiet) deferred.push({ id: t.id, reason: "backlog" });
+    else if (
+      sumMinutes(withRecalls) + sumMinutes(addedPractice) + sumMinutes(addedTransfer) + t.minutes <=
+      budgetMinutes
+    ) {
+      addedSkill.push(t);
+    } else deferred.push({ id: t.id, reason: "over_budget" });
+  }
   // The second game only fits in what is left, and never when work is carried over.
   if (hadGame && prior.length === 0) {
     secondGame = true;
     const both = assemble();
-    const extra = sumMinutes(both) + sumMinutes(addedPractice) + sumMinutes(addedTransfer);
+    const extra =
+      sumMinutes(both) + sumMinutes(addedPractice) + sumMinutes(addedTransfer) + sumMinutes(addedSkill);
     if (both.filter((t) => t.kind === "game").length === 2 && extra <= budgetMinutes) withRecalls = both;
   }
-  withRecalls.push(...addedTransfer, ...addedPractice);
-  if (addedTransfer.length + addedPractice.length > 0 || withRecalls.some((t) => t.kind === "game")) newAdded += 1;
+  withRecalls.push(...addedTransfer, ...addedPractice, ...addedSkill);
+  if (addedTransfer.length + addedPractice.length + addedSkill.length > 0 || withRecalls.some((t) => t.kind === "game")) newAdded += 1;
   // Every learning day with learn, recall or check work ends with one assessment, always last.
   const hasStudy = withRecalls.some((t) => /^(learn|recall|check):/.test(t.id));
   const hasAssessment = withRecalls.some((t) => t.kind === "day_assessment");

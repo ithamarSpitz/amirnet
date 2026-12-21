@@ -14,8 +14,8 @@ import type { GameItem, GameResult as GameCheck } from "../games/gameItems.ts";
 import { gameItemsForTask, parseGameTask } from "../games/gameTasks.ts";
 import { finishTask, recordAnswer, recordGameAnswer } from "../learning/attempt.ts";
 import type { ClozeSense } from "../learning/generatedItems.ts";
-import type { SenseOf } from "../learning/planToday.ts";
-import { contentSenses } from "./Today.tsx";
+import { currentFocusStatuses, type SenseOf } from "../learning/planToday.ts";
+import { contentItemKinds, contentSenses } from "./Today.tsx";
 import { loadSpellingAnalysis, makeSpellingNote, type PatternStatus } from "../learning/spellingPatterns.ts";
 import { exerciseTexts, recordShown } from "../learning/shownSentences.ts";
 import { exercisesForTask, isSetTask, sensesShownBy, type TaskExercise } from "../learning/taskExercises.ts";
@@ -142,11 +142,14 @@ function TaskPlay({ store, pack, fallbackPacks = NO_FALLBACK, taskId, senseOf, o
         return { status: "ready", day, planId: plan.id, items: none, source: pack, gameItems } as const;
       }
       // Spelling words may come from any pack: read them all as one source.
-      const packs = parseSpellingTask(taskId)
+      const focusOf = taskId.startsWith("focus:")
+        ? await currentFocusStatuses(store, contentItemKinds())
+        : undefined;
+      const packs = parseSpellingTask(taskId) || taskId.startsWith("focus:")
         ? [{ ...pack, senses: [pack, ...fallbackPacks].flatMap((p) => p.senses) }]
         : [pack, ...fallbackPacks];
       for (const source of packs) {
-        let items = exercisesForTask(taskId, source.exercises, seen, source.senses);
+        let items = exercisesForTask(taskId, source.exercises, seen, source.senses, focusOf);
         if (items.length === 0) continue;
         // After a reload, exercises already answered in this plan (any phase) are not offered
         // again: their first answer stands. A check answered in this plan is complete.
@@ -553,6 +556,9 @@ function SetPlay({ store, pack, fallbackPacks, onDone, onAssessment }: SetProps)
       function shownBy(taskId: string): string[] {
         return packs.flatMap((p) => sensesShownBy(taskId, p.exercises, merged.senses));
       }
+      const focusOf = planned.some((x) => x.taskId.startsWith("focus:"))
+        ? await currentFocusStatuses(store, contentItemKinds())
+        : undefined;
       const questions: PlannedPracticeQuestion[] = [];
       const packOf = new Map<string, SamplePack>();
       const open = new Set<string>();
@@ -581,9 +587,9 @@ function SetPlay({ store, pack, fallbackPacks, onDone, onAssessment }: SetProps)
             continue;
           }
         }
-        const sources = parseSpellingTask(task.taskId) ? [merged] : packs;
+        const sources = parseSpellingTask(task.taskId) || task.taskId.startsWith("focus:") ? [merged] : packs;
         for (const source of sources) {
-          const items = exercisesForTask(task.taskId, source.exercises, seen, source.senses);
+          const items = exercisesForTask(task.taskId, source.exercises, seen, source.senses, focusOf);
           if (items.length === 0) continue;
           for (const it of items) {
             questions.push({ taskId: task.taskId, exercise: it.exercise, phase: it.phase });

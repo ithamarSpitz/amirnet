@@ -768,3 +768,35 @@ describe("Play practice sets", () => {
     expect(alloc.mock.calls.map((c) => c[0].itemId)).not.toContain(transferRemote);
   });
 });
+
+describe("Play focus tasks", () => {
+  it("plays each word's items by its current statuses", async () => {
+    const wordId = pack.senses[0]!.id;
+    const task = `focus:${wordId}`;
+    const store = await makeStore([task]);
+    const planId = (await store.getCurrentPlan())!.id;
+    // Meaning known (a correct choice), spelling needing practice (a missed typed item), today.
+    let n = 0;
+    for (const [itemId, outcome] of [
+      [`gen:gloss:${wordId}`, "correct"],
+      [`gen:recall:${wordId}`, "incorrect"],
+    ] as const) {
+      const opp = await store.allocateOpportunity({
+        taskSlotId: `${planId}:learn:${wordId}|${itemId}`,
+        attemptOrdinal: ++n,
+        itemId,
+        itemVersion: 1,
+        evidenceType: "recall",
+        phase: "initial",
+        familyId: `fam-${n}`,
+        senseIds: [wordId],
+      });
+      await store.submitAttempt({ opportunityId: opp, operationId: crypto.randomUUID(), outcome, confidence: "knew", aided: false });
+    }
+    render(<Play store={store} pack={pack} taskId="set" onDone={vi.fn()} />);
+    fireEvent.click(await screen.findByText(t("games.start")));
+    // Writing practice only: a typed item first, no meaning choice.
+    expect(await screen.findByLabelText(t("games.typed.label"))).toBeTruthy();
+    expect(screen.queryAllByRole("listitem").length).toBe(0);
+  });
+});

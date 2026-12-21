@@ -41,7 +41,7 @@ import { Simulation } from "./screens/Simulation.tsx";
 import { Setup } from "./screens/Setup.tsx";
 import { SignIn } from "./screens/SignIn.tsx";
 import { SignUp } from "./screens/SignUp.tsx";
-import { Today, contentLemmas, contentSenses, contentShows } from "./screens/Today.tsx";
+import { Today, contentItemKinds, contentLemmas, contentSenses, contentShows } from "./screens/Today.tsx";
 import { Writing } from "./screens/Writing.tsx";
 
 export type AuthProps = {
@@ -495,7 +495,7 @@ function SignedIn({
               window.location.hash = routeToHash({ name: "practice" });
             }}
             onNextDay={async () => {
-              await startNextLearningDay(store, senseIds, playable, contentShows(), contentLemmas(), contentSenses());
+              await startNextLearningDay(store, senseIds, playable, contentShows(), contentLemmas(), contentSenses(), contentItemKinds());
               goToday();
             }}
             onDone={goToday}

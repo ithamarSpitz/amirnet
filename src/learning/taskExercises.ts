@@ -1,10 +1,44 @@
 import type { Exercise } from "../content/exercise";
 import type { SeenFamily } from "../data/learningStore";
-import { genRecall, genSpellPractice, genSpellTransfer, isGeneratedFamily, type GenSense } from "./generatedItems";
+import {
+  genGlossChoice,
+  genRecall,
+  genRewrite,
+  genSpellPractice,
+  genSpellTransfer,
+  isGeneratedFamily,
+  type GenSense,
+} from "./generatedItems";
+import type { SkillStatus } from "./wordSkills";
 import { parseGameTask } from "../games/gameTasks";
 import { parseSpellingTask } from "./spellingPractice";
 
 export type TaskExercise = { exercise: Exercise; phase: "initial" | "delayed" | "practice" };
+
+/** The separate meaning and spelling status of one word (see `wordSkills.ts`). */
+export type WordStatus = { meaning: SkillStatus; spelling: SkillStatus };
+export type FocusOf = (senseId: string) => WordStatus | undefined;
+
+/** `focus:<senseId>+<senseId>...` (DEC-37 item 04), or null. */
+export function parseFocusTask(taskId: string): { senseIds: string[] } | null {
+  const m = /^focus:(.+)$/.exec(taskId);
+  if (!m) return null;
+  const senseIds = (m[1] as string).split("+").filter((x) => x !== "");
+  return senseIds.length === 0 ? null : { senseIds };
+}
+
+/**
+ * The items one word gets: a meaning choice unless meaning is known; writing (typed,
+ * with the usual cues) when spelling needs practice; an independent typed item with the
+ * gloss only when spelling is not checked yet; nothing for spelling that is known.
+ */
+export function focusItemKinds(status: WordStatus): { meaning: boolean; writing: "practice" | "independent" | null } {
+  return {
+    meaning: status.meaning !== "knows",
+    writing:
+      status.spelling === "needs_practice" ? "practice" : status.spelling === "not_checked" ? "independent" : null,
+  };
+}
 
 /** Choose the exercises for a plan task; unknown tasks or missing material give []. */
 export function exercisesForTask(
@@ -12,7 +46,26 @@ export function exercisesForTask(
   exercises: Exercise[],
   seenFamilies: SeenFamily[],
   senses: GenSense[] = [],
+  focusOf?: FocusOf,
 ): TaskExercise[] {
+  const focus = parseFocusTask(taskId);
+  if (focus) {
+    // Every word must be available. Without known statuses a word gets a meaning choice
+    // and an independent typed item (nothing is assumed about what it already knows).
+    const items: TaskExercise[] = [];
+    const known = senses.filter((s) => focus.senseIds.includes(s.id));
+    for (const senseId of focus.senseIds) {
+      const sense = senses.find((s) => s.id === senseId);
+      if (!sense) return [];
+      const own = exercises.filter((e) => e.senseIds.includes(senseId));
+      const status = focusOf?.(senseId) ?? { meaning: "needs_practice", spelling: "not_checked" };
+      const kinds = focusItemKinds(status);
+      if (kinds.meaning) items.push({ exercise: genGlossChoice(sense, [...known, ...senses]), phase: "practice" });
+      if (kinds.writing === "practice") items.push({ exercise: genRecall(sense, own), phase: "practice" });
+      else if (kinds.writing === "independent") items.push({ exercise: genRewrite(sense, own), phase: "practice" });
+    }
+    return items;
+  }
   const spelling = parseSpellingTask(taskId);
   if (spelling) {
     // Every word must be available; a task with a missing sense cannot be played.
@@ -81,6 +134,8 @@ export function sensesShownBy(taskId: string, exercises: Exercise[], senses: Gen
   }
   const game = parseGameTask(taskId);
   if (game) return game.senseIds;
+  // Focus items show a gloss or the options of a gloss question, never a lesson.
+  if (parseFocusTask(taskId)) return [];
   const colon = taskId.indexOf(":");
   const kind = taskId.slice(0, colon);
   const own = taskId.slice(colon + 1);
@@ -104,7 +159,7 @@ export function sensesShownBy(taskId: string, exercises: Exercise[], senses: Gen
   return shown;
 }
 
-const SET_PREFIXES = ["learn:", "check:", "recall:", "spell:", "transfer:"];
+const SET_PREFIXES = ["learn:", "check:", "recall:", "spell:", "transfer:", "focus:"];
 
 /** Plan tasks that are played inside the practice sets (learn, check, recall, spelling). */
 export function isSetTask(taskId: string): boolean {
