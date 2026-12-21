@@ -81,10 +81,25 @@ Entries in this batch (rank lemma): 1772 equally, 1773 expose, 1774 alive, 1775 
    needs at least two single-sense families of its own. Exclusion reason `over_cap` is
    allowed only for the 38-entry cap of `it-b03`.
 
+## Review findings to fix (attempt 5, 2026-12-22)
+
+Fix these items in place (same ids), and check the rest of the batch for the same faults:
+1. `it-b03-smell-n-1` (typed): "scent" also fits the stem and cue. Change the stem or
+   cue so only "smell" is natural (a collocation that excludes "scent"), and give the
+   `smell-n` sense a different example sentence from the item.
+2. `it-b03-alive-adj-2`: the distractors are unrelated to a rescued, weak bird; replace
+   them with plausible wrong options tied to the sentence, and rewrite their Hebrew
+   explanations so each says why it is wrong.
+3. `it-b03-resolve-v-3`: the key claims the travellers learned the time, which the passage
+   does not say; reword the key to what the passage supports, fix the Hebrew explanation
+   to match, and widen the evidence span to include every sentence the answer needs.
+4. `it-b03-tall-adj-3`: the Hebrew explanation of the correct option is ungrammatical;
+   rewrite it in correct, plain Hebrew.
+
 ## Acceptance criteria
 
 1. Both files exist and parse; `review_status` is `pending_cross_provider`.
-2. `coverage` lists every rank 1636–1658 exactly once with the CSV lemma.
+2. `coverage` lists every rank 1772–1793 exactly once with the CSV lemma.
 3. `countryPackProblems("italy")` returns no problem (its test passes).
 4. Every included sense has 3+ families, a typed recall and a choice comprehension.
 5. The English batch file contains no Hebrew characters; `npm run check:hebrew` passes.
