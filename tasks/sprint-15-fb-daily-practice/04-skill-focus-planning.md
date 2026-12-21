@@ -25,6 +25,8 @@ allowed_paths:
   - src/data/memoryStore.ts
   - src/data/memoryStore.test.ts
   - src/screens/Today.tsx
+  - src/screens/Play.tsx
+  - src/screens/Play.test.tsx
   - src/screens/today.test.tsx
   - src/App.tsx
   - src/locales/he/today.json
@@ -72,6 +74,11 @@ kinds are checked in SQL (`plan_tasks_kind_check`, last set in
 4. Writing items of a word whose 2-correct streak (S15-T1 rule 03) is reached today
    are dropped in play; the word's writing waits for another day.
 5. Words with both statuses `knows` get no focus items (periodic reviews stay as now).
+6. Play (`src/screens/Play.tsx`, both the single-task and the practice-set paths) passes
+   each word's current statuses to `exercisesForTask` for `focus:` tasks, so the played
+   items follow the statuses at play time (a word that became `knows`/`knows` during the
+   day gets no focus item). A Play or set-screen test plays a focus task with real
+   statuses and checks the item kinds.
 
 ## Acceptance criteria
 
