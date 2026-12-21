@@ -1,0 +1,656 @@
+{
+  "unitId": "ch-g02",
+  "countryId": "switzerland",
+  "version": 1,
+  "stage": 2,
+  "review_status": "pending_cross_provider",
+  "excluded_by_review": [],
+  "rules": [
+    {
+      "id": "ch-g02-present-simple-continuous",
+      "examples": [
+        "Every morning the watchmaker opens his workshop at eight.",
+        "Today the watchmaker is closing his workshop early because of the snow."
+      ]
+    },
+    {
+      "id": "ch-g02-past-simple-continuous",
+      "examples": [
+        "I was reading the old journal when the train stopped.",
+        "While we were crossing the lake, the clouds began to lift."
+      ]
+    },
+    {
+      "id": "ch-g02-present-perfect-past",
+      "examples": [
+        "I have been in this mountain village since Monday.",
+        "I arrived in this mountain village last Monday."
+      ]
+    },
+    {
+      "id": "ch-g02-future-forms",
+      "examples": [
+        "The map is heavy, so I will carry it for you.",
+        "Look at the clouds over the lake: it is going to rain."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ch-g02-present-simple-continuous-1",
+      "version": 1,
+      "familyId": "ch-g02-present-simple-continuous-f1",
+      "senseIds": [
+        "rule:ch-g02-present-simple-continuous"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Complete the sentence: Every summer they ___ (climb) to the high pasture with the goats.",
+      "acceptedAnswers": [
+        "climb"
+      ]
+    },
+    {
+      "id": "ch-g02-present-simple-continuous-2",
+      "version": 1,
+      "familyId": "ch-g02-present-simple-continuous-f2",
+      "senseIds": [
+        "rule:ch-g02-present-simple-continuous"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Complete the sentence: Please speak softly, because we ___ (watch) the watchmaker at work.",
+      "acceptedAnswers": [
+        "are watching",
+        "'re watching"
+      ]
+    },
+    {
+      "id": "ch-g02-present-simple-continuous-3",
+      "version": 1,
+      "familyId": "ch-g02-present-simple-continuous-f3",
+      "senseIds": [
+        "rule:ch-g02-present-simple-continuous"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Right now the clouds ___ over the peak, so we cannot see the top.",
+      "options": [
+        "are gathering",
+        "gather",
+        "do gathering",
+        "gathering"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-g02-present-simple-continuous-4",
+      "version": 1,
+      "familyId": "ch-g02-present-simple-continuous-f4",
+      "senseIds": [
+        "rule:ch-g02-present-simple-continuous"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which part of the sentence is wrong? \"I am usually drinking tea in the morning, but today I am drinking coffee.\"",
+      "options": [
+        "but today",
+        "am usually drinking",
+        "in the morning",
+        "I am drinking"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-g02-present-simple-continuous-5",
+      "version": 1,
+      "familyId": "ch-g02-present-simple-continuous-f5",
+      "senseIds": [
+        "rule:ch-g02-present-simple-continuous"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "We are usually taking the early train, but this week we take the bus.",
+        "We usually take the early train, but this week we are taking the bus.",
+        "We usually taking the early train, but this week we are taking the bus.",
+        "We usually take the early train, but this week we taking the bus."
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-g02-present-simple-continuous-6",
+      "version": 1,
+      "familyId": "ch-g02-present-simple-continuous-f6",
+      "senseIds": [
+        "rule:ch-g02-present-simple-continuous"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "At the village school, the children usually sing in the hall on Fridays. Today the hall is closed, so they ___ in the garden instead.",
+      "prompt": "Which option completes the passage?",
+      "options": [
+        "sing",
+        "are singing",
+        "sang",
+        "are sing"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 73,
+        "end": 133
+      }
+    },
+    {
+      "id": "ch-g02-past-simple-continuous-1",
+      "version": 1,
+      "familyId": "ch-g02-past-simple-continuous-f1",
+      "senseIds": [
+        "rule:ch-g02-past-simple-continuous"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Complete the sentence: While we ___ (wait) for the ferry, it began to rain.",
+      "acceptedAnswers": [
+        "were waiting"
+      ]
+    },
+    {
+      "id": "ch-g02-past-simple-continuous-2",
+      "version": 1,
+      "familyId": "ch-g02-past-simple-continuous-f2",
+      "senseIds": [
+        "rule:ch-g02-past-simple-continuous"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Complete the sentence: I was in the middle of reading the journal when the lights ___ (go) out.",
+      "acceptedAnswers": [
+        "went"
+      ]
+    },
+    {
+      "id": "ch-g02-past-simple-continuous-3",
+      "version": 1,
+      "familyId": "ch-g02-past-simple-continuous-f3",
+      "senseIds": [
+        "rule:ch-g02-past-simple-continuous"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "He was in the middle of a difficult repair: he ___ a tiny wheel when the door suddenly opened.",
+      "options": [
+        "fixed",
+        "was fixing",
+        "were fixing",
+        "fixes"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-g02-past-simple-continuous-4",
+      "version": 1,
+      "familyId": "ch-g02-past-simple-continuous-f4",
+      "senseIds": [
+        "rule:ch-g02-past-simple-continuous"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which part of the sentence is wrong? \"I was still packing my bag when the train was arriving.\"",
+      "options": [
+        "was still packing",
+        "my bag",
+        "when",
+        "was arriving"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "ch-g02-past-simple-continuous-5",
+      "version": 1,
+      "familyId": "ch-g02-past-simple-continuous-f5",
+      "senseIds": [
+        "rule:ch-g02-past-simple-continuous"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "We were still eating lunch by the lake when a boat hit the pier.",
+        "We were still eating lunch by the lake when a boat was hitting the pier.",
+        "We were still eating lunch by the lake when a boat hitting the pier.",
+        "We still eating lunch by the lake when a boat hit the pier."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-g02-past-simple-continuous-6",
+      "version": 1,
+      "familyId": "ch-g02-past-simple-continuous-f6",
+      "senseIds": [
+        "rule:ch-g02-past-simple-continuous"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "While the other guests were still sleeping, the baker was making bread in the dark kitchen. At six o'clock the front door ___ and the first customer came in.",
+      "prompt": "Which option completes the passage?",
+      "options": [
+        "was opening",
+        "opened",
+        "has opened",
+        "opens"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 0,
+        "end": 157
+      }
+    },
+    {
+      "id": "ch-g02-present-perfect-past-1",
+      "version": 1,
+      "familyId": "ch-g02-present-perfect-past-f1",
+      "senseIds": [
+        "rule:ch-g02-present-perfect-past"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Complete the sentence: I ___ (be) in Zurich since Monday, and I still have not seen the lake.",
+      "acceptedAnswers": [
+        "have been",
+        "'ve been"
+      ]
+    },
+    {
+      "id": "ch-g02-present-perfect-past-2",
+      "version": 1,
+      "familyId": "ch-g02-present-perfect-past-f2",
+      "senseIds": [
+        "rule:ch-g02-present-perfect-past"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Complete the sentence: Two days ago the guide ___ (give) me an old map.",
+      "acceptedAnswers": [
+        "gave"
+      ]
+    },
+    {
+      "id": "ch-g02-present-perfect-past-3",
+      "version": 1,
+      "familyId": "ch-g02-present-perfect-past-f3",
+      "senseIds": [
+        "rule:ch-g02-present-perfect-past"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "So far, the guide ___ three villages on our route.",
+      "options": [
+        "showed",
+        "did show",
+        "has shown",
+        "shows"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-g02-present-perfect-past-4",
+      "version": 1,
+      "familyId": "ch-g02-present-perfect-past-f4",
+      "senseIds": [
+        "rule:ch-g02-present-perfect-past"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which part of the sentence is wrong? \"We have visited the museum yesterday, and it was wonderful.\"",
+      "options": [
+        "it was wonderful",
+        "the museum",
+        "have visited",
+        "yesterday"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-g02-present-perfect-past-5",
+      "version": 1,
+      "familyId": "ch-g02-present-perfect-past-f5",
+      "senseIds": [
+        "rule:ch-g02-present-perfect-past"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "I have bought this watch two days ago.",
+        "I buy this watch two days ago.",
+        "I am buying this watch two days ago.",
+        "I bought this watch two days ago."
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "ch-g02-present-perfect-past-6",
+      "version": 1,
+      "familyId": "ch-g02-present-perfect-past-f6",
+      "senseIds": [
+        "rule:ch-g02-present-perfect-past"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The road is long, and we are still far from the lake. The old guide ___ only twice so far.",
+      "prompt": "Which option completes the passage?",
+      "options": [
+        "rested",
+        "has rested",
+        "did rest",
+        "was resting"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 0,
+        "end": 90
+      }
+    },
+    {
+      "id": "ch-g02-future-forms-1",
+      "version": 1,
+      "familyId": "ch-g02-future-forms-f1",
+      "senseIds": [
+        "rule:ch-g02-future-forms"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Complete the sentence: Your bag looks heavy. I ___ (carry) it for you.",
+      "acceptedAnswers": [
+        "will carry",
+        "'ll carry"
+      ]
+    },
+    {
+      "id": "ch-g02-future-forms-2",
+      "version": 1,
+      "familyId": "ch-g02-future-forms-f2",
+      "senseIds": [
+        "rule:ch-g02-future-forms"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Complete the sentence: I bought the tickets last week, so we are ___ (visit) the glacier on Saturday.",
+      "acceptedAnswers": [
+        "going to visit",
+        "visiting"
+      ]
+    },
+    {
+      "id": "ch-g02-future-forms-3",
+      "version": 1,
+      "familyId": "ch-g02-future-forms-f3",
+      "senseIds": [
+        "rule:ch-g02-future-forms"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Look at those clouds! It ___ rain soon.",
+      "options": [
+        "will",
+        "is going to",
+        "would",
+        "going to"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-g02-future-forms-4",
+      "version": 1,
+      "familyId": "ch-g02-future-forms-f4",
+      "senseIds": [
+        "rule:ch-g02-future-forms"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which part of the sentence is wrong? \"Look at the black sky! It will rain in a minute, and we have no umbrellas.\"",
+      "options": [
+        "Look at the black sky",
+        "will rain",
+        "in a minute",
+        "have no umbrellas"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-g02-future-forms-5",
+      "version": 1,
+      "familyId": "ch-g02-future-forms-f5",
+      "senseIds": [
+        "rule:ch-g02-future-forms"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The guide bought the boat tickets last week. Which sentence is correct?",
+      "options": [
+        "We will take the boat on Sunday.",
+        "We are going to take the boat on Sunday.",
+        "We going to take the boat on Sunday.",
+        "We are going to taking the boat on Sunday."
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-g02-future-forms-6",
+      "version": 1,
+      "familyId": "ch-g02-future-forms-f6",
+      "senseIds": [
+        "rule:ch-g02-future-forms"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Mrs Keller is carrying two heavy boxes up the museum stairs, and the young traveller has just noticed her. \"Wait, Mrs Keller!\" he calls. \"I ___ you with the boxes.\"",
+      "prompt": "Which option completes the passage?",
+      "options": [
+        "will help",
+        "am going to help",
+        "help",
+        "helped"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 164
+      }
+    }
+  ]
+}
