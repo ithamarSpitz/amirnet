@@ -1,4 +1,10 @@
 import type { Exercise } from "./exercise";
+import {
+  applyGrammarReviewExclusions,
+  grammarUnitProblems,
+  type GrammarUnitFile,
+  type HebrewGrammarFile,
+} from "./grammar";
 import { packProblems, type SamplePack } from "./samplePack";
 import ngslRaw from "../../content/sources/ngsl-1.2-stats.csv?raw";
 import nawlRaw from "../../content/sources/nawl-1.2-stats.csv?raw";
@@ -87,6 +93,7 @@ export type CountryPackFiles = {
   batches: Record<string, unknown>;
   hebrew: Record<string, unknown>;
   stories: Record<string, unknown>;
+  grammar?: Record<string, unknown>;
   sources: Record<"NGSL 1.2" | "NAWL 1.2", string>;
 };
 
@@ -103,11 +110,15 @@ const repositoryFiles: CountryPackFiles = {
     eager: true,
     import: "default",
   }),
+  grammar: import.meta.glob("../../content/countries/*/grammar/*.json", {
+    eager: true,
+    import: "default",
+  }),
   sources: { "NGSL 1.2": ngslRaw, "NAWL 1.2": nawlRaw },
 };
 
 function pathParts(path: string): { countryId: string; fileId: string } | null {
-  const match = path.match(/\/countries\/([^/]+)\/(?:batches\/|he\/)?([^/]+)\.json$/);
+  const match = path.match(/\/countries\/([^/]+)\/(?:batches\/|grammar\/|he\/)?([^/]+)\.json$/);
   return match?.[1] && match[2] ? { countryId: match[1], fileId: match[2] } : null;
 }
 
@@ -131,6 +142,12 @@ function batchesForCountry(files: CountryPackFiles, countryId: string): [string,
   return entriesForCountry<BatchFile>(files.batches, countryId);
 }
 
+function grammarForCountry(files: CountryPackFiles, countryId: string): [string, GrammarUnitFile][] {
+  return entriesForCountry<GrammarUnitFile>(files.grammar ?? {}, countryId).sort(
+    ([, a], [, b]) => a.stage - b.stage || a.unitId.localeCompare(b.unitId),
+  );
+}
+
 /** Batches as the app shows them: review exclusions applied (DEC-32). */
 function shownBatches(files: CountryPackFiles, countryId: string): [string, BatchFile][] {
   return batchesForCountry(files, countryId).map(([path, batch]) => [
@@ -147,7 +164,14 @@ export function loadCountryPackFromFiles(
   const batches = shownBatches(files, countryId).filter(
     ([, batch]) => includePending || batch.review_status === "passed",
   );
-  if (batches.length === 0) return null;
+  const grammarUnits = grammarForCountry(files, countryId)
+    .filter(
+      ([, unit]) =>
+        unit.review_status === "passed" ||
+        (includePending && unit.review_status === "pending_cross_provider"),
+    )
+    .map(([path, unit]) => [path, applyGrammarReviewExclusions(unit)] as const);
+  if (batches.length === 0 && grammarUnits.length === 0) return null;
 
   const visibleExerciseIds = new Set(batches.flatMap(([, batch]) => batch.exercises.map((e) => e.id)));
   // A story shows only once it passed review too (DEC-30); otherwise each batch gets a station.
@@ -181,6 +205,22 @@ export function loadCountryPackFromFiles(
     }
   }
 
+  const grammarRules = grammarUnits.flatMap(([path, unit]) => {
+    const fileId = pathParts(path)?.fileId ?? unit.unitId;
+    const he = hebrewFile<HebrewGrammarFile>(files, countryId, fileId);
+    return unit.rules.map((rule) => ({
+      ...rule,
+      unitId: unit.unitId,
+      stage: unit.stage,
+      title: he?.rules[rule.id]?.title ?? "",
+      body: he?.rules[rule.id]?.body ?? "",
+      exerciseIds: unit.exercises
+        .filter((exercise) => exercise.senseIds[0] === `rule:${rule.id}`)
+        .map((exercise) => exercise.id),
+    }));
+  });
+  const grammarExercises = grammarUnits.flatMap(([, unit]) => unit.exercises);
+
   return {
     packId: `country-${countryId}`,
     countryId,
@@ -206,7 +246,13 @@ export function loadCountryPackFromFiles(
         const fileId = pathParts(path)?.fileId ?? batch.batchId;
         return hebrewFile<HebrewBatchFile>(files, countryId, fileId)?.explanations ?? {};
       }),
+      ...grammarUnits.map(([path, unit]) => {
+        const fileId = pathParts(path)?.fileId ?? unit.unitId;
+        return hebrewFile<HebrewGrammarFile>(files, countryId, fileId)?.explanations ?? {};
+      }),
     ) as Record<string, string[]>,
+    grammarRules,
+    grammarExercises,
   };
 }
 
@@ -238,6 +284,7 @@ function duplicates(ids: string[]): string[] {
 export function countryPackProblemsFromFiles(files: CountryPackFiles, countryId: string): string[] {
   const problems: string[] = [];
   const batches = batchesForCountry(files, countryId);
+  const grammarUnits = grammarForCountry(files, countryId);
   const storyEntry = entriesForCountry<StoryFile>(files.stories, countryId)[0];
   const story = storyEntry?.[1];
 
@@ -306,6 +353,20 @@ export function countryPackProblemsFromFiles(files: CountryPackFiles, countryId:
     }
   }
 
+  for (const [path, unit] of grammarUnits) {
+    const fileId = pathParts(path)?.fileId ?? unit.unitId;
+    if (fileId !== unit.unitId) {
+      problems.push(`Grammar unit "${unit.unitId}" does not match file name "${fileId}".`);
+    }
+    problems.push(
+      ...grammarUnitProblems(
+        unit,
+        hebrewFile<HebrewGrammarFile>(files, countryId, fileId),
+        countryId,
+      ),
+    );
+  }
+
   if (story) {
     if (!REVIEW_STATUSES.has(story.review_status)) {
       problems.push(`Story has invalid review_status "${story.review_status}".`);
@@ -338,6 +399,26 @@ export function countryPackProblemsFromFiles(files: CountryPackFiles, countryId:
   ];
   for (const [kind, ids] of idGroups) {
     for (const id of duplicates(ids)) problems.push(`Duplicate ${kind} id "${id}" across batches.`);
+  }
+
+  const grammarIdGroups: [string, string[]][] = [
+    ["grammar unit", grammarUnits.map(([, unit]) => unit.unitId)],
+    ["grammar rule", grammarUnits.flatMap(([, unit]) => unit.rules.map(({ id }) => id))],
+    ["grammar exercise", grammarUnits.flatMap(([, unit]) => unit.exercises.map(({ id }) => id))],
+  ];
+  for (const [kind, ids] of grammarIdGroups) {
+    for (const id of duplicates(ids)) problems.push(`Duplicate ${kind} id "${id}" across country.`);
+  }
+  const batchIdentityIds = new Set([
+    ...batches.map(([, batch]) => batch.batchId),
+    ...batches.flatMap(([, batch]) => batch.exercises.map(({ id }) => id)),
+  ]);
+  const allGrammarIds = grammarIdGroups.flatMap(([, ids]) => ids);
+  for (const id of new Set(allGrammarIds.filter((value) => batchIdentityIds.has(value)))) {
+    problems.push(`Grammar id "${id}" collides with a batch or vocabulary exercise id.`);
+  }
+  for (const id of duplicates(allGrammarIds)) {
+    problems.push(`Grammar id "${id}" is reused by more than one grammar item.`);
   }
 
   const pack = loadCountryPackFromFiles(files, countryId, { includePending: true });

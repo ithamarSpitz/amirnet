@@ -135,6 +135,7 @@ describe("smoke: whole app", () => {
         "notebook.title",
         () =>
           screen.queryAllByText(new RegExp(t("notebook.words"))).length > 0 ||
+          screen.queryByText(t("notebook.grammar.title")) !== null ||
           screen.queryByText(t("notebook.empty")) !== null,
       ],
       ["#journal", "journal.title", () => screen.getAllByRole("listitem")],

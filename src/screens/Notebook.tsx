@@ -18,21 +18,33 @@ export function Notebook({ pack, store }: Props) {
         store.serverNow(),
       ]);
       const bySense = new Map<string, EvidenceEvent[]>();
-      for (const e of events)
-        bySense.set(e.senseId, [...(bySense.get(e.senseId) ?? []), e]);
+      for (const event of events) {
+        bySense.set(event.senseId, [...(bySense.get(event.senseId) ?? []), event]);
+      }
       const evals = new Map(
         pack.senses.map(
-          (s) => [s.id, evaluateSense(bySense.get(s.id) ?? [], now)] as const,
+          (sense) => [sense.id, evaluateSense(bySense.get(sense.id) ?? [], now)] as const,
         ),
       );
       const next = new Map<string, RuleState>();
-      for (const r of pack.rules) {
-        const list = r.senseIds.map((id) => evals.get(id));
+      for (const rule of pack.rules) {
+        const list = rule.senseIds.map((id) => evals.get(id));
         next.set(
-          r.id,
-          list.some((e) => e === undefined || e.state === "unseen")
+          rule.id,
+          list.some((evaluation) => evaluation === undefined || evaluation.state === "unseen")
             ? "unseen"
-            : list.every((e) => e?.everVerifiedValid)
+            : list.every((evaluation) => evaluation?.everVerifiedValid)
+              ? "learned"
+              : "progress",
+        );
+      }
+      for (const rule of pack.grammarRules ?? []) {
+        const evaluation = evaluateSense(bySense.get(`rule:${rule.id}`) ?? [], now);
+        next.set(
+          rule.id,
+          evaluation.state === "unseen"
+            ? "unseen"
+            : evaluation.everVerifiedValid
               ? "learned"
               : "progress",
         );
@@ -44,7 +56,7 @@ export function Notebook({ pack, store }: Props) {
     };
   }, [pack, store]);
 
-  if (pack.rules.length === 0) {
+  if (pack.rules.length === 0 && (pack.grammarRules?.length ?? 0) === 0) {
     return (
       <section>
         <h1>{t("notebook.title")}</h1>
@@ -64,26 +76,47 @@ export function Notebook({ pack, store }: Props) {
   return (
     <section className="card">
       <h1>{t("notebook.title")}</h1>
-      <ul>
-        {pack.rules.map((r) => (
-          <li key={r.id} data-rule={r.id}>
-            <h2>{r.title}</h2>
-            <p>{r.body}</p>
-            <p>
-              {t("notebook.words")}:{" "}
-              {r.senseIds.map((id, i) => (
-                <span key={id}>
-                  {i > 0 ? ", " : ""}
-                  <span lang="en" dir="ltr">
-                    {pack.senses.find((s) => s.id === id)?.lemma ?? id}
+      {pack.rules.length > 0 && (
+        <ul>
+          {pack.rules.map((rule) => (
+            <li key={rule.id} data-rule={rule.id}>
+              <h2>{rule.title}</h2>
+              <p>{rule.body}</p>
+              <p>
+                {t("notebook.words")}: {" "}
+                {rule.senseIds.map((id, index) => (
+                  <span key={id}>
+                    {index > 0 ? ", " : ""}
+                    <span lang="en" dir="ltr">
+                      {pack.senses.find((sense) => sense.id === id)?.lemma ?? id}
+                    </span>
                   </span>
-                </span>
-              ))}
-            </p>
-            <p>{t(`notebook.state.${states.get(r.id) ?? "unseen"}`)}</p>
-          </li>
-        ))}
-      </ul>
+                ))}
+              </p>
+              <p>{t(`notebook.state.${states.get(rule.id) ?? "unseen"}`)}</p>
+            </li>
+          ))}
+        </ul>
+      )}
+      {(pack.grammarRules?.length ?? 0) > 0 && (
+        <section>
+          <h2>{t("notebook.grammar.title")}</h2>
+          <ul>
+            {pack.grammarRules?.map((rule) => (
+              <li key={rule.id} data-rule={rule.id}>
+                <h3>{rule.title}</h3>
+                <p>{rule.body}</p>
+                {rule.examples.map((example, index) => (
+                  <p key={`${rule.id}-example-${index}`} lang="en" dir="ltr">
+                    {example}
+                  </p>
+                ))}
+                <p>{t(`notebook.state.${states.get(rule.id) ?? "unseen"}`)}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
     </section>
   );
 }

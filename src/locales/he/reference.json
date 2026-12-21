@@ -16,6 +16,7 @@
   "notebook.empty": "אין עדיין חוקי דקדוק במחברת.",
   "notebook.loading": "טוענים…",
   "notebook.words": "מילים קשורות",
+  "notebook.grammar.title": "חוקי דקדוק",
   "notebook.state.unseen": "עוד לא נלמד",
   "notebook.state.learned": "נלמד",
   "notebook.state.progress": "בתהליך"

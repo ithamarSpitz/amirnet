@@ -1,5 +1,6 @@
 import { exerciseProblems } from "../core/grading";
 import type { Exercise } from "./exercise";
+import { shownGrammarProblems, type GrammarRule } from "./grammar";
 import mainJson from "../../content/samples/switzerland.json";
 import heJson from "../../content/samples/he/switzerland.json";
 
@@ -27,6 +28,8 @@ export type SamplePack = {
   stations: { id: string; exerciseIds: string[]; title: string }[];
   exercises: Exercise[];
   explanations: Record<string, string[]>;
+  grammarRules?: GrammarRule[];
+  grammarExercises?: Exercise[];
 };
 
 export function loadSamplePack(): SamplePack {
@@ -118,5 +121,12 @@ export function packProblems(pack: SamplePack): string[] {
       if (!exerciseIds.has(eid)) problems.push(`Station "${s.id}" names unknown exercise "${eid}".`);
     }
   }
+  problems.push(
+    ...shownGrammarProblems(
+      pack.grammarRules ?? [],
+      pack.grammarExercises ?? [],
+      pack.explanations,
+    ),
+  );
   return problems;
 }
