@@ -57,6 +57,7 @@ export function DailyReport({ store, pack, fallbackPacks = NO_FALLBACK, seq, onP
       if (!plan) return { status: "missing" } as const;
       const packs = [pack, ...fallbackPacks];
       const skills = new Map(packs.flatMap((p) => p.exercises).map((e) => [e.id, e.skill as string]));
+      const itemKinds = new Map(packs.flatMap((p) => p.exercises).map((e) => [e.id, e.kind]));
       const [attempts, events, now, unlocks] = await Promise.all([
         store.listPlanAttempts(plan.id),
         store.listEvidenceEvents(),
@@ -70,6 +71,7 @@ export function DailyReport({ store, pack, fallbackPacks = NO_FALLBACK, seq, onP
         events,
         now,
         skillOf: (id) => skills.get(id) ?? (id.startsWith("gen:") ? "vocabulary" : null),
+        itemKindOf: (id) => itemKinds.get(id) ?? null,
       });
       // Spelling-only reads: a failure leaves the rest of the report intact.
       let spelling: SpellingPart | null;
@@ -151,6 +153,7 @@ export function DailyReport({ store, pack, fallbackPacks = NO_FALLBACK, seq, onP
   };
   const assessed = plan.assessedAt !== null;
   const actions = isCurrent && assessed;
+  const wordSkills = report.wordSkills;
 
   return (
     <section className="report-screen">
@@ -205,6 +208,41 @@ export function DailyReport({ store, pack, fallbackPacks = NO_FALLBACK, seq, onP
           {t("report.practiceRounds")} {report.practice.correct} {t("report.practiceCorrect")} {t("report.of")}{" "}
           {report.practice.total}
         </p>
+      )}
+      {wordSkills && wordSkills.rows.length > 0 && (
+        <section className="card" aria-labelledby="report-word-skills">
+          <h3 id="report-word-skills">{t("report.wordSkills.heading")}</h3>
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">{t("report.wordSkills.word")}</th>
+                <th scope="col">{t("report.wordSkills.meaning")}</th>
+                <th scope="col">{t("report.wordSkills.spelling")}</th>
+                <th scope="col">{t("report.wordSkills.focus")}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {wordSkills.rows.map((row) => (
+                <tr key={row.senseId}>
+                  <th scope="row" lang="en" dir="ltr">{word(row.senseId)}</th>
+                  <td>{t(`report.wordSkills.status.${row.meaning}`)}</td>
+                  <td>{t(`report.wordSkills.status.${row.spelling}`)}</td>
+                  <td>{t(`report.wordSkills.focus.${row.focus}`)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          {(["meaning", "spelling"] as const).map((skill) => {
+            const totals = wordSkills.totals[skill];
+            return (
+              <p key={skill}>
+                {t(`report.wordSkills.total.${skill}`)}: {t("report.wordSkills.status.knows")} {totals.knows},{" "}
+                {t("report.wordSkills.status.needs_practice")} {totals.needs_practice},{" "}
+                {t("report.wordSkills.status.not_checked")} {totals.not_checked}
+              </p>
+            );
+          })}
+        </section>
       )}
       {report.hasDetail && (
         <section className="card" aria-labelledby="report-longterm">

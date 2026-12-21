@@ -8,6 +8,15 @@ import { evaluateSense, type EvidenceEvent, type SenseState } from "../core/mast
 import type { PlanAttempt, SpellingErrors } from "../data/learningStore";
 import { PATTERN_CATEGORIES, type SpellingCategory } from "./spelling";
 import { isShownPattern, type PatternStatus } from "./spellingPatterns";
+import {
+  focusNext,
+  generatedItemKind,
+  skillForKind,
+  skillStatus,
+  skillTotals,
+  type SkillTotals,
+  type WordSkillRow,
+} from "./wordSkills";
 
 export type SlotKind = "task" | "recall" | "assessment" | "practice" | "spelling" | "game";
 
@@ -56,6 +65,8 @@ export type DailyReport = {
   needsPractice: string[];
   practice: Tally & { rounds: number };
   longTerm: LongTermStatus[];
+  /** One row and one total contribution per word, regardless of answer count. */
+  wordSkills?: { rows: WordSkillRow[]; totals: SkillTotals };
 };
 
 export type ReportInput = {
@@ -68,6 +79,8 @@ export type ReportInput = {
   now: Date;
   /** Skill of an exercise by item id; unknown items give null. */
   skillOf?: (itemId: string) => string | null;
+  /** Kind of a pack exercise by item id; generated kinds are resolved internally. */
+  itemKindOf?: (itemId: string) => "choice" | "match" | "typed" | null;
 };
 
 function idsWithPrefix(taskIds: string[], prefix: string): string[] {
@@ -134,6 +147,47 @@ export function buildDailyReport(input: ReportInput): DailyReport {
     ]),
   ];
 
+  const wordSkillSenses = [
+    ...new Set([
+      ...studied,
+      ...idsWithPrefix(input.taskIds, "check:"),
+      ...idsWithPrefix(input.taskIds, "recall:"),
+      ...slots.filter((x) => x.slot?.kind !== "game").flatMap((x) => x.a.senseIds),
+    ]),
+  ];
+
+  const resolved = slots
+    .filter((x) => x.slot !== null && x.slot.kind !== "game")
+    .map(({ a }) => {
+      const itemKind = input.itemKindOf?.(a.itemId) ?? generatedItemKind(a.itemId);
+      return {
+        attempt: a,
+        skill: skillForKind(itemKind),
+        answer: {
+          opportunityId: a.opportunityId,
+          phase: a.phase,
+          outcome: a.outcome,
+          confidence: a.confidence,
+          aided: a.aided,
+          submittedAt: a.submittedAt,
+          itemKind,
+          itemValid: a.outcome !== "invalid_item",
+        },
+      };
+    });
+  const wordSkillRows: WordSkillRow[] = wordSkillSenses.map((senseId) => {
+    const forWord = resolved.filter((x) => x.attempt.senseIds.includes(senseId));
+    const meaning = skillStatus(
+      forWord.filter((x) => x.skill === "meaning").map((x) => x.answer),
+      input.now,
+    );
+    const spelling = skillStatus(
+      forWord.filter((x) => x.skill === "spelling").map((x) => x.answer),
+      input.now,
+    );
+    return { senseId, meaning, spelling, focus: focusNext(meaning, spelling) };
+  });
+
   const practiceRounds = new Set(practiced.map((x) => x.slot?.round ?? 0));
   const longTerm = senses.map((senseId) => {
     const state = evaluateSense(
@@ -161,6 +215,7 @@ export function buildDailyReport(input: ReportInput): DailyReport {
       rounds: practiceRounds.size,
     },
     longTerm,
+    wordSkills: { rows: wordSkillRows, totals: skillTotals(wordSkillRows) },
   };
 }
 

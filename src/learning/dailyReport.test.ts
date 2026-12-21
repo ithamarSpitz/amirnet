@@ -154,6 +154,54 @@ describe("buildDailyReport", () => {
     expect(v.longTerm.find((l) => l.senseId === "b")?.confirmed).toBe(false);
     expect(v.strengths).toEqual(["a", "c"]);
   });
+
+  it("reports the five per-word skill examples, separated and deduplicated", () => {
+    const words = ["beautiful", "necessary", "environment", "journey", "adventure"];
+    const kinds = new Map<string, "choice" | "typed">();
+    const perWord: PlanAttempt[] = [];
+    const add = (word: string, kind: "choice" | "typed", outcome: "correct" | "incorrect") => {
+      const id = `${word}-${kind}-${perWord.length}`;
+      kinds.set(id, kind);
+      perWord.push(att(`learn:${word}`, id, [word], { phase: "initial", outcome }));
+    };
+    add("beautiful", "choice", "correct");
+    add("beautiful", "typed", "correct");
+    add("beautiful", "choice", "correct"); // Three answers still make one row.
+    add("necessary", "choice", "correct");
+    add("necessary", "typed", "incorrect");
+    add("environment", "choice", "incorrect");
+    add("environment", "typed", "correct");
+    add("journey", "choice", "incorrect");
+    add("journey", "typed", "incorrect");
+    add("adventure", "choice", "correct");
+
+    const r = buildDailyReport({
+      planId: P,
+      taskIds: words.map((word) => `learn:${word}`),
+      attempts: perWord,
+      events: [],
+      now: new Date(NOW.getTime() + 60_000),
+      itemKindOf: (id) => kinds.get(id) ?? null,
+    });
+
+    expect(r.wordSkills?.rows.map(({ senseId, meaning, spelling, focus }) => ({ senseId, meaning, spelling, focus }))).toEqual([
+      { senseId: "beautiful", meaning: "knows", spelling: "knows", focus: "periodic_reviews" },
+      { senseId: "necessary", meaning: "knows", spelling: "needs_practice", focus: "writing" },
+      { senseId: "environment", meaning: "needs_practice", spelling: "knows", focus: "meaning" },
+      { senseId: "journey", meaning: "needs_practice", spelling: "needs_practice", focus: "meaning_and_writing" },
+      { senseId: "adventure", meaning: "knows", spelling: "not_checked", focus: "independent_spelling_check" },
+    ]);
+    expect(r.wordSkills?.totals).toEqual({
+      meaning: { knows: 3, needs_practice: 2, not_checked: 0 },
+      spelling: { knows: 2, needs_practice: 2, not_checked: 1 },
+    });
+  });
+
+  it("does not read an old combined score as either skill", () => {
+    const combined = att("learn:legacy", "combined-score:legacy", ["legacy"], { phase: "initial" });
+    const r = buildDailyReport({ planId: P, taskIds: ["learn:legacy"], attempts: [combined], events: [], now: NOW });
+    expect(r.wordSkills?.rows[0]).toMatchObject({ meaning: "not_checked", spelling: "not_checked" });
+  });
 });
 
 describe("spelling slots", () => {
@@ -179,7 +227,36 @@ describe("spelling slots", () => {
       now: NOW,
       skillOf: (i) => skills[i] ?? null,
     });
-    expect(withSpell).toEqual(base);
+    const { wordSkills: _baseSkills, ...baseExisting } = base;
+    const { wordSkills: _withSkills, ...withExisting } = withSpell;
+    void _baseSkills;
+    void _withSkills;
+    expect(withExisting).toEqual(baseExisting);
+  });
+
+  it("keeps practice-only and spelling-only words out of legacy lists but includes skill rows", () => {
+    const base = buildDailyReport({ planId: P, taskIds, attempts, events: [], now: NOW });
+    const extraAttempts = [
+      att("practice1", "gen:gloss:practice-only", ["practice-only"], { phase: "initial" }),
+      att("spell:double_missing:1", "gen:spell-practice:double_missing:spelling-only", ["spelling-only"], {
+        phase: "initial",
+      }),
+    ];
+    const withExtraWords = buildDailyReport({
+      planId: P,
+      taskIds,
+      attempts: [...attempts, ...extraAttempts],
+      events: [],
+      now: new Date(NOW.getTime() + 60_000),
+    });
+
+    expect(withExtraWords.senses).toEqual(base.senses);
+    expect(withExtraWords.longTerm).toEqual(base.longTerm);
+    expect(withExtraWords.wordSkills?.rows.map((row) => row.senseId)).toEqual([
+      ...base.senses,
+      "practice-only",
+      "spelling-only",
+    ]);
   });
 
   it("lists only supported-or-later categories with an error that day, with practice and transfer", () => {

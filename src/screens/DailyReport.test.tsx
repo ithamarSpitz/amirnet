@@ -88,6 +88,18 @@ describe("DailyReport", () => {
     expect(screen.getByRole("button", { name: t("report.nextDay") })).toBeTruthy();
   });
 
+  it("renders the per-word meaning and spelling table with both total lines", async () => {
+    const { store } = await assessedDay();
+    render(<DailyReport store={store} pack={pack} seq={null} onPractice={() => {}} onNextDay={async () => {}} onDone={() => {}} />);
+    await screen.findByRole("heading", { name: t("report.wordSkills.heading") });
+    const table = screen.getByRole("table");
+    expect(table.textContent).toContain("remote");
+    expect(table.textContent).toContain("despite");
+    expect(screen.getByText(new RegExp(`^${t("report.wordSkills.total.meaning")}:`))).toBeTruthy();
+    expect(screen.getByText(new RegExp(`^${t("report.wordSkills.total.spelling")}:`))).toBeTruthy();
+    expect(screen.getAllByText(t("report.wordSkills.focus.writing")).length).toBeGreaterThan(0);
+  });
+
   it("says no detail was recorded for a day without attempts", async () => {
     const store = createMemoryStore({ now: () => new Date(NOW) });
     await store.saveSettings({ examDate: null, simulationWeekday: 5, reminderTime: "20:00" });
