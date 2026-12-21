@@ -11,6 +11,7 @@ import { afterEach, describe, expect, it } from "vitest";
 import { loadSamplePack } from "../content/samplePack.ts";
 import { createMemoryStore } from "../data/memoryStore.ts";
 import type { LearningStore } from "../data/learningStore.ts";
+import type { EvidenceEvent } from "../core/mastery.ts";
 import { t } from "../i18n/index.ts";
 import { Dictionary } from "./Dictionary.tsx";
 import { Notebook } from "./Notebook.tsx";
@@ -147,6 +148,99 @@ describe("Notebook", () => {
   it("shows the empty state", () => {
     render(<Notebook pack={{ ...pack, rules: [] }} store={newStore()} />);
     expect(screen.getByText(t("notebook.empty"))).toBeTruthy();
+  });
+
+  it("shows grammar rules in pack order with examples and all three mastery states", async () => {
+    const grammarRules = [
+      {
+        id: "ch-g01-unseen",
+        unitId: "ch-g01",
+        stage: 1,
+        title: "First rule",
+        body: "First body",
+        examples: ["They open the journal.", "The journal is open."] as [string, string],
+        exerciseIds: [],
+      },
+      {
+        id: "ch-g01-progress",
+        unitId: "ch-g01",
+        stage: 1,
+        title: "Second rule",
+        body: "Second body",
+        examples: ["She writes every day.", "She wrote yesterday."] as [string, string],
+        exerciseIds: [],
+      },
+      {
+        id: "ch-g02-learned",
+        unitId: "ch-g02",
+        stage: 2,
+        title: "Third rule",
+        body: "Third body",
+        examples: ["I have lived here since May.", "I lived there in 2019."] as [string, string],
+        exerciseIds: [],
+      },
+    ];
+    const event = (
+      id: string,
+      senseId: string,
+      phase: "initial" | "delayed",
+      evidenceType: "recall" | "comprehension",
+      family: string,
+      submittedAt: string,
+    ): EvidenceEvent => ({
+      id,
+      senseId,
+      phase,
+      evidenceType,
+      itemFamilyId: family,
+      submittedAt: new Date(submittedAt),
+      outcome: "correct",
+      confidence: "knew",
+      aided: false,
+      itemValid: true,
+    });
+    const events: EvidenceEvent[] = [
+      event("p1", "rule:ch-g01-progress", "initial", "recall", "p-f1", "2027-01-01T08:00:00Z"),
+      event("l1", "rule:ch-g02-learned", "initial", "recall", "l-f1", "2027-01-01T08:00:00Z"),
+      event(
+        "l2",
+        "rule:ch-g02-learned",
+        "initial",
+        "comprehension",
+        "l-f2",
+        "2027-01-01T09:00:00Z",
+      ),
+      event("l3", "rule:ch-g02-learned", "delayed", "recall", "l-f3", "2027-01-02T09:00:00Z"),
+      event(
+        "l4",
+        "rule:ch-g02-learned",
+        "delayed",
+        "comprehension",
+        "l-f4",
+        "2027-01-05T09:00:00Z",
+      ),
+    ];
+    const store = new Proxy(newStore(), {
+      get(target, property: keyof LearningStore) {
+        if (property === "listEvidenceEvents") return async () => events;
+        return target[property];
+      },
+    });
+    const { container } = render(
+      <Notebook pack={{ ...pack, rules: [], grammarRules }} store={store} />,
+    );
+    await screen.findByText(t("notebook.grammar.title"));
+    const items = [...container.querySelectorAll("[data-rule]")];
+    expect(items.map((item) => item.getAttribute("data-rule"))).toEqual(
+      grammarRules.map(({ id }) => id),
+    );
+    expect(items[0]?.textContent).toContain(t("notebook.state.unseen"));
+    expect(items[1]?.textContent).toContain(t("notebook.state.progress"));
+    expect(items[2]?.textContent).toContain(t("notebook.state.learned"));
+    expect([...items[2]!.querySelectorAll("[lang='en']")].map((node) => node.textContent)).toEqual(
+      grammarRules[2]!.examples,
+    );
+    expect(screen.queryByText(t("notebook.empty"))).toBeNull();
   });
 });
 

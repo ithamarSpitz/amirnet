@@ -8,6 +8,7 @@ import {
   type CountryPackFiles,
 } from "./countryPack";
 import { loadSamplePack } from "./samplePack";
+import type { Exercise } from "./exercise";
 
 function fixture(reviewStatus: string = "pending_cross_provider"): CountryPackFiles {
   const sample = loadSamplePack();
@@ -71,6 +72,72 @@ function batch(files: CountryPackFiles): Record<string, unknown> {
   return files.batches["/content/countries/switzerland/batches/b1.json"] as Record<string, unknown>;
 }
 
+function addGrammar(
+  files: CountryPackFiles,
+  {
+    unitId = "ch-g01",
+    stage = 1,
+    reviewStatus = "passed",
+  }: { unitId?: string; stage?: number; reviewStatus?: string } = {},
+): void {
+  const ruleId = `${unitId}-word-order`;
+  const exercises: Exercise[] = Array.from({ length: 6 }, (_, offset) => {
+    const number = offset + 1;
+    const common = {
+      id: `${ruleId}-${number}`,
+      version: 1,
+      familyId: `${ruleId}-f${number}`,
+      senseIds: [`rule:${ruleId}`],
+      skill: "grammar" as const,
+      licence: { source: "Original", licence: "CC0", attribution: "AmirNet" },
+    };
+    return number <= 3
+      ? {
+          ...common,
+          kind: "choice" as const,
+          evidenceType: "comprehension" as const,
+          template: "cafe" as const,
+          passage: null,
+          prompt: `Choice ${number}`,
+          options: ["One", "Two"],
+          correctIndex: 0,
+          evidence: null,
+        }
+      : {
+          ...common,
+          kind: "typed" as const,
+          evidenceType: "recall" as const,
+          template: "word_factory" as const,
+          prompt: `Typed ${number}`,
+          acceptedAnswers: ["answer"],
+        };
+  });
+  files.grammar ??= {};
+  files.grammar[`/content/countries/switzerland/grammar/${unitId}.json`] = {
+    unitId,
+    countryId: "switzerland",
+    version: 1,
+    review_status: reviewStatus,
+    stage,
+    rules: [
+      {
+        id: ruleId,
+        examples: ["The guide opened the map.", "The map was open on the table."],
+      },
+    ],
+    exercises,
+  };
+  files.hebrew[`/content/countries/switzerland/he/${unitId}.json`] = {
+    title: `Title ${unitId}`,
+    rules: { [ruleId]: { title: `Rule ${unitId}`, body: `Body ${unitId}` } },
+    explanations: Object.fromEntries(
+      exercises
+        .filter((exercise) => exercise.kind === "choice")
+        .map((exercise) => [exercise.id, ["First", "Second"]]),
+    ),
+  };
+}
+
 describe("country pack loading", () => {
   it("hides a pending batch by default and shows it when requested", () => {
     const files = fixture();
@@ -116,6 +183,59 @@ describe("country pack loading", () => {
     expect(pack?.stations).toEqual([
       { id: "b1", exerciseIds: pack?.exercises.map((exercise) => exercise.id), title: "Batch title" },
     ]);
+  });
+
+  it("loads grammar text, examples, explanations, and stage order without changing vocabulary", () => {
+    const files = fixture("passed");
+    const before = loadCountryPackFromFiles(files, "switzerland", { includePending: false })!;
+    addGrammar(files, { unitId: "ch-g02", stage: 2 });
+    addGrammar(files, { unitId: "ch-g01", stage: 1 });
+    const pack = loadCountryPackFromFiles(files, "switzerland", { includePending: false })!;
+    expect(pack.grammarRules?.map(({ unitId }) => unitId)).toEqual(["ch-g01", "ch-g02"]);
+    expect(pack.grammarRules?.[0]).toMatchObject({
+      title: "Rule ch-g01",
+      body: "Body ch-g01",
+      examples: ["The guide opened the map.", "The map was open on the table."],
+    });
+    expect(pack.explanations["ch-g01-word-order-1"]).toEqual(["First", "Second"]);
+    expect(pack.senses).toEqual(before.senses);
+    expect(pack.exercises).toEqual(before.exercises);
+    expect(pack.rules).toEqual(before.rules);
+    expect(pack.stations).toEqual(before.stations);
+  });
+
+  it("hides pending grammar unless pending content is requested", () => {
+    const files = fixture("passed");
+    addGrammar(files, { reviewStatus: "pending_cross_provider" });
+    expect(
+      loadCountryPackFromFiles(files, "switzerland", { includePending: false })?.grammarRules,
+    ).toEqual([]);
+    expect(
+      loadCountryPackFromFiles(files, "switzerland", { includePending: true })?.grammarRules,
+    ).toHaveLength(1);
+  });
+
+  it("never loads rejected grammar as pending content", () => {
+    const files = fixture("passed");
+    addGrammar(files, { reviewStatus: "rejected" });
+    expect(
+      loadCountryPackFromFiles(files, "switzerland", { includePending: true })?.grammarRules,
+    ).toEqual([]);
+  });
+
+  it("hides a grammar rule that review leaves below the visible minimum", () => {
+    const files = fixture("passed");
+    addGrammar(files);
+    const unit = files.grammar?.[
+      "/content/countries/switzerland/grammar/ch-g01.json"
+    ] as { excluded_by_review: { id: string; finding: string }[] };
+    unit.excluded_by_review = [
+      { id: "ch-g01-word-order-1", finding: "review" },
+      { id: "ch-g01-word-order-2", finding: "review" },
+    ];
+    const pack = loadCountryPackFromFiles(files, "switzerland", { includePending: false });
+    expect(pack?.grammarRules).toEqual([]);
+    expect(pack?.grammarExercises).toEqual([]);
   });
 });
 
@@ -190,6 +310,38 @@ describe("country pack validation", () => {
     expect(problems.some((p) => p.includes("reserved"))).toBe(true);
     expect(problems.some((p) => p.includes("countryId"))).toBe(true);
     expect(problems.some((p) => p.includes("positive integer"))).toBe(true);
+  });
+
+  it("accepts a valid grammar unit and reports grammar collisions with batch ids", () => {
+    const valid = fixture("passed");
+    addGrammar(valid);
+    expect(countryPackProblemsFromFiles(valid, "switzerland")).toEqual([]);
+
+    const collision = fixture("passed");
+    addGrammar(collision);
+    batch(collision).batchId = "ch-g01";
+    expect(
+      countryPackProblemsFromFiles(collision, "switzerland").some((problem) =>
+        problem.includes("collides with a batch"),
+      ),
+    ).toBe(true);
+  });
+
+  it("reports grammar file-name mismatches and ids reused across units", () => {
+    const files = fixture("passed");
+    addGrammar(files);
+    files.grammar!["/content/countries/switzerland/grammar/ch-g02.json"] = structuredClone(
+      files.grammar!["/content/countries/switzerland/grammar/ch-g01.json"],
+    );
+    files.hebrew["/content/countries/switzerland/he/ch-g02.json"] = structuredClone(
+      files.hebrew["/content/countries/switzerland/he/ch-g01.json"],
+    );
+
+    const problems = countryPackProblemsFromFiles(files, "switzerland");
+    expect(problems.some((problem) => problem.includes("does not match file name"))).toBe(true);
+    expect(problems.some((problem) => problem.includes("Duplicate grammar unit id"))).toBe(true);
+    expect(problems.some((problem) => problem.includes("Duplicate grammar rule id"))).toBe(true);
+    expect(problems.some((problem) => problem.includes("Duplicate grammar exercise id"))).toBe(true);
   });
 
   it("has no problems in any country directory under content/countries", () => {
