@@ -596,6 +596,25 @@ sprints:
         file: tasks/sprint-14c-exclusion-fixes/06-fix-ch-b06.md
         stage: 1
         depends_on: []
+  sprint-15-fb-daily-practice:
+    name: Feedback v11 - practice sets of 10, writing helper, daily writing streak, meaning and spelling statuses
+    tasks:
+      S15-T1:
+        file: tasks/sprint-15-fb-daily-practice/01-practice-sets.md
+        stage: 1
+        depends_on: []
+      S15-T2:
+        file: tasks/sprint-15-fb-daily-practice/02-word-skills-report.md
+        stage: 1
+        depends_on: []
+      S15-T3:
+        file: tasks/sprint-15-fb-daily-practice/03-set-screen.md
+        stage: 2
+        depends_on: [S15-T1]
+      S15-T4:
+        file: tasks/sprint-15-fb-daily-practice/04-skill-focus-planning.md
+        stage: 3
+        depends_on: [S15-T2, S15-T3]
   sprint-14-content-italy:
     name: Italy - six content batches and the story
     tasks:

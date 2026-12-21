@@ -210,6 +210,44 @@ Format: decision — one-line rationale. Spec references in brackets.
   later decision. Run: Codex implements, Claude reviews in a separate session, from
   2026-12-20 11:39 after the Codex re-sweep of the six ch batches; Claude stays under
   the 70% weekly guard until 2026-12-22 00:00.
+- **DEC-37 Learner feedback v11: daily practice fixes (2026-12-21, operator for the
+  user).** The learner sent four fixes for the daily practice tasks and the daily report
+  (`amirnet-source/feedback-v11/SPEC1-daily-practice-fixes.he.md`, outside this
+  repository). Simulation rules, delayed checks and country gates stay. Adopted, with
+  the doc's acceptance tests as tests (sprint 15):
+  01 practice comes in sets of 10 questions in a row with a "question N of 10" counter,
+  feedback and then the next question; progress is saved after each answer and a set
+  resumes at the next question; home only at the end of a set or on deliberate exit.
+  Sets hold the learn, check, recall and spelling items of the plan in plan order;
+  games, the day assessment and simulations stay as they are. If the plan runs out
+  mid-set, the set is filled with meaning practice of today's words; with none left, the
+  last set is shorter.
+  02 after 2 wrong unaided typed answers in a row for a word (the typed practice item
+  right after a learn task counts; hinted answers do not), a helper question shows the
+  English word and asks for its Hebrew meaning; then 3 questions on other words; then an
+  unaided writing of the word. The helper is aided, never a success, and restarts the
+  wrong count.
+  03 2 correct unaided writings in a row of a word in one learning day (across sets and
+  reloads; the learn-task practice item and hinted answers do not count; an error resets
+  the streak; meaning questions and other words do not change it) end writing practice
+  of that word for the day, including items already planned. Delayed checks are evidence,
+  not practice: they are exempt and are never replaced by the streak.
+  04 the daily report shows per word a meaning status and a spelling status, each
+  "knows", "needs practice" or "not yet checked", with totals that count each word once
+  per measure, and a "focus next" that drives the next practice. Meaning evidence comes
+  from choice and match items, spelling evidence from typed items (a gloss-cued typed
+  recall counts for spelling only). "Knows" = the skill's part of the spec 05 mastery
+  rule is met: one valid independent initial evidence of that skill (correct, not
+  guessed, unaided, valid item), and no later failure in that skill (delayed checks keep
+  their timing). "Needs practice" = unaided evidence exists but the rule is not met, or
+  the latest unaided answer of that skill was wrong or guessed. "Not yet checked" = no
+  unaided answer of that skill. A stored combined score is never read as either skill.
+  Edge cases (the learner's proposal, accepted by the operator as the default): a helper
+  and a rewrite each take one of the 10 places; if a set ends first, the next step and
+  the remaining gap carry to the next set, also on the next day; an item dropped by 03
+  is replaced to keep 10 questions, the longest-waiting word first, never shortening the
+  3-question gap. Run: Codex implements, Claude reviews in a separate session after
+  2026-12-22 00:00 (DEC-34).
 
 ## Technology
 
