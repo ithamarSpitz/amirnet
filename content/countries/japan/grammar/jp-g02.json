@@ -1,0 +1,480 @@
+{
+  "unitId": "jp-g02",
+  "countryId": "japan",
+  "version": 1,
+  "review_status": "pending_cross_provider",
+  "stage": 7,
+  "rules": [
+    {
+      "id": "jp-g02-there-it",
+      "examples": [
+        "In the old capital there are many temples near the garden library.",
+        "It is important to keep the journal dry on the ferry."
+      ]
+    },
+    {
+      "id": "jp-g02-paired-conjunctions",
+      "examples": [
+        "The traveller bought both rice and tea at the station.",
+        "We could take either the fast train or the slow bus to the old capital."
+      ]
+    },
+    {
+      "id": "jp-g02-verb-patterns",
+      "examples": [
+        "The traveller hoped to reach the village before dark.",
+        "At the ferry port we enjoyed watching the boats."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "jp-g02-there-it-1",
+      "version": 1,
+      "familyId": "jp-g02-there-it-f1",
+      "senseIds": [
+        "rule:jp-g02-there-it"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "At the mountain village ___ are two hot springs behind the inn.",
+      "acceptedAnswers": [
+        "there"
+      ]
+    },
+    {
+      "id": "jp-g02-there-it-2",
+      "version": 1,
+      "familyId": "jp-g02-there-it-f2",
+      "senseIds": [
+        "rule:jp-g02-there-it"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "When we reached the port, ___ was raining.",
+      "acceptedAnswers": [
+        "it"
+      ]
+    },
+    {
+      "id": "jp-g02-there-it-3",
+      "version": 1,
+      "familyId": "jp-g02-there-it-f3",
+      "senseIds": [
+        "rule:jp-g02-there-it"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "___ possible that the traveller wrote the last pages at the hot spring.",
+      "options": [
+        "It is",
+        "There is",
+        "Is",
+        "He is"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-g02-there-it-4",
+      "version": 1,
+      "familyId": "jp-g02-there-it-f4",
+      "senseIds": [
+        "rule:jp-g02-there-it"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which part of the sentence is wrong? When we left the temple, there was raining, so we waited under a roof.",
+      "options": [
+        "When we left the temple",
+        "there was raining",
+        "so we waited",
+        "under a roof"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-g02-there-it-5",
+      "version": 1,
+      "familyId": "jp-g02-there-it-f5",
+      "senseIds": [
+        "rule:jp-g02-there-it"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "At the busy port there are many fish restaurants.",
+        "At the busy port have many fish restaurants.",
+        "At the busy port has many fish restaurants.",
+        "At the busy port there have many fish restaurants."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-g02-there-it-6",
+      "version": 1,
+      "familyId": "jp-g02-there-it-f6",
+      "senseIds": [
+        "rule:jp-g02-there-it"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "We checked the timetable at the station. ___ was half past seven, and the fast train had already left.",
+      "prompt": "Which option completes the passage?",
+      "options": [
+        "It",
+        "There",
+        "They",
+        "He"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 102
+      }
+    },
+    {
+      "id": "jp-g02-paired-conjunctions-1",
+      "version": 1,
+      "familyId": "jp-g02-paired-conjunctions-f1",
+      "senseIds": [
+        "rule:jp-g02-paired-conjunctions"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The inn at the mountain village has both a hot spring ___ a small garden.",
+      "acceptedAnswers": [
+        "and"
+      ]
+    },
+    {
+      "id": "jp-g02-paired-conjunctions-2",
+      "version": 1,
+      "familyId": "jp-g02-paired-conjunctions-f2",
+      "senseIds": [
+        "rule:jp-g02-paired-conjunctions"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The night train was neither cheap ___ fast, so we went by bus.",
+      "acceptedAnswers": [
+        "nor"
+      ]
+    },
+    {
+      "id": "jp-g02-paired-conjunctions-3",
+      "version": 1,
+      "familyId": "jp-g02-paired-conjunctions-f3",
+      "senseIds": [
+        "rule:jp-g02-paired-conjunctions"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "For the last day we can visit either the museum ___ the garden library, but we do not have time for both.",
+      "acceptedAnswers": [
+        "or"
+      ]
+    },
+    {
+      "id": "jp-g02-paired-conjunctions-4",
+      "version": 1,
+      "familyId": "jp-g02-paired-conjunctions-f4",
+      "senseIds": [
+        "rule:jp-g02-paired-conjunctions"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Visitors must either leave their bags at the desk ___ carry them in their hands.",
+      "options": [
+        "and",
+        "or",
+        "nor",
+        "but"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-g02-paired-conjunctions-5",
+      "version": 1,
+      "familyId": "jp-g02-paired-conjunctions-f5",
+      "senseIds": [
+        "rule:jp-g02-paired-conjunctions"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which part of the sentence is wrong? The garden library was both quiet or cool, so we read there all afternoon.",
+      "options": [
+        "quiet",
+        "or",
+        "so",
+        "there"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-g02-paired-conjunctions-6",
+      "version": 1,
+      "familyId": "jp-g02-paired-conjunctions-f6",
+      "senseIds": [
+        "rule:jp-g02-paired-conjunctions"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "We could neither see the mountain nor hear the river through the mist.",
+        "We could neither see the mountain and hear the river through the mist.",
+        "We could neither see the mountain but hear the river through the mist.",
+        "We could neither see the mountain or hear the river through the mist."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-g02-verb-patterns-1",
+      "version": 1,
+      "familyId": "jp-g02-verb-patterns-f1",
+      "senseIds": [
+        "rule:jp-g02-verb-patterns"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "After the long walk we all enjoyed ___ (sit) in the hot spring.",
+      "acceptedAnswers": [
+        "sitting"
+      ]
+    },
+    {
+      "id": "jp-g02-verb-patterns-2",
+      "version": 1,
+      "familyId": "jp-g02-verb-patterns-f2",
+      "senseIds": [
+        "rule:jp-g02-verb-patterns"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The tired travellers managed ___ (find) a free room at the last inn.",
+      "acceptedAnswers": [
+        "to find"
+      ]
+    },
+    {
+      "id": "jp-g02-verb-patterns-3",
+      "version": 1,
+      "familyId": "jp-g02-verb-patterns-f3",
+      "senseIds": [
+        "rule:jp-g02-verb-patterns"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "We finished ___ the rice terraces just before the sun went down.",
+      "options": [
+        "photographing",
+        "to photograph",
+        "photograph",
+        "photographed"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-g02-verb-patterns-4",
+      "version": 1,
+      "familyId": "jp-g02-verb-patterns-f4",
+      "senseIds": [
+        "rule:jp-g02-verb-patterns"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which part of the sentence is wrong? The village guide refused taking money for the map of the terraces.",
+      "options": [
+        "taking",
+        "for the map",
+        "of the terraces",
+        "The village guide"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-g02-verb-patterns-5",
+      "version": 1,
+      "familyId": "jp-g02-verb-patterns-f5",
+      "senseIds": [
+        "rule:jp-g02-verb-patterns"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "The innkeeper did not mind carrying our bags up the stairs.",
+        "The innkeeper did not mind to carry our bags up the stairs.",
+        "The innkeeper did not want carrying our bags up the stairs.",
+        "The innkeeper did not refuse carrying our bags up the stairs."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-g02-verb-patterns-6",
+      "version": 1,
+      "familyId": "jp-g02-verb-patterns-f6",
+      "senseIds": [
+        "rule:jp-g02-verb-patterns"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "We avoided ___ the main road because the rain had made it dangerous.",
+      "options": [
+        "using",
+        "to use",
+        "use",
+        "used"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    }
+  ],
+  "excluded_by_review": []
+}
