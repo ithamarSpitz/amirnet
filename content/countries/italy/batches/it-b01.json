@@ -2,7 +2,7 @@
   "batchId": "it-b01",
   "countryId": "italy",
   "version": 1,
-  "review_status": "pending_cross_provider",
+  "review_status": "passed",
   "source": { "list": "NGSL 1.2", "ranks": [1726, 1748] },
   "coverage": [
     { "rank": 1726, "lemma": "properly", "status": "included", "senseIds": ["properly-adv"] },
@@ -340,5 +340,10 @@
       "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "match",
       "pairs": [{ "english": "in every place", "senseId": "everywhere-adv" }, { "english": "to recommend what someone should do", "senseId": "advise-v" }, { "english": "people living together in one home", "senseId": "household-n" }, { "english": "to accept that something is true", "senseId": "acknowledge-v" }, { "english": "something valuable received for an effort", "senseId": "reward-n" }]
     }
+  ],
+  "excluded_by_review": [
+    {"id": "it-b01-implement-n-2-1", "finding": "sweep-claude-2026-12-22-it-b01-it-b01-implement-n-2-1: The clue \"noun, starts with i: a tool used for a task\" also fits \"instrument\" (\"a wooden instrument to gather olives\"), but only \"implement\" is accepted."},
+    {"id": "it-b01-attach-v-1", "finding": "sweep-claude-2026-12-22-it-b01-it-b01-attach-v-1: The clue \"verb, starts with a: fasten one thing to another\" also fits \"affix\" (\"Use this pin to affix the note to the map\"), but only \"attach\" is accepted."},
+    {"id": "it-b01-reward-n-2", "finding": "sweep-claude-2026-12-22-it-b01-it-b01-reward-n-2: The Hebrew feedback for option 4 says \"a description of the pages\" ([Hebrew word]), but the option says \"A written description of the journal\"."}
   ]
 }

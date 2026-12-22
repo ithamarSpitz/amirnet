@@ -2,7 +2,7 @@
   "batchId": "it-b06",
   "countryId": "italy",
   "version": 1,
-  "review_status": "pending_cross_provider",
+  "review_status": "passed",
   "source": {
     "list": "NAWL 1.2",
     "ranks": [
@@ -2921,6 +2921,12 @@
           "senseId": "arbitrary-adj"
         }
       ]
+    }
+  ],
+  "excluded_by_review": [
+    {
+      "id": "it-b06-comparative-adj-2",
+      "finding": "sweep-claude-2026-12-22-it-b06-it-b06-comparative-adj-2: The Hebrew explanation renders \"account\" as \"[Hebrew word]\" (bill/calculation) instead of \"[Hebrew word]/[Hebrew word]\" (description/report), which mistranslates the sentence."
     }
   ]
 }

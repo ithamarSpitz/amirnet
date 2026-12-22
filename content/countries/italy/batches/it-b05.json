@@ -2,7 +2,7 @@
   "batchId": "it-b05",
   "countryId": "italy",
   "version": 1,
-  "review_status": "pending_cross_provider",
+  "review_status": "passed",
   "source": {
     "list": "NGSL 1.2",
     "ranks": [
@@ -1660,6 +1660,12 @@
           "senseId": "panel-n-2"
         }
       ]
+    }
+  ],
+  "excluded_by_review": [
+    {
+      "id": "it-b05-self-n-1",
+      "finding": "sweep-claude-2026-12-22-it-b05-it-b05-self-n-1: The blank gives \"understand her self\", which is unnatural English (it should be \"herself\" or \"her sense of self\"), and learners would likely type \"herself\"."
     }
   ]
 }

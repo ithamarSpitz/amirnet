@@ -2,7 +2,7 @@
   "batchId": "it-b04",
   "countryId": "italy",
   "version": 1,
-  "review_status": "pending_cross_provider",
+  "review_status": "passed",
   "source": {
     "list": "NGSL 1.2",
     "ranks": [
@@ -1675,6 +1675,16 @@
           "senseId": "seed-n"
         }
       ]
+    }
+  ],
+  "excluded_by_review": [
+    {
+      "id": "it-b04-exhibition-n-2",
+      "finding": "sweep-claude-2026-12-22-it-b04-it-b04-exhibition-n-2: Hebrew grammar error in the correct-option explanation: \"[Hebrew word]\" should be the feminine \"[Hebrew word]\"."
+    },
+    {
+      "id": "it-b04-slip-v-2",
+      "finding": "sweep-claude-2026-12-22-it-b04-it-b04-slip-v-2: The stem says the rain made the steps \"smooth\", which is wrong for wet steps (it should be \"slippery\" or \"wet\"); the double \"so … so\" also reads awkwardly."
     }
   ]
 }

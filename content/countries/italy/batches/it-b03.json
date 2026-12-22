@@ -2,7 +2,7 @@
   "batchId": "it-b03",
   "countryId": "italy",
   "version": 1,
-  "review_status": "pending_cross_provider",
+  "review_status": "passed",
   "source": {
     "list": "NGSL 1.2",
     "ranks": [
@@ -2257,6 +2257,12 @@
           "senseId": "priority-n"
         }
       ]
+    }
+  ],
+  "excluded_by_review": [
+    {
+      "id": "it-b03-critic-n-3",
+      "finding": "sweep-claude-2026-12-22-it-b03-it-b03-critic-n-3: The options call the critic \"She\", but the passage never gives the critic's gender, so the key adds a detail the passage does not support."
     }
   ]
 }

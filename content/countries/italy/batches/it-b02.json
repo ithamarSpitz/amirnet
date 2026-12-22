@@ -2,7 +2,7 @@
   "batchId": "it-b02",
   "countryId": "italy",
   "version": 1,
-  "review_status": "pending_cross_provider",
+  "review_status": "passed",
   "source": {
     "list": "NGSL 1.2",
     "ranks": [
@@ -2145,5 +2145,6 @@
         }
       ]
     }
-  ]
+  ],
+  "excluded_by_review": []
 }

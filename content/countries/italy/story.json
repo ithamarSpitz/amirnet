@@ -1,8 +1,8 @@
 {
   "countryId": "italy",
   "version": 1,
-  "review_status": "pending_cross_provider",
-  "opening": "This old journal was written by a traveller who crossed Italy long ago. Its cover is cracked and its pages are yellow, but the handwriting is still clear. The writer loved ancient towns, the coast, and the lakes of the north, and wrote about them everywhere. Each page is a small station on the way. Read it closely and properly, and you will find that new words come back again and again. Some are common, some are rare, and a few belong to the language of professors. I advise you to take your time. Every word you learn is a small reward, and the journal will acknowledge each step you take. Turn the page and begin.",
+  "review_status": "passed",
+  "opening": "This old journal was written by a traveller who crossed Italy long ago. Its cover is cracked and its pages are yellow, but the handwriting is still clear. The writer loved ancient towns, the coast, and the lakes of the north, and found something worth noting almost everywhere. Each page is a small station on the way. Read each page properly, and you will find that new words come back again and again. Some are common, some are rare, and a few belong to the language of professors. I advise you to take your time. Every word you learn is a small reward, and every finished station marks a step you have taken. Turn the page and begin.",
   "chapters": [
     {
       "id": "it-c1",
@@ -762,5 +762,5 @@
       ]
     }
   ],
-  "summary": "You have reached the end of the Italy chapters of this journal. The writer arrived at an ancient harbour, followed the coast by train, climbed to a hill town with an enormous library, rested beside a vast lake, and finished in a city museum. On the way you met an assistant at the port, a librarian, a farmer, and a guide, and you gathered many new words. Some were common and some were rare, and a few were hard. Read the closing note slowly, then look back at the pages. Everything you have learned here is kept on your saved journal page, ready to read again whenever you wish. The road continues elsewhere, but this page is yours."
+  "summary": "You have reached the end of the Italy chapters of this journal. The writer arrived at an ancient harbour, followed the coast by train, climbed to a hill town with an enormous library, rested beside a vast lake, and finished in a city museum. On the way you met an assistant at the port, a librarian, a farmer, and a guide, and you gathered many new words. Some were common and some were rare, and a few were hard. Read these last lines slowly, then look back at the pages. Everything you have learned here is kept on your saved journal page, ready to read again whenever you wish. The road continues elsewhere, but this page is yours."
 }
