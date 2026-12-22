@@ -3,6 +3,15 @@ import { evaluateSense } from "../core/mastery";
 import { loadSpellingInput, parseSpellingTask, planSpelling, type LemmaOf } from "./spellingPractice";
 import { GAME_MINUTES, planGameTaskId, type GameMechanic, type GameSkill } from "../games/gameTasks";
 import { attemptSeed } from "../games/shuffle";
+import {
+  isRuleUnit,
+  loadGrammarDays,
+  planGrammar,
+  withoutRuleAttempts,
+  withoutRuleEvidence,
+  type GrammarSource,
+} from "./grammarTasks";
+import { orderTokensOfRule, ruleTokenSense } from "../games/gameTasks";
 import { generatedItemKind, skillForKind, skillStatus, type SkillAnswer, type SkillStatus } from "./wordSkills";
 import type { ClozeSense } from "./generatedItems";
 import type { EvidenceEvent } from "../core/mastery";
@@ -35,13 +44,24 @@ const OWN_DAY_KINDS: readonly string[] = [
   "spelling_transfer",
   "game",
   "skill_practice",
+  "grammar_lesson",
+  "grammar_check",
 ];
 
 /** Sense data by id over every pack the app can show (see `contentSenses`). */
 export type SenseOf = (id: string) => ClozeSense | undefined;
 
 /** Senses with evidence before this plan, the most recently studied first. */
-function studiedSenseIds(events: EvidenceEvent[]): string[] {
+export function studiedSenseIds(events: EvidenceEvent[]): string[] {
+  return latestFirst(withoutRuleEvidence(events));
+}
+
+/** Rule units (`rule:<id>`) with evidence, the most recently answered first. */
+function studiedRuleIds(events: EvidenceEvent[]): string[] {
+  return latestFirst(events.filter((e) => isRuleUnit(e.senseId)));
+}
+
+function latestFirst(events: EvidenceEvent[]): string[] {
   const latest = new Map<string, number>();
   for (const e of events) latest.set(e.senseId, Math.max(latest.get(e.senseId) ?? 0, e.submittedAt.getTime()));
   return [...latest.entries()].sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : 1)).map(([id]) => id);
@@ -62,7 +82,7 @@ export function wordStatuses(
   itemKindOf?: ItemKindOf,
 ): WordStatuses {
   const bySense = new Map<string, { meaning: SkillAnswer[]; spelling: SkillAnswer[] }>();
-  for (const a of attempts) {
+  for (const a of withoutRuleAttempts(attempts)) {
     // Games and other non-lesson slots are not skill evidence.
     const bar = a.taskSlotId.indexOf("|");
     const colon = a.taskSlotId.indexOf(":");
@@ -160,6 +180,16 @@ const MECHANICS: Record<GameSkill, [GameMechanic, GameMechanic]> = {
   grammar: ["order", "sort"],
 };
 
+/** Words with one rule token after each word (the rest of either list follows). */
+function interleave(words: string[], tokens: string[]): string[] {
+  const out: string[] = [];
+  for (let i = 0; i < Math.max(words.length, tokens.length); i++) {
+    if (i < words.length) out.push(words[i] as string);
+    if (i < tokens.length) out.push(tokens[i] as string);
+  }
+  return out;
+}
+
 /**
  * The planner's game chooser: the day's mechanic of the skill first, then the other one.
  * Words come from senses studied before the plan (latest first), then from today's
@@ -170,6 +200,8 @@ function makeGameFor(
   studied: string[],
   excluded: Set<string>,
   day: string,
+  /** Order-game tokens of example sentences of taught rules, one per rule. */
+  ruleTokens: string[] = [],
 ): NonNullable<Parameters<typeof buildDailyPlan>[0]["gameFor"]> {
   const resolve = (ids: string[]): ClozeSense[] => {
     const out: ClozeSense[] = [];
@@ -187,7 +219,8 @@ function makeGameFor(
     const mechanics = seq % 2 === 1 ? [odd, even] : [even, odd];
     for (const mechanic of mechanics) {
       const seed = attemptSeed("game-plan", mechanic, seq, day);
-      for (const ids of [studied, [...studied, ...learnSenseIds]]) {
+      for (const base of [studied, [...studied, ...learnSenseIds]]) {
+        const ids = mechanic === "order" ? interleave(base, ruleTokens) : base;
         const id = planGameTaskId(mechanic, resolve(ids), seed);
         if (id) return { id, kind: "game", minutes: GAME_MINUTES, dueAt: null, order: seq };
       }
@@ -225,6 +258,7 @@ async function buildNextTasks(
   senseOf?: SenseOf,
   seq = 0,
   itemKindOf?: ItemKindOf,
+  grammar?: GrammarSource,
 ): Promise<{ id: string; kind: PlanTask["kind"]; minutes: number }[]> {
   const now = await store.serverNow();
   const day = localDay(now);
@@ -324,6 +358,17 @@ async function buildNextTasks(
     }
   }
 
+  // Grammar (DEC-36): without grammar data nothing is planned; a failed read plans without it.
+  let grammarPlan: ReturnType<typeof planGrammar> | undefined;
+  if (grammar) {
+    try {
+      const days = await loadGrammarDays(store);
+      grammarPlan = planGrammar({ source: grammar, events, seen, days, seq, now });
+    } catch {
+      // plan without grammar tasks
+    }
+  }
+
   let gameFor: ReturnType<typeof makeGameFor> | undefined;
   if (senseOf) {
     const spellingSenses = new Set<string>();
@@ -331,7 +376,17 @@ async function buildNextTasks(
       const sp = parseSpellingTask(t.id);
       if (sp) for (const id of sp.senseIds) spellingSenses.add(id);
     }
-    gameFor = makeGameFor(senseOf, studiedSenseIds(events), spellingSenses, day);
+    const rules = grammar?.rules ?? [];
+    const taughtRules = [
+      ...new Set(
+        studiedRuleIds(events)
+          .map((id) => rules.find((r) => `rule:${r.id}` === id))
+          .flatMap((r) => (r ? [orderTokensOfRule(r)[0]] : []))
+          .filter((x): x is string => x !== undefined),
+      ),
+    ];
+    const lookup: SenseOf = (id) => senseOf(id) ?? ruleTokenSense(id, rules);
+    gameFor = makeGameFor(lookup, studiedSenseIds(events), spellingSenses, day, taughtRules);
   }
 
   const plan = buildDailyPlan({
@@ -344,6 +399,7 @@ async function buildNextTasks(
     seq,
     gameFor,
     skillPractice,
+    grammar: grammarPlan,
   });
   return plan.tasks.map((t) => ({ id: t.id, kind: t.kind, minutes: t.minutes }));
 }
@@ -358,9 +414,10 @@ async function startAfter(
   lemmaOf?: LemmaOf,
   senseOf?: SenseOf,
   itemKindOf?: ItemKindOf,
+  grammar?: GrammarSource,
 ): Promise<StoredPlan> {
   const tasks = await buildNextTasks(
-    store, senseIds, playable, carried, shows, lemmaOf, senseOf, afterSeq + 1, itemKindOf,
+    store, senseIds, playable, carried, shows, lemmaOf, senseOf, afterSeq + 1, itemKindOf, grammar,
   );
   await store.startLearningDay(afterSeq, tasks);
   const saved = await store.getPlanBySeq(afterSeq + 1);
@@ -381,15 +438,16 @@ export async function planCurrent(
   lemmaOf?: LemmaOf,
   senseOf?: SenseOf,
   itemKindOf?: ItemKindOf,
+  grammar?: GrammarSource,
 ): Promise<StoredPlan> {
   const now = await store.serverNow();
   const current = await store.getCurrentPlan();
-  if (!current) return startAfter(store, 0, senseIds, playable, [], shows, lemmaOf, senseOf, itemKindOf);
+  if (!current) return startAfter(store, 0, senseIds, playable, [], shows, lemmaOf, senseOf, itemKindOf, grammar);
   if (current.localDay === localDay(now)) return current;
   // A day whose study tasks are done but whose assessment is open stays current across
   // midnight: the assessment (session `day:<planId>`) must be finished first.
   if (hasOpenAssessment(current)) return current;
-  return startAfter(store, current.seq, senseIds, playable, current.tasks, shows, lemmaOf, senseOf, itemKindOf);
+  return startAfter(store, current.seq, senseIds, playable, current.tasks, shows, lemmaOf, senseOf, itemKindOf, grammar);
 }
 
 /** Alias kept for callers that still use the old name. */
@@ -408,9 +466,10 @@ export async function startNextLearningDay(
   lemmaOf?: LemmaOf,
   senseOf?: SenseOf,
   itemKindOf?: ItemKindOf,
+  grammar?: GrammarSource,
 ): Promise<StoredPlan> {
   const current = await store.getCurrentPlan();
-  if (!current) return startAfter(store, 0, senseIds, playable, [], shows, lemmaOf, senseOf, itemKindOf);
+  if (!current) return startAfter(store, 0, senseIds, playable, [], shows, lemmaOf, senseOf, itemKindOf, grammar);
   if (!isFinished(current)) throw new StoreError("out_of_order", "current learning day is unfinished");
-  return startAfter(store, current.seq, senseIds, playable, [], shows, lemmaOf, senseOf, itemKindOf);
+  return startAfter(store, current.seq, senseIds, playable, [], shows, lemmaOf, senseOf, itemKindOf, grammar);
 }

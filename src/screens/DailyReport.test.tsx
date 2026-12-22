@@ -301,3 +301,58 @@ describe("DailyReport games line", () => {
     expect(container.querySelector("main")).toBeNull();
   });
 });
+
+describe("DailyReport grammar line", () => {
+  async function addGrammar(store: LearningStore, planId: string, task: string, outcomes: ("correct" | "incorrect")[]) {
+    for (const [i, outcome] of outcomes.entries()) {
+      const opp = await store.allocateOpportunity({
+        taskSlotId: `${planId}:${task}|g${i}`,
+        attemptOrdinal: 1,
+        itemId: `g${i}`,
+        itemVersion: 1,
+        evidenceType: i === 1 ? "recall" : "comprehension",
+        phase: "initial",
+        familyId: `gf${i}`,
+        senseIds: ["rule:ch-g01-a"],
+      });
+      await store.submitAttempt({ opportunityId: opp, operationId: crypto.randomUUID(), outcome, confidence: "knew", aided: false });
+    }
+  }
+
+  it("shows lessons and checks done and right answers over every grammar item", async () => {
+    const store = createMemoryStore({ now: () => new Date(NOW) });
+    await store.saveSettings({ examDate: null, simulationWeekday: 5, reminderTime: "20:00" });
+    await store.startLearningDay(0, [
+      { id: "glesson:ch-g01-a", kind: "grammar_lesson", minutes: 6 },
+      { id: "gcheck:ch-g01-b", kind: "grammar_check", minutes: 2 },
+    ]);
+    const plan = (await store.getCurrentPlan())!;
+    await addGrammar(store, plan.id, "glesson:ch-g01-a", ["correct", "incorrect", "correct"]);
+    await addGrammar(store, plan.id, "gcheck:ch-g01-b", ["correct"]);
+    for (const x of plan.tasks) await store.completeTask(plan.id, x.taskId);
+    await store.markDayAssessed(plan.id);
+    render(<DailyReport store={store} pack={pack} seq={null} onPractice={() => {}} onNextDay={async () => {}} onDone={() => {}} />);
+    await screen.findByText(t("report.grammar.heading"));
+    expect(
+      screen.getByText(
+        new RegExp(`${t("report.grammar.lessons")} 1\\. ${t("report.grammar.checks")} 1\\. ${t("report.grammar.right")} 3 ${t("report.of")} 4`),
+      ),
+    ).toBeTruthy();
+    expect(screen.queryByText(t("report.noDetail"))).toBeNull();
+  });
+
+  it("leaves the vocabulary part of the report as it was", async () => {
+    const { store, plan } = await assessedDay();
+    const view = <DailyReport store={store} pack={pack} seq={1} onPractice={() => {}} onNextDay={async () => {}} onDone={() => {}} />;
+    const first = render(view);
+    await screen.findByText(t("report.sameDay.heading"));
+    const before = first.container.innerHTML;
+    first.unmount();
+    await addGrammar(store, plan.id, "glesson:ch-g01-a", ["incorrect", "incorrect", "incorrect"]);
+    const second = render(view);
+    await screen.findByText(t("report.grammar.heading"));
+    const grammarSection = screen.getByText(t("report.grammar.heading")).closest("section")!;
+    grammarSection.remove();
+    expect(second.container.innerHTML.replace(/_r_\d+_/g, "id")).toBe(before.replace(/_r_\d+_/g, "id"));
+  });
+});

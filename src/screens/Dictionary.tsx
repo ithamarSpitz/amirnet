@@ -1,3 +1,4 @@
+import { withoutRuleEvidence } from "../learning/grammarTasks.ts";
 import { useEffect, useId, useState } from "react";
 import {
   evaluateSense,
@@ -37,7 +38,7 @@ export function Dictionary({ pack, store, initialQuery = "" }: Props) {
         store.serverNow(),
       ]);
       const bySense = new Map<string, EvidenceEvent[]>();
-      for (const e of events)
+      for (const e of withoutRuleEvidence(events))
         bySense.set(e.senseId, [...(bySense.get(e.senseId) ?? []), e]);
       const next = new Map<string, SenseState>();
       for (const s of pack.senses) {

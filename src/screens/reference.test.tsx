@@ -48,7 +48,44 @@ function spyStore(inner: LearningStore, calls: string[]): LearningStore {
   });
 }
 
+/** Two valid initial answers on a grammar rule unit: evidence a vocabulary view must not see. */
+async function addRuleEvidence(store: LearningStore, slotPrefix: string) {
+  for (const [n, type] of (["comprehension", "recall"] as const).entries()) {
+    const opportunityId = await store.allocateOpportunity({
+      taskSlotId: `${slotPrefix}|rule-e${n}`,
+      attemptOrdinal: 1,
+      itemId: `rule-e${n}`,
+      itemVersion: 1,
+      evidenceType: type,
+      phase: "initial",
+      familyId: `rule-f${n}`,
+      senseIds: ["rule:ch-g01-a"],
+    });
+    await store.submitAttempt({
+      opportunityId,
+      operationId: crypto.randomUUID(),
+      outcome: "incorrect",
+      confidence: "knew",
+      aided: false,
+    });
+  }
+}
+
 describe("Dictionary", () => {
+  it("is not changed by grammar rule evidence, even for a sense that carries a rule unit id", async () => {
+    const store = newStore();
+    const odd = { ...pack, senses: [...pack.senses, { ...pack.senses[0]!, id: "rule:ch-g01-a", lemma: "ruleword" }] };
+    const first = render(<Dictionary pack={odd} store={store} initialQuery="ruleword" />);
+    const before = (await screen.findByText("ruleword")).closest("li")!.textContent;
+    first.unmount();
+    await addRuleEvidence(store, "old:glesson:ch-g01-a");
+    render(<Dictionary pack={odd} store={store} initialQuery="ruleword" />);
+    const after = (await screen.findByText("ruleword")).closest("li")!;
+    await new Promise((r) => setTimeout(r, 20));
+    expect(after.textContent).toBe(before);
+    expect(after.textContent).toContain(t("dictionary.state.unseen"));
+  });
+
   it("finds by lemma prefix and by Hebrew gloss", async () => {
     const remote = pack.senses.find((s) => s.id === "remote")!;
     render(<Dictionary pack={pack} store={newStore()} />);

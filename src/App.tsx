@@ -1,3 +1,4 @@
+import type { GrammarSource } from "./learning/grammarTasks.ts";
 import type { SeenFamily } from "./data/learningStore.ts";
 import { exercisesForTask } from "./learning/taskExercises.ts";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
@@ -185,7 +186,7 @@ type SettingsState =
 // With no open pack (a later, still locked country loaded but the open ones did not) the
 // result is an empty pack for the first open country: the sample is only for when no
 // country pack loads at all.
-function combinePacks(openPacks: SamplePack[], emptyCountryId: string): SamplePack {
+export function combinePacks(openPacks: SamplePack[], emptyCountryId: string): SamplePack {
   if (openPacks.length === 1) return openPacks[0]!;
   const last = openPacks[openPacks.length - 1];
   return {
@@ -199,6 +200,8 @@ function combinePacks(openPacks: SamplePack[], emptyCountryId: string): SamplePa
       {},
       ...openPacks.map((p) => p.explanations),
     ) as Record<string, string[]>,
+    grammarRules: openPacks.flatMap((p) => p.grammarRules ?? []),
+    grammarExercises: openPacks.flatMap((p) => p.grammarExercises ?? []),
   };
 }
 
@@ -319,6 +322,16 @@ function SignedIn({
     return sample.packId === pack.packId ? [] : [sample];
   }, [pack]);
   const senseIds = useMemo(() => pack.senses.map((s) => s.id), [pack]);
+  // Grammar for planning (DEC-36): new lessons from the current country, checks and
+  // re-lessons over every open country. The sample pack has none.
+  const grammar = useMemo<GrammarSource | undefined>(() => {
+    if (!hasLoadedCountry) return undefined;
+    return {
+      current: loadedPacks[currentCountry]?.grammarRules ?? [],
+      rules: pack.grammarRules ?? [],
+      exercises: pack.grammarExercises ?? [],
+    };
+  }, [hasLoadedCountry, loadedPacks, currentCountry, pack]);
   // Same rule as Play: a task is playable when some shown pack still has exercises for it.
   const playable = useCallback(
     (taskId: string, seen: SeenFamily[]) =>
@@ -495,7 +508,7 @@ function SignedIn({
               window.location.hash = routeToHash({ name: "practice" });
             }}
             onNextDay={async () => {
-              await startNextLearningDay(store, senseIds, playable, contentShows(), contentLemmas(), contentSenses(), contentItemKinds());
+              await startNextLearningDay(store, senseIds, playable, contentShows(), contentLemmas(), contentSenses(), contentItemKinds(), grammar);
               goToday();
             }}
             onDone={goToday}
@@ -509,6 +522,7 @@ function SignedIn({
             countryId={currentCountry}
             senseIds={senseIds}
             playable={playable}
+            grammar={grammar}
             fatigue={fatigue}
             onFatigue={onFatigue}
           />

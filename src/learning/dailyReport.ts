@@ -6,6 +6,7 @@
 
 import { evaluateSense, type EvidenceEvent, type SenseState } from "../core/mastery";
 import type { PlanAttempt, SpellingErrors } from "../data/learningStore";
+import { withoutRuleAttempts } from "./grammarTasks";
 import { PATTERN_CATEGORIES, type SpellingCategory } from "./spelling";
 import { isShownPattern, type PatternStatus } from "./spellingPatterns";
 import {
@@ -18,7 +19,7 @@ import {
   type WordSkillRow,
 } from "./wordSkills";
 
-export type SlotKind = "task" | "recall" | "assessment" | "practice" | "spelling" | "game";
+export type SlotKind = "task" | "recall" | "assessment" | "practice" | "spelling" | "game" | "grammar";
 
 /** Wrong answers of one sense or skill in a day from which it counts as recurring. */
 export const RECURRING_ERRORS = 2;
@@ -33,6 +34,7 @@ export function parseSlot(planId: string, slot: string): ParsedSlot | null {
   const task = slot.slice(prefix.length, bar === -1 ? undefined : bar);
   if (task.startsWith("spell:") || task.startsWith("transfer:")) return { task, kind: "spelling", round: 0 };
   if (task.startsWith("game:")) return { task, kind: "game", round: 0 };
+  if (/^(glesson|grelesson|gcheck):/.test(task)) return { task, kind: "grammar", round: 0 };
   if (task === "assess") return { task, kind: "assessment", round: 0 };
   if (task.startsWith("recall:")) return { task, kind: "recall", round: 0 };
   // Practice-set items that are not a planned slot (helper, rewrite, filler, replacement).
@@ -102,8 +104,16 @@ function byCountThenId(counts: Map<string, number>, min: number): string[] {
 
 export function buildDailyReport(input: ReportInput): DailyReport {
   const studied = [...new Set(idsWithPrefix(input.taskIds, "learn:"))];
-  const slots = input.attempts.map((a) => ({ a, slot: parseSlot(input.planId, a.taskSlotId) }));
-  const counted = slots.filter((x) => x.slot !== null && x.slot.kind !== "practice" && x.slot.kind !== "spelling" && x.slot.kind !== "game");
+  // Grammar answers (a rule is not a word) never join the vocabulary tallies.
+  const slots = withoutRuleAttempts(input.attempts).map((a) => ({ a, slot: parseSlot(input.planId, a.taskSlotId) }));
+  const counted = slots.filter(
+    (x) =>
+      x.slot !== null &&
+      x.slot.kind !== "practice" &&
+      x.slot.kind !== "spelling" &&
+      x.slot.kind !== "game" &&
+      x.slot.kind !== "grammar",
+  );
   const practiced = slots.filter((x) => x.slot?.kind === "practice");
 
   const wrong = new Map<string, number>();
@@ -154,12 +164,12 @@ export function buildDailyReport(input: ReportInput): DailyReport {
       ...studied,
       ...idsWithPrefix(input.taskIds, "check:"),
       ...idsWithPrefix(input.taskIds, "recall:"),
-      ...slots.filter((x) => x.slot?.kind !== "game").flatMap((x) => x.a.senseIds),
+      ...slots.filter((x) => x.slot?.kind !== "game" && x.slot?.kind !== "grammar").flatMap((x) => x.a.senseIds),
     ]),
   ];
 
   const resolved = slots
-    .filter((x) => x.slot !== null && x.slot.kind !== "game")
+    .filter((x) => x.slot !== null && x.slot.kind !== "game" && x.slot.kind !== "grammar")
     .map(({ a }) => {
       const itemKind = input.itemKindOf?.(a.itemId) ?? generatedItemKind(a.itemId);
       return {
@@ -240,6 +250,34 @@ export function buildGamesPart(input: { planId: string; attempts: PlanAttempt[] 
     if (a.outcome === "correct") checks.correct++;
   }
   return { played: tasks.size, checks };
+}
+
+export type GrammarPart = {
+  /** Grammar lessons (first lessons and re-lessons) and checks done that day. */
+  lessons: number;
+  checks: number;
+  /** Every item answered in the day's grammar tasks. */
+  items: Tally;
+};
+
+/** The grammar line of a day's report. Grammar answers never join the study tallies. */
+export function buildGrammarPart(input: {
+  planId: string;
+  attempts: PlanAttempt[];
+  tasks: { taskId: string; status: "pending" | "done" }[];
+}): GrammarPart {
+  const done = input.tasks.filter((x) => x.status === "done");
+  const items: Tally = { correct: 0, total: 0 };
+  for (const a of input.attempts) {
+    if (parseSlot(input.planId, a.taskSlotId)?.kind !== "grammar") continue;
+    items.total++;
+    if (a.outcome === "correct") items.correct++;
+  }
+  return {
+    lessons: done.filter((x) => /^(glesson|grelesson):/.test(x.taskId)).length,
+    checks: done.filter((x) => x.taskId.startsWith("gcheck:")).length,
+    items,
+  };
 }
 
 export type SpellingPart = {

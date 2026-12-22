@@ -62,5 +62,7 @@
   "today.guide.title": "המדריך שלכם",
   "today.goal.title": "היעד הבא",
   "today.goal.tasks": "משימות היום שבוצעו",
-  "today.goal.link": "ליומן המסע"
+  "today.goal.link": "ליומן המסע",
+  "today.kind.grammar_lesson": "שיעור דקדוק",
+  "today.kind.grammar_check": "בדיקת דקדוק"
 }

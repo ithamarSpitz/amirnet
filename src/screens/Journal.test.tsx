@@ -51,7 +51,43 @@ async function answer(
   });
 }
 
+/** Two valid initial answers on a grammar rule unit: evidence a vocabulary view must not see. */
+async function addRuleEvidence(store: LearningStore, slotPrefix: string) {
+  for (const [n, type] of (["comprehension", "recall"] as const).entries()) {
+    const opportunityId = await store.allocateOpportunity({
+      taskSlotId: `${slotPrefix}|rule-e${n}`,
+      attemptOrdinal: 1,
+      itemId: `rule-e${n}`,
+      itemVersion: 1,
+      evidenceType: type,
+      phase: "initial",
+      familyId: `rule-f${n}`,
+      senseIds: ["rule:ch-g01-a"],
+    });
+    await store.submitAttempt({
+      opportunityId,
+      operationId: crypto.randomUUID(),
+      outcome: "incorrect",
+      confidence: "knew",
+      aided: false,
+    });
+  }
+}
+
 describe("Journal", () => {
+  it("counts words only from pack senses, whatever grammar rule evidence exists", async () => {
+    const store = makeStore();
+    await answer(store, 1, "ex-remote-t1", "recall", "fam-ex-remote-t1");
+    const first = render(<Journal store={store} packs={packs} />);
+    await screen.findByTestId("country-switzerland");
+    const before = first.container.innerHTML;
+    first.unmount();
+    await addRuleEvidence(store, "old:glesson:ch-g01-a");
+    const second = render(<Journal store={store} packs={packs} />);
+    await screen.findByTestId("country-switzerland");
+    expect(second.container.innerHTML).toBe(before);
+  });
+
   it("shows Switzerland active, others locked with a reason, six lemmas missing", async () => {
     render(<Journal store={makeStore()} packs={packs} />);
     const ch = await screen.findByTestId("country-switzerland");

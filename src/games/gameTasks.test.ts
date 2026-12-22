@@ -1,6 +1,8 @@
 import { describe, expect, it } from "vitest";
 import type { ClozeSense } from "../learning/generatedItems";
-import { gameItemsForTask, parseGameTask, planGameTaskId } from "./gameTasks";
+import type { GrammarRule } from "../content/grammar";
+import { gameItemsForTask, orderTokensOfRule, parseGameTask, parseRuleToken, planGameTaskId, ruleToken, ruleTokenSense } from "./gameTasks";
+import { sensesShownBy } from "../learning/taskExercises";
 
 function sense(id: string, lemma: string, pos: string, example?: string): ClozeSense {
   return { id, lemma, pos, gloss: `g-${lemma}`, example: example ?? `The ${lemma} is here with us today now` };
@@ -58,5 +60,43 @@ describe("planGameTaskId", () => {
       expect(gameItemsForTask(id as string, pool, "s").length).toBeGreaterThan(0);
     }
     expect(planGameTaskId("tiles", pool.slice(0, 2), "s")).toBeNull();
+  });
+});
+
+describe("rule example tokens in order games", () => {
+  const rule: GrammarRule = {
+    id: "ch-g01-a",
+    unitId: "ch-g01",
+    stage: 1,
+    title: "title",
+    body: "body",
+    examples: ["Too short.", "The old bridge was built long before the town."],
+    exerciseIds: [],
+  };
+  const token = ruleToken(rule.id, 1);
+
+  it("round-trips a token and finds the examples that fit the order rules", () => {
+    expect(token).toBe("rx.ch-g01-a.1");
+    expect(parseRuleToken(token)).toEqual({ ruleId: "ch-g01-a", n: 1 });
+    expect(parseRuleToken("a")).toBeNull();
+    expect(orderTokensOfRule(rule)).toEqual([token]);
+    expect(orderTokensOfRule({ ...rule, examples: ["a b c d e f, g", rule.examples[1]] })).toEqual([token]);
+  });
+
+  it("resolves a token to a rule sentence and builds an item that is evidence for the rule", () => {
+    const sentence = ruleTokenSense(token, [rule]);
+    expect(sentence?.example).toBe(rule.examples[1]);
+    expect(ruleTokenSense("rx.ch-g01-zzz.0", [rule])).toBeUndefined();
+    const id = planGameTaskId("order", [pool[0] as ClozeSense, sentence as ClozeSense], "s");
+    expect(id).toBe(`game:order:a+${token}`);
+    expect(parseGameTask(id as string)?.senseIds).toEqual(["a", token]);
+    const items = gameItemsForTask(id as string, [pool[0] as ClozeSense, sentence as ClozeSense], "s");
+    expect(items.map((i) => i.id)).toEqual(["gen:game:order:a", `gen:game:order:${token}`]);
+    expect(items[1]?.senseIds).toEqual(["rule:ch-g01-a"]);
+    expect(items[0]?.senseIds).toEqual(["a"]);
+  });
+
+  it("shows the rule, not a word, for a token", () => {
+    expect(sensesShownBy(`game:order:a+${token}`, [], [])).toEqual(["a", "rule:ch-g01-a"]);
   });
 });

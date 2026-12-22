@@ -3,9 +3,11 @@ import type { Exercise } from "../content/exercise";
 import { createMemoryStore } from "../data/memoryStore";
 import { StoreError, type LearningStore, type SpellingErrorRow } from "../data/learningStore";
 import { finishTask, recordAnswer } from "./attempt";
-import { focusStatusesFor, planSkillPractice, planToday, startNextLearningDay, wordStatuses } from "./planToday";
+import { focusStatusesFor, planSkillPractice, planToday, startNextLearningDay, studiedSenseIds, wordStatuses } from "./planToday";
 import { evaluateSense } from "../core/mastery";
 import { exercisesForTask, type TaskExercise } from "./taskExercises";
+import type { GrammarRule } from "../content/grammar";
+import type { GrammarSource } from "./grammarTasks";
 
 const HOUR = 3_600_000;
 const licence = { source: "test", licence: "CC0", attribution: "none" };
@@ -478,6 +480,15 @@ describe("recordAnswer spelling errors", () => {
     expect(calls.record).toEqual([[{ opportunityId: "opp-1", categories: ["ie_ei"], typo: false }]]);
   });
 
+  it("records no spelling error for a wrong typed grammar answer", async () => {
+    const { store, calls } = fakeStore();
+    const rule = { ...recall, id: "g-r", familyId: "fam-g", senseIds: ["rule:ch-g01-a"] } as Exercise;
+    const r = await answer(store, { taskId: "plan-1:glesson:ch-g01-a", exercise: rule });
+    await flush();
+    expect(r.outcome).toBe("incorrect");
+    expect(calls.record).toEqual([]);
+  });
+
   it("records nothing for a correct answer, an unrelated answer, comprehension or Diagnosis", async () => {
     const { store, calls } = fakeStore();
     await answer(store, { response: { kind: "typed", text: "receive" } });
@@ -830,5 +841,155 @@ describe("skill practice planning", () => {
     const items = exercisesForTask("focus:s1", [], [], genSenses, focusOf);
     expect(items.map((x) => x.exercise.id)).toEqual(["gen:recall:s1"]);
     expect(await focusStatusesFor(store, crypto.randomUUID()).then((f) => f("s1"))).toBeUndefined();
+  });
+});
+
+describe("grammar planning", () => {
+  const rule = (id: string): GrammarRule => ({
+    id,
+    unitId: id.slice(0, 6),
+    stage: 1,
+    title: id,
+    body: id,
+    examples: ["One example sentence goes here today.", "Another example sentence goes here too."],
+    exerciseIds: [],
+  });
+  function exercisesOf(ruleId: string): Exercise[] {
+    const base = (n: number) => ({
+      id: `${ruleId}-e${n}`,
+      version: 1,
+      familyId: `${ruleId}-f${n}`,
+      senseIds: [`rule:${ruleId}`],
+      skill: "grammar" as const,
+      template: "suitcase" as const,
+      licence,
+    });
+    const choice = (n: number): Exercise => ({
+      ...base(n),
+      evidenceType: "comprehension",
+      kind: "choice",
+      passage: null,
+      prompt: "p",
+      options: ["a", "b"],
+      correctIndex: 0,
+      evidence: null,
+    });
+    const recall = (n: number): Exercise => ({ ...base(n), evidenceType: "recall", kind: "typed", prompt: "p", acceptedAnswers: ["x"] });
+    return [choice(1), choice(2), choice(3), recall(4), recall(5), choice(6)];
+  }
+  const A = "ch-g01-a";
+  const B = "ch-g01-b";
+  const grammar: GrammarSource = {
+    current: [rule(A), rule(B)],
+    rules: [rule(A), rule(B)],
+    exercises: [...exercisesOf(A), ...exercisesOf(B)],
+  };
+
+  /** Answer every lesson item correctly through the real task items. */
+  async function playLesson(store: LearningStore, planId: string, taskId: string, seen = []) {
+    const items = exercisesForTask(taskId, grammar.exercises, seen);
+    for (const [i, { exercise, phase }] of items.entries()) {
+      await recordAnswer(store, {
+        taskId: `${planId}:${taskId}`,
+        attemptOrdinal: 1 + i,
+        exercise,
+        phase,
+        response: exercise.kind === "typed" ? { kind: "typed", text: "x" } : { kind: "choice", index: 0 },
+        confidence: "knew",
+        aided: false,
+        operationId: crypto.randomUUID(),
+      });
+    }
+    await finishTask(store, planId, taskId);
+  }
+
+  it("plans no grammar without grammar data", async () => {
+    const { store } = setup();
+    const a = await planToday(store, []);
+    expect(a.tasks).toEqual([]);
+  });
+
+  it("plans the first lesson, then a check of it and the next lesson once due", async () => {
+    const { store, advance } = setup();
+    const a = await planToday(store, [], undefined, undefined, undefined, undefined, undefined, grammar);
+    expect(a.tasks.map((x) => [x.taskId, x.kind, x.minutes])).toEqual([[`glesson:${A}`, "grammar_lesson", 6]]);
+    await playLesson(store, a.id, `glesson:${A}`);
+    advance(25 * HOUR);
+    const b = await planToday(store, [], undefined, undefined, undefined, undefined, undefined, grammar);
+    expect(b.tasks.map((x) => [x.taskId, x.kind, x.minutes])).toEqual([
+      [`gcheck:${A}`, "grammar_check", 2],
+      [`glesson:${B}`, "grammar_lesson", 6],
+    ]);
+    // A grammar task is never carried to the next day.
+    advance(25 * HOUR);
+    const c = await planToday(store, [], undefined, undefined, undefined, undefined, undefined, grammar);
+    expect(c.tasks.every((x) => x.kind === "grammar_check" || x.kind === "grammar_lesson")).toBe(true);
+  });
+
+  it("keeps rule evidence out of vocabulary word statuses and vocabulary planning", async () => {
+    const { store } = setup();
+    const a = await planToday(store, [], undefined, undefined, undefined, undefined, undefined, grammar);
+    await playLesson(store, a.id, `glesson:${A}`);
+    const attempts = await store.listPlanAttempts(a.id);
+    expect(attempts.length).toBe(3);
+    expect(attempts.every((x) => x.senseIds[0] === `rule:${A}`)).toBe(true);
+    expect([...wordStatuses(attempts, new Date(), undefined).keys()]).toEqual([]);
+    await store.markDayAssessed(a.id);
+    const next = await startNextLearningDay(store, ["s1"]);
+    expect(next.tasks.map((x) => x.taskId).filter((id) => /^(learn|check|recall):/.test(id))).toEqual([
+      "learn:s1",
+      "recall:s1",
+    ]);
+  });
+
+  it("leaves rule units out of the studied senses", () => {
+    const ev = (senseId: string, at: number) => ({
+      id: `${senseId}-${at}`,
+      senseId,
+      phase: "initial" as const,
+      evidenceType: "recall" as const,
+      outcome: "correct" as const,
+      confidence: "knew" as const,
+      aided: false,
+      itemFamilyId: "f",
+      itemValid: true,
+      submittedAt: new Date(at),
+    });
+    expect(studiedSenseIds([ev("a", 1), ev(`rule:${A}`, 5), ev("b", 3)])).toEqual(["b", "a"]);
+  });
+
+  it("lets the order game use an example sentence of a taught rule", async () => {
+    const { store } = setup();
+    const a0 = await planToday(store, [], undefined, undefined, undefined, undefined, undefined, grammar);
+    await playLesson(store, a0.id, `glesson:${A}`);
+    await finishTask(store, a0.id, `glesson:${A}`);
+    await store.markDayAssessed(a0.id);
+    const words = ["table", "river", "jump", "run"].map((lemma, i) => ({
+      id: `w${i}`,
+      lemma,
+      pos: "noun",
+      gloss: `g-${lemma}`,
+      example: `Yesterday the ${lemma} was here with us today`,
+    }));
+    for (const [i, w] of words.entries()) {
+      const opp = await store.allocateOpportunity({
+        taskSlotId: `old:learn:${w.id}|i${i}`,
+        attemptOrdinal: 1,
+        itemId: `i${i}`,
+        itemVersion: 1,
+        evidenceType: "comprehension",
+        phase: "initial",
+        familyId: `f${i}`,
+        senseIds: [w.id],
+      });
+      await store.submitAttempt({ opportunityId: opp, operationId: crypto.randomUUID(), outcome: "correct", confidence: "knew", aided: false });
+    }
+    const senseOf = (id: string) => words.find((w) => w.id === id);
+    const next = await startNextLearningDay(store, [], undefined, undefined, undefined, senseOf, undefined, grammar);
+    const orders = next.tasks.filter((x) => x.kind === "game" && x.taskId.startsWith("game:order:")).map((x) => x.taskId);
+    expect(orders.length).toBeGreaterThan(0);
+    const ids = orders[0]!.split(":")[2]!.split("+");
+    expect(ids.filter((id) => id.startsWith("rx."))).toEqual([`rx.${A}.0`]);
+    expect(orders[0]).not.toContain("rule:");
   });
 });

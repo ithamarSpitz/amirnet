@@ -5,6 +5,7 @@ import {
   type StoredPlan,
 } from "../data/learningStore.ts";
 import { planCurrent, type Playable, type SenseOf, type ShowsWord } from "../learning/planToday.ts";
+import type { GrammarSource } from "../learning/grammarTasks.ts";
 import type { LemmaOf } from "../learning/spellingPractice.ts";
 import { isSetTask, sensesShownBy } from "../learning/taskExercises.ts";
 import { PRACTICE_SET_SIZE } from "../learning/practiceSet.ts";
@@ -28,6 +29,8 @@ type Props = {
    * Defaults to the content the app can show (see contentShows).
    */
   shows?: ShowsWord;
+  /** Grammar data for planning (see planCurrent); without it no grammar is planned. */
+  grammar?: GrammarSource;
   fatigue: string | null;
   onFatigue(id: string): void;
 };
@@ -122,7 +125,7 @@ type Load =
   | { status: "ready"; plan: StoredPlan; answered: number }
   | { status: "error"; offline: boolean };
 
-export function Today({ store, countryId, senseIds, playable, shows, fatigue, onFatigue }: Props) {
+export function Today({ store, countryId, senseIds, playable, shows, grammar, fatigue, onFatigue }: Props) {
   const [attempt, setAttempt] = useState(0);
   const [load, setLoad] = useState<Load>({ status: "loading" });
 
@@ -130,7 +133,7 @@ export function Today({ store, countryId, senseIds, playable, shows, fatigue, on
     if (fatigue === null) return;
     let cancelled = false;
     setLoad({ status: "loading" });
-    planCurrent(store, senseIds, playable, shows ?? contentShows(), contentLemmas(), contentSenses(), contentItemKinds())
+    planCurrent(store, senseIds, playable, shows ?? contentShows(), contentLemmas(), contentSenses(), contentItemKinds(), grammar)
       .then(async (plan) => {
         // A finished day with no study work has nothing to assess: it counts as assessed.
         const done = plan.tasks.length > 0 && plan.tasks.every((x) => x.status === "done");

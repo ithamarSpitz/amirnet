@@ -18,5 +18,7 @@
   "play.set.done": "הסט הסתיים. כל הכבוד!",
   "play.set.score": "{c} תשובות נכונות מתוך {n}",
   "play.set.empty": "אין עוד שאלות לתרגול כרגע.",
-  "play.helper.prompt": "מה פירוש המילה באנגלית?"
+  "play.helper.prompt": "מה פירוש המילה באנגלית?",
+  "play.grammar.continue": "הבנתי, ממשיכים לתרגילים",
+  "play.grammar.examples": "דוגמאות:"
 }

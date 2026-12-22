@@ -151,8 +151,12 @@ export function genOrder(sense: ClozeSense, seed: string): OrderItem | null {
   const answer = sense.example.split(" ").filter((w) => w !== "");
   if (answer.length < 6 || answer.length > 12) return null;
   const middle = answer.slice(1, -1);
+  // The sentence of a rule example (`rx.<ruleId>.<n>`) is evidence for the rule.
+  const ruleId = /^rx\.(.+)\.\d+$/.exec(sense.id)?.[1];
+  const made = base("order", [sense.id]);
   return {
-    ...base("order", [sense.id]),
+    ...made,
+    ...(ruleId ? { senseIds: [`rule:${ruleId}`], familyId: `rule:${ruleId}-gen-game` } : {}),
     mechanic: "order",
     skill: "grammar",
     answer,

@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import type { SamplePack } from "../content/samplePack";
 import type { LearningStore, StoredPlan } from "../data/learningStore";
 import { t } from "../i18n/index.ts";
-import { buildDailyReport, buildGamesPart, buildSpellingPart, type GamesPart, type DailyReport as Report, type SpellingPart } from "../learning/dailyReport.ts";
+import { buildDailyReport, buildGamesPart, buildGrammarPart, buildSpellingPart, type GamesPart, type GrammarPart, type DailyReport as Report, type SpellingPart } from "../learning/dailyReport.ts";
 import { analyseSpelling } from "../learning/spellingPatterns.ts";
 import "../styles/journal.css";
 
@@ -22,7 +22,7 @@ type Load =
   | { status: "loading" }
   | { status: "missing" }
   | { status: "error" }
-  | { status: "ready"; plan: StoredPlan; report: Report; spelling: SpellingPart | null; games: GamesPart; isCurrent: boolean; unlocked: boolean };
+  | { status: "ready"; plan: StoredPlan; report: Report; spelling: SpellingPart | null; games: GamesPart; grammar: GrammarPart; isCurrent: boolean; unlocked: boolean };
 
 const NO_FALLBACK: SamplePack[] = [];
 
@@ -101,12 +101,13 @@ export function DailyReport({ store, pack, fallbackPacks = NO_FALLBACK, seq, onP
         spelling = null;
       }
       const games = buildGamesPart({ planId: plan.id, attempts });
+      const grammar = buildGrammarPart({ planId: plan.id, attempts, tasks: plan.tasks });
       const first = attempts.reduce<number | null>(
         (m, a) => (m === null || a.submittedAt.getTime() < m ? a.submittedAt.getTime() : m),
         null,
       );
       const unlocked = first !== null && unlocks.some((u) => u.unlockedAt.getTime() >= first);
-      return { status: "ready", plan, report, spelling, games, isCurrent: current?.id === plan.id, unlocked } as const;
+      return { status: "ready", plan, report, spelling, games, grammar, isCurrent: current?.id === plan.id, unlocked } as const;
     })().then(
       (l) => {
         if (!cancelled) setLoad(l);
@@ -142,7 +143,7 @@ export function DailyReport({ store, pack, fallbackPacks = NO_FALLBACK, seq, onP
     );
   }
 
-  const { plan, report, spelling, games, isCurrent, unlocked } = load;
+  const { plan, report, spelling, games, grammar, isCurrent, unlocked } = load;
   const packs = [pack, ...fallbackPacks];
   const lemma = new Map(packs.flatMap((p) => p.senses).map((s) => [s.id, s.lemma]));
   const word = (id: string): string => lemma.get(id) ?? id;
@@ -163,7 +164,7 @@ export function DailyReport({ store, pack, fallbackPacks = NO_FALLBACK, seq, onP
       </h2>
       {!assessed && <p role="note">{t("report.notAssessed")}</p>}
       {unlocked && <p role="status">{t("play.unlocked")}</p>}
-      {!report.hasDetail && !spelling?.hasSlots && games.played === 0 ? (
+      {!report.hasDetail && !spelling?.hasSlots && games.played === 0 && grammar.items.total === 0 ? (
         <p>{t("report.noDetail")}</p>
       ) : !report.hasDetail ? null : (
         <section className="card" aria-labelledby="report-sameday">
@@ -254,6 +255,15 @@ export function DailyReport({ store, pack, fallbackPacks = NO_FALLBACK, seq, onP
               </li>
             ))}
           </ul>
+        </section>
+      )}
+      {grammar.items.total > 0 && (
+        <section className="card">
+          <h3>{t("report.grammar.heading")}</h3>
+          <p>
+            {t("report.grammar.lessons")} {grammar.lessons}. {t("report.grammar.checks")} {grammar.checks}.{" "}
+            {t("report.grammar.right")} {grammar.items.correct} {t("report.of")} {grammar.items.total}
+          </p>
         </section>
       )}
       {games.played > 0 && (
