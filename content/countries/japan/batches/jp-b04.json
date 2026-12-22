@@ -1,0 +1,2376 @@
+{
+  "batchId": "jp-b04",
+  "countryId": "japan",
+  "version": 1,
+  "review_status": "pending_cross_provider",
+  "source": {
+    "list": "NGSL 1.2",
+    "ranks": [
+      1907,
+      1928
+    ]
+  },
+  "coverage": [
+    {
+      "rank": 1907,
+      "lemma": "shirt",
+      "status": "included",
+      "senseIds": [
+        "shirt-n"
+      ]
+    },
+    {
+      "rank": 1908,
+      "lemma": "exception",
+      "status": "included",
+      "senseIds": [
+        "exception-n"
+      ]
+    },
+    {
+      "rank": 1909,
+      "lemma": "corporation",
+      "status": "included",
+      "senseIds": [
+        "corporation-n"
+      ]
+    },
+    {
+      "rank": 1910,
+      "lemma": "chip",
+      "status": "included",
+      "senseIds": [
+        "chip-n"
+      ]
+    },
+    {
+      "rank": 1911,
+      "lemma": "winner",
+      "status": "included",
+      "senseIds": [
+        "winner-n"
+      ]
+    },
+    {
+      "rank": 1912,
+      "lemma": "encounter",
+      "status": "included",
+      "senseIds": [
+        "encounter-v"
+      ]
+    },
+    {
+      "rank": 1913,
+      "lemma": "brown",
+      "status": "included",
+      "senseIds": [
+        "brown-adj"
+      ]
+    },
+    {
+      "rank": 1914,
+      "lemma": "breathe",
+      "status": "included",
+      "senseIds": [
+        "breathe-v"
+      ]
+    },
+    {
+      "rank": 1915,
+      "lemma": "excuse",
+      "status": "included",
+      "senseIds": [
+        "excuse-n"
+      ]
+    },
+    {
+      "rank": 1916,
+      "lemma": "partly",
+      "status": "included",
+      "senseIds": [
+        "partly-adv"
+      ]
+    },
+    {
+      "rank": 1917,
+      "lemma": "tennis",
+      "status": "included",
+      "senseIds": [
+        "tennis-n"
+      ]
+    },
+    {
+      "rank": 1918,
+      "lemma": "urban",
+      "status": "included",
+      "senseIds": [
+        "urban-adj"
+      ]
+    },
+    {
+      "rank": 1919,
+      "lemma": "confuse",
+      "status": "included",
+      "senseIds": [
+        "confuse-v"
+      ]
+    },
+    {
+      "rank": 1920,
+      "lemma": "southern",
+      "status": "included",
+      "senseIds": [
+        "southern-adj"
+      ]
+    },
+    {
+      "rank": 1921,
+      "lemma": "output",
+      "status": "included",
+      "senseIds": [
+        "output-n"
+      ]
+    },
+    {
+      "rank": 1922,
+      "lemma": "beauty",
+      "status": "included",
+      "senseIds": [
+        "beauty-n"
+      ]
+    },
+    {
+      "rank": 1923,
+      "lemma": "massive",
+      "status": "included",
+      "senseIds": [
+        "massive-adj"
+      ]
+    },
+    {
+      "rank": 1924,
+      "lemma": "install",
+      "status": "included",
+      "senseIds": [
+        "install-v"
+      ]
+    },
+    {
+      "rank": 1925,
+      "lemma": "calculate",
+      "status": "included",
+      "senseIds": [
+        "calculate-v"
+      ]
+    },
+    {
+      "rank": 1926,
+      "lemma": "mouse",
+      "status": "included",
+      "senseIds": [
+        "mouse-n",
+        "mouse-n-2"
+      ]
+    },
+    {
+      "rank": 1927,
+      "lemma": "mathematics",
+      "status": "included",
+      "senseIds": [
+        "mathematics-n"
+      ]
+    },
+    {
+      "rank": 1928,
+      "lemma": "upper",
+      "status": "included",
+      "senseIds": [
+        "upper-adj"
+      ]
+    }
+  ],
+  "senses": [
+    {
+      "id": "shirt-n",
+      "lemma": "shirt",
+      "pos": "noun",
+      "example": "We changed into a dry shirt in the ferry cabin before the train to the old capital."
+    },
+    {
+      "id": "exception-n",
+      "lemma": "exception",
+      "pos": "noun",
+      "example": "Shoes come off at every temple in the old capital, with one exception: the stone path outside."
+    },
+    {
+      "id": "corporation-n",
+      "lemma": "corporation",
+      "pos": "noun",
+      "example": "A huge corporation owns the fast trains that carry us inland from the port."
+    },
+    {
+      "id": "chip-n",
+      "lemma": "chip",
+      "pos": "noun",
+      "example": "The old stone lantern in the temple garden had a chip in one corner."
+    },
+    {
+      "id": "winner-n",
+      "lemma": "winner",
+      "pos": "noun",
+      "example": "The winner of the village race took home a bag of rice from the hot spring inn."
+    },
+    {
+      "id": "encounter-v",
+      "lemma": "encounter",
+      "pos": "verb",
+      "example": "On the mountain path to the hot spring village, we may encounter wild monkeys."
+    },
+    {
+      "id": "brown-adj",
+      "lemma": "brown",
+      "pos": "adjective",
+      "example": "The temple doors were dark brown with age, and the paper lanterns beside them were red."
+    },
+    {
+      "id": "breathe-v",
+      "lemma": "breathe",
+      "pos": "verb",
+      "example": "The air near the snowy peak was so thin that we had to stop and breathe slowly."
+    },
+    {
+      "id": "excuse-n",
+      "lemma": "excuse",
+      "pos": "noun",
+      "example": "The bus driver gave a weak excuse for the delay, but the snow was not that deep."
+    },
+    {
+      "id": "partly-adv",
+      "lemma": "partly",
+      "pos": "adverb",
+      "example": "The old capital was partly hidden in mist when we arrived by train."
+    },
+    {
+      "id": "tennis-n",
+      "lemma": "tennis",
+      "pos": "noun",
+      "example": "The mountain inn has a small court where guests play tennis beside the rice terraces."
+    },
+    {
+      "id": "urban-adj",
+      "lemma": "urban",
+      "pos": "adjective",
+      "example": "Outside the train window, the urban streets of the port slowly gave way to green fields."
+    },
+    {
+      "id": "confuse-v",
+      "lemma": "confuse",
+      "pos": "verb",
+      "example": "Two stations in the old capital have such similar names that they confuse many visitors."
+    },
+    {
+      "id": "southern-adj",
+      "lemma": "southern",
+      "pos": "adjective",
+      "example": "From the northern port we travelled to the southern coast, where the winters are mild."
+    },
+    {
+      "id": "output-n",
+      "lemma": "output",
+      "pos": "noun",
+      "example": "The new ice machine doubled the output of the little factory at the fishing harbour."
+    },
+    {
+      "id": "beauty-n",
+      "lemma": "beauty",
+      "pos": "noun",
+      "example": "We stood silent in the old capital's garden, amazed by the beauty of the autumn leaves."
+    },
+    {
+      "id": "massive-adj",
+      "lemma": "massive",
+      "pos": "adjective",
+      "example": "A massive wooden gate stood at the entrance to the castle above the harbour."
+    },
+    {
+      "id": "install-v",
+      "lemma": "install",
+      "pos": "verb",
+      "example": "A worker came up the snowy road to install a stove in the mountain inn."
+    },
+    {
+      "id": "calculate-v",
+      "lemma": "calculate",
+      "pos": "verb",
+      "example": "At the fishing harbour, the seller used a small machine to calculate the price of our fish."
+    },
+    {
+      "id": "mouse-n",
+      "lemma": "mouse",
+      "pos": "noun",
+      "example": "At night a small mouse ran across the floor of the mountain hut."
+    },
+    {
+      "id": "mouse-n-2",
+      "lemma": "mouse",
+      "pos": "noun",
+      "example": "The hostel computer was slow, and the mouse was so old that the arrow kept freezing."
+    },
+    {
+      "id": "mathematics-n",
+      "lemma": "mathematics",
+      "pos": "noun",
+      "example": "In the old capital, a small school beside the temple taught mathematics with wooden beads."
+    },
+    {
+      "id": "upper-adj",
+      "lemma": "upper",
+      "pos": "adjective",
+      "example": "Our room was on the upper floor of the old inn, above the kitchen."
+    }
+  ],
+  "rules": [],
+  "exercises": [
+    {
+      "id": "jp-b04-shirt-n-1",
+      "version": 1,
+      "familyId": "shirt-n-f1",
+      "senseIds": [
+        "shirt-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The rain soaked the cotton ___ I wore on the ferry deck. (noun, starts with s: a light garment with a collar and buttons down the front)",
+      "acceptedAnswers": [
+        "shirt",
+        "shirts"
+      ]
+    },
+    {
+      "id": "jp-b04-shirt-n-2",
+      "version": 1,
+      "familyId": "shirt-n-f2",
+      "senseIds": [
+        "shirt-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The ferry reached the port in a cold wind. We had packed one dry shirt at the top of the bag. After the long crossing, we put it on before walking into the busy streets.",
+      "prompt": "Which piece of clothing had we packed at the top of the bag?",
+      "options": [
+        "A light top with a collar and buttons",
+        "A pair of long trousers",
+        "A warm winter coat",
+        "A soft pair of socks"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 43,
+        "end": 93
+      }
+    },
+    {
+      "id": "jp-b04-shirt-n-3",
+      "version": 1,
+      "familyId": "shirt-n-f3",
+      "senseIds": [
+        "shirt-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The station guide wore a clean white ___ with a collar and buttons down the front.",
+      "options": [
+        "glove",
+        "shirt",
+        "sock",
+        "hat"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b04-exception-n-1",
+      "version": 1,
+      "familyId": "exception-n-f1",
+      "senseIds": [
+        "exception-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Every room in the inn closes at night, with one ___: the tea room. (noun, starts with e: a case that does not follow the general rule)",
+      "acceptedAnswers": [
+        "exception",
+        "exceptions"
+      ]
+    },
+    {
+      "id": "jp-b04-exception-n-2",
+      "version": 1,
+      "familyId": "exception-n-f2",
+      "senseIds": [
+        "exception-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Visitors to the old capital must take off their shoes at every temple. The only exception is the stone path outside, where shoes may stay on. We walked along it in our boots and then took them off at the door.",
+      "prompt": "Where may visitors keep their shoes on?",
+      "options": [
+        "In the temple hall",
+        "At the temple door",
+        "On the stone path outside",
+        "Beside the altar"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 71,
+        "end": 141
+      }
+    },
+    {
+      "id": "jp-b04-exception-n-3",
+      "version": 1,
+      "familyId": "exception-n-f3",
+      "senseIds": [
+        "exception-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Most shops in the old town close at six, but the tea house is an ___ and stays open late.",
+      "options": [
+        "accident",
+        "example",
+        "excursion",
+        "exception"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b04-corporation-n-1",
+      "version": 1,
+      "familyId": "corporation-n-f1",
+      "senseIds": [
+        "corporation-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "A giant ___ runs the railway and the shops in the station. (noun, starts with c, eleven letters: a very large business organisation)",
+      "acceptedAnswers": [
+        "corporation",
+        "corporations"
+      ]
+    },
+    {
+      "id": "jp-b04-corporation-n-2",
+      "version": 1,
+      "familyId": "corporation-n-f2",
+      "senseIds": [
+        "corporation-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "In the busy port, a huge corporation owned most of the warehouses. Its name was painted on every roof. A small fishing family still kept one old shed at the end of the dock.",
+      "prompt": "Who owned most of the warehouses?",
+      "options": [
+        "A very large business",
+        "A small fishing family",
+        "The ferry crew",
+        "A travel club"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 66
+      }
+    },
+    {
+      "id": "jp-b04-corporation-n-3",
+      "version": 1,
+      "familyId": "corporation-n-f3",
+      "senseIds": [
+        "corporation-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The ___ employs thousands of workers in factories across the country.",
+      "options": [
+        "temple",
+        "corporation",
+        "garden",
+        "valley"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b04-chip-n-1",
+      "version": 1,
+      "familyId": "chip-n-f1",
+      "senseIds": [
+        "chip-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "A ___ of wood flew off the axe at the mountain hut. (noun, 4 letters, starts with c: a small piece broken off something hard)",
+      "acceptedAnswers": [
+        "chip",
+        "chips"
+      ]
+    },
+    {
+      "id": "jp-b04-chip-n-2",
+      "version": 1,
+      "familyId": "chip-n-f2",
+      "senseIds": [
+        "chip-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The stone lantern in the garden was very old. One corner had a chip where it had once been knocked. The gardener said it was better to leave it, because the mark showed its age.",
+      "prompt": "What had happened to the lantern's corner?",
+      "options": [
+        "It was covered in moss",
+        "It had been painted red",
+        "A small piece had broken off",
+        "The whole corner had been cut away"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 46,
+        "end": 99
+      }
+    },
+    {
+      "id": "jp-b04-chip-n-3",
+      "version": 1,
+      "familyId": "chip-n-f3",
+      "senseIds": [
+        "chip-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The old bowl had a tiny ___ on its edge, but it was still good enough for tea.",
+      "options": [
+        "stripe",
+        "handle",
+        "lid",
+        "chip"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b04-winner-n-1",
+      "version": 1,
+      "familyId": "winner-n-f1",
+      "senseIds": [
+        "winner-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The ___ of the village race got a bag of rice as a prize. (noun, starts with w: the person who comes first)",
+      "acceptedAnswers": [
+        "winner",
+        "winners"
+      ]
+    },
+    {
+      "id": "jp-b04-winner-n-2",
+      "version": 1,
+      "familyId": "winner-n-f2",
+      "senseIds": [
+        "winner-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Twelve runners climbed the steep path to the hot spring village. The first to arrive had mud on both knees. That winner took home a bag of rice, but the runner behind got only a warm towel.",
+      "prompt": "Who took home the bag of rice?",
+      "options": [
+        "The runner who finished first",
+        "The runner who finished second",
+        "The slowest runner",
+        "The mayor of the village"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 65,
+        "end": 189
+      }
+    },
+    {
+      "id": "jp-b04-winner-n-3",
+      "version": 1,
+      "familyId": "winner-n-f3",
+      "senseIds": [
+        "winner-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Everyone clapped when the ___ of the tea contest walked on to the stage to receive the first prize.",
+      "options": [
+        "judge",
+        "winner",
+        "cook",
+        "guide"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b04-encounter-v-1",
+      "version": 1,
+      "familyId": "encounter-v-f1",
+      "senseIds": [
+        "encounter-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "On the mountain path we may ___ deer or even a monkey. (verb, starts with e: to meet by chance)",
+      "acceptedAnswers": [
+        "encounter",
+        "encounters",
+        "encountered",
+        "encountering"
+      ]
+    },
+    {
+      "id": "jp-b04-encounter-v-2",
+      "version": 1,
+      "familyId": "encounter-v-f2",
+      "senseIds": [
+        "encounter-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The path up to the hot spring village was quiet. Halfway up, we encountered a group of monkeys sitting by the road. We stopped and let them cross before walking on.",
+      "prompt": "What happened halfway up the path?",
+      "options": [
+        "We lost the path in the snow",
+        "We bought tickets from a farmer",
+        "We met some monkeys by the road",
+        "We turned back to the village"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 49,
+        "end": 115
+      }
+    },
+    {
+      "id": "jp-b04-encounter-v-3",
+      "version": 1,
+      "familyId": "encounter-v-f3",
+      "senseIds": [
+        "encounter-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Hikers in the mountains sometimes ___ bears, so they carry a small bell.",
+      "options": [
+        "chase",
+        "feed",
+        "photograph",
+        "encounter"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b04-brown-adj-1",
+      "version": 1,
+      "familyId": "brown-adj-f1",
+      "senseIds": [
+        "brown-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The old temple doors were dark ___ with age. (adjective, starts with b: the colour of wood or soil)",
+      "acceptedAnswers": [
+        "brown"
+      ]
+    },
+    {
+      "id": "jp-b04-brown-adj-2",
+      "version": 1,
+      "familyId": "brown-adj-f2",
+      "senseIds": [
+        "brown-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The map was drawn on thick paper, and its edges had turned brown with age. A red line showed the road from the old port. We followed it north through the rice terraces.",
+      "prompt": "What colour were the edges of the map?",
+      "options": [
+        "Brown",
+        "Blue",
+        "Green",
+        "Grey"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 74
+      }
+    },
+    {
+      "id": "jp-b04-brown-adj-3",
+      "version": 1,
+      "familyId": "brown-adj-f3",
+      "senseIds": [
+        "brown-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The deer in the park had soft ___ fur, the colour of a chestnut.",
+      "options": [
+        "green",
+        "brown",
+        "purple",
+        "white"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b04-breathe-v-1",
+      "version": 1,
+      "familyId": "breathe-v-f1",
+      "senseIds": [
+        "breathe-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The air on the mountain was so cold that it hurt to ___. (verb, starts with b: to take air in and out of the lungs)",
+      "acceptedAnswers": [
+        "breathe",
+        "breathes",
+        "breathed",
+        "breathing"
+      ]
+    },
+    {
+      "id": "jp-b04-breathe-v-2",
+      "version": 1,
+      "familyId": "breathe-v-f2",
+      "senseIds": [
+        "breathe-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "We climbed the snowy path for an hour. Near the top the air was thin and cold, and we stopped to breathe slowly. Then we walked on to the hut.",
+      "prompt": "Why did we stop near the top?",
+      "options": [
+        "To buy hot tea at the hut",
+        "To read the map",
+        "To fill our lungs slowly with the cold air",
+        "To take photographs"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 39,
+        "end": 112
+      }
+    },
+    {
+      "id": "jp-b04-breathe-v-3",
+      "version": 1,
+      "familyId": "breathe-v-f3",
+      "senseIds": [
+        "breathe-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The doctor asked the patient to ___ in deeply through the nose.",
+      "options": [
+        "swallow",
+        "cough",
+        "whistle",
+        "breathe"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b04-excuse-n-1",
+      "version": 1,
+      "familyId": "excuse-n-f1",
+      "senseIds": [
+        "excuse-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The driver gave a weak ___ for the late bus. (noun, starts with e, six letters: a reason given to explain a mistake or delay)",
+      "acceptedAnswers": [
+        "excuse",
+        "excuses"
+      ]
+    },
+    {
+      "id": "jp-b04-excuse-n-2",
+      "version": 1,
+      "familyId": "excuse-n-f2",
+      "senseIds": [
+        "excuse-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "We missed the first bus to the village. The driver said the snow was too deep, but the station worker said that was only an excuse. In fact, the driver had simply wanted a longer breakfast.",
+      "prompt": "What did the station worker think about the driver's reason?",
+      "options": [
+        "It was not the true reason",
+        "It was a sensible warning",
+        "It was a joke",
+        "It was written in the timetable"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 40,
+        "end": 189
+      }
+    },
+    {
+      "id": "jp-b04-excuse-n-3",
+      "version": 1,
+      "familyId": "excuse-n-f3",
+      "senseIds": [
+        "excuse-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The late guest said sorry and made a weak ___ for being late, blaming a missing umbrella.",
+      "options": [
+        "reward",
+        "excuse",
+        "ticket",
+        "silence"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b04-partly-adv-1",
+      "version": 1,
+      "familyId": "partly-adv-f1",
+      "senseIds": [
+        "partly-adv"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The garden was ___ covered in snow, and some stones were still dark. (adverb, starts with p, six letters: not completely, in some part)",
+      "acceptedAnswers": [
+        "partly"
+      ]
+    },
+    {
+      "id": "jp-b04-partly-adv-2",
+      "version": 1,
+      "familyId": "partly-adv-f2",
+      "senseIds": [
+        "partly-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The old capital was partly hidden in mist when we arrived. We could see the tall pagoda and the nearest roofs, but the hills behind them had disappeared. By noon the mist had gone.",
+      "prompt": "What was the view like when we arrived?",
+      "options": [
+        "The whole city was clear",
+        "The city was completely hidden",
+        "Only some parts of the city could be seen",
+        "The pagoda was hidden but the hills were clear"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 0,
+        "end": 153
+      }
+    },
+    {
+      "id": "jp-b04-partly-adv-3",
+      "version": 1,
+      "familyId": "partly-adv-f3",
+      "senseIds": [
+        "partly-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The gate was ___ open, so we could see only half of the courtyard.",
+      "options": [
+        "fully",
+        "widely",
+        "suddenly",
+        "partly"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b04-tennis-n-1",
+      "version": 1,
+      "familyId": "tennis-n-f1",
+      "senseIds": [
+        "tennis-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "After lunch the inn guests played ___ on the sandy court. (noun, starts with t: a sport played with rackets and a ball over a net)",
+      "acceptedAnswers": [
+        "tennis"
+      ]
+    },
+    {
+      "id": "jp-b04-tennis-n-2",
+      "version": 1,
+      "familyId": "tennis-n-f2",
+      "senseIds": [
+        "tennis-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The mountain inn had a small court beside the rice fields. Each morning, two guests hit a ball over a net with rackets. The sound of the ball carried across the terraces.",
+      "prompt": "What sport were the guests playing?",
+      "options": [
+        "Tennis",
+        "Golf",
+        "Football",
+        "Swimming"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 59,
+        "end": 119
+      }
+    },
+    {
+      "id": "jp-b04-tennis-n-3",
+      "version": 1,
+      "familyId": "tennis-n-f3",
+      "senseIds": [
+        "tennis-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "We watched a ___ match, and the ball crossed the net at least thirty times.",
+      "options": [
+        "rugby",
+        "tennis",
+        "golf",
+        "boxing"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b04-urban-adj-1",
+      "version": 1,
+      "familyId": "urban-adj-f1",
+      "senseIds": [
+        "urban-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The ferry port is in a busy ___ area, full of tall buildings and traffic. (adjective, starts with u: of a city or town)",
+      "acceptedAnswers": [
+        "urban"
+      ]
+    },
+    {
+      "id": "jp-b04-urban-adj-2",
+      "version": 1,
+      "familyId": "urban-adj-f2",
+      "senseIds": [
+        "urban-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "We left the busy port by a fast train. For an hour the windows showed urban streets, shops and offices. Then the buildings grew fewer, and green fields appeared.",
+      "prompt": "What did the windows show during the first hour?",
+      "options": [
+        "Fields and farms",
+        "A wide empty beach",
+        "Streets and buildings of a city",
+        "Forests and mountains"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 39,
+        "end": 103
+      }
+    },
+    {
+      "id": "jp-b04-urban-adj-3",
+      "version": 1,
+      "familyId": "urban-adj-f3",
+      "senseIds": [
+        "urban-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Many young people leave the quiet village and move to crowded ___ areas, where there are more offices and shops.",
+      "options": [
+        "rural",
+        "snowy",
+        "muddy",
+        "urban"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b04-confuse-v-1",
+      "version": 1,
+      "familyId": "confuse-v-f1",
+      "senseIds": [
+        "confuse-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The two station names sound so alike that they ___ visitors. (verb, starts with c: to make people unable to tell things apart)",
+      "acceptedAnswers": [
+        "confuse",
+        "confuses",
+        "confused",
+        "confusing"
+      ]
+    },
+    {
+      "id": "jp-b04-confuse-v-2",
+      "version": 1,
+      "familyId": "confuse-v-f2",
+      "senseIds": [
+        "confuse-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Two stations in the old capital have almost the same name. The map shows them on opposite sides of the river. Because of this, many visitors confuse them and wait at the wrong platform.",
+      "prompt": "Why do some visitors wait at the wrong platform?",
+      "options": [
+        "They mix up the two station names",
+        "The trains never stop at either station",
+        "The river floods the platform",
+        "The map is missing"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 185
+      }
+    },
+    {
+      "id": "jp-b04-confuse-v-3",
+      "version": 1,
+      "familyId": "confuse-v-f3",
+      "senseIds": [
+        "confuse-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The long list of train times is hard to read and may ___ new visitors.",
+      "options": [
+        "welcome",
+        "confuse",
+        "protect",
+        "carry"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b04-southern-adj-1",
+      "version": 1,
+      "familyId": "southern-adj-f1",
+      "senseIds": [
+        "southern-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Rice grows well in the ___ part of the island, where winters are mild. (adjective, 8 letters, starts with s: in or from the south)",
+      "acceptedAnswers": [
+        "southern"
+      ]
+    },
+    {
+      "id": "jp-b04-southern-adj-2",
+      "version": 1,
+      "familyId": "southern-adj-f2",
+      "senseIds": [
+        "southern-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The mountain village lies in the southern valley, below the snow line. Two roads reach it. The northern road is closed in winter, so buses use the other one.",
+      "prompt": "Where does the village lie?",
+      "options": [
+        "In a valley in the north",
+        "On the east coast",
+        "In a valley in the south",
+        "On a western island"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 0,
+        "end": 70
+      }
+    },
+    {
+      "id": "jp-b04-southern-adj-3",
+      "version": 1,
+      "familyId": "southern-adj-f3",
+      "senseIds": [
+        "southern-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "We left the cold north and travelled to the ___ coast, where it is warmer.",
+      "options": [
+        "northern",
+        "snowy",
+        "frozen",
+        "southern"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b04-output-n-1",
+      "version": 1,
+      "familyId": "output-n-f1",
+      "senseIds": [
+        "output-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The new machine doubled the monthly ___ of the tea factory. (noun, starts with o: the amount that is produced)",
+      "acceptedAnswers": [
+        "output",
+        "outputs"
+      ]
+    },
+    {
+      "id": "jp-b04-output-n-2",
+      "version": 1,
+      "familyId": "output-n-f2",
+      "senseIds": [
+        "output-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The fishing harbour had a small ice factory. In the old days its output was ten blocks a day. After the new machine arrived, it made forty blocks, so the fishermen could keep their catch fresh for longer.",
+      "prompt": "What changed after the new machine arrived?",
+      "options": [
+        "The factory made more ice each day",
+        "The factory made less ice each day",
+        "The fishermen stopped using ice",
+        "The harbour closed"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 45,
+        "end": 204
+      }
+    },
+    {
+      "id": "jp-b04-output-n-3",
+      "version": 1,
+      "familyId": "output-n-f3",
+      "senseIds": [
+        "output-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The village mill's ___ doubled this year: it produced twice as many sacks of rice as last year.",
+      "options": [
+        "quality",
+        "output",
+        "reputation",
+        "noise"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b04-beauty-n-1",
+      "version": 1,
+      "familyId": "beauty-n-f1",
+      "senseIds": [
+        "beauty-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Visitors travel to the old capital for the ___ of its gardens. (noun, starts with b: the quality of being very pleasing to look at)",
+      "acceptedAnswers": [
+        "beauty"
+      ]
+    },
+    {
+      "id": "jp-b04-beauty-n-2",
+      "version": 1,
+      "familyId": "beauty-n-f2",
+      "senseIds": [
+        "beauty-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "We reached the garden at sunrise. The pond was still, and red leaves lay on the water. Even the old gardener stopped working for a moment to enjoy the beauty of the morning.",
+      "prompt": "Why did the gardener stop working?",
+      "options": [
+        "To eat breakfast",
+        "To fix the pond",
+        "To enjoy how lovely the morning looked",
+        "To meet the visitors"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 87,
+        "end": 173
+      }
+    },
+    {
+      "id": "jp-b04-beauty-n-3",
+      "version": 1,
+      "familyId": "beauty-n-f3",
+      "senseIds": [
+        "beauty-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "We were silent for a moment, amazed by the ___ of the snow on the temple roofs.",
+      "options": [
+        "price",
+        "noise",
+        "smell",
+        "beauty"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b04-massive-adj-1",
+      "version": 1,
+      "familyId": "massive-adj-f1",
+      "senseIds": [
+        "massive-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "A ___ stone gate stood at the entrance to the old castle. (adjective, starts with m: extremely large and heavy)",
+      "acceptedAnswers": [
+        "massive"
+      ]
+    },
+    {
+      "id": "jp-b04-massive-adj-2",
+      "version": 1,
+      "familyId": "massive-adj-f2",
+      "senseIds": [
+        "massive-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "On the road to the castle stood a massive wooden gate. It was not locked, but four men together could not push it open, so they used a small door in its side. We followed them inside.",
+      "prompt": "Why did the men use the small door?",
+      "options": [
+        "The big gate was too heavy for them to push",
+        "The big gate was locked with a key",
+        "The big gate was too narrow",
+        "The small door was newer"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 158
+      }
+    },
+    {
+      "id": "jp-b04-massive-adj-3",
+      "version": 1,
+      "familyId": "massive-adj-f3",
+      "senseIds": [
+        "massive-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "A ___ wave hit the harbour wall and threw water over the whole street.",
+      "options": [
+        "tiny",
+        "massive",
+        "gentle",
+        "quiet"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b04-install-v-1",
+      "version": 1,
+      "familyId": "install-v-f1",
+      "senseIds": [
+        "install-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The inn will ___ a new heater before the snow comes. (verb, starts with i: to put equipment in place and make it ready to use)",
+      "acceptedAnswers": [
+        "install",
+        "installs",
+        "installed",
+        "installing"
+      ]
+    },
+    {
+      "id": "jp-b04-install-v-2",
+      "version": 1,
+      "familyId": "install-v-f2",
+      "senseIds": [
+        "install-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The mountain inn had no heating, and the nights were freezing. One morning a worker came up the road with a heavy box. By evening, the worker had installed a stove in the main room, and the guests sat around it.",
+      "prompt": "What did the worker do for the inn?",
+      "options": [
+        "Carried the guests' bags",
+        "Repaired the roof",
+        "Put a stove in place and made it ready",
+        "Cooked dinner"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 63,
+        "end": 211
+      }
+    },
+    {
+      "id": "jp-b04-install-v-3",
+      "version": 1,
+      "familyId": "install-v-f3",
+      "senseIds": [
+        "install-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The new ticket machine was working by evening because the technician had come to ___ it.",
+      "options": [
+        "sell",
+        "rename",
+        "paint",
+        "install"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b04-calculate-v-1",
+      "version": 1,
+      "familyId": "calculate-v-f1",
+      "senseIds": [
+        "calculate-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "We used a pencil to ___ the cost of the train tickets. (verb, starts with c, nine letters: to work out an amount with arithmetic)",
+      "acceptedAnswers": [
+        "calculate",
+        "calculates",
+        "calculated",
+        "calculating"
+      ]
+    },
+    {
+      "id": "jp-b04-calculate-v-2",
+      "version": 1,
+      "familyId": "calculate-v-f2",
+      "senseIds": [
+        "calculate-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The harbour shop sold fish by weight. The seller calculated the price by multiplying the weight by the price for each kilo. Then we paid and carried the box to the ferry.",
+      "prompt": "How did the seller find the price?",
+      "options": [
+        "By multiplying the weight by the price per kilo",
+        "By asking us to guess",
+        "By looking at the size of the box",
+        "By reading it from the ferry timetable"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 38,
+        "end": 123
+      }
+    },
+    {
+      "id": "jp-b04-calculate-v-3",
+      "version": 1,
+      "familyId": "calculate-v-f3",
+      "senseIds": [
+        "calculate-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The guide used a small machine to ___ the total cost of the trip by adding all the tickets and meals.",
+      "options": [
+        "translate",
+        "calculate",
+        "borrow",
+        "hide"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b04-mouse-n-1",
+      "version": 1,
+      "familyId": "mouse-n-f1",
+      "senseIds": [
+        "mouse-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "A small grey ___ ran across the floor of the old wooden hut. (noun, starts with m: a very small furry animal with a long tail)",
+      "acceptedAnswers": [
+        "mouse",
+        "mice"
+      ]
+    },
+    {
+      "id": "jp-b04-mouse-n-2",
+      "version": 1,
+      "familyId": "mouse-n-f2",
+      "senseIds": [
+        "mouse-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "At night we heard a quiet noise in the kitchen of the mountain hut. In the morning we found a small mouse in the rice bin, its whiskers covered in white grains. We carried it outside in a cup.",
+      "prompt": "What did we find in the rice bin?",
+      "options": [
+        "A wet towel",
+        "A broken bowl",
+        "A small wild animal",
+        "A lost key"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 68,
+        "end": 160
+      }
+    },
+    {
+      "id": "jp-b04-mouse-n-3",
+      "version": 1,
+      "familyId": "mouse-n-f3",
+      "senseIds": [
+        "mouse-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The cat watched a tiny grey ___ with a long tail run along the wall.",
+      "options": [
+        "snake",
+        "frog",
+        "rabbit",
+        "mouse"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b04-mouse-n-2-1",
+      "version": 1,
+      "familyId": "mouse-n-2-f1",
+      "senseIds": [
+        "mouse-n-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "I moved the ___ across the pad and clicked on the train timetable on the screen. (noun, starts with m: a small device moved by hand to control a computer)",
+      "acceptedAnswers": [
+        "mouse",
+        "mice"
+      ]
+    },
+    {
+      "id": "jp-b04-mouse-n-2-2",
+      "version": 1,
+      "familyId": "mouse-n-2-f2",
+      "senseIds": [
+        "mouse-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The hostel computer was old and slow. The screen showed a timetable, but the arrow would not move because the mouse was broken. We borrowed a new one from the reception desk.",
+      "prompt": "Why would the arrow not move?",
+      "options": [
+        "The device that moves it was broken",
+        "The screen was switched off",
+        "The timetable page was missing",
+        "The desk was too far away"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 38,
+        "end": 127
+      }
+    },
+    {
+      "id": "jp-b04-mouse-n-2-3",
+      "version": 1,
+      "familyId": "mouse-n-2-f3",
+      "senseIds": [
+        "mouse-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The pointer on the screen froze, so we plugged in a new ___ to move it and click on the page.",
+      "options": [
+        "speaker",
+        "mouse",
+        "printer",
+        "camera"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b04-mathematics-n-1",
+      "version": 1,
+      "familyId": "mathematics-n-f1",
+      "senseIds": [
+        "mathematics-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "At the village school, the children learn reading, science and ___. (noun, starts with m, eleven letters: the study of numbers, shapes and calculations)",
+      "acceptedAnswers": [
+        "mathematics"
+      ]
+    },
+    {
+      "id": "jp-b04-mathematics-n-2",
+      "version": 1,
+      "familyId": "mathematics-n-f2",
+      "senseIds": [
+        "mathematics-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "In the old capital, a small school stood beside the temple. Its teacher taught mathematics every morning, using wooden beads on strings to show how numbers add up. In the afternoon, the pupils practised writing.",
+      "prompt": "What did the teacher use the wooden beads for?",
+      "options": [
+        "To teach pupils to write",
+        "To decorate the room",
+        "To show how numbers add up",
+        "To count the temple visitors"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 60,
+        "end": 163
+      }
+    },
+    {
+      "id": "jp-b04-mathematics-n-3",
+      "version": 1,
+      "familyId": "mathematics-n-f3",
+      "senseIds": [
+        "mathematics-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The students solved equations in their ___ lesson.",
+      "options": [
+        "music",
+        "history",
+        "drawing",
+        "mathematics"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b04-upper-adj-1",
+      "version": 1,
+      "familyId": "upper-adj-f1",
+      "senseIds": [
+        "upper-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The tea room is on the ___ floor, above the shop. (adjective, starts with u, five letters: higher than another part)",
+      "acceptedAnswers": [
+        "upper"
+      ]
+    },
+    {
+      "id": "jp-b04-upper-adj-2",
+      "version": 1,
+      "familyId": "upper-adj-f2",
+      "senseIds": [
+        "upper-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The old inn had two floors. The upper floor had paper doors and a view of the rice terraces, while the lower floor held the kitchen. We chose a room above the kitchen so that we could see the hills.",
+      "prompt": "Which floor had the view of the rice terraces?",
+      "options": [
+        "The higher floor",
+        "The lower floor",
+        "The roof",
+        "The garden level"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 28,
+        "end": 132
+      }
+    },
+    {
+      "id": "jp-b04-upper-adj-3",
+      "version": 1,
+      "familyId": "upper-adj-f3",
+      "senseIds": [
+        "upper-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "We left our bags on the ___ shelf because the lower ones were wet from the snow.",
+      "options": [
+        "lower",
+        "upper",
+        "narrow",
+        "wooden"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b04-shirt-n-4",
+      "version": 1,
+      "familyId": "shirt-n-f4",
+      "senseIds": [
+        "shirt-n",
+        "exception-n",
+        "corporation-n",
+        "chip-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "a light garment with a collar and buttons",
+          "senseId": "shirt-n"
+        },
+        {
+          "english": "a case that does not follow the general rule",
+          "senseId": "exception-n"
+        },
+        {
+          "english": "a very large business organisation",
+          "senseId": "corporation-n"
+        },
+        {
+          "english": "a small piece broken off something hard",
+          "senseId": "chip-n"
+        }
+      ]
+    },
+    {
+      "id": "jp-b04-winner-n-4",
+      "version": 1,
+      "familyId": "winner-n-f4",
+      "senseIds": [
+        "winner-n",
+        "encounter-v",
+        "brown-adj",
+        "breathe-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "the person who comes first in a contest",
+          "senseId": "winner-n"
+        },
+        {
+          "english": "to meet someone or something by chance",
+          "senseId": "encounter-v"
+        },
+        {
+          "english": "the colour of wood or soil",
+          "senseId": "brown-adj"
+        },
+        {
+          "english": "to take air in and out of the lungs",
+          "senseId": "breathe-v"
+        }
+      ]
+    },
+    {
+      "id": "jp-b04-excuse-n-4",
+      "version": 1,
+      "familyId": "excuse-n-f4",
+      "senseIds": [
+        "excuse-n",
+        "partly-adv",
+        "tennis-n",
+        "urban-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "a reason given to explain a mistake or delay",
+          "senseId": "excuse-n"
+        },
+        {
+          "english": "not completely, only in some part",
+          "senseId": "partly-adv"
+        },
+        {
+          "english": "a sport played with rackets over a net",
+          "senseId": "tennis-n"
+        },
+        {
+          "english": "of a city or town",
+          "senseId": "urban-adj"
+        }
+      ]
+    },
+    {
+      "id": "jp-b04-confuse-v-4",
+      "version": 1,
+      "familyId": "confuse-v-f4",
+      "senseIds": [
+        "confuse-v",
+        "southern-adj",
+        "output-n",
+        "beauty-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "to make people unable to tell things apart",
+          "senseId": "confuse-v"
+        },
+        {
+          "english": "in or from the south",
+          "senseId": "southern-adj"
+        },
+        {
+          "english": "the amount that is produced",
+          "senseId": "output-n"
+        },
+        {
+          "english": "the quality of being very pleasing to look at",
+          "senseId": "beauty-n"
+        }
+      ]
+    },
+    {
+      "id": "jp-b04-massive-adj-4",
+      "version": 1,
+      "familyId": "massive-adj-f4",
+      "senseIds": [
+        "massive-adj",
+        "install-v",
+        "calculate-v",
+        "mouse-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "extremely large and heavy",
+          "senseId": "massive-adj"
+        },
+        {
+          "english": "to put equipment in place ready for use",
+          "senseId": "install-v"
+        },
+        {
+          "english": "to work out an amount with arithmetic",
+          "senseId": "calculate-v"
+        },
+        {
+          "english": "a small furry animal with a long tail",
+          "senseId": "mouse-n"
+        }
+      ]
+    },
+    {
+      "id": "jp-b04-mouse-n-2-4",
+      "version": 1,
+      "familyId": "mouse-n-2-f4",
+      "senseIds": [
+        "mouse-n-2",
+        "mathematics-n",
+        "upper-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "a small hand device that controls a computer pointer",
+          "senseId": "mouse-n-2"
+        },
+        {
+          "english": "the study of numbers and shapes",
+          "senseId": "mathematics-n"
+        },
+        {
+          "english": "higher than another part",
+          "senseId": "upper-adj"
+        }
+      ]
+    }
+  ]
+}
