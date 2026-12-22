@@ -9,7 +9,7 @@ depends_on:
   - S14g-T1
   - S14g-T9
 allowed_paths:
-  - supabase/migrations/20261221000100_grammar_tasks.sql
+  - supabase/migrations/20261223000100_grammar_tasks.sql
   - src/db/grammarTasks.test.ts
   - src/core/planner.ts
   - src/core/planner.test.ts
@@ -84,7 +84,7 @@ added games through the `gameFor` callback and the `game` kind (migration
 ## Decisions (do not reopen)
 
 1. Task kinds `grammar_lesson` and `grammar_check`; migration
-   `supabase/migrations/20261221000100_grammar_tasks.sql` adds both to the
+   `supabase/migrations/20261223000100_grammar_tasks.sql` adds both to the
    `plan_tasks_kind_check` constraint exactly like the game migration (keep every
    existing kind); the same list in `memoryStore.ts`, `TaskKind` and the store types.
    Task ids: `glesson:<ruleId>` (first lesson), `grelesson:<ruleId>` (a lesson again
@@ -186,6 +186,16 @@ added games through the `gameFor` callback and the `game` kind (migration
 7. `src/smoke.test.tsx` and `src/App.test.tsx` pass unchanged; `npm run lint`,
    `npm run typecheck`, `npm test`, `npm run check:hebrew`, `npm run build`,
    `npm run check:dist` pass.
+
+## Review findings to fix
+
+1. Migration order. `20261222000100_skill_practice.sql` (S15, already applied to the live
+   database) rebuilds `plan_tasks_kind_check` without the grammar kinds, so a grammar
+   migration dated `20261221…` is undone by it. The grammar migration is now
+   `supabase/migrations/20261223000100_grammar_tasks.sql`. Move the file you wrote to that
+   name (delete `20261221000100_grammar_tasks.sql`; it must not remain). Its kind list must
+   keep every current kind, including `skill_practice`, and add `grammar_lesson` and
+   `grammar_check`. Never edit `20261222000100_skill_practice.sql`.
 
 ## Rules
 
