@@ -1,0 +1,2957 @@
+{
+  "batchId": "jp-b02",
+  "countryId": "japan",
+  "version": 1,
+  "review_status": "pending_cross_provider",
+  "source": {
+    "list": "NGSL 1.2",
+    "ranks": [
+      1861,
+      1883
+    ]
+  },
+  "coverage": [
+    {
+      "rank": 1861,
+      "lemma": "negotiation",
+      "status": "included",
+      "senseIds": [
+        "negotiation-n"
+      ]
+    },
+    {
+      "rank": 1862,
+      "lemma": "mechanism",
+      "status": "included",
+      "senseIds": [
+        "mechanism-n",
+        "mechanism-n-2"
+      ]
+    },
+    {
+      "rank": 1863,
+      "lemma": "coat",
+      "status": "included",
+      "senseIds": [
+        "coat-n"
+      ]
+    },
+    {
+      "rank": 1864,
+      "lemma": "democracy",
+      "status": "included",
+      "senseIds": [
+        "democracy-n"
+      ]
+    },
+    {
+      "rank": 1865,
+      "lemma": "pocket",
+      "status": "included",
+      "senseIds": [
+        "pocket-n"
+      ]
+    },
+    {
+      "rank": 1866,
+      "lemma": "lucky",
+      "status": "included",
+      "senseIds": [
+        "lucky-adj"
+      ]
+    },
+    {
+      "rank": 1867,
+      "lemma": "crash",
+      "status": "included",
+      "senseIds": [
+        "crash-v"
+      ]
+    },
+    {
+      "rank": 1868,
+      "lemma": "observation",
+      "status": "included",
+      "senseIds": [
+        "observation-n",
+        "observation-n-2"
+      ]
+    },
+    {
+      "rank": 1869,
+      "lemma": "meat",
+      "status": "included",
+      "senseIds": [
+        "meat-n"
+      ]
+    },
+    {
+      "rank": 1870,
+      "lemma": "concentration",
+      "status": "included",
+      "senseIds": [
+        "concentration-n",
+        "concentration-n-2"
+      ]
+    },
+    {
+      "rank": 1871,
+      "lemma": "implication",
+      "status": "included",
+      "senseIds": [
+        "implication-n",
+        "implication-n-2"
+      ]
+    },
+    {
+      "rank": 1872,
+      "lemma": "deserve",
+      "status": "included",
+      "senseIds": [
+        "deserve-v"
+      ]
+    },
+    {
+      "rank": 1873,
+      "lemma": "unusual",
+      "status": "included",
+      "senseIds": [
+        "unusual-adj"
+      ]
+    },
+    {
+      "rank": 1874,
+      "lemma": "defend",
+      "status": "included",
+      "senseIds": [
+        "defend-v",
+        "defend-v-2"
+      ]
+    },
+    {
+      "rank": 1875,
+      "lemma": "classic",
+      "status": "included",
+      "senseIds": [
+        "classic-n",
+        "classic-adj-2"
+      ]
+    },
+    {
+      "rank": 1876,
+      "lemma": "king",
+      "status": "included",
+      "senseIds": [
+        "king-n"
+      ]
+    },
+    {
+      "rank": 1877,
+      "lemma": "interaction",
+      "status": "included",
+      "senseIds": [
+        "interaction-n"
+      ]
+    },
+    {
+      "rank": 1878,
+      "lemma": "repair",
+      "status": "included",
+      "senseIds": [
+        "repair-v"
+      ]
+    },
+    {
+      "rank": 1879,
+      "lemma": "collapse",
+      "status": "included",
+      "senseIds": [
+        "collapse-v",
+        "collapse-v-2"
+      ]
+    },
+    {
+      "rank": 1880,
+      "lemma": "borrow",
+      "status": "included",
+      "senseIds": [
+        "borrow-v"
+      ]
+    },
+    {
+      "rank": 1881,
+      "lemma": "fundamental",
+      "status": "included",
+      "senseIds": [
+        "fundamental-adj"
+      ]
+    },
+    {
+      "rank": 1882,
+      "lemma": "dish",
+      "status": "included",
+      "senseIds": [
+        "dish-n"
+      ]
+    },
+    {
+      "rank": 1883,
+      "lemma": "abroad",
+      "status": "included",
+      "senseIds": [
+        "abroad-adv"
+      ]
+    }
+  ],
+  "senses": [
+    {
+      "id": "negotiation-n",
+      "lemma": "negotiation",
+      "pos": "noun",
+      "example": "At the busy port, the traveller watched a long negotiation over the price of a room."
+    },
+    {
+      "id": "mechanism-n",
+      "lemma": "mechanism",
+      "pos": "noun",
+      "example": "In the old capital, the traveller saw the mechanism of a temple clock."
+    },
+    {
+      "id": "mechanism-n-2",
+      "lemma": "mechanism",
+      "pos": "noun",
+      "example": "The mountain village has a fair mechanism for sharing hot-spring water among its inns."
+    },
+    {
+      "id": "coat-n",
+      "lemma": "coat",
+      "pos": "noun",
+      "example": "As the train climbed inland, the traveller put on a thick coat."
+    },
+    {
+      "id": "democracy-n",
+      "lemma": "democracy",
+      "pos": "noun",
+      "example": "A teacher in the old capital explained how democracy works in a town."
+    },
+    {
+      "id": "pocket-n",
+      "lemma": "pocket",
+      "pos": "noun",
+      "example": "The traveller kept the old map in a pocket of the coat."
+    },
+    {
+      "id": "lucky-adj",
+      "lemma": "lucky",
+      "pos": "adjective",
+      "example": "The traveller felt lucky to find the last room at the inn."
+    },
+    {
+      "id": "crash-v",
+      "lemma": "crash",
+      "pos": "verb",
+      "example": "On the snowy road, a small bus began to slide and crash into a fence."
+    },
+    {
+      "id": "observation-n",
+      "lemma": "observation",
+      "pos": "noun",
+      "example": "The gardener's careful observation of the pond filled three notebooks."
+    },
+    {
+      "id": "observation-n-2",
+      "lemma": "observation",
+      "pos": "noun",
+      "example": "On the ferry, an old fisherman made an interesting observation about the sky."
+    },
+    {
+      "id": "meat-n",
+      "lemma": "meat",
+      "pos": "noun",
+      "example": "The inn near the hot springs served no meat that evening."
+    },
+    {
+      "id": "concentration-n",
+      "lemma": "concentration",
+      "pos": "noun",
+      "example": "In the quiet garden, the traveller needed full concentration to write."
+    },
+    {
+      "id": "concentration-n-2",
+      "lemma": "concentration",
+      "pos": "noun",
+      "example": "The hot spring water has a high concentration of minerals."
+    },
+    {
+      "id": "implication-n",
+      "lemma": "implication",
+      "pos": "noun",
+      "example": "The implication of the old journal was clear: the mountain pass was hard."
+    },
+    {
+      "id": "implication-n-2",
+      "lemma": "implication",
+      "pos": "noun",
+      "example": "The heavy snow had serious implications for the mountain trains."
+    },
+    {
+      "id": "deserve-v",
+      "lemma": "deserve",
+      "pos": "verb",
+      "example": "After the long walk in the snow, the traveller felt the hot bath was deserved."
+    },
+    {
+      "id": "unusual-adj",
+      "lemma": "unusual",
+      "pos": "adjective",
+      "example": "It was unusual for snow to fall in the mountain village so early."
+    },
+    {
+      "id": "defend-v",
+      "lemma": "defend",
+      "pos": "verb",
+      "example": "In old times, soldiers on the castle walls defended the town."
+    },
+    {
+      "id": "defend-v-2",
+      "lemma": "defend",
+      "pos": "verb",
+      "example": "At dinner, the traveller defended the old journal when a guest called it useless."
+    },
+    {
+      "id": "classic-n",
+      "lemma": "classic",
+      "pos": "noun",
+      "example": "In the old capital, the traveller bought a classic of local literature."
+    },
+    {
+      "id": "classic-adj-2",
+      "lemma": "classic",
+      "pos": "adjective",
+      "example": "Leaving the map on the train was a classic mistake for a new visitor."
+    },
+    {
+      "id": "king-n",
+      "lemma": "king",
+      "pos": "noun",
+      "example": "A stone seat by the water is said to be the seat of a king."
+    },
+    {
+      "id": "interaction-n",
+      "lemma": "interaction",
+      "pos": "noun",
+      "example": "The traveller learned more from interaction with other guests than from any book."
+    },
+    {
+      "id": "repair-v",
+      "lemma": "repair",
+      "pos": "verb",
+      "example": "By noon, the fishermen had repaired the roof of the hut."
+    },
+    {
+      "id": "collapse-v",
+      "lemma": "collapse",
+      "pos": "verb",
+      "example": "Under the heavy snow, the roof of the old barn collapsed."
+    },
+    {
+      "id": "collapse-v-2",
+      "lemma": "collapse",
+      "pos": "verb",
+      "example": "When fuel prices doubled, the small island ferry company collapsed."
+    },
+    {
+      "id": "borrow-v",
+      "lemma": "borrow",
+      "pos": "verb",
+      "example": "At the temple, the traveller borrowed an umbrella from a shopkeeper."
+    },
+    {
+      "id": "fundamental-adj",
+      "lemma": "fundamental",
+      "pos": "adjective",
+      "example": "The old journal's first rule was the most fundamental one."
+    },
+    {
+      "id": "dish-n",
+      "lemma": "dish",
+      "pos": "noun",
+      "example": "The harbour café was famous for one dish: crab soup."
+    },
+    {
+      "id": "abroad-adv",
+      "lemma": "abroad",
+      "pos": "adverb",
+      "example": "The traveller's grandmother had once lived abroad, in Japan."
+    }
+  ],
+  "rules": [],
+  "exercises": [
+    {
+      "id": "jp-b02-negotiation-n-1",
+      "version": 1,
+      "familyId": "negotiation-n-f1",
+      "senseIds": [
+        "negotiation-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (noun, starts with n: formal talks to reach an agreement): The ferry company and the port workers ended their ___ with a deal.",
+      "acceptedAnswers": [
+        "negotiation",
+        "negotiations"
+      ]
+    },
+    {
+      "id": "jp-b02-negotiation-n-2",
+      "version": 1,
+      "familyId": "negotiation-n-f2",
+      "senseIds": [
+        "negotiation-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "At the busy port, the traveller watched a man argue with an innkeeper over the price of a room. After a long negotiation, the innkeeper lowered the price and they shook hands. The traveller wrote in the journal that patience had won the deal.",
+      "prompt": "What did the negotiation between the man and the innkeeper produce?",
+      "options": [
+        "The innkeeper refused and the man left",
+        "They agreed on a lower price",
+        "The innkeeper raised the price",
+        "They decided to share the room"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 96,
+        "end": 175
+      }
+    },
+    {
+      "id": "jp-b02-negotiation-n-3",
+      "version": 1,
+      "familyId": "negotiation-n-f3",
+      "senseIds": [
+        "negotiation-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The two sides held a negotiation to settle the dispute. What did they do?",
+      "options": [
+        "They signed a contract without any discussion",
+        "They stopped speaking to each other",
+        "They talked in order to reach an agreement",
+        "They asked a judge to decide for them"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "jp-b02-mechanism-n-1",
+      "version": 1,
+      "familyId": "mechanism-n-f1",
+      "senseIds": [
+        "mechanism-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (noun, starts with m: a system of parts working together inside a machine): The lock on the old door has a simple ___ that a child can understand.",
+      "acceptedAnswers": [
+        "mechanism"
+      ]
+    },
+    {
+      "id": "jp-b02-mechanism-n-2",
+      "version": 1,
+      "familyId": "mechanism-n-f2",
+      "senseIds": [
+        "mechanism-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "A workshop in the old capital repaired temple clocks. The owner opened one clock to show its mechanism: a chain, three wheels and a tiny spring. The traveller wrote that something so small could keep a whole town on time.",
+      "prompt": "What did the owner show the traveller inside the clock?",
+      "options": [
+        "The name of the clockmaker",
+        "The history of the temple",
+        "The parts that make the clock work",
+        "The price of a new clock"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 54,
+        "end": 144
+      }
+    },
+    {
+      "id": "jp-b02-mechanism-n-3",
+      "version": 1,
+      "familyId": "mechanism-n-f3",
+      "senseIds": [
+        "mechanism-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The guide explained the mechanism of the gate. What did the guide explain?",
+      "options": [
+        "Who built the gate long ago",
+        "How the parts of the gate work together",
+        "Why the gate is painted red",
+        "When the gate opens to visitors"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b02-mechanism-n-2-1",
+      "version": 1,
+      "familyId": "mechanism-n-2-f1",
+      "senseIds": [
+        "mechanism-n-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (noun, starts with m: a set process by which something happens; the same word also names the moving parts inside a machine): Sweating is the body's natural ___ for cooling down after a long soak in a hot spring.",
+      "acceptedAnswers": [
+        "mechanism"
+      ]
+    },
+    {
+      "id": "jp-b02-mechanism-n-2-2",
+      "version": 1,
+      "familyId": "mechanism-n-2-f2",
+      "senseIds": [
+        "mechanism-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "In the mountain village, five inns share one hot spring. Long ago, the villagers created a simple mechanism to avoid quarrels: each inn receives the water for the same number of hours every day. The traveller noted that nobody had argued about the water for a century.",
+      "prompt": "What mechanism did the villagers create?",
+      "options": [
+        "A machine that heats the spring water",
+        "A way of sharing the water fairly between the inns",
+        "A rule that only one inn may use the spring",
+        "A court where innkeepers settle their arguments"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 0,
+        "end": 194
+      }
+    },
+    {
+      "id": "jp-b02-mechanism-n-2-3",
+      "version": 1,
+      "familyId": "mechanism-n-2-f3",
+      "senseIds": [
+        "mechanism-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The new law creates a mechanism for workers to complain about unsafe ferries. What does the law create?",
+      "options": [
+        "A machine that tests ferry engines",
+        "An official way for workers to make complaints",
+        "A list of ferries that are unsafe",
+        "Higher pay for ferry workers"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b02-coat-n-1",
+      "version": 1,
+      "familyId": "coat-n-f1",
+      "senseIds": [
+        "coat-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (noun, starts with c: a warm outer garment with sleeves): It was cold, so the traveller put on a thick ___ before leaving the station.",
+      "acceptedAnswers": [
+        "coat"
+      ]
+    },
+    {
+      "id": "jp-b02-coat-n-2",
+      "version": 1,
+      "familyId": "coat-n-f2",
+      "senseIds": [
+        "coat-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "On the train inland, the air grew colder. The traveller took a thick coat from the bag and put it on. By the time the train reached the mountains, the traveller was glad of the extra warmth.",
+      "prompt": "Why did the traveller put on the coat?",
+      "options": [
+        "To look smart in the mountain town",
+        "Because it was raining on the train",
+        "Because the journal told the traveller to",
+        "To keep warm as the air got colder"
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 0,
+        "end": 101
+      }
+    },
+    {
+      "id": "jp-b02-coat-n-3",
+      "version": 1,
+      "familyId": "coat-n-f3",
+      "senseIds": [
+        "coat-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The guide handed each visitor a coat at the door. What did each visitor receive?",
+      "options": [
+        "A warm outer garment",
+        "A pair of shoes",
+        "A small umbrella",
+        "A hot drink"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b02-democracy-n-1",
+      "version": 1,
+      "familyId": "democracy-n-f1",
+      "senseIds": [
+        "democracy-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (noun, starts with d: a system of government in which citizens vote): In a ___, citizens vote to choose their leaders.",
+      "acceptedAnswers": [
+        "democracy"
+      ]
+    },
+    {
+      "id": "jp-b02-democracy-n-2",
+      "version": 1,
+      "familyId": "democracy-n-f2",
+      "senseIds": [
+        "democracy-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "A teacher in the old capital explained how a small town made its decisions. Every year, all the adults gathered in the square and voted on new rules. The teacher said this kind of democracy had worked there for a hundred years.",
+      "prompt": "How did the town make its decisions?",
+      "options": [
+        "All the adults voted on new rules",
+        "One old king chose the rules",
+        "A council of priests wrote the rules",
+        "The traveller wrote the rules"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 76,
+        "end": 149
+      }
+    },
+    {
+      "id": "jp-b02-democracy-n-3",
+      "version": 1,
+      "familyId": "democracy-n-f3",
+      "senseIds": [
+        "democracy-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "A speaker praised the country's democracy. What did the speaker praise?",
+      "options": [
+        "A system in which one family rules for ever",
+        "A system in which soldiers choose the leaders",
+        "A system in which there are no laws",
+        "A system in which people vote to choose their government"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b02-pocket-n-1",
+      "version": 1,
+      "familyId": "pocket-n-f1",
+      "senseIds": [
+        "pocket-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (noun, starts with p: a small bag sewn into clothing): The traveller kept the small map in a ___ of the coat.",
+      "acceptedAnswers": [
+        "pocket"
+      ]
+    },
+    {
+      "id": "jp-b02-pocket-n-2",
+      "version": 1,
+      "familyId": "pocket-n-f2",
+      "senseIds": [
+        "pocket-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "At the ticket gate, the traveller could not find the train ticket. It was not in the bag. After a minute of searching, the ticket appeared in the pocket of an old coat, and the guard smiled.",
+      "prompt": "Where was the ticket?",
+      "options": [
+        "In the bag",
+        "In a pocket of an old coat",
+        "On the platform floor",
+        "With the guard"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 90,
+        "end": 190
+      }
+    },
+    {
+      "id": "jp-b02-pocket-n-3",
+      "version": 1,
+      "familyId": "pocket-n-f3",
+      "senseIds": [
+        "pocket-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The traveller put the coin in a pocket. Where did the coin go?",
+      "options": [
+        "Into a box on the table",
+        "Into the river",
+        "Into a small bag sewn into clothing",
+        "Into a drawer in a shop"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "jp-b02-lucky-adj-1",
+      "version": 1,
+      "familyId": "lucky-adj-f1",
+      "senseIds": [
+        "lucky-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (adjective, starts with l: having good things happen by chance): We were ___ to catch the last train before the snow began.",
+      "acceptedAnswers": [
+        "lucky"
+      ]
+    },
+    {
+      "id": "jp-b02-lucky-adj-2",
+      "version": 1,
+      "familyId": "lucky-adj-f2",
+      "senseIds": [
+        "lucky-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The fishing harbour was almost empty when the traveller arrived. One boat was still in port, and its owner agreed to take the traveller across the bay. \"You are lucky,\" said the owner. \"This is the last boat before the storm.\"",
+      "prompt": "Why did the owner say the traveller was lucky?",
+      "options": [
+        "The owner gave the trip for free",
+        "The storm had already passed",
+        "The traveller found the last boat before the storm",
+        "The harbour was full of boats"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 152,
+        "end": 226
+      }
+    },
+    {
+      "id": "jp-b02-lucky-adj-3",
+      "version": 1,
+      "familyId": "lucky-adj-f3",
+      "senseIds": [
+        "lucky-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The traveller won a free ticket in a prize draw and said, \"I am so lucky!\" What did the traveller mean?",
+      "options": [
+        "The ticket was earned by hard work",
+        "Good fortune had come by chance",
+        "The traveller was sad to lose",
+        "The traveller had paid for the ticket"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b02-crash-v-1",
+      "version": 1,
+      "familyId": "crash-v-f1",
+      "senseIds": [
+        "crash-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (verb, past tense, starts with c: hit the ground hard in an accident): In thick fog, the small plane ___ in the hills, but the pilot walked away unhurt.",
+      "acceptedAnswers": [
+        "crashed"
+      ]
+    },
+    {
+      "id": "jp-b02-crash-v-2",
+      "version": 1,
+      "familyId": "crash-v-f2",
+      "senseIds": [
+        "crash-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The snow came suddenly on the mountain road. A small bus slid on the ice and crashed into a wooden fence. Nobody was hurt, but the traveller waited two hours for another bus.",
+      "prompt": "What happened to the bus?",
+      "options": [
+        "It stopped to let people cross",
+        "It drove slowly past the fence",
+        "It turned back to the village",
+        "It slid and hit a fence"
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 45,
+        "end": 105
+      }
+    },
+    {
+      "id": "jp-b02-crash-v-3",
+      "version": 1,
+      "familyId": "crash-v-f3",
+      "senseIds": [
+        "crash-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The car crashed into a tree. What happened to the car?",
+      "options": [
+        "It hit the tree hard",
+        "It stopped beside the tree",
+        "It drove around the tree",
+        "It was parked under the tree"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b02-observation-n-1",
+      "version": 1,
+      "familyId": "observation-n-f1",
+      "senseIds": [
+        "observation-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (noun, starts with o: the act of watching something closely): The monk's careful ___ of the birds in the garden filled three notebooks.",
+      "acceptedAnswers": [
+        "observation",
+        "observations"
+      ]
+    },
+    {
+      "id": "jp-b02-observation-n-2",
+      "version": 1,
+      "familyId": "observation-n-f2",
+      "senseIds": [
+        "observation-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "A gardener in the old capital spent every morning at the pond. Through careful observation, the gardener learned when the frogs woke each spring. The traveller copied the dates into the journal.",
+      "prompt": "How did the gardener learn when the frogs woke?",
+      "options": [
+        "By watching the pond closely each morning",
+        "By reading an old book",
+        "By asking the temple monks",
+        "By counting songs at night"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 145
+      }
+    },
+    {
+      "id": "jp-b02-observation-n-3",
+      "version": 1,
+      "familyId": "observation-n-f3",
+      "senseIds": [
+        "observation-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The scientist's observation of the stars lasted all night. What did the scientist do?",
+      "options": [
+        "Argued about the stars with others",
+        "Told a long story about the stars",
+        "Waited for the stars to disappear",
+        "Looked at the stars carefully"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b02-observation-n-2-1",
+      "version": 1,
+      "familyId": "observation-n-2-f1",
+      "senseIds": [
+        "observation-n-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (noun, starts with o: a remark about something you have noticed): At dinner, the teacher made a clever ___ about how clean the stations are.",
+      "acceptedAnswers": [
+        "observation"
+      ]
+    },
+    {
+      "id": "jp-b02-observation-n-2-2",
+      "version": 1,
+      "familyId": "observation-n-2-f2",
+      "senseIds": [
+        "observation-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "On the ferry, an old fisherman stood beside the traveller and looked up at the sky. \"The gulls are flying low today,\" he said. \"Rain will come before evening.\" The traveller thought this was a strange observation, but by six o'clock the deck was wet.",
+      "prompt": "What did the traveller think was a strange observation?",
+      "options": [
+        "A question the fisherman asked about the traveller's trip",
+        "A long story about the fisherman's life at sea",
+        "The fisherman's remark about the gulls and the rain",
+        "A notice about the weather on the ferry wall"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 0,
+        "end": 250
+      }
+    },
+    {
+      "id": "jp-b02-observation-n-2-3",
+      "version": 1,
+      "familyId": "observation-n-2-f3",
+      "senseIds": [
+        "observation-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "During the meeting, the guide made an observation about the growing number of visitors. What did the guide do?",
+      "options": [
+        "Counted every visitor at the gate",
+        "Asked the visitors to leave early",
+        "Refused to talk about the visitors",
+        "Made a comment about something the guide had noticed"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b02-meat-n-1",
+      "version": 1,
+      "familyId": "meat-n-f1",
+      "senseIds": [
+        "meat-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (noun, starts with m: the flesh of animals eaten as food): At the market, the traveller bought rice and a little ___ for lunch.",
+      "acceptedAnswers": [
+        "meat"
+      ]
+    },
+    {
+      "id": "jp-b02-meat-n-2",
+      "version": 1,
+      "familyId": "meat-n-f2",
+      "senseIds": [
+        "meat-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The inn near the hot springs served dinner at six. The cook said there was no meat that evening, so dinner was rice, vegetables and egg soup. The traveller was happy with it.",
+      "prompt": "Which food was not served at dinner?",
+      "options": [
+        "Rice",
+        "Beef or pork",
+        "Vegetables",
+        "Egg soup"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 51,
+        "end": 141
+      }
+    },
+    {
+      "id": "jp-b02-meat-n-3",
+      "version": 1,
+      "familyId": "meat-n-f3",
+      "senseIds": [
+        "meat-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "A vegetarian does not eat meat. Which food would a vegetarian avoid?",
+      "options": [
+        "Boiled rice",
+        "Fresh fruit",
+        "Roast chicken",
+        "Vegetable soup"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "jp-b02-concentration-n-1",
+      "version": 1,
+      "familyId": "concentration-n-f1",
+      "senseIds": [
+        "concentration-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (noun, starts with c: the ability to give all your attention to one thing): The exam needs total ___, so please turn off your phone.",
+      "acceptedAnswers": [
+        "concentration"
+      ]
+    },
+    {
+      "id": "jp-b02-concentration-n-2",
+      "version": 1,
+      "familyId": "concentration-n-f2",
+      "senseIds": [
+        "concentration-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The traveller sat in a quiet garden to write. Children were playing nearby, and it was hard to keep up concentration. At last the traveller moved to a bench behind the stone wall, where the noise faded.",
+      "prompt": "Why did the traveller change seats?",
+      "options": [
+        "To get closer to the children",
+        "To find more sun",
+        "To work without the noise",
+        "To read the journal aloud"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 46,
+        "end": 202
+      }
+    },
+    {
+      "id": "jp-b02-concentration-n-3",
+      "version": 1,
+      "familyId": "concentration-n-f3",
+      "senseIds": [
+        "concentration-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "After a long day, the student lost concentration and made many mistakes. What happened?",
+      "options": [
+        "The student finished the work early",
+        "The student could no longer keep attention on the work",
+        "The student asked for more homework",
+        "The student began to enjoy the work more"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b02-concentration-n-2-1",
+      "version": 1,
+      "familyId": "concentration-n-2-f1",
+      "senseIds": [
+        "concentration-n-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (noun, starts with c: how much of a substance is in a liquid; the same word also means close attention): The sign said the spring water has a high ___ of minerals.",
+      "acceptedAnswers": [
+        "concentration"
+      ]
+    },
+    {
+      "id": "jp-b02-concentration-n-2-2",
+      "version": 1,
+      "familyId": "concentration-n-2-f2",
+      "senseIds": [
+        "concentration-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The village inn had a small stone bath filled with spring water. A sign on the wall said the water held a high concentration of minerals, so bathers should stay no longer than ten minutes. The traveller set a timer and got in.",
+      "prompt": "What did the sign say about the water?",
+      "options": [
+        "It had a lot of minerals in it",
+        "It had been brought from the sea",
+        "It was changed every hour",
+        "It was too deep for children"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 65,
+        "end": 188
+      }
+    },
+    {
+      "id": "jp-b02-concentration-n-2-3",
+      "version": 1,
+      "familyId": "concentration-n-2-f3",
+      "senseIds": [
+        "concentration-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The label says this tea has a low concentration of sugar. What does the label mean?",
+      "options": [
+        "The tea is very sweet",
+        "There is very little sugar in the tea",
+        "The sugar is added at the table",
+        "The tea comes from a sugar farm"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b02-implication-n-1",
+      "version": 1,
+      "familyId": "implication-n-f1",
+      "senseIds": [
+        "implication-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (noun, starts with i: something suggested without being said directly; related to the verb imply): The guide never said the path was unsafe, but the ___ was clear: do not go.",
+      "acceptedAnswers": [
+        "implication"
+      ]
+    },
+    {
+      "id": "jp-b02-implication-n-2",
+      "version": 1,
+      "familyId": "implication-n-f2",
+      "senseIds": [
+        "implication-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The old journal said the pass over the mountain was \"not for the weak\". The writer never said the walk was dangerous, but the implication was clear to the traveller. The traveller decided to take the train instead.",
+      "prompt": "What did the traveller understand from the journal?",
+      "options": [
+        "The pass was closed",
+        "The train was unsafe",
+        "Weak people were not allowed in the village",
+        "The walk was probably too hard"
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 0,
+        "end": 165
+      }
+    },
+    {
+      "id": "jp-b02-implication-n-3",
+      "version": 1,
+      "familyId": "implication-n-f3",
+      "senseIds": [
+        "implication-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The clerk said, \"Breakfast ended at nine,\" when the traveller came down at ten. What was the clerk's implication?",
+      "options": [
+        "That the traveller had missed breakfast",
+        "That breakfast would be served again at ten",
+        "That the clerk had eaten alone",
+        "That the hotel was closing"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b02-implication-n-2-1",
+      "version": 1,
+      "familyId": "implication-n-2-f1",
+      "senseIds": [
+        "implication-n-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (noun, plural, starts with i: likely effects of an event or decision; related to the verb imply): Heavy snow has serious ___ for the mountain trains.",
+      "acceptedAnswers": [
+        "implications"
+      ]
+    },
+    {
+      "id": "jp-b02-implication-n-2-2",
+      "version": 1,
+      "familyId": "implication-n-2-f2",
+      "senseIds": [
+        "implication-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The port office posted a notice about the new ferry timetable. Fewer boats would run in winter. For the island farmers, the implications were serious: fresh vegetables would reach the market only twice a week.",
+      "prompt": "What would the new timetable mean for the island farmers?",
+      "options": [
+        "Their vegetables would reach the market less often",
+        "They would have to move to the port",
+        "They could cross the sea more often",
+        "They would pay less for ferry tickets"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 63,
+        "end": 209
+      }
+    },
+    {
+      "id": "jp-b02-implication-n-2-3",
+      "version": 1,
+      "familyId": "implication-n-2-f3",
+      "senseIds": [
+        "implication-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The new ticket rule has serious implications for travellers with large bags. What does this mean?",
+      "options": [
+        "Those travellers wrote the rule themselves",
+        "The rule is printed in very small letters",
+        "The rule will probably have serious effects on those travellers",
+        "Those travellers have never seen the rule"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "jp-b02-deserve-v-1",
+      "version": 1,
+      "familyId": "deserve-v-f1",
+      "senseIds": [
+        "deserve-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (verb, starts with d: to have earned something by your actions or qualities): After walking all day in the snow, you ___ a hot bath.",
+      "acceptedAnswers": [
+        "deserve"
+      ]
+    },
+    {
+      "id": "jp-b02-deserve-v-2",
+      "version": 1,
+      "familyId": "deserve-v-f2",
+      "senseIds": [
+        "deserve-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The village runner carried letters over the snowy hills every day for forty years. At the festival, the people gave the runner a new pair of boots and a warm meal. \"You deserve far more,\" said the mayor.",
+      "prompt": "What did the mayor mean?",
+      "options": [
+        "The runner had earned an even bigger reward",
+        "The runner had been given too much",
+        "The runner should stop working",
+        "The festival had cost too much"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 203
+      }
+    },
+    {
+      "id": "jp-b02-deserve-v-3",
+      "version": 1,
+      "familyId": "deserve-v-f3",
+      "senseIds": [
+        "deserve-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The team trained hard all year, so they deserve to win. What does this say?",
+      "options": [
+        "They are certain to win",
+        "They are afraid to win",
+        "They have already won",
+        "They have earned the right to win"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b02-unusual-adj-1",
+      "version": 1,
+      "familyId": "unusual-adj-f1",
+      "senseIds": [
+        "unusual-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (adjective, starts with u and is formed by adding un- to usual: not what normally happens): The ferry is nearly always on time, so a long delay is very ___.",
+      "acceptedAnswers": [
+        "unusual"
+      ]
+    },
+    {
+      "id": "jp-b02-unusual-adj-2",
+      "version": 1,
+      "familyId": "unusual-adj-f2",
+      "senseIds": [
+        "unusual-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The traveller reached the mountain village in the last week of autumn. On the main street, the shops sold hot drinks and warm socks, as always. Something unusual was in the air, though: the first snow of the year had fallen a month early.",
+      "prompt": "What was unusual?",
+      "options": [
+        "The shops sold socks",
+        "The snow came a month earlier than normal",
+        "The village was in the mountains",
+        "The traveller arrived in autumn"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 144,
+        "end": 238
+      }
+    },
+    {
+      "id": "jp-b02-unusual-adj-3",
+      "version": 1,
+      "familyId": "unusual-adj-f3",
+      "senseIds": [
+        "unusual-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The traveller saw a cherry tree in bloom while snow fell, an unusual sight. What kind of sight was it?",
+      "options": [
+        "One that people see every day",
+        "One that only a guide can show",
+        "One that is rarely seen",
+        "One that nobody believes"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "jp-b02-defend-v-1",
+      "version": 1,
+      "familyId": "defend-v-f1",
+      "senseIds": [
+        "defend-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (verb, starts with d: to protect from attack): The old castle walls were built to ___ the town from enemies.",
+      "acceptedAnswers": [
+        "defend"
+      ]
+    },
+    {
+      "id": "jp-b02-defend-v-2",
+      "version": 1,
+      "familyId": "defend-v-f2",
+      "senseIds": [
+        "defend-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "A castle stood above the old capital. In old times, soldiers guarded its high walls and defended the town whenever enemies came. Today the walls are quiet, and children play on the grass beneath them.",
+      "prompt": "What did the soldiers do when enemies came?",
+      "options": [
+        "They opened the gates",
+        "They left for the mountains",
+        "They protected the town from attack",
+        "They sold food to the enemies"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 38,
+        "end": 128
+      }
+    },
+    {
+      "id": "jp-b02-defend-v-3",
+      "version": 1,
+      "familyId": "defend-v-f3",
+      "senseIds": [
+        "defend-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "A goalkeeper's job is to defend the goal. What does the goalkeeper do?",
+      "options": [
+        "Scores as many goals as possible",
+        "Stops the other team from scoring",
+        "Chooses the players",
+        "Decides when the match ends"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b02-defend-v-2-1",
+      "version": 1,
+      "familyId": "defend-v-2-f1",
+      "senseIds": [
+        "defend-v-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (verb, starts with d: to argue in support of an idea that others attack): The mayor had to ___ the new ferry plan at the noisy town meeting.",
+      "acceptedAnswers": [
+        "defend"
+      ]
+    },
+    {
+      "id": "jp-b02-defend-v-2-2",
+      "version": 1,
+      "familyId": "defend-v-2-f2",
+      "senseIds": [
+        "defend-v-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "At dinner in the old capital, a guest laughed at the traveller's journal. \"A book that old is useless,\" the guest said. The traveller defended it, explaining that its maps had led to three temples that were not in any guidebook.",
+      "prompt": "How did the traveller defend the journal?",
+      "options": [
+        "By agreeing that it was useless",
+        "By giving reasons why it was still useful",
+        "By buying a newer guidebook",
+        "By asking the guest to leave the table"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 74,
+        "end": 228
+      }
+    },
+    {
+      "id": "jp-b02-defend-v-2-3",
+      "version": 1,
+      "familyId": "defend-v-2-f3",
+      "senseIds": [
+        "defend-v-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The scientist defended her theory against strong criticism. What did she do?",
+      "options": [
+        "She changed her theory to please the critics",
+        "She stopped talking about her theory",
+        "She argued that her theory was right",
+        "She said that the critics were right"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "jp-b02-classic-n-1",
+      "version": 1,
+      "familyId": "classic-n-f1",
+      "senseIds": [
+        "classic-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (noun, starts with c: a book or film still admired after many years): That novel is now a ___ of world literature.",
+      "acceptedAnswers": [
+        "classic"
+      ]
+    },
+    {
+      "id": "jp-b02-classic-n-2",
+      "version": 1,
+      "familyId": "classic-n-f2",
+      "senseIds": [
+        "classic-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "In a small bookshop in the old capital, the owner pointed to a worn book. \"It is a classic,\" the owner said. \"People have read it for three hundred years, and it is still loved.\" The traveller bought it at once.",
+      "prompt": "Why did the owner call the book a classic?",
+      "options": [
+        "It was new and cheap",
+        "It was written by the owner",
+        "It was hard to find in other shops",
+        "It has been loved for a very long time"
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 74,
+        "end": 178
+      }
+    },
+    {
+      "id": "jp-b02-classic-n-3",
+      "version": 1,
+      "familyId": "classic-n-f3",
+      "senseIds": [
+        "classic-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The film from 1954 is still loved by new audiences, so critics call it a classic. What is a classic?",
+      "options": [
+        "Something still admired after many years",
+        "Something very new and expensive",
+        "Something old that nobody likes",
+        "Something many people have not seen"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b02-classic-adj-2-1",
+      "version": 1,
+      "familyId": "classic-adj-2-f1",
+      "senseIds": [
+        "classic-adj-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (adjective, starts with c: very typical; as a noun, the same word means a famous old book or film): Forgetting your umbrella on the train is a ___ mistake for new visitors.",
+      "acceptedAnswers": [
+        "classic"
+      ]
+    },
+    {
+      "id": "jp-b02-classic-adj-2-2",
+      "version": 1,
+      "familyId": "classic-adj-2-f2",
+      "senseIds": [
+        "classic-adj-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The traveller arrived at the station in the old capital and walked out of the wrong exit. A shopkeeper laughed kindly. \"That is a classic mistake,\" the shopkeeper said. \"Almost every visitor does it on the first day.\"",
+      "prompt": "Why did the shopkeeper call it a classic mistake?",
+      "options": [
+        "Because it was a very old mistake from long ago",
+        "Because it was a dangerous mistake",
+        "Because only the traveller had ever made it",
+        "Because it is a very typical mistake for visitors"
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 0,
+        "end": 217
+      }
+    },
+    {
+      "id": "jp-b02-classic-adj-2-3",
+      "version": 1,
+      "familyId": "classic-adj-2-f3",
+      "senseIds": [
+        "classic-adj-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The guide said the red gate is a classic example of temple design. What did the guide mean?",
+      "options": [
+        "It is the newest gate in the city",
+        "It is a typical, very clear example of that design",
+        "It is unlike any other temple gate",
+        "It was copied from a gate abroad"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b02-king-n-1",
+      "version": 1,
+      "familyId": "king-n-f1",
+      "senseIds": [
+        "king-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (noun, starts with k: a man who rules a country): Long ago, a ___ from abroad stayed at the castle while visiting the port.",
+      "acceptedAnswers": [
+        "king"
+      ]
+    },
+    {
+      "id": "jp-b02-king-n-2",
+      "version": 1,
+      "familyId": "king-n-f2",
+      "senseIds": [
+        "king-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The old journal told of a king who once visited the island. His ships were seen in the harbour for three days, and fishermen brought him fish and rice. The traveller found a stone seat by the water, said to be the king's.",
+      "prompt": "Whose seat is the stone by the water said to be?",
+      "options": [
+        "A ruler who once visited the island",
+        "A fisherman's",
+        "A guard's",
+        "The traveller's"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 221
+      }
+    },
+    {
+      "id": "jp-b02-king-n-3",
+      "version": 1,
+      "familyId": "king-n-f3",
+      "senseIds": [
+        "king-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The king gave an order, and the whole country obeyed. Who gave the order?",
+      "options": [
+        "A servant in a small town",
+        "A farmer's child",
+        "A teacher in a school",
+        "A man who ruled the country"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b02-interaction-n-1",
+      "version": 1,
+      "familyId": "interaction-n-f1",
+      "senseIds": [
+        "interaction-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (noun, starts with i: communication and activity between people): Visitors' ___ with the local people made the trip special.",
+      "acceptedAnswers": [
+        "interaction",
+        "interactions"
+      ]
+    },
+    {
+      "id": "jp-b02-interaction-n-2",
+      "version": 1,
+      "familyId": "interaction-n-f2",
+      "senseIds": [
+        "interaction-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "At the hot spring inn, guests sat in a shared room after dinner. The traveller talked with a farmer, a teacher and two students. This interaction taught the traveller more about village life than any book.",
+      "prompt": "What taught the traveller the most about village life?",
+      "options": [
+        "Reading alone in the room",
+        "Talking with the other guests",
+        "Walking in the rice terraces",
+        "Studying a map"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 65,
+        "end": 205
+      }
+    },
+    {
+      "id": "jp-b02-interaction-n-3",
+      "version": 1,
+      "familyId": "interaction-n-f3",
+      "senseIds": [
+        "interaction-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Teachers say that interaction between children helps them learn. What does this mean?",
+      "options": [
+        "Children learn best when they work alone",
+        "Children learn more from books than from friends",
+        "Children learn by talking and working together",
+        "Children learn when they sit quietly"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "jp-b02-repair-v-1",
+      "version": 1,
+      "familyId": "repair-v-f1",
+      "senseIds": [
+        "repair-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (verb, starts with r and ends with -pair: to mend something damaged so it can be used again): Can you ___ this torn net before the boats go out?",
+      "acceptedAnswers": [
+        "repair"
+      ]
+    },
+    {
+      "id": "jp-b02-repair-v-2",
+      "version": 1,
+      "familyId": "repair-v-f2",
+      "senseIds": [
+        "repair-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "A heavy wind broke the roof of the fishing hut. The next morning, three fishermen climbed up with wood and nails. By noon, they had repaired the roof, and the hut was dry again.",
+      "prompt": "What did the fishermen do to the roof?",
+      "options": [
+        "They painted it red",
+        "They took it down",
+        "They fixed it",
+        "They bought a new hut"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 48,
+        "end": 177
+      }
+    },
+    {
+      "id": "jp-b02-repair-v-3",
+      "version": 1,
+      "familyId": "repair-v-f3",
+      "senseIds": [
+        "repair-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The traveller took the broken watch to a shop to have it repaired. What did the shop do?",
+      "options": [
+        "Sold it for a higher price",
+        "Made it work again",
+        "Changed its colour",
+        "Kept it as a gift"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b02-collapse-v-1",
+      "version": 1,
+      "familyId": "collapse-v-f1",
+      "senseIds": [
+        "collapse-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (verb, starts with c and ends with -lapse: to fall down suddenly; the same verb can describe a company that suddenly fails): Heavy snow made the old roof ___ during the night.",
+      "acceptedAnswers": [
+        "collapse"
+      ]
+    },
+    {
+      "id": "jp-b02-collapse-v-2",
+      "version": 1,
+      "familyId": "collapse-v-f2",
+      "senseIds": [
+        "collapse-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Snow fell all night on the mountain village. In the morning, the villagers found that the roof of the old barn had collapsed under the weight. Luckily the animals were sleeping in the house that night.",
+      "prompt": "What happened to the barn roof?",
+      "options": [
+        "It stayed up under the snow",
+        "It was taken down by villagers",
+        "It was blown away by wind",
+        "It fell down because of the snow"
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 0,
+        "end": 142
+      }
+    },
+    {
+      "id": "jp-b02-collapse-v-3",
+      "version": 1,
+      "familyId": "collapse-v-f3",
+      "senseIds": [
+        "collapse-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The bridge collapsed after the flood. What happened to the bridge?",
+      "options": [
+        "It fell down",
+        "It became wider",
+        "It stayed standing but was closed",
+        "It was moved upriver"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b02-collapse-v-2-1",
+      "version": 1,
+      "familyId": "collapse-v-2-f1",
+      "senseIds": [
+        "collapse-v-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (verb, past tense, starts with c: failed suddenly and completely; the same word is used when a roof falls in): The talks ___ after only one day, and both sides went home.",
+      "acceptedAnswers": [
+        "collapsed"
+      ]
+    },
+    {
+      "id": "jp-b02-collapse-v-2-2",
+      "version": 1,
+      "familyId": "collapse-v-2-f2",
+      "senseIds": [
+        "collapse-v-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "A small company once ran boats between the fishing harbour and the islands. When fuel prices doubled, the company collapsed within a month, and its boats were sold. Now the islanders take the big ferry from the port.",
+      "prompt": "What happened to the small company?",
+      "options": [
+        "It bought more boats",
+        "It failed and stopped running",
+        "It moved to the big port",
+        "It raised its prices and did well"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 76,
+        "end": 164
+      }
+    },
+    {
+      "id": "jp-b02-collapse-v-2-3",
+      "version": 1,
+      "familyId": "collapse-v-2-f3",
+      "senseIds": [
+        "collapse-v-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "After the factory closed, the town's economy collapsed. What happened to the economy?",
+      "options": [
+        "It grew quickly",
+        "It slowly got better",
+        "It failed suddenly and badly",
+        "It stayed exactly the same"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "jp-b02-borrow-v-1",
+      "version": 1,
+      "familyId": "borrow-v-f1",
+      "senseIds": [
+        "borrow-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (verb, starts with b: to take something and promise to give it back): Could I ___ your umbrella until the rain stops?",
+      "acceptedAnswers": [
+        "borrow"
+      ]
+    },
+    {
+      "id": "jp-b02-borrow-v-2",
+      "version": 1,
+      "familyId": "borrow-v-f2",
+      "senseIds": [
+        "borrow-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The traveller had no umbrella when the rain started at the temple. A kind shopkeeper offered one and said, \"Borrow it today and bring it back tomorrow.\" The next day, the traveller returned it with a small gift.",
+      "prompt": "What did the traveller do with the umbrella?",
+      "options": [
+        "Used it for a day and gave it back",
+        "Bought it and kept it",
+        "Lent it to the shopkeeper",
+        "Gave it to the temple"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 67,
+        "end": 211
+      }
+    },
+    {
+      "id": "jp-b02-borrow-v-3",
+      "version": 1,
+      "familyId": "borrow-v-f3",
+      "senseIds": [
+        "borrow-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "\"Could I borrow your pen?\" What does the speaker want?",
+      "options": [
+        "To keep the pen for ever",
+        "To give you a pen",
+        "To buy a new pen from you",
+        "To use the pen for a short time"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b02-fundamental-adj-1",
+      "version": 1,
+      "familyId": "fundamental-adj-f1",
+      "senseIds": [
+        "fundamental-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (adjective, starts with funda-: basic and important enough to affect everything else): There is a ___ difference between the two plans: one goes by sea and the other by land.",
+      "acceptedAnswers": [
+        "fundamental"
+      ]
+    },
+    {
+      "id": "jp-b02-fundamental-adj-2",
+      "version": 1,
+      "familyId": "fundamental-adj-f2",
+      "senseIds": [
+        "fundamental-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The old journal listed three rules for a safe trip. The first was the most fundamental: always tell someone where you are going. The other two were about food and warm clothes.",
+      "prompt": "Why did the writer call the first rule fundamental?",
+      "options": [
+        "It was the hardest to follow",
+        "It was the most basic and important rule",
+        "It was about food and clothes",
+        "It was added last"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 52,
+        "end": 128
+      }
+    },
+    {
+      "id": "jp-b02-fundamental-adj-3",
+      "version": 1,
+      "familyId": "fundamental-adj-f3",
+      "senseIds": [
+        "fundamental-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The guide said that respect for the temple is a fundamental rule. What kind of rule is it?",
+      "options": [
+        "One that is easy to break",
+        "One that applies only to guides",
+        "A basic and very important one",
+        "A new one for next year"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "jp-b02-dish-n-1",
+      "version": 1,
+      "familyId": "dish-n-f1",
+      "senseIds": [
+        "dish-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (noun, starts with d and ends with -ish: a particular kind of cooked food): My favourite ___ in this town is hot noodle soup.",
+      "acceptedAnswers": [
+        "dish"
+      ]
+    },
+    {
+      "id": "jp-b02-dish-n-2",
+      "version": 1,
+      "familyId": "dish-n-f2",
+      "senseIds": [
+        "dish-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The harbour café had one famous dish: crab soup with ginger. Every morning, the cook made a large pot of it before the boats came in. The traveller ate two bowls and asked for the recipe.",
+      "prompt": "What was the café's famous dish?",
+      "options": [
+        "Fish and rice",
+        "Noodles with egg",
+        "Crab soup with ginger",
+        "Fried vegetables"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 0,
+        "end": 60
+      }
+    },
+    {
+      "id": "jp-b02-dish-n-3",
+      "version": 1,
+      "familyId": "dish-n-f3",
+      "senseIds": [
+        "dish-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The cook is known for one special dish. What is the cook known for?",
+      "options": [
+        "A kind of cooking pot",
+        "A special kind of cooked food",
+        "A special restaurant",
+        "A cooking school"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b02-abroad-adv-1",
+      "version": 1,
+      "familyId": "abroad-adv-f1",
+      "senseIds": [
+        "abroad-adv"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the word (adverb, starts with a: in or to another country): Many students from the town go ___ to study for a year.",
+      "acceptedAnswers": [
+        "abroad"
+      ]
+    },
+    {
+      "id": "jp-b02-abroad-adv-2",
+      "version": 1,
+      "familyId": "abroad-adv-f2",
+      "senseIds": [
+        "abroad-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The traveller's grandmother had lived abroad when she was young. She worked in a school in Japan for two years, far from her home in England. Her old letters from there started the traveller's own journey.",
+      "prompt": "Where did the grandmother live when she lived abroad?",
+      "options": [
+        "In a far part of England",
+        "In a village near her home",
+        "On a ship at sea",
+        "In another country, Japan"
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 65,
+        "end": 141
+      }
+    },
+    {
+      "id": "jp-b02-abroad-adv-3",
+      "version": 1,
+      "familyId": "abroad-adv-f3",
+      "senseIds": [
+        "abroad-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The company sends its products abroad. Where do the products go?",
+      "options": [
+        "To other countries",
+        "To other shops on the same street",
+        "To the next town",
+        "To the company's own factory"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b02-negotiation-n-4",
+      "version": 1,
+      "familyId": "negotiation-n-f4",
+      "senseIds": [
+        "negotiation-n",
+        "mechanism-n",
+        "coat-n",
+        "democracy-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "formal talks held to reach an agreement",
+          "senseId": "negotiation-n"
+        },
+        {
+          "english": "the system of parts that makes a machine work",
+          "senseId": "mechanism-n"
+        },
+        {
+          "english": "a warm outer garment with sleeves",
+          "senseId": "coat-n"
+        },
+        {
+          "english": "a system of government chosen by votes",
+          "senseId": "democracy-n"
+        }
+      ]
+    },
+    {
+      "id": "jp-b02-pocket-n-4",
+      "version": 1,
+      "familyId": "pocket-n-f4",
+      "senseIds": [
+        "pocket-n",
+        "lucky-adj",
+        "crash-v",
+        "observation-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "a small bag sewn into clothing",
+          "senseId": "pocket-n"
+        },
+        {
+          "english": "having good things happen by chance",
+          "senseId": "lucky-adj"
+        },
+        {
+          "english": "to hit something hard by accident",
+          "senseId": "crash-v"
+        },
+        {
+          "english": "the act of watching something closely",
+          "senseId": "observation-n"
+        }
+      ]
+    },
+    {
+      "id": "jp-b02-meat-n-4",
+      "version": 1,
+      "familyId": "meat-n-f4",
+      "senseIds": [
+        "meat-n",
+        "concentration-n",
+        "implication-n",
+        "deserve-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "the flesh of animals eaten as food",
+          "senseId": "meat-n"
+        },
+        {
+          "english": "the ability to give all your attention to one thing",
+          "senseId": "concentration-n"
+        },
+        {
+          "english": "a meaning that is suggested but not stated",
+          "senseId": "implication-n"
+        },
+        {
+          "english": "to have earned something by what you do",
+          "senseId": "deserve-v"
+        }
+      ]
+    },
+    {
+      "id": "jp-b02-unusual-adj-4",
+      "version": 1,
+      "familyId": "unusual-adj-f4",
+      "senseIds": [
+        "unusual-adj",
+        "defend-v",
+        "classic-n",
+        "king-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "not what usually happens",
+          "senseId": "unusual-adj"
+        },
+        {
+          "english": "to protect from attack",
+          "senseId": "defend-v"
+        },
+        {
+          "english": "a work still admired after many years",
+          "senseId": "classic-n"
+        },
+        {
+          "english": "a man who rules a country",
+          "senseId": "king-n"
+        }
+      ]
+    },
+    {
+      "id": "jp-b02-interaction-n-4",
+      "version": 1,
+      "familyId": "interaction-n-f4",
+      "senseIds": [
+        "interaction-n",
+        "repair-v",
+        "collapse-v",
+        "borrow-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "communication and activity between people",
+          "senseId": "interaction-n"
+        },
+        {
+          "english": "to mend something that is broken",
+          "senseId": "repair-v"
+        },
+        {
+          "english": "to fall down suddenly",
+          "senseId": "collapse-v"
+        },
+        {
+          "english": "to take something and promise to give it back",
+          "senseId": "borrow-v"
+        }
+      ]
+    },
+    {
+      "id": "jp-b02-fundamental-adj-4",
+      "version": 1,
+      "familyId": "fundamental-adj-f4",
+      "senseIds": [
+        "fundamental-adj",
+        "dish-n",
+        "abroad-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "basic and most important",
+          "senseId": "fundamental-adj"
+        },
+        {
+          "english": "a particular kind of cooked food",
+          "senseId": "dish-n"
+        },
+        {
+          "english": "in or to another country",
+          "senseId": "abroad-adv"
+        }
+      ]
+    }
+  ]
+}
