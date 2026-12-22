@@ -1,0 +1,677 @@
+{
+  "unitId": "ch-g03",
+  "countryId": "switzerland",
+  "version": 1,
+  "review_status": "pending_cross_provider",
+  "stage": 3,
+  "rules": [
+    {
+      "id": "ch-g03-subject-verb-agreement",
+      "examples": [
+        "The map of the valleys is old.",
+        "The maps of the valley are old."
+      ]
+    },
+    {
+      "id": "ch-g03-there-is-are",
+      "examples": [
+        "There is a clock in the square.",
+        "There are two clocks in the square."
+      ]
+    },
+    {
+      "id": "ch-g03-prepositions-time-place",
+      "examples": [
+        "The museum opens at nine.",
+        "The museum opens on Monday."
+      ]
+    },
+    {
+      "id": "ch-g03-verb-preposition",
+      "examples": [
+        "The guide waits for the bell.",
+        "The guide listens to the bell."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ch-g03-subject-verb-agreement-1",
+      "version": 1,
+      "familyId": "ch-g03-subject-verb-agreement-f1",
+      "senseIds": [
+        "rule:ch-g03-subject-verb-agreement"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Each train in the valley usually ___ on time, so we never wait long. (run)",
+      "acceptedAnswers": [
+        "runs"
+      ]
+    },
+    {
+      "id": "ch-g03-subject-verb-agreement-2",
+      "version": 1,
+      "familyId": "ch-g03-subject-verb-agreement-f2",
+      "senseIds": [
+        "rule:ch-g03-subject-verb-agreement"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The bell of the village church ___ at noon, so we always know when it is time for lunch. (ring)",
+      "acceptedAnswers": [
+        "rings"
+      ]
+    },
+    {
+      "id": "ch-g03-subject-verb-agreement-3",
+      "version": 1,
+      "familyId": "ch-g03-subject-verb-agreement-f3",
+      "senseIds": [
+        "rule:ch-g03-subject-verb-agreement"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The guide ___ the map to the travellers.",
+      "options": [
+        "shows",
+        "show",
+        "are showing",
+        "have shown"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-g03-subject-verb-agreement-4",
+      "version": 1,
+      "familyId": "ch-g03-subject-verb-agreement-f4",
+      "senseIds": [
+        "rule:ch-g03-subject-verb-agreement"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which part of this sentence is wrong? Everyone in the museum were quiet.",
+      "options": [
+        "Everyone",
+        "in the museum",
+        "were",
+        "quiet"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-g03-subject-verb-agreement-5",
+      "version": 1,
+      "familyId": "ch-g03-subject-verb-agreement-f5",
+      "senseIds": [
+        "rule:ch-g03-subject-verb-agreement"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "The windows of the old station is dirty.",
+        "The window of the old stations are dirty.",
+        "The windows of the old station are dirty.",
+        "The window of the old station are dirty."
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-g03-subject-verb-agreement-6",
+      "version": 1,
+      "familyId": "ch-g03-subject-verb-agreement-f6",
+      "senseIds": [
+        "rule:ch-g03-subject-verb-agreement"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The museum is quiet at noon. Each clock in the long hall ___ its own time. A guard walks slowly between them.",
+      "prompt": "Which option completes the passage?",
+      "options": [
+        "keeps",
+        "keep",
+        "are keeping",
+        "have kept"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 29,
+        "end": 74
+      }
+    },
+    {
+      "id": "ch-g03-there-is-are-1",
+      "version": 1,
+      "familyId": "ch-g03-there-is-are-f1",
+      "senseIds": [
+        "rule:ch-g03-there-is-are"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Today there ___ three bridges over the river in the village. (be)",
+      "acceptedAnswers": [
+        "are"
+      ]
+    },
+    {
+      "id": "ch-g03-there-is-are-2",
+      "version": 1,
+      "familyId": "ch-g03-there-is-are-f2",
+      "senseIds": [
+        "rule:ch-g03-there-is-are"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Yesterday there ___ a storm over the lake. (be)",
+      "acceptedAnswers": [
+        "was"
+      ]
+    },
+    {
+      "id": "ch-g03-there-is-are-3",
+      "version": 1,
+      "familyId": "ch-g03-there-is-are-f3",
+      "senseIds": [
+        "rule:ch-g03-there-is-are"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the workshop, there ___ many tiny wheels on the table.",
+      "options": [
+        "are",
+        "is",
+        "has",
+        "have"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-g03-there-is-are-4",
+      "version": 1,
+      "familyId": "ch-g03-there-is-are-f4",
+      "senseIds": [
+        "rule:ch-g03-there-is-are"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which part of this sentence is wrong? There is four rooms in the small museum.",
+      "options": [
+        "is",
+        "four",
+        "in",
+        "small"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-g03-there-is-are-5",
+      "version": 1,
+      "familyId": "ch-g03-there-is-are-f5",
+      "senseIds": [
+        "rule:ch-g03-there-is-are"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "There's two old bikes outside the hotel.",
+        "There was two old bikes outside the hotel.",
+        "There were two old bikes outside the hotel.",
+        "There were an old bike outside the hotel."
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-g03-there-is-are-6",
+      "version": 1,
+      "familyId": "ch-g03-there-is-are-f6",
+      "senseIds": [
+        "rule:ch-g03-there-is-are"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The path to the lake was empty. At the top there ___ only one old bench, and I sat there to rest. The water below was calm.",
+      "prompt": "Which option completes the passage?",
+      "options": [
+        "has",
+        "was",
+        "have",
+        "were"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 0,
+        "end": 97
+      }
+    },
+    {
+      "id": "ch-g03-prepositions-time-place-1",
+      "version": 1,
+      "familyId": "ch-g03-prepositions-time-place-f1",
+      "senseIds": [
+        "rule:ch-g03-prepositions-time-place"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Please wait for me ___ the bus stop near the lake. (starts with a)",
+      "acceptedAnswers": [
+        "at"
+      ]
+    },
+    {
+      "id": "ch-g03-prepositions-time-place-2",
+      "version": 1,
+      "familyId": "ch-g03-prepositions-time-place-f2",
+      "senseIds": [
+        "rule:ch-g03-prepositions-time-place"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The tourists visit the lake ___ July. (starts with i)",
+      "acceptedAnswers": [
+        "in"
+      ]
+    },
+    {
+      "id": "ch-g03-prepositions-time-place-3",
+      "version": 1,
+      "familyId": "ch-g03-prepositions-time-place-f3",
+      "senseIds": [
+        "rule:ch-g03-prepositions-time-place"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The old travel journal hangs ___ the wall of the museum.",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "to"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-g03-prepositions-time-place-4",
+      "version": 1,
+      "familyId": "ch-g03-prepositions-time-place-f4",
+      "senseIds": [
+        "rule:ch-g03-prepositions-time-place"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which part of this sentence is wrong? The festival begins at May in the village.",
+      "options": [
+        "festival",
+        "begins",
+        "at May",
+        "in the village"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-g03-prepositions-time-place-5",
+      "version": 1,
+      "familyId": "ch-g03-prepositions-time-place-f5",
+      "senseIds": [
+        "rule:ch-g03-prepositions-time-place"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "The key is in the hook in the hall.",
+        "The key is at the hook on the hall.",
+        "The key is on the hook on the hall.",
+        "The key is on the hook in the hall."
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "ch-g03-prepositions-time-place-6",
+      "version": 1,
+      "familyId": "ch-g03-prepositions-time-place-f6",
+      "senseIds": [
+        "rule:ch-g03-prepositions-time-place"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "I read the lake timetable carefully. The last boat leaves ___ Friday evening, so we must hurry. The weather is turning cold.",
+      "prompt": "Which option completes the passage?",
+      "options": [
+        "in",
+        "at",
+        "to",
+        "on"
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 37,
+        "end": 95
+      }
+    },
+    {
+      "id": "ch-g03-verb-preposition-1",
+      "version": 1,
+      "familyId": "ch-g03-verb-preposition-f1",
+      "senseIds": [
+        "rule:ch-g03-verb-preposition"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Our trip to the island always ___ the weather, so we look at the sky every morning. (depend)",
+      "acceptedAnswers": [
+        "depends on",
+        "depends upon"
+      ]
+    },
+    {
+      "id": "ch-g03-verb-preposition-2",
+      "version": 1,
+      "familyId": "ch-g03-verb-preposition-f2",
+      "senseIds": [
+        "rule:ch-g03-verb-preposition"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Every evening the old writer likes to ___ the church bells. (listen)",
+      "acceptedAnswers": [
+        "listen to"
+      ]
+    },
+    {
+      "id": "ch-g03-verb-preposition-3",
+      "version": 1,
+      "familyId": "ch-g03-verb-preposition-f3",
+      "senseIds": [
+        "rule:ch-g03-verb-preposition"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The guide is interested ___ old maps.",
+      "options": [
+        "on",
+        "with",
+        "in",
+        "for"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-g03-verb-preposition-4",
+      "version": 1,
+      "familyId": "ch-g03-verb-preposition-f4",
+      "senseIds": [
+        "rule:ch-g03-verb-preposition"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which part of this sentence is wrong? The little girl was afraid from the mountain path.",
+      "options": [
+        "little",
+        "was",
+        "from",
+        "mountain"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-g03-verb-preposition-5",
+      "version": 1,
+      "familyId": "ch-g03-verb-preposition-f5",
+      "senseIds": [
+        "rule:ch-g03-verb-preposition"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "The old guide is responsible of the group.",
+        "The old guide is responsible for the group.",
+        "The old guide is responsible about the group.",
+        "The old guide is responsible in the group."
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-g03-verb-preposition-6",
+      "version": 1,
+      "familyId": "ch-g03-verb-preposition-f6",
+      "senseIds": [
+        "rule:ch-g03-verb-preposition"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "We had to wait ___ the ferry for an hour.",
+      "options": [
+        "to",
+        "of",
+        "from",
+        "for"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "ch-g03-verb-preposition-7",
+      "version": 1,
+      "familyId": "ch-g03-verb-preposition-f7",
+      "senseIds": [
+        "rule:ch-g03-verb-preposition"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "My brother is very good ___ fixing watches.",
+      "options": [
+        "to",
+        "at",
+        "on",
+        "of"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    }
+  ],
+  "excluded_by_review": []
+}

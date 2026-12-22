@@ -1,0 +1,125 @@
+{
+  "title": "התאמה, מילות יחס וצירופים קבועים",
+  "rules": {
+    "ch-g03-subject-verb-agreement": {
+      "title": "התאמה בין הנושא לפועל",
+      "body": "הפועל מתאים לנושא האמיתי של המשפט ולא למילה שקרובה אליו. בגוף שלישי יחיד בהווה מוסיפים s, ואחרי each, every ו-everyone משתמשים בפועל ביחיד. כשיש אחרי הנושא ביטוי עם מילת יחס (of the valleys), הפועל עדיין מתאים לנושא הראשי (The map). הטעות הנפוצה היא להתאים את הפועל למילה האחרונה לפני הפועל."
+    },
+    "ch-g03-there-is-are": {
+      "title": "there is / there are",
+      "body": "אחרי there בוחרים is או are לפי שם העצם שבא אחריו: is לעצם ביחיד ו-are לרבים. בעבר משתמשים ב-was ו-were באותו אופן. הטעות הנפוצה היא לומר There is לפני רבים, או להשתמש ב-has במקום ב-is כמו ב'יש' בעברית."
+    },
+    "ch-g03-prepositions-time-place": {
+      "title": "in / on / at בזמן ובמקום",
+      "body": "בזמן משתמשים ב-at לשעה (at noon), ב-on ליום (on Monday) וב-in לחודש (in May). במקום משתמשים ב-in לתוך משהו (in the box), ב-on על משטח (on the wall) וב-at לנקודה מסוימת (at the bus stop). הטעות הנפוצה היא להשתמש באותה מילת יחס לכל המקרים, כמו 'ב' בעברית."
+    },
+    "ch-g03-verb-preposition": {
+      "title": "פועל או תואר עם מילת יחס קבועה",
+      "body": "יש פעלים ותארים שתמיד באים עם מילת יחס מסוימת: depend on, interested in, afraid of, responsible for, listen to, wait for, good at. את מילת היחס צריך ללמוד יחד עם המילה, כי אי אפשר לנחש אותה מהעברית. הטעות הנפוצה היא לתרגם מילה במילה, למשל afraid from או listen for."
+    }
+  },
+  "explanations": {
+    "ch-g03-subject-verb-agreement-3": [
+      "נכון: The guide הוא נושא ביחיד בגוף שלישי, ולכן הפועל מקבל s.",
+      "show בלי s מתאים ל-I, you, we ו-they ולא ל-the guide.",
+      "are מתאים לנושא ברבים, והנושא כאן יחיד.",
+      "have מתאים לנושא ברבים; עם נושא יחיד אומרים has."
+    ],
+    "ch-g03-subject-verb-agreement-4": [
+      "Everyone הוא נושא תקין; המילה הזאת מחייבת פועל ביחיד, אבל היא עצמה אינה הטעות.",
+      "הביטוי in the museum רק מוסיף מקום ואינו משנה את הנושא.",
+      "נכון: Everyone דורש פועל ביחיד, ולכן צריך was ולא were.",
+      "quiet הוא תואר תקין אחרי הפועל."
+    ],
+    "ch-g03-subject-verb-agreement-5": [
+      "הנושא windows ברבים ולכן צריך are ולא is.",
+      "הנושא window ביחיד; המילה stations שלפני הפועל אינה הנושא, ולכן are לא מתאים.",
+      "נכון: הנושא windows ברבים, ולכן הפועל are מתאים לו.",
+      "הנושא window ביחיד; הפועל צריך להיות is."
+    ],
+    "ch-g03-subject-verb-agreement-6": [
+      "נכון: Each דורש נושא ביחיד, ולכן הפועל מקבל s.",
+      "keep מתאים לנושא ברבים; אחרי each הפועל ביחיד.",
+      "are מתאים לנושא ברבים, ו-each clock הוא יחיד.",
+      "have מתאים לנושא ברבים; אחרי each clock נדרש has או פועל עם s."
+    ],
+    "ch-g03-there-is-are-3": [
+      "נכון: many tiny wheels הוא רבים, ולכן אומרים there are.",
+      "is מתאים לעצם ביחיד, והעצם כאן ברבים.",
+      "There has אינו מבנה תקין; את 'יש' מבטאים ב-there is או there are.",
+      "There have אינו מבנה תקין; את 'יש' מבטאים ב-there is או there are."
+    ],
+    "ch-g03-there-is-are-4": [
+      "נכון: four rooms הוא רבים, ולכן צריך There are.",
+      "four הוא מספר תקין לפני רבים.",
+      "in הוא מילת היחס הנכונה כאן.",
+      "small הוא תואר תקין לפני museum."
+    ],
+    "ch-g03-there-is-are-5": [
+      "There's הוא קיצור של There is ומתאים רק לעצם ביחיד; כאן two old bikes ברבים.",
+      "was מתאים לעצם ביחיד, והעצם כאן ברבים.",
+      "נכון: two old bikes ברבים, ולכן were.",
+      "an old bike ביחיד, ולכן were אינו מתאים."
+    ],
+    "ch-g03-there-is-are-6": [
+      "There has אינו מבנה תקין; את 'יש' מבטאים ב-there was או there were.",
+      "נכון: המשפט הקודם בעבר, ו-one old bench ביחיד, ולכן there was.",
+      "There have אינו מבנה תקין; את 'יש' מבטאים ב-there was או there were.",
+      "were מתאים לעצם ברבים, ו-one old bench הוא יחיד."
+    ],
+    "ch-g03-prepositions-time-place-3": [
+      "in מתאים לתוך חלל סגור, ולא לדבר שתלוי על קיר.",
+      "נכון: משהו שתלוי על משטח כמו קיר מקבל on.",
+      "at מתאים לנקודה מסוימת, לא למשטח של קיר.",
+      "to מציין כיוון, לא מקום של משהו שתלוי."
+    ],
+    "ch-g03-prepositions-time-place-4": [
+      "festival הוא שם עצם תקין והוא הנושא.",
+      "begins הוא הפועל המתאים לנושא.",
+      "נכון: לחודש משתמשים ב-in, ולכן צריך in May.",
+      "in the village הוא ביטוי מקום תקין."
+    ],
+    "ch-g03-prepositions-time-place-5": [
+      "אי אפשר להיות בתוך וו; המפתח תלוי על הוו, ולכן אומרים on the hook ולא in the hook.",
+      "שתי הטעויות: on the hall במקום in the hall, ו-at the hook במקום on the hook.",
+      "on the hook נכון, אבל אולם הוא מקום סגור שנמצאים בתוכו, ולכן אומרים in the hall ולא on the hall.",
+      "נכון: on the hook (תלוי על וו) ו-in the hall (בתוך החלל של האולם)."
+    ],
+    "ch-g03-prepositions-time-place-6": [
+      "in משמש לחודש או לשנה, ולא ליום בשבוע.",
+      "at משמש לשעה מדויקת, ולא ליום בשבוע.",
+      "to מציין כיוון ואינו מתאים לביטוי זמן כאן.",
+      "נכון: ליום בשבוע משתמשים ב-on, גם כשמוסיפים evening."
+    ],
+    "ch-g03-verb-preposition-3": [
+      "on אינו מתלווה ל-interested.",
+      "with אינו מתלווה ל-interested.",
+      "נכון: אומרים interested in.",
+      "for אינו מתלווה ל-interested."
+    ],
+    "ch-g03-verb-preposition-4": [
+      "little הוא תואר תקין לפני girl.",
+      "was מתאים לנושא ביחיד בעבר.",
+      "נכון: אומרים afraid of ולא afraid from.",
+      "mountain הוא שם עצם תקין שמתאר את השביל."
+    ],
+    "ch-g03-verb-preposition-5": [
+      "אומרים responsible for ולא responsible of.",
+      "נכון: responsible for היא הצורה התקנית.",
+      "about אינו מתלווה ל-responsible.",
+      "in אינו מתלווה ל-responsible."
+    ],
+    "ch-g03-verb-preposition-6": [
+      "אחרי wait לא אומרים to כשמחכים למשהו.",
+      "אחרי wait לא אומרים of; כשמחכים למשהו אומרים wait for.",
+      "from אינו מתאים אחרי wait במשמעות 'לחכות ל'.",
+      "נכון: wait for פירושו לחכות ל."
+    ],
+    "ch-g03-verb-preposition-7": [
+      "to אינו מתלווה ל-good כשמדברים על כישרון.",
+      "נכון: אומרים good at כדי לתאר במה מישהו מוכשר.",
+      "on אינו מתלווה ל-good כשמדברים על כישרון.",
+      "of אינו מתאים כאן; good at הוא הביטוי הקבוע."
+    ]
+  }
+}
