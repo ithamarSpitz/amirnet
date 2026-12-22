@@ -1,0 +1,398 @@
+{
+  "title": "מעבורת, רכבות ושלג: מילים למסע ביפן",
+  "glosses": {
+    "negotiation-n": "משא ומתן; שיחות רשמיות שמטרתן להגיע להסכמה",
+    "mechanism-n": "מנגנון; מערכת חלקים שפועלים יחד בתוך מכונה",
+    "mechanism-n-2": "מנגנון (שיטה); דרך או תהליך קבועים שבהם משהו נעשה או מוכרע",
+    "coat-n": "מעיל; בגד עליון חם עם שרוולים",
+    "democracy-n": "דמוקרטיה; שיטת שלטון שבה האזרחים מצביעים ובוחרים",
+    "pocket-n": "כיס; שקית קטנה התפורה לבגד",
+    "lucky-adj": "בר מזל; כזה שדברים טובים קורים לו במקרה",
+    "crash-v": "להתרסק; להיתקל בחוזקה במשהו בטעות",
+    "observation-n": "התבוננות; צפייה מדוקדקת במשהו",
+    "observation-n-2": "הערה; דבר שאומרים על משהו שהבחינו בו",
+    "meat-n": "בשר; מזון מבשרם של בעלי חיים",
+    "concentration-n": "ריכוז; היכולת להפנות את כל תשומת הלב לדבר אחד",
+    "concentration-n-2": "ריכוז (של חומר); כמות החומר שמעורבבת בנוזל או בתערובת",
+    "implication-n": "משמעות מרומזת; דבר שמובן בלי שנאמר ישירות",
+    "implication-n-2": "השלכה; תוצאה או השפעה צפויה של אירוע או החלטה",
+    "deserve-v": "להיות ראוי; לזכות במשהו בגלל מעשיך או תכונותיך",
+    "unusual-adj": "יוצא דופן; לא מה שקורה בדרך כלל",
+    "defend-v": "להגן; לשמור מפני התקפה",
+    "defend-v-2": "להגן על (טענה או רעיון); לטעון בעד משהו שאחרים מבקרים",
+    "classic-n": "קלאסיקה; יצירה שעדיין אוהבים אחרי שנים רבות",
+    "classic-adj-2": "קלאסי, טיפוסי; דוגמה מובהקת לסוג מסוים",
+    "king-n": "מלך; גבר ששולט במדינה",
+    "interaction-n": "אינטראקציה; תקשורת ופעילות הדדית בין אנשים",
+    "repair-v": "לתקן; לחזור ולהפעיל או להשלים דבר שמקולקל",
+    "collapse-v": "להתמוטט; ליפול פתאום",
+    "collapse-v-2": "לקרוס (תוכנית או עסק); להיכשל פתאום ולגמרי",
+    "borrow-v": "ללוות; לקחת דבר מאדם ולהבטיח להחזירו",
+    "fundamental-adj": "יסודי; בסיסי ובעל חשיבות עליונה",
+    "dish-n": "מנה; סוג מסוים של אוכל מבושל",
+    "abroad-adv": "בחו\"ל; במדינה אחרת או אל מדינה אחרת"
+  },
+  "rules": {},
+  "explanations": {
+    "jp-b02-negotiation-n-2": [
+      "“The innkeeper refused and the man left” — לא נכון: הקטע אומר שהצדדים לחצו ידיים, ולא שהאיש עזב.",
+      "“They agreed on a lower price” — נכון: אחרי המשא ומתן המחיר הורד והצדדים לחצו ידיים, כלומר הגיעו להסכמה.",
+      "“The innkeeper raised the price” — לא נכון: המחיר הורד ולא הועלה.",
+      "“They decided to share the room” — לא נכון: הקטע אינו מזכיר חלוקת חדר."
+    ],
+    "jp-b02-negotiation-n-3": [
+      "“They signed a contract without any discussion” — לא נכון: negotiation כולל דיון, ואילו כאן אין כלל דיון.",
+      "“They stopped speaking to each other” — לא נכון: משא ומתן פירושו דיבור, לא הפסקת שיחה.",
+      "“They talked in order to reach an agreement” — נכון: negotiation הוא משא ומתן, כלומר דיון שמטרתו להגיע להסכמה.",
+      "“They asked a judge to decide for them” — לא נכון: במשא ומתן הצדדים עצמם מגיעים להסכמה, בלי שופט."
+    ],
+    "jp-b02-mechanism-n-2": [
+      "“The name of the clockmaker” — לא נכון: הקטע אינו מזכיר את שם השען.",
+      "“The history of the temple” — לא נכון: הקטע אינו עוסק בהיסטוריה של המקדש.",
+      "“The parts that make the clock work” — נכון: mechanism הוא מנגנון, והבעלים הראה שרשרת, גלגלים וקפיץ שמניעים את השעון.",
+      "“The price of a new clock” — לא נכון: הקטע אינו מזכיר מחיר."
+    ],
+    "jp-b02-mechanism-n-3": [
+      "“Who built the gate long ago” — לא נכון: מי בנה את השער אינו קשור למנגנון.",
+      "“How the parts of the gate work together” — נכון: mechanism הוא מנגנון, כלומר אופן הפעולה המשותפת של חלקי השער.",
+      "“Why the gate is painted red” — לא נכון: צבע השער אינו המנגנון.",
+      "“When the gate opens to visitors” — לא נכון: שעות הפתיחה אינן המנגנון."
+    ],
+    "jp-b02-mechanism-n-2-2": [
+      "“A machine that heats the spring water” — לא נכון: הקטע אינו מזכיר מכונה או חימום של המים; המנגנון כאן הוא שיטה לחלוקת המים.",
+      "“A way of sharing the water fairly between the inns” — נכון: mechanism כאן הוא שיטה קבועה: כל פונדק מקבל את המים לאותו מספר שעות בכל יום, וכך החלוקה הוגנת.",
+      "“A rule that only one inn may use the spring” — לא נכון: הקטע אומר שחמישה פונדקים חולקים את המעיין, ולא שרק פונדק אחד משתמש בו.",
+      "“A court where innkeepers settle their arguments” — לא נכון: הקטע אינו מזכיר בית משפט; השיטה נועדה למנוע מריבות מלכתחילה."
+    ],
+    "jp-b02-mechanism-n-2-3": [
+      "“A machine that tests ferry engines” — לא נכון: a mechanism for workers to complain היא דרך להגיש תלונות, לא מכונה שבודקת מנועים.",
+      "“An official way for workers to make complaints” — נכון: mechanism כאן הוא מנגנון במובן של שיטה או תהליך קבועים, כלומר דרך רשמית שבה העובדים יכולים להתלונן.",
+      "“A list of ferries that are unsafe” — לא נכון: המשפט מדבר על דרך להתלונן, לא על רשימה של מעבורות.",
+      "“Higher pay for ferry workers” — לא נכון: המשפט אינו מדבר על שכר העובדים."
+    ],
+    "jp-b02-coat-n-2": [
+      "“To look smart in the mountain town” — לא נכון: הקטע אינו מדבר על הופעה אלגנטית.",
+      "“Because it was raining on the train” — לא נכון: הקטע אינו מזכיר גשם.",
+      "“Because the journal told the traveller to” — לא נכון: היומן אינו מוזכר כסיבה.",
+      "“To keep warm as the air got colder” — נכון: האוויר התקרר, והנוסע לבש מעיל כדי להתחמם."
+    ],
+    "jp-b02-coat-n-3": [
+      "“A warm outer garment” — נכון: coat הוא מעיל, בגד עליון חם.",
+      "“A pair of shoes” — לא נכון: נעליים אינן מעיל.",
+      "“A small umbrella” — לא נכון: מטרייה אינה בגד.",
+      "“A hot drink” — לא נכון: משקה חם אינו בגד."
+    ],
+    "jp-b02-democracy-n-2": [
+      "“All the adults voted on new rules” — נכון: כל המבוגרים התכנסו והצביעו על חוקים חדשים, וזו דמוקרטיה.",
+      "“One old king chose the rules” — לא נכון: הקטע לא מזכיר מלך.",
+      "“A council of priests wrote the rules” — לא נכון: הקטע לא מזכיר מועצת כוהנים.",
+      "“The traveller wrote the rules” — לא נכון: הנוסע אינו כותב את החוקים."
+    ],
+    "jp-b02-democracy-n-3": [
+      "“A system in which one family rules for ever” — לא נכון: שלטון משפחה אחת לנצח אינו דמוקרטיה.",
+      "“A system in which soldiers choose the leaders” — לא נכון: כשחיילים בוחרים את המנהיגים אין זו דמוקרטיה.",
+      "“A system in which there are no laws” — לא נכון: בדמוקרטיה יש חוקים.",
+      "“A system in which people vote to choose their government” — נכון: democracy היא שיטה שבה העם בוחר את השלטון בהצבעה."
+    ],
+    "jp-b02-pocket-n-2": [
+      "“In the bag” — לא נכון: הקטע אומר שהכרטיס לא היה בתיק.",
+      "“In a pocket of an old coat” — נכון: הכרטיס נמצא בכיס של מעיל ישן.",
+      "“On the platform floor” — לא נכון: הקטע אינו מזכיר רצפת רציף.",
+      "“With the guard” — לא נכון: השומר רק חייך."
+    ],
+    "jp-b02-pocket-n-3": [
+      "“Into a box on the table” — לא נכון: קופסה על השולחן אינה כיס.",
+      "“Into the river” — לא נכון: הנהר אינו כיס.",
+      "“Into a small bag sewn into clothing” — נכון: pocket הוא כיס, שקית קטנה התפורה לבגד.",
+      "“Into a drawer in a shop” — לא נכון: מגירה בחנות אינה כיס."
+    ],
+    "jp-b02-lucky-adj-2": [
+      "“The owner gave the trip for free” — לא נכון: הקטע אינו אומר שההפלגה בחינם.",
+      "“The storm had already passed” — לא נכון: הסערה עוד לא הגיעה.",
+      "“The traveller found the last boat before the storm” — נכון: הנוסע הגיע בדיוק לסירה האחרונה לפני הסערה, וזה מזל.",
+      "“The harbour was full of boats” — לא נכון: הנמל היה כמעט ריק."
+    ],
+    "jp-b02-lucky-adj-3": [
+      "“The ticket was earned by hard work” — לא נכון: זכייה בהגרלה אינה פרי עבודה קשה.",
+      "“Good fortune had come by chance” — נכון: lucky פירושו בר מזל, משהו טוב שקרה במקרה.",
+      "“The traveller was sad to lose” — לא נכון: הנוסע זכה ולא הפסיד.",
+      "“The traveller had paid for the ticket” — לא נכון: הכרטיס היה חינם."
+    ],
+    "jp-b02-crash-v-2": [
+      "“It stopped to let people cross” — לא נכון: הקטע אינו מזכיר עצירה להולכי רגל.",
+      "“It drove slowly past the fence” — לא נכון: האוטובוס פגע בגדר ולא עבר לידה.",
+      "“It turned back to the village” — לא נכון: הקטע אינו אומר שחזר לכפר.",
+      "“It slid and hit a fence” — נכון: האוטובוס החליק על הקרח והתנגש בגדר."
+    ],
+    "jp-b02-crash-v-3": [
+      "“It hit the tree hard” — נכון: crashed into פירושו התנגש בחוזקה.",
+      "“It stopped beside the tree” — לא נכון: עצירה ליד העץ אינה התנגשות.",
+      "“It drove around the tree” — לא נכון: נסיעה סביב העץ פירושה שלא פגע בו.",
+      "“It was parked under the tree” — לא נכון: חנייה אינה התנגשות."
+    ],
+    "jp-b02-observation-n-2": [
+      "“By watching the pond closely each morning” — נכון: observation היא התבוננות, והגנן ישב כל בוקר ליד הבריכה.",
+      "“By reading an old book” — לא נכון: הקטע אינו מזכיר ספר.",
+      "“By asking the temple monks” — לא נכון: הקטע אינו מזכיר נזירים.",
+      "“By counting songs at night” — לא נכון: הגנן ישב בבקרים, לא בלילה."
+    ],
+    "jp-b02-observation-n-3": [
+      "“Argued about the stars with others” — לא נכון: ויכוח אינו התבוננות.",
+      "“Told a long story about the stars” — לא נכון: סיפור אינו התבוננות.",
+      "“Waited for the stars to disappear” — לא נכון: המתנה להיעלמות הכוכבים אינה התבוננות בהם.",
+      "“Looked at the stars carefully” — נכון: observation היא התבוננות קפדנית."
+    ],
+    "jp-b02-observation-n-2-2": [
+      "“A question the fisherman asked about the traveller's trip” — לא נכון: הדייג לא שאל שאלה; הוא אמר משהו על השחפים ועל הגשם.",
+      "“A long story about the fisherman's life at sea” — לא נכון: הדייג אמר שני משפטים קצרים ולא סיפר סיפור ארוך על חייו.",
+      "“The fisherman's remark about the gulls and the rain” — נכון: observation כאן היא הערה על דבר שהבחינו בו: הדייג אמר שהשחפים עפים נמוך ושיירד גשם, והנוסע חשב שזו הערה מוזרה.",
+      "“A notice about the weather on the ferry wall” — לא נכון: הקטע אינו מזכיר שלט על קיר המעבורת."
+    ],
+    "jp-b02-observation-n-2-3": [
+      "“Counted every visitor at the gate” — לא נכון: make an observation פירושו להעיר הערה, לא לספור אנשים.",
+      "“Asked the visitors to leave early” — לא נכון: המשפט אינו אומר שהמדריך ביקש מהמבקרים ללכת.",
+      "“Refused to talk about the visitors” — לא נכון: המדריך דיבר על המבקרים ולא סירב לדבר עליהם.",
+      "“Made a comment about something the guide had noticed” — נכון: observation כאן היא הערה, כלומר המדריך אמר משהו על כך שמספר המבקרים גדל."
+    ],
+    "jp-b02-meat-n-2": [
+      "“Rice” — לא נכון: אורז הוגש.",
+      "“Beef or pork” — נכון: meat הוא בשר, ולכן בקר או חזיר לא הוגשו.",
+      "“Vegetables” — לא נכון: ירקות הוגשו.",
+      "“Egg soup” — לא נכון: מרק ביצים הוגש."
+    ],
+    "jp-b02-meat-n-3": [
+      "“Boiled rice” — לא נכון: אורז מבושל אינו בשר.",
+      "“Fresh fruit” — לא נכון: פירות טריים אינם בשר.",
+      "“Roast chicken” — נכון: עוף צלוי הוא בשר.",
+      "“Vegetable soup” — לא נכון: מרק ירקות אינו בשר."
+    ],
+    "jp-b02-concentration-n-2": [
+      "“To get closer to the children” — לא נכון: הילדים הפריעו, ולא נאמר שהנוסע רצה להתקרב אליהם.",
+      "“To find more sun” — לא נכון: השמש אינה מוזכרת.",
+      "“To work without the noise” — נכון: הרעש הפריע לריכוז, ולכן הנוסע עבר לספסל שבו הרעש שכך.",
+      "“To read the journal aloud” — לא נכון: הקריאה בקול אינה מוזכרת."
+    ],
+    "jp-b02-concentration-n-3": [
+      "“The student finished the work early” — לא נכון: טעויות רבות אינן סימן לסיום מוקדם.",
+      "“The student could no longer keep attention on the work” — נכון: lost concentration פירושו איבד ריכוז.",
+      "“The student asked for more homework” — לא נכון: אין רמז לבקשת שיעורי בית.",
+      "“The student began to enjoy the work more” — לא נכון: טעויות אינן סימן להנאה."
+    ],
+    "jp-b02-concentration-n-2-2": [
+      "“It had a lot of minerals in it” — נכון: השלט אומר שבמים יש ריכוז גבוה של מינרלים, כלומר הרבה מינרלים.",
+      "“It had been brought from the sea” — לא נכון: הקטע אינו אומר שהמים הובאו מהים.",
+      "“It was changed every hour” — לא נכון: הקטע אינו אומר שמחליפים את המים כל שעה.",
+      "“It was too deep for children” — לא נכון: הקטע אינו אומר שהאמבט עמוק מדי לילדים."
+    ],
+    "jp-b02-concentration-n-2-3": [
+      "“The tea is very sweet” — לא נכון: ריכוז נמוך של סוכר פירושו שיש מעט סוכר, ולכן התה אינו מתוק מאוד.",
+      "“There is very little sugar in the tea” — נכון: ריכוז נמוך של סוכר פירושו שיש בתה מעט סוכר.",
+      "“The sugar is added at the table” — לא נכון: התווית מדברת על כמות הסוכר בתה ולא על מועד הוספתו.",
+      "“The tea comes from a sugar farm” — לא נכון: התווית אינה מדברת על מקור הסוכר."
+    ],
+    "jp-b02-implication-n-2": [
+      "“The pass was closed” — לא נכון: הקטע אינו אומר שהמעבר סגור.",
+      "“The train was unsafe” — לא נכון: הנוסע בחר ברכבת, ולא נאמר שהיא מסוכנת.",
+      "“Weak people were not allowed in the village” — לא נכון: הקטע אינו מדבר על איסור כניסה לכפר.",
+      "“The walk was probably too hard” — נכון: implication היא משמעות מרומזת, והנוסע הבין שההליכה כנראה קשה מדי."
+    ],
+    "jp-b02-implication-n-3": [
+      "“That the traveller had missed breakfast” — נכון: ההערה רומזת שהנוסע איחר לארוחת הבוקר.",
+      "“That breakfast would be served again at ten” — לא נכון: הדבר אינו מרומז; הארוחה הסתיימה.",
+      "“That the clerk had eaten alone” — לא נכון: אכילה לבד אינה מרומזת.",
+      "“That the hotel was closing” — לא נכון: סגירת המלון אינה מרומזת."
+    ],
+    "jp-b02-implication-n-2-2": [
+      "“Their vegetables would reach the market less often” — נכון: ההשלכה של לוח הזמנים החדש היא שהירקות יגיעו לשוק רק פעמיים בשבוע, כלומר בתדירות נמוכה יותר.",
+      "“They would have to move to the port” — לא נכון: הקטע אינו אומר שהחקלאים יעברו לנמל.",
+      "“They could cross the sea more often” — לא נכון: יש פחות סירות, ולכן חוצים את הים פחות ולא יותר.",
+      "“They would pay less for ferry tickets” — לא נכון: הקטע אינו מדבר על מחירי הכרטיסים."
+    ],
+    "jp-b02-implication-n-2-3": [
+      "“Those travellers wrote the rule themselves” — לא נכון: implications אינה מתארת מי כתב את הכלל.",
+      "“The rule is printed in very small letters” — לא נכון: implications אינה מתארת את גודל האותיות בכלל.",
+      "“The rule will probably have serious effects on those travellers” — נכון: implications כאן הן השלכות, כלומר השפעות צפויות על הנוסעים.",
+      "“Those travellers have never seen the rule” — לא נכון: implications אינה אומרת שהנוסעים לא ראו את הכלל."
+    ],
+    "jp-b02-deserve-v-2": [
+      "“The runner had earned an even bigger reward” — נכון: deserve far more פירושו ראוי להרבה יותר, כלומר מגיע פרס גדול יותר.",
+      "“The runner had been given too much” — לא נכון: ראש הכפר אמר שמגיע יותר, לא פחות.",
+      "“The runner should stop working” — לא נכון: אין רמז שעל הרץ להפסיק.",
+      "“The festival had cost too much” — לא נכון: עלות החגיגה אינה מוזכרת."
+    ],
+    "jp-b02-deserve-v-3": [
+      "“They are certain to win” — לא נכון: deserve אינו אומר שהניצחון בטוח.",
+      "“They are afraid to win” — לא נכון: זה אינו קשור לפחד.",
+      "“They have already won” — לא נכון: הניצחון עוד לא קרה.",
+      "“They have earned the right to win” — נכון: deserve פירושו מגיע להם, הם ראויים."
+    ],
+    "jp-b02-unusual-adj-2": [
+      "“The shops sold socks” — לא נכון: החנויות מכרו גרביים \"כתמיד\", ולכן זה לא חריג.",
+      "“The snow came a month earlier than normal” — נכון: unusual פירושו יוצא דופן, והשלג ירד חודש מוקדם מהרגיל.",
+      "“The village was in the mountains” — לא נכון: הכפר תמיד היה בהרים.",
+      "“The traveller arrived in autumn” — לא נכון: הגעה בסתיו אינה חריגה."
+    ],
+    "jp-b02-unusual-adj-3": [
+      "“One that people see every day” — לא נכון: מראה יומיומי אינו חריג.",
+      "“One that only a guide can show” — לא נכון: הקטע אינו אומר שרק מדריך יכול להראות אותו.",
+      "“One that is rarely seen” — נכון: unusual פירושו נדיר, לא רגיל.",
+      "“One that nobody believes” — לא נכון: הנוסע ראה אותו בעצמו."
+    ],
+    "jp-b02-defend-v-2": [
+      "“They opened the gates” — לא נכון: הקטע אינו אומר שפתחו את השערים.",
+      "“They left for the mountains” — לא נכון: הם נשארו על החומות.",
+      "“They protected the town from attack” — נכון: defended פירושו הגנו, כלומר שמרו על העיר מפני תקיפה.",
+      "“They sold food to the enemies” — לא נכון: הקטע אינו מזכיר מכירת מזון."
+    ],
+    "jp-b02-defend-v-3": [
+      "“Scores as many goals as possible” — לא נכון: הבקעה היא תפקיד התוקפים.",
+      "“Stops the other team from scoring” — נכון: defend פירושו להגן, כלומר למנוע מהיריבה להבקיע.",
+      "“Chooses the players” — לא נכון: בחירת השחקנים אינה תפקיד השוער.",
+      "“Decides when the match ends” — לא נכון: סיום המשחק מוכרע על ידי השופט."
+    ],
+    "jp-b02-defend-v-2-2": [
+      "“By agreeing that it was useless” — לא נכון: האורח אמר שהספר חסר תועלת, והנוסע טען את ההפך.",
+      "“By giving reasons why it was still useful” — נכון: defended כאן פירושו טען בעד היומן: הנוסע הסביר שהמפות שבו הובילו לשלושה מקדשים שאינם בשום מדריך.",
+      "“By buying a newer guidebook” — לא נכון: הקטע מזכיר מדריכים רק כדי לומר שהמקדשים אינם בהם; הנוסע לא קנה מדריך.",
+      "“By asking the guest to leave the table” — לא נכון: הקטע אינו אומר שהנוסע ביקש מהאורח לעזוב."
+    ],
+    "jp-b02-defend-v-2-3": [
+      "“She changed her theory to please the critics” — לא נכון: defended her theory פירושו שהיא עמדה מאחורי התאוריה ולא שינתה אותה.",
+      "“She stopped talking about her theory” — לא נכון: היא המשיכה לדבר על התאוריה ולטעון בעדה.",
+      "“She argued that her theory was right” — נכון: defend כאן פירושו לטעון בעד רעיון שמבקרים אותו, כלומר היא טענה שהתאוריה שלה נכונה.",
+      "“She said that the critics were right” — לא נכון: מי שמגן על התאוריה שלו אינו מסכים עם המבקרים."
+    ],
+    "jp-b02-classic-n-2": [
+      "“It was new and cheap” — לא נכון: הספר ישן, לא חדש.",
+      "“It was written by the owner” — לא נכון: הקטע אינו אומר שהבעלים כתב אותו.",
+      "“It was hard to find in other shops” — לא נכון: הקטע אינו מדבר על חנויות אחרות.",
+      "“It has been loved for a very long time” — נכון: classic היא יצירה שאוהבים שנים רבות, והבעלים אמר שקוראים אותה כבר 300 שנה."
+    ],
+    "jp-b02-classic-n-3": [
+      "“Something still admired after many years” — נכון: classic היא יצירה שממשיכים להעריך אחרי שנים רבות.",
+      "“Something very new and expensive” — לא נכון: חדש ויקר אינו קלאסיקה.",
+      "“Something old that nobody likes” — לא נכון: הקהל עדיין אוהב את הסרט.",
+      "“Something many people have not seen” — לא נכון: הסרט אהוב על קהל חדש."
+    ],
+    "jp-b02-classic-adj-2-2": [
+      "“Because it was a very old mistake from long ago” — לא נכון: classic כאן אינו אומר ישן; בעל החנות מסביר שכמעט כל מבקר עושה את הטעות.",
+      "“Because it was a dangerous mistake” — לא נכון: הקטע אינו אומר שהטעות מסוכנת; בעל החנות צחק בחביבות.",
+      "“Because only the traveller had ever made it” — לא נכון: בעל החנות אמר שכמעט כל מבקר עושה את הטעות, לא רק הנוסע.",
+      "“Because it is a very typical mistake for visitors” — נכון: classic כאן פירושו טיפוסי: כמעט כל מבקר יוצא מהיציאה הלא נכונה ביום הראשון."
+    ],
+    "jp-b02-classic-adj-2-3": [
+      "“It is the newest gate in the city” — לא נכון: classic example אינו אומר שהשער חדש.",
+      "“It is a typical, very clear example of that design” — נכון: classic example פירושו דוגמה קלאסית, כלומר דוגמה טיפוסית ומובהקת לעיצוב של מקדשים.",
+      "“It is unlike any other temple gate” — לא נכון: דוגמה קלאסית מראה איך נראים שערים כאלה בדרך כלל, ולא שער שונה מכל השאר.",
+      "“It was copied from a gate abroad” — לא נכון: המשפט אינו אומר דבר על העתקה מחו\"ל."
+    ],
+    "jp-b02-king-n-2": [
+      "“A ruler who once visited the island” — נכון: king הוא מלך; היומן מספר על מלך שביקר באי, והמושב מיוחס לו.",
+      "“A fisherman's” — לא נכון: הדייגים רק הביאו לו אוכל.",
+      "“A guard's” — לא נכון: הקטע אינו מזכיר שומר.",
+      "“The traveller's” — לא נכון: הנוסע רק מצא את המושב."
+    ],
+    "jp-b02-king-n-3": [
+      "“A servant in a small town” — לא נכון: משרת בעיירה אינו שולט במדינה.",
+      "“A farmer's child” — לא נכון: ילד של איכר אינו שליט.",
+      "“A teacher in a school” — לא נכון: מורה אינו שולט במדינה.",
+      "“A man who ruled the country” — נכון: king הוא מלך, שליט המדינה."
+    ],
+    "jp-b02-interaction-n-2": [
+      "“Reading alone in the room” — לא נכון: הקטע אומר שהשיחה לימדה את הנוסע יותר מכל ספר, ואינו מזכיר קריאה בחדר.",
+      "“Talking with the other guests” — נכון: interaction היא שיחה והתנסות משותפת, והנוסע למד משיחה עם האורחים.",
+      "“Walking in the rice terraces” — לא נכון: הקטע אינו מזכיר טיול בטרסות.",
+      "“Studying a map” — לא נכון: הקטע אינו מזכיר מפה."
+    ],
+    "jp-b02-interaction-n-3": [
+      "“Children learn best when they work alone” — לא נכון: עבודה לבד אינה אינטראקציה.",
+      "“Children learn more from books than from friends” — לא נכון: ספרים אינם אינטראקציה בין ילדים.",
+      "“Children learn by talking and working together” — נכון: interaction היא פעילות ותקשורת הדדית בין ילדים.",
+      "“Children learn when they sit quietly” — לא נכון: ישיבה בשקט אינה אינטראקציה."
+    ],
+    "jp-b02-repair-v-2": [
+      "“They painted it red” — לא נכון: הקטע אינו מזכיר צבע.",
+      "“They took it down” — לא נכון: הם תיקנו את הגג ולא פירקו אותו.",
+      "“They fixed it” — נכון: repaired פירושו תיקנו, והצריף נשאר יבש.",
+      "“They bought a new hut” — לא נכון: הם תיקנו את הגג של הצריף הקיים; הקטע אינו מדבר על צריף חדש."
+    ],
+    "jp-b02-repair-v-3": [
+      "“Sold it for a higher price” — לא נכון: מכירה אינה תיקון.",
+      "“Made it work again” — נכון: repaired פירושו תוקן, כלומר חזר לעבוד.",
+      "“Changed its colour” — לא נכון: שינוי צבע אינו תיקון.",
+      "“Kept it as a gift” — לא נכון: החזקה כמתנה אינה תיקון."
+    ],
+    "jp-b02-collapse-v-2": [
+      "“It stayed up under the snow” — לא נכון: הגג לא נשאר במקומו.",
+      "“It was taken down by villagers” — לא נכון: הכפריים רק מצאו אותו קרוס.",
+      "“It was blown away by wind” — לא נכון: הקטע אינו מזכיר רוח.",
+      "“It fell down because of the snow” — נכון: collapsed פירושו קרס, והגג קרס תחת משקל השלג."
+    ],
+    "jp-b02-collapse-v-3": [
+      "“It fell down” — נכון: collapsed פירושו קרס.",
+      "“It became wider” — לא נכון: התרחבות אינה קריסה.",
+      "“It stayed standing but was closed” — לא נכון: collapsed פירושו שלא נשאר עומד.",
+      "“It was moved upriver” — לא נכון: הזזת הגשר אינה קריסה."
+    ],
+    "jp-b02-collapse-v-2-2": [
+      "“It bought more boats” — לא נכון: הקטע אומר שהסירות של החברה נמכרו, לא שנקנו סירות נוספות.",
+      "“It failed and stopped running” — נכון: collapsed כאן פירושו קרסה, כלומר נכשלה פתאום: תוך חודש החברה נסגרה והסירות נמכרו.",
+      "“It moved to the big port” — לא נכון: הקטע אינו אומר שהחברה עברה לנמל; היום תושבי האיים נוסעים במעבורת הגדולה.",
+      "“It raised its prices and did well” — לא נכון: החברה לא הצליחה; היא קרסה תוך חודש."
+    ],
+    "jp-b02-collapse-v-2-3": [
+      "“It grew quickly” — לא נכון: collapsed הוא ההפך מצמיחה.",
+      "“It slowly got better” — לא נכון: collapsed פירושו נפילה פתאומית, לא שיפור.",
+      "“It failed suddenly and badly” — נכון: collapsed כאן פירושו קרסה, כלומר הכלכלה נכשלה פתאום ובאופן קשה.",
+      "“It stayed exactly the same” — לא נכון: collapsed מתאר שינוי חד, לא מצב שנשאר כמו שהיה."
+    ],
+    "jp-b02-borrow-v-2": [
+      "“Used it for a day and gave it back” — נכון: borrow פירושו ללוות, ולכן הנוסע השתמש במטרייה והחזיר אותה.",
+      "“Bought it and kept it” — לא נכון: הנוסע לא קנה אותה.",
+      "“Lent it to the shopkeeper” — לא נכון: הנוסע לווה מבעל החנות, לא השאיל לו.",
+      "“Gave it to the temple” — לא נכון: הקטע אינו אומר שנתן אותה למקדש."
+    ],
+    "jp-b02-borrow-v-3": [
+      "“To keep the pen for ever” — לא נכון: ללוות אינו לשמור לנצח.",
+      "“To give you a pen” — לא נכון: נותן העט הוא המלווה, לא הלווה.",
+      "“To buy a new pen from you” — לא נכון: קנייה אינה ללוות.",
+      "“To use the pen for a short time” — נכון: borrow פירושו ללוות, להשתמש ולהחזיר."
+    ],
+    "jp-b02-fundamental-adj-2": [
+      "“It was the hardest to follow” — לא נכון: הקטע אינו אומר שהוא קשה.",
+      "“It was the most basic and important rule” — נכון: fundamental פירושו יסודי, והכלל הראשון הוא החשוב ביותר.",
+      "“It was about food and clothes” — לא נכון: זה נוגע לשני הכללים האחרים.",
+      "“It was added last” — לא נכון: הוא הראשון ולא האחרון."
+    ],
+    "jp-b02-fundamental-adj-3": [
+      "“One that is easy to break” — לא נכון: fundamental אינו מתאר כלל שקל להפר, אלא כלל בסיסי וחשוב.",
+      "“One that applies only to guides” — לא נכון: fundamental אינו אומר למי הכלל מיועד, אלא עד כמה הוא בסיסי וחשוב.",
+      "“A basic and very important one” — נכון: fundamental פירושו יסודי, בסיסי וחשוב מאוד.",
+      "“A new one for next year” — לא נכון: fundamental אינו מתאר כלל חדש, אלא כלל בסיסי וחשוב."
+    ],
+    "jp-b02-dish-n-2": [
+      "“Fish and rice” — לא נכון: דג ואורז אינם מוזכרים.",
+      "“Noodles with egg” — לא נכון: אטריות עם ביצה אינן מוזכרות.",
+      "“Crab soup with ginger” — נכון: dish היא מנה, והמנה המפורסמת היא מרק סרטנים עם ג'ינג'ר.",
+      "“Fried vegetables” — לא נכון: ירקות מטוגנים אינם מוזכרים."
+    ],
+    "jp-b02-dish-n-3": [
+      "“A kind of cooking pot” — לא נכון: סיר בישול אינו מנה.",
+      "“A special kind of cooked food” — נכון: dish היא מנה, סוג של אוכל מבושל.",
+      "“A special restaurant” — לא נכון: מסעדה אינה מנה.",
+      "“A cooking school” — לא נכון: בית ספר לבישול אינו מנה."
+    ],
+    "jp-b02-abroad-adv-2": [
+      "“In a far part of England” — לא נכון: הקטע אומר שהיא לא הייתה באנגליה.",
+      "“In a village near her home” — לא נכון: היא הייתה רחוקה מביתה.",
+      "“On a ship at sea” — לא נכון: הקטע אינו מזכיר ספינה.",
+      "“In another country, Japan” — נכון: abroad פירושו בחו\"ל, וסבתא עבדה ביפן, רחוק מביתה באנגליה."
+    ],
+    "jp-b02-abroad-adv-3": [
+      "“To other countries” — נכון: abroad פירושו לחו\"ל, למדינות אחרות.",
+      "“To other shops on the same street” — לא נכון: חנויות באותו רחוב אינן בחו\"ל.",
+      "“To the next town” — לא נכון: העיירה הסמוכה אינה חו\"ל.",
+      "“To the company's own factory” — לא נכון: המפעל של החברה אינו בחו\"ל."
+    ]
+  }
+}
