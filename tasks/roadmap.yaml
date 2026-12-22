@@ -677,3 +677,18 @@ sprints:
         file: tasks/sprint-16-content-japan/07-story-japan.md
         stage: 2
         depends_on: [S16-T1, S16-T2, S16-T3, S16-T4, S16-T5, S16-T6]
+  sprint-17-grammar-italy:
+    name: Grammar rules for Italy, spec stage 6 (clauses and conditionals, DEC-35)
+    tasks:
+      S17-T1:
+        file: tasks/sprint-17-grammar-italy/01-unit-it-g01.md
+        stage: 1
+        depends_on: []
+      S17-T2:
+        file: tasks/sprint-17-grammar-italy/02-unit-it-g02.md
+        stage: 1
+        depends_on: []
+      S17-T3:
+        file: tasks/sprint-17-grammar-italy/03-unit-it-g03.md
+        stage: 1
+        depends_on: []
