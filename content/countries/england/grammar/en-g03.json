@@ -1,0 +1,495 @@
+{
+  "unitId": "en-g03",
+  "countryId": "england",
+  "version": 1,
+  "review_status": "pending_cross_provider",
+  "stage": 5,
+  "rules": [
+    {
+      "id": "en-g03-comparatives",
+      "examples": [
+        "The harbour path is shorter than the road.",
+        "The old station is the most beautiful building in the town."
+      ]
+    },
+    {
+      "id": "en-g03-as-as",
+      "examples": [
+        "The boat was as quick as the train.",
+        "The footpath was not as wide as the market road."
+      ]
+    },
+    {
+      "id": "en-g03-negation",
+      "examples": [
+        "The harbour clerk does not check any tickets after dark.",
+        "The harbour clerks do not check any tickets after dark."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en-g03-comparatives-1",
+      "version": 1,
+      "familyId": "en-g03-comparatives-f1",
+      "senseIds": [
+        "rule:en-g03-comparatives"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "From the final hill, the station looked ___ away than it had from the bridge. (far)",
+      "acceptedAnswers": [
+        "farther",
+        "further"
+      ]
+    },
+    {
+      "id": "en-g03-comparatives-2",
+      "version": 1,
+      "familyId": "en-g03-comparatives-f2",
+      "senseIds": [
+        "rule:en-g03-comparatives"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The harbour clerk's map was ___ than the one we found at the inn. (good)",
+      "acceptedAnswers": [
+        "better"
+      ]
+    },
+    {
+      "id": "en-g03-comparatives-3",
+      "version": 1,
+      "familyId": "en-g03-comparatives-f3",
+      "senseIds": [
+        "rule:en-g03-comparatives"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Of all the loaves at the harbour market, this one is the ___.",
+      "options": [
+        "freshest",
+        "more fresh",
+        "fresher",
+        "most fresh"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-g03-comparatives-4",
+      "version": 1,
+      "familyId": "en-g03-comparatives-f4",
+      "senseIds": [
+        "rule:en-g03-comparatives"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The journal calls York the ___ town on this part of the journey.",
+      "options": [
+        "more beautiful",
+        "beautifullest",
+        "most beautiful",
+        "beautiful"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-g03-comparatives-5",
+      "version": 1,
+      "familyId": "en-g03-comparatives-f5",
+      "senseIds": [
+        "rule:en-g03-comparatives"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The rain grew ___ as the train left the coast.",
+      "options": [
+        "more bad",
+        "worst",
+        "badder",
+        "worse"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "en-g03-comparatives-6",
+      "version": 1,
+      "familyId": "en-g03-comparatives-f6",
+      "senseIds": [
+        "rule:en-g03-comparatives"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "At dawn we compared two views from the hill. The harbour was ___ than the market square below.",
+      "prompt": "Which option completes the passage?",
+      "options": [
+        "beautifuler",
+        "most beautiful",
+        "more beautiful",
+        "beautifullest"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 0,
+        "end": 94
+      }
+    },
+    {
+      "id": "en-g03-as-as-1",
+      "version": 1,
+      "familyId": "en-g03-as-as-f1",
+      "senseIds": [
+        "rule:en-g03-as-as"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The small boat was as quick ___ the train. (starts with \"a\")",
+      "acceptedAnswers": [
+        "as"
+      ]
+    },
+    {
+      "id": "en-g03-as-as-2",
+      "version": 1,
+      "familyId": "en-g03-as-as-f2",
+      "senseIds": [
+        "rule:en-g03-as-as"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The hill path was far steeper ___ the road by the river. (starts with \"t\")",
+      "acceptedAnswers": [
+        "than"
+      ]
+    },
+    {
+      "id": "en-g03-as-as-3",
+      "version": 1,
+      "familyId": "en-g03-as-as-f3",
+      "senseIds": [
+        "rule:en-g03-as-as"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The inn was not as expensive ___ the hotel near the castle.",
+      "options": [
+        "than",
+        "from",
+        "as",
+        "like"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-g03-as-as-4",
+      "version": 1,
+      "familyId": "en-g03-as-as-f4",
+      "senseIds": [
+        "rule:en-g03-as-as"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Beyond the harbour wall, the sea was ___ rougher than the quiet water inside.",
+      "options": [
+        "most",
+        "as",
+        "more",
+        "much"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "en-g03-as-as-5",
+      "version": 1,
+      "familyId": "en-g03-as-as-f5",
+      "senseIds": [
+        "rule:en-g03-as-as"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The young clerk was ___ busy as the older clerk at the market desk.",
+      "options": [
+        "than",
+        "more",
+        "as",
+        "most"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-g03-as-as-6",
+      "version": 1,
+      "familyId": "en-g03-as-as-f6",
+      "senseIds": [
+        "rule:en-g03-as-as"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The journal measured both journeys from the market square. The walk to the lighthouse was ___ longer than the walk to the station.",
+      "prompt": "Which option completes the passage?",
+      "options": [
+        "many",
+        "a lot",
+        "very",
+        "most"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 0,
+        "end": 130
+      }
+    },
+    {
+      "id": "en-g03-negation-1",
+      "version": 1,
+      "familyId": "en-g03-negation-f1",
+      "senseIds": [
+        "rule:en-g03-negation"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "On Sundays, the clerk ___ the office because it is closed. (open)",
+      "acceptedAnswers": [
+        "does not open",
+        "doesn't open"
+      ]
+    },
+    {
+      "id": "en-g03-negation-2",
+      "version": 1,
+      "familyId": "en-g03-negation-f2",
+      "senseIds": [
+        "rule:en-g03-negation"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "We searched every stall, but we ___ any bread. (find)",
+      "acceptedAnswers": [
+        "did not find",
+        "didn't find"
+      ]
+    },
+    {
+      "id": "en-g03-negation-3",
+      "version": 1,
+      "familyId": "en-g03-negation-f3",
+      "senseIds": [
+        "rule:en-g03-negation"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The sailors ___ the old map because its ink is unclear.",
+      "options": [
+        "does not trust",
+        "do not trusts",
+        "not trust",
+        "do not trust"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "en-g03-negation-4",
+      "version": 1,
+      "familyId": "en-g03-negation-f4",
+      "senseIds": [
+        "rule:en-g03-negation"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "There was ___ mail for the village on the morning boat.",
+      "options": [
+        "not",
+        "any",
+        "no",
+        "never"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-g03-negation-5",
+      "version": 1,
+      "familyId": "en-g03-negation-f5",
+      "senseIds": [
+        "rule:en-g03-negation"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The market was ___ open when our late train arrived.",
+      "options": [
+        "no",
+        "did not",
+        "not",
+        "does not"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-g03-negation-6",
+      "version": 1,
+      "familyId": "en-g03-negation-f6",
+      "senseIds": [
+        "rule:en-g03-negation"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "I asked the clerk about the empty platform after dark. He said the night train ___ at this quiet station.",
+      "prompt": "Which option completes the passage?",
+      "options": [
+        "does not never stop",
+        "no ever stops",
+        "does not ever stop",
+        "not stops ever"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 0,
+        "end": 105
+      }
+    }
+  ],
+  "excluded_by_review": []
+}
