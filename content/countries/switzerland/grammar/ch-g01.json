@@ -1,0 +1,652 @@
+{
+  "unitId": "ch-g01",
+  "countryId": "switzerland",
+  "version": 1,
+  "review_status": "pending_cross_provider",
+  "stage": 1,
+  "rules": [
+    {
+      "id": "ch-g01-word-order",
+      "examples": [
+        "We reached the station at noon.",
+        "At noon we reached the station."
+      ]
+    },
+    {
+      "id": "ch-g01-adverb-position",
+      "examples": [
+        "The watchmaker cleaned the old clock carefully.",
+        "The path to the lake is always quiet in the morning."
+      ]
+    },
+    {
+      "id": "ch-g01-adjective-adverb",
+      "examples": [
+        "The village by the lake looks peaceful.",
+        "The train moved slowly through the valley."
+      ]
+    },
+    {
+      "id": "ch-g01-questions",
+      "examples": [
+        "Where did you buy the map?",
+        "Is the museum open on Sunday?"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ch-g01-word-order-1",
+      "version": 1,
+      "familyId": "ch-g01-word-order-f1",
+      "senseIds": [
+        "rule:ch-g01-word-order"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The young traveller sent ___. (yesterday / a postcard)",
+      "acceptedAnswers": [
+        "a postcard yesterday"
+      ]
+    },
+    {
+      "id": "ch-g01-word-order-2",
+      "version": 1,
+      "familyId": "ch-g01-word-order-f2",
+      "senseIds": [
+        "rule:ch-g01-word-order"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "My brother bought a ticket ___. (today / in Bern)",
+      "acceptedAnswers": [
+        "in Bern today"
+      ]
+    },
+    {
+      "id": "ch-g01-word-order-3",
+      "version": 1,
+      "familyId": "ch-g01-word-order-f3",
+      "senseIds": [
+        "rule:ch-g01-word-order"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "The old man sold in the market bread on Saturday.",
+        "The old man sold bread in the market on Saturday.",
+        "The old man sold bread on Saturday in the market.",
+        "The old man sold on Saturday bread in the market."
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-g01-word-order-4",
+      "version": 1,
+      "familyId": "ch-g01-word-order-f4",
+      "senseIds": [
+        "rule:ch-g01-word-order"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which phrase should move to the end of this sentence? \"The boy photographed from the bridge the old tower.\"",
+      "options": [
+        "The boy",
+        "photographed",
+        "from the bridge",
+        "the old tower"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-g01-word-order-5",
+      "version": 1,
+      "familyId": "ch-g01-word-order-f5",
+      "senseIds": [
+        "rule:ch-g01-word-order"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Choose the words that fill the gap: The watchmaker opened ___.",
+      "options": [
+        "at eight his shop in Geneva",
+        "in Geneva his shop at eight",
+        "his shop in Geneva at eight",
+        "his shop at eight in Geneva"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-g01-word-order-6",
+      "version": 1,
+      "familyId": "ch-g01-word-order-f6",
+      "senseIds": [
+        "rule:ch-g01-word-order"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The journal says that the writer reached Lucerne on a cold Monday. The map shop opened at nine, so he waited outside. He ___. Then he planned the walk to the lake.",
+      "prompt": "Which option completes the passage?",
+      "options": [
+        "bought at nine a map in the shop",
+        "bought in the shop a map at nine",
+        "bought a map at nine in the shop",
+        "bought a map in the shop at nine"
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 67,
+        "end": 125
+      }
+    },
+    {
+      "id": "ch-g01-adverb-position-1",
+      "version": 1,
+      "familyId": "ch-g01-adverb-position-f1",
+      "senseIds": [
+        "rule:ch-g01-adverb-position"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The guide folded ___. (neatly / the map)",
+      "acceptedAnswers": [
+        "the map neatly"
+      ]
+    },
+    {
+      "id": "ch-g01-adverb-position-2",
+      "version": 1,
+      "familyId": "ch-g01-adverb-position-f2",
+      "senseIds": [
+        "rule:ch-g01-adverb-position"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The old bridge ___ busy in winter. (rarely / is)",
+      "acceptedAnswers": [
+        "is rarely"
+      ]
+    },
+    {
+      "id": "ch-g01-adverb-position-3",
+      "version": 1,
+      "familyId": "ch-g01-adverb-position-f3",
+      "senseIds": [
+        "rule:ch-g01-adverb-position"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "The conductor checked carefully our tickets.",
+        "The girl pushed gently the heavy door.",
+        "The waiter carried the soup carefully.",
+        "We crossed quickly the old bridge."
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-g01-adverb-position-4",
+      "version": 1,
+      "familyId": "ch-g01-adverb-position-f4",
+      "senseIds": [
+        "rule:ch-g01-adverb-position"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which part of this sentence is in the wrong place? \"The young traveller opened slowly the old journal.\"",
+      "options": [
+        "The young traveller",
+        "opened",
+        "slowly",
+        "the old journal"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-g01-adverb-position-5",
+      "version": 1,
+      "familyId": "ch-g01-adverb-position-f5",
+      "senseIds": [
+        "rule:ch-g01-adverb-position"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "The cable car never is open in winter.",
+        "The cable car rarely is open in winter.",
+        "The cable car is never open in winter.",
+        "The cable car always is open in winter."
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-g01-adverb-position-6",
+      "version": 1,
+      "familyId": "ch-g01-adverb-position-f6",
+      "senseIds": [
+        "rule:ch-g01-adverb-position"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The writer reached the village hotel late at night. He did not want to wake the other guests. ___ Then he fell asleep.",
+      "prompt": "Which option completes the passage?",
+      "options": [
+        "He closed the door quietly.",
+        "He closed quietly the door.",
+        "He climbed slowly the stairs.",
+        "He put carefully his key on the table."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 52,
+        "end": 97
+      }
+    },
+    {
+      "id": "ch-g01-adjective-adverb-1",
+      "version": 1,
+      "familyId": "ch-g01-adjective-adverb-f1",
+      "senseIds": [
+        "rule:ch-g01-adjective-adverb"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "In the museum, the guide read the old letter ___. (slow)",
+      "acceptedAnswers": [
+        "slowly"
+      ]
+    },
+    {
+      "id": "ch-g01-adjective-adverb-2",
+      "version": 1,
+      "familyId": "ch-g01-adjective-adverb-f2",
+      "senseIds": [
+        "rule:ch-g01-adjective-adverb"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The weather became ___ by the evening. (calm)",
+      "acceptedAnswers": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ch-g01-adjective-adverb-3",
+      "version": 1,
+      "familyId": "ch-g01-adjective-adverb-f3",
+      "senseIds": [
+        "rule:ch-g01-adjective-adverb"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "The guide spoke quietly to the group.",
+        "The guide spoke quiet to the group.",
+        "The mountains look beautifully in the snow.",
+        "The soup smells deliciously."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-g01-adjective-adverb-4",
+      "version": 1,
+      "familyId": "ch-g01-adjective-adverb-f4",
+      "senseIds": [
+        "rule:ch-g01-adjective-adverb"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which word is wrong? \"We took a slowly train to the village by the lake.\"",
+      "options": [
+        "We took",
+        "slowly",
+        "train",
+        "by the lake"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-g01-adjective-adverb-5",
+      "version": 1,
+      "familyId": "ch-g01-adjective-adverb-f5",
+      "senseIds": [
+        "rule:ch-g01-adjective-adverb"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Choose the word that fills the gap: The workshop felt ___ after the cold walk.",
+      "options": [
+        "warm",
+        "warmly",
+        "very warmly",
+        "more warmly"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "ch-g01-adjective-adverb-6",
+      "version": 1,
+      "familyId": "ch-g01-adjective-adverb-f6",
+      "senseIds": [
+        "rule:ch-g01-adjective-adverb"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The journal tells how the writer visited a watchmaker in Geneva. The old man worked ___ on a very small clock. Every tiny wheel had to be in exactly the right place.",
+      "prompt": "Which option completes the passage?",
+      "options": [
+        "careful",
+        "carefully",
+        "very careful",
+        "more careful"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 65,
+        "end": 165
+      }
+    },
+    {
+      "id": "ch-g01-questions-1",
+      "version": 1,
+      "familyId": "ch-g01-questions-f1",
+      "senseIds": [
+        "rule:ch-g01-questions"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "How many days ___ you stay in Geneva last summer? (do)",
+      "acceptedAnswers": [
+        "did"
+      ]
+    },
+    {
+      "id": "ch-g01-questions-2",
+      "version": 1,
+      "familyId": "ch-g01-questions-f2",
+      "senseIds": [
+        "rule:ch-g01-questions"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The boat crosses the lake every day. What time ___ the harbour? (do / leave / it)",
+      "acceptedAnswers": [
+        "does it leave"
+      ]
+    },
+    {
+      "id": "ch-g01-questions-3",
+      "version": 1,
+      "familyId": "ch-g01-questions-f3",
+      "senseIds": [
+        "rule:ch-g01-questions"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which question is correct?",
+      "options": [
+        "Why the guide closed the old bridge?",
+        "Why did the guide closed the old bridge?",
+        "Why did the guide close the old bridge?",
+        "Why closed the guide the old bridge?"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-g01-questions-4",
+      "version": 1,
+      "familyId": "ch-g01-questions-f4",
+      "senseIds": [
+        "rule:ch-g01-questions"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which part of this question is wrong? \"Does the shop sells maps of the mountains?\"",
+      "options": [
+        "Does",
+        "the shop",
+        "sells",
+        "maps of the mountains"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "ch-g01-questions-5",
+      "version": 1,
+      "familyId": "ch-g01-questions-f5",
+      "senseIds": [
+        "rule:ch-g01-questions"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Choose the word that fills the gap: How ___ you get to the workshop every morning?",
+      "options": [
+        "are",
+        "do",
+        "does",
+        "is"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "ch-g01-questions-6",
+      "version": 1,
+      "familyId": "ch-g01-questions-f6",
+      "senseIds": [
+        "rule:ch-g01-questions"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The writer wanted to climb to a hut above the lake. He asked the hotel owner, \"How long ___ the walk to the hut?\" The owner said it took about three hours.",
+      "prompt": "Which option completes the passage?",
+      "options": [
+        "is",
+        "does",
+        "do",
+        "did"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 52,
+        "end": 155
+      }
+    }
+  ],
+  "excluded_by_review": []
+}
