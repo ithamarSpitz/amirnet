@@ -1,0 +1,766 @@
+{
+  "countryId": "italy",
+  "version": 1,
+  "review_status": "passed",
+  "opening": "This old journal was written by a traveller who crossed Italy long ago. Its cover is cracked and its pages are yellow, but the handwriting is still clear. The writer loved ancient towns, the coast, and the lakes of the north, and found something worth noting almost everywhere. Each page is a small station on the way. Read each page properly, and you will find that new words come back again and again. Some are common, some are rare, and a few belong to the language of professors. I advise you to take your time. Every word you learn is a small reward, and every finished station marks a step you have taken. Turn the page and begin.",
+  "chapters": [
+    {
+      "id": "it-c1",
+      "batchIds": [
+        "it-b01",
+        "it-b02"
+      ],
+      "passage": "We reached the harbour at dawn, when the ancient walls were still grey. A port assistant checked my papers closely and wrote my name properly in a thick book. Then I took a train along the coast. Fishermen were mending their nets everywhere, and a small boy in a hat waved at the windows. The train travelled via a tunnel and several tiny stations, and we passed a northern village where whole households sat outside in the sun. I opened my notebook and wrote down multiple lines before the sea disappeared behind a hill.",
+      "stations": [
+        {
+          "id": "it-c1-s1",
+          "exerciseIds": [
+            "it-b01-properly-adv-1",
+            "it-b01-ancient-adj-1",
+            "it-b01-coast-n-1",
+            "it-b01-ill-adj-1",
+            "it-b01-kick-v-1",
+            "it-b01-closely-adv-1"
+          ]
+        },
+        {
+          "id": "it-c1-s2",
+          "exerciseIds": [
+            "it-b01-multiple-adj-1",
+            "it-b01-yield-v-1",
+            "it-b01-yield-v-2-1",
+            "it-b01-via-prep-1",
+            "it-b01-legislation-n-1"
+          ]
+        },
+        {
+          "id": "it-c1-s3",
+          "exerciseIds": [
+            "it-b01-county-n-1",
+            "it-b01-unlike-prep-1",
+            "it-b01-mobile-adj-1",
+            "it-b01-assistant-n-1",
+            "it-b01-implement-v-1",
+            "it-b01-implement-n-2-1",
+            "it-b01-chart-n-1"
+          ]
+        },
+        {
+          "id": "it-c1-s4",
+          "exerciseIds": [
+            "it-b01-attach-v-1",
+            "it-b01-hell-n-1",
+            "it-b01-everywhere-adv-1",
+            "it-b01-advise-v-1"
+          ]
+        },
+        {
+          "id": "it-c1-s5",
+          "exerciseIds": [
+            "it-b01-household-n-1",
+            "it-b01-acknowledge-v-1",
+            "it-b01-reward-n-1",
+            "it-b02-east-n-1",
+            "it-b02-hat-n-1",
+            "it-b02-academic-adj-1",
+            "it-b02-academic-n-1",
+            "it-b02-voter-n-1"
+          ]
+        },
+        {
+          "id": "it-c1-s6",
+          "exerciseIds": [
+            "it-b02-meanwhile-adv-1",
+            "it-b02-furthermore-adv-1",
+            "it-b02-accuse-v-1",
+            "it-b02-scientific-adj-1",
+            "it-b02-wage-n-1",
+            "it-b02-wage-v-1"
+          ]
+        },
+        {
+          "id": "it-c1-s7",
+          "exerciseIds": [
+            "it-b02-absence-n-1",
+            "it-b02-construct-v-1",
+            "it-b02-construct-n-1",
+            "it-b02-remark-n-1",
+            "it-b02-remark-v-1"
+          ]
+        },
+        {
+          "id": "it-c1-s8",
+          "exerciseIds": [
+            "it-b02-medicine-n-1",
+            "it-b02-medicine-n-2-1",
+            "it-b02-professor-n-1",
+            "it-b02-rare-adj-1",
+            "it-b02-intention-n-1",
+            "it-b02-dozen-n-1",
+            "it-b02-settlement-n-1"
+          ]
+        },
+        {
+          "id": "it-c1-s9",
+          "exerciseIds": [
+            "it-b02-settlement-n-2-1",
+            "it-b02-gap-n-1",
+            "it-b02-widely-adv-1",
+            "it-b02-minimum-n-1",
+            "it-b02-northern-adj-1",
+            "it-b02-estate-n-1"
+          ]
+        },
+        {
+          "id": "it-c1-s10",
+          "exerciseIds": [
+            "it-b02-estate-n-2-1",
+            "it-b01-properly-adv-3",
+            "it-b01-closely-adv-3",
+            "it-b01-legislation-n-3",
+            "it-b01-implement-v-3"
+          ]
+        },
+        {
+          "id": "it-c1-s11",
+          "exerciseIds": [
+            "it-b01-everywhere-adv-3",
+            "it-b02-east-n-3",
+            "it-b02-voter-n-3",
+            "it-b02-scientific-adj-3",
+            "it-b02-construct-v-3",
+            "it-b02-medicine-n-3",
+            "it-b02-intention-n-3"
+          ]
+        },
+        {
+          "id": "it-c1-s12",
+          "exerciseIds": [
+            "it-b02-gap-n-3",
+            "it-b02-estate-n-3",
+            "it-b01-properly-adv-2",
+            "it-b01-ancient-adj-2"
+          ]
+        },
+        {
+          "id": "it-c1-s13",
+          "exerciseIds": [
+            "it-b01-coast-n-2",
+            "it-b01-ill-adj-2",
+            "it-b01-kick-v-2",
+            "it-b01-closely-adv-2",
+            "it-b01-multiple-adj-2",
+            "it-b01-yield-v-2",
+            "it-b01-yield-v-2-2",
+            "it-b01-via-prep-2"
+          ]
+        },
+        {
+          "id": "it-c1-s14",
+          "exerciseIds": [
+            "it-b01-legislation-n-2",
+            "it-b01-county-n-2",
+            "it-b01-unlike-prep-2",
+            "it-b01-mobile-adj-2",
+            "it-b01-assistant-n-2",
+            "it-b01-implement-v-2"
+          ]
+        },
+        {
+          "id": "it-c1-s15",
+          "exerciseIds": [
+            "it-b01-implement-n-2-2",
+            "it-b01-chart-n-2",
+            "it-b01-attach-v-2",
+            "it-b01-hell-n-2",
+            "it-b01-everywhere-adv-2"
+          ]
+        },
+        {
+          "id": "it-c1-s16",
+          "exerciseIds": [
+            "it-b01-advise-v-2",
+            "it-b01-household-n-2",
+            "it-b01-acknowledge-v-2",
+            "it-b01-reward-n-2",
+            "it-b02-east-n-2",
+            "it-b02-hat-n-2",
+            "it-b02-academic-adj-2"
+          ]
+        },
+        {
+          "id": "it-c1-s17",
+          "exerciseIds": [
+            "it-b02-academic-n-2",
+            "it-b02-voter-n-2",
+            "it-b02-meanwhile-adv-2",
+            "it-b02-furthermore-adv-2",
+            "it-b02-accuse-v-2",
+            "it-b02-scientific-adj-2"
+          ]
+        },
+        {
+          "id": "it-c1-s18",
+          "exerciseIds": [
+            "it-b02-wage-n-2",
+            "it-b02-wage-v-2",
+            "it-b02-absence-n-2",
+            "it-b02-construct-v-2",
+            "it-b02-construct-n-2"
+          ]
+        },
+        {
+          "id": "it-c1-s19",
+          "exerciseIds": [
+            "it-b02-remark-n-2",
+            "it-b02-remark-v-2",
+            "it-b02-medicine-n-2",
+            "it-b02-medicine-n-2-2",
+            "it-b02-professor-n-2",
+            "it-b02-rare-adj-2",
+            "it-b02-intention-n-2"
+          ]
+        },
+        {
+          "id": "it-c1-s20",
+          "exerciseIds": [
+            "it-b02-dozen-n-2",
+            "it-b02-settlement-n-2",
+            "it-b02-settlement-n-2-2",
+            "it-b02-gap-n-2"
+          ]
+        },
+        {
+          "id": "it-c1-s21",
+          "exerciseIds": [
+            "it-b02-widely-adv-2",
+            "it-b02-minimum-n-2",
+            "it-b02-northern-adj-2",
+            "it-b02-estate-n-2",
+            "it-b02-estate-n-2-2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it-c2",
+      "batchIds": [
+        "it-b03"
+      ],
+      "passage": "The next town stood on a hill, and its streets were steep and narrow. The old university library was enormous, with tall windows and a permanent smell of dust and paper. The librarian told me that books are still alive for those who read them. I felt a strong emotion when she showed me a map from the old days, and I made it my priority to copy one page. A student urged me to come back at night, when the doors were shut and the building seemed to sleep.",
+      "stations": [
+        {
+          "id": "it-c2-s1",
+          "exerciseIds": [
+            "it-b03-equally-adv-1",
+            "it-b03-expose-v-1",
+            "it-b03-alive-adj-1",
+            "it-b03-shut-v-1",
+            "it-b03-victory-n-1",
+            "it-b03-resolve-v-1"
+          ]
+        },
+        {
+          "id": "it-c2-s2",
+          "exerciseIds": [
+            "it-b03-critic-n-1",
+            "it-b03-variable-adj-1",
+            "it-b03-enormous-adj-1",
+            "it-b03-sweet-adj-1",
+            "it-b03-permanent-adj-1"
+          ]
+        },
+        {
+          "id": "it-c2-s3",
+          "exerciseIds": [
+            "it-b03-emotion-n-1",
+            "it-b03-pursue-v-1",
+            "it-b03-tall-adj-1",
+            "it-b03-urge-v-1",
+            "it-b03-enemy-n-1",
+            "it-b03-appoint-v-1",
+            "it-b03-milk-n-1"
+          ]
+        },
+        {
+          "id": "it-c2-s4",
+          "exerciseIds": [
+            "it-b03-talent-n-1",
+            "it-b03-smell-n-1",
+            "it-b03-prior-adj-1",
+            "it-b03-priority-n-1"
+          ]
+        },
+        {
+          "id": "it-c2-s5",
+          "exerciseIds": [
+            "it-b03-equally-adv-4",
+            "it-b03-victory-n-4",
+            "it-b03-enormous-adj-4",
+            "it-b03-pursue-v-4",
+            "it-b03-appoint-v-4",
+            "it-b03-prior-adj-4",
+            "it-b03-equally-adv-2",
+            "it-b03-expose-v-2"
+          ]
+        },
+        {
+          "id": "it-c2-s6",
+          "exerciseIds": [
+            "it-b03-alive-adj-2",
+            "it-b03-shut-v-2",
+            "it-b03-victory-n-2",
+            "it-b03-resolve-v-2",
+            "it-b03-critic-n-2",
+            "it-b03-variable-adj-2"
+          ]
+        },
+        {
+          "id": "it-c2-s7",
+          "exerciseIds": [
+            "it-b03-enormous-adj-2",
+            "it-b03-sweet-adj-2",
+            "it-b03-permanent-adj-2",
+            "it-b03-emotion-n-2",
+            "it-b03-pursue-v-2"
+          ]
+        },
+        {
+          "id": "it-c2-s8",
+          "exerciseIds": [
+            "it-b03-tall-adj-2",
+            "it-b03-urge-v-2",
+            "it-b03-enemy-n-2",
+            "it-b03-appoint-v-2",
+            "it-b03-milk-n-2",
+            "it-b03-talent-n-2",
+            "it-b03-smell-n-2"
+          ]
+        },
+        {
+          "id": "it-c2-s9",
+          "exerciseIds": [
+            "it-b03-prior-adj-2",
+            "it-b03-priority-n-2",
+            "it-b03-equally-adv-3",
+            "it-b03-expose-v-3",
+            "it-b03-alive-adj-3",
+            "it-b03-shut-v-3"
+          ]
+        },
+        {
+          "id": "it-c2-s10",
+          "exerciseIds": [
+            "it-b03-victory-n-3",
+            "it-b03-resolve-v-3",
+            "it-b03-critic-n-3",
+            "it-b03-variable-adj-3",
+            "it-b03-enormous-adj-3"
+          ]
+        },
+        {
+          "id": "it-c2-s11",
+          "exerciseIds": [
+            "it-b03-sweet-adj-3",
+            "it-b03-permanent-adj-3",
+            "it-b03-emotion-n-3",
+            "it-b03-pursue-v-3",
+            "it-b03-tall-adj-3"
+          ]
+        },
+        {
+          "id": "it-c2-s12",
+          "exerciseIds": [
+            "it-b03-urge-v-3",
+            "it-b03-enemy-n-3",
+            "it-b03-appoint-v-3",
+            "it-b03-milk-n-3"
+          ]
+        },
+        {
+          "id": "it-c2-s13",
+          "exerciseIds": [
+            "it-b03-talent-n-3",
+            "it-b03-smell-n-3",
+            "it-b03-prior-adj-3",
+            "it-b03-priority-n-3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it-c3",
+      "batchIds": [
+        "it-b04",
+        "it-b05"
+      ],
+      "passage": "We left the hills and came down to a vast lake, blue and very still. In the village, a regional market opened early. I ate breakfast beside the water: bread, yellow cheese, and a cup of strong coffee. A farmer sold seeds from a metal tin, and a baker, angry about a late delivery, knocked loudly on his own door. The producer of the honey told me that making it was a habit older than his family. I paid a small sum and carried the jar away in my bag.",
+      "stations": [
+        {
+          "id": "it-c3-s1",
+          "exerciseIds": [
+            "it-b04-online-adj-1",
+            "it-b04-phrase-n-1",
+            "it-b04-pilot-n-1",
+            "it-b04-pilot-n-2-1",
+            "it-b04-stable-adj-1",
+            "it-b04-merely-adv-1"
+          ]
+        },
+        {
+          "id": "it-c3-s2",
+          "exerciseIds": [
+            "it-b04-resolution-n-1",
+            "it-b04-communicate-v-1",
+            "it-b04-injury-n-1",
+            "it-b04-vast-adj-1",
+            "it-b04-exhibition-n-1"
+          ]
+        },
+        {
+          "id": "it-c3-s3",
+          "exerciseIds": [
+            "it-b04-producer-n-1",
+            "it-b04-regional-adj-1",
+            "it-b04-immediate-adj-1",
+            "it-b04-incident-n-1",
+            "it-b04-childhood-n-1",
+            "it-b04-draft-n-1",
+            "it-b04-slip-v-1"
+          ]
+        },
+        {
+          "id": "it-c3-s4",
+          "exerciseIds": [
+            "it-b04-accompany-v-1",
+            "it-b04-politician-n-1",
+            "it-b04-angry-adj-1",
+            "it-b04-knock-v-1"
+          ]
+        },
+        {
+          "id": "it-c3-s5",
+          "exerciseIds": [
+            "it-b04-seed-n-1",
+            "it-b05-salary-n-1",
+            "it-b05-illustrate-v-1",
+            "it-b05-imply-v-1",
+            "it-b05-breakfast-n-1",
+            "it-b05-temporary-adj-1",
+            "it-b05-liberal-adj-1",
+            "it-b05-lake-n-1"
+          ]
+        },
+        {
+          "id": "it-c3-s6",
+          "exerciseIds": [
+            "it-b05-qualify-v-1",
+            "it-b05-qualify-v-2-1",
+            "it-b05-competitive-adj-1",
+            "it-b05-truly-adv-1",
+            "it-b05-yellow-adj-1",
+            "it-b05-habit-n-1"
+          ]
+        },
+        {
+          "id": "it-c3-s7",
+          "exerciseIds": [
+            "it-b05-disk-n-1",
+            "it-b05-core-n-1",
+            "it-b05-emotional-adj-1",
+            "it-b05-aircraft-n-1",
+            "it-b05-self-n-1"
+          ]
+        },
+        {
+          "id": "it-c3-s8",
+          "exerciseIds": [
+            "it-b05-metal-n-1",
+            "it-b05-existence-n-1",
+            "it-b05-bone-n-1",
+            "it-b05-panel-n-1",
+            "it-b05-panel-n-2-1",
+            "it-b04-online-adj-3",
+            "it-b04-merely-adv-3"
+          ]
+        },
+        {
+          "id": "it-c3-s9",
+          "exerciseIds": [
+            "it-b04-vast-adj-3",
+            "it-b04-immediate-adj-3",
+            "it-b04-slip-v-3",
+            "it-b04-angry-adj-3",
+            "it-b05-salary-n-3",
+            "it-b05-liberal-adj-3"
+          ]
+        },
+        {
+          "id": "it-c3-s10",
+          "exerciseIds": [
+            "it-b05-truly-adv-3",
+            "it-b05-emotional-adj-3",
+            "it-b05-existence-n-3",
+            "it-b04-online-adj-2",
+            "it-b04-phrase-n-2"
+          ]
+        },
+        {
+          "id": "it-c3-s11",
+          "exerciseIds": [
+            "it-b04-pilot-n-2",
+            "it-b04-pilot-n-2-2",
+            "it-b04-stable-adj-2",
+            "it-b04-merely-adv-2",
+            "it-b04-resolution-n-2",
+            "it-b04-communicate-v-2",
+            "it-b04-injury-n-2"
+          ]
+        },
+        {
+          "id": "it-c3-s12",
+          "exerciseIds": [
+            "it-b04-vast-adj-2",
+            "it-b04-exhibition-n-2",
+            "it-b04-producer-n-2",
+            "it-b04-regional-adj-2"
+          ]
+        },
+        {
+          "id": "it-c3-s13",
+          "exerciseIds": [
+            "it-b04-immediate-adj-2",
+            "it-b04-incident-n-2",
+            "it-b04-childhood-n-2",
+            "it-b04-draft-n-2",
+            "it-b04-slip-v-2",
+            "it-b04-accompany-v-2",
+            "it-b04-politician-n-2",
+            "it-b04-angry-adj-2"
+          ]
+        },
+        {
+          "id": "it-c3-s14",
+          "exerciseIds": [
+            "it-b04-knock-v-2",
+            "it-b04-seed-n-2",
+            "it-b05-salary-n-2",
+            "it-b05-illustrate-v-2",
+            "it-b05-imply-v-2",
+            "it-b05-breakfast-n-2"
+          ]
+        },
+        {
+          "id": "it-c3-s15",
+          "exerciseIds": [
+            "it-b05-temporary-adj-2",
+            "it-b05-liberal-adj-2",
+            "it-b05-lake-n-2",
+            "it-b05-qualify-v-2",
+            "it-b05-qualify-v-2-2"
+          ]
+        },
+        {
+          "id": "it-c3-s16",
+          "exerciseIds": [
+            "it-b05-competitive-adj-2",
+            "it-b05-truly-adv-2",
+            "it-b05-yellow-adj-2",
+            "it-b05-habit-n-2",
+            "it-b05-disk-n-2",
+            "it-b05-core-n-2"
+          ]
+        },
+        {
+          "id": "it-c3-s17",
+          "exerciseIds": [
+            "it-b05-emotional-adj-2",
+            "it-b05-aircraft-n-2",
+            "it-b05-self-n-2",
+            "it-b05-metal-n-2"
+          ]
+        },
+        {
+          "id": "it-c3-s18",
+          "exerciseIds": [
+            "it-b05-existence-n-2",
+            "it-b05-bone-n-2",
+            "it-b05-panel-n-2",
+            "it-b05-panel-n-2-2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it-c4",
+      "batchIds": [
+        "it-b06"
+      ],
+      "passage": "The last pages of this chapter were written in a large city museum. A new exhibition showed an old manuscript, and the guide explained its history with great accuracy. It was evident that the work had been copied in a systematic way, line after line, by a patient hand. The vocabulary was strange, yet the collective effort of many scribes was clear. I wrote a few notes with minimal light, because the room was dim. When I left, the guide asked for feedback, and I thanked her warmly.",
+      "stations": [
+        {
+          "id": "it-c4-s1",
+          "exerciseIds": [
+            "it-b06-threshold-n-1",
+            "it-b06-comparative-adj-1",
+            "it-b06-activate-v-1",
+            "it-b06-adolescent-n-1",
+            "it-b06-vocabulary-n-1",
+            "it-b06-utterance-n-1"
+          ]
+        },
+        {
+          "id": "it-c4-s2",
+          "exerciseIds": [
+            "it-b06-encode-v-1",
+            "it-b06-facilitate-v-1",
+            "it-b06-incidence-n-1",
+            "it-b06-trajectory-n-1",
+            "it-b06-manuscript-n-1"
+          ]
+        },
+        {
+          "id": "it-c4-s3",
+          "exerciseIds": [
+            "it-b06-commonly-adv-1",
+            "it-b06-grammatical-adj-1",
+            "it-b06-accuracy-n-1",
+            "it-b06-adaptation-n-1",
+            "it-b06-minimal-adj-1",
+            "it-b06-systematic-adj-1",
+            "it-b06-synthesis-n-1"
+          ]
+        },
+        {
+          "id": "it-c4-s4",
+          "exerciseIds": [
+            "it-b06-projection-n-1",
+            "it-b06-dependence-n-1",
+            "it-b06-organism-n-1",
+            "it-b06-emergence-n-1"
+          ]
+        },
+        {
+          "id": "it-c4-s5",
+          "exerciseIds": [
+            "it-b06-overlap-n-1",
+            "it-b06-substitution-n-1",
+            "it-b06-explicitly-adv-1",
+            "it-b06-evident-adj-1",
+            "it-b06-conceptual-adj-1",
+            "it-b06-detection-n-1",
+            "it-b06-interact-v-1",
+            "it-b06-chronic-adj-1"
+          ]
+        },
+        {
+          "id": "it-c4-s6",
+          "exerciseIds": [
+            "it-b06-integral-adj-1",
+            "it-b06-conception-n-1",
+            "it-b06-ideology-n-1",
+            "it-b06-quantitative-adj-1",
+            "it-b06-indicator-n-1",
+            "it-b06-feedback-n-1"
+          ]
+        },
+        {
+          "id": "it-c4-s7",
+          "exerciseIds": [
+            "it-b06-collective-adj-1",
+            "it-b06-arbitrary-adj-1",
+            "it-b06-threshold-n-3",
+            "it-b06-vocabulary-n-3",
+            "it-b06-incidence-n-3"
+          ]
+        },
+        {
+          "id": "it-c4-s8",
+          "exerciseIds": [
+            "it-b06-grammatical-adj-3",
+            "it-b06-systematic-adj-3",
+            "it-b06-organism-n-3",
+            "it-b06-explicitly-adv-3",
+            "it-b06-interact-v-3",
+            "it-b06-ideology-n-3",
+            "it-b06-collective-adj-3"
+          ]
+        },
+        {
+          "id": "it-c4-s9",
+          "exerciseIds": [
+            "it-b06-threshold-n-2",
+            "it-b06-comparative-adj-2",
+            "it-b06-activate-v-2",
+            "it-b06-adolescent-n-2",
+            "it-b06-vocabulary-n-2",
+            "it-b06-utterance-n-2"
+          ]
+        },
+        {
+          "id": "it-c4-s10",
+          "exerciseIds": [
+            "it-b06-encode-v-2",
+            "it-b06-facilitate-v-2",
+            "it-b06-incidence-n-2",
+            "it-b06-trajectory-n-2",
+            "it-b06-manuscript-n-2"
+          ]
+        },
+        {
+          "id": "it-c4-s11",
+          "exerciseIds": [
+            "it-b06-commonly-adv-2",
+            "it-b06-grammatical-adj-2",
+            "it-b06-accuracy-n-2",
+            "it-b06-adaptation-n-2",
+            "it-b06-minimal-adj-2",
+            "it-b06-systematic-adj-2",
+            "it-b06-synthesis-n-2"
+          ]
+        },
+        {
+          "id": "it-c4-s12",
+          "exerciseIds": [
+            "it-b06-projection-n-2",
+            "it-b06-dependence-n-2",
+            "it-b06-organism-n-2",
+            "it-b06-emergence-n-2"
+          ]
+        },
+        {
+          "id": "it-c4-s13",
+          "exerciseIds": [
+            "it-b06-overlap-n-2",
+            "it-b06-substitution-n-2",
+            "it-b06-explicitly-adv-2",
+            "it-b06-evident-adj-2",
+            "it-b06-conceptual-adj-2",
+            "it-b06-detection-n-2",
+            "it-b06-interact-v-2",
+            "it-b06-chronic-adj-2"
+          ]
+        },
+        {
+          "id": "it-c4-s14",
+          "exerciseIds": [
+            "it-b06-integral-adj-2",
+            "it-b06-conception-n-2",
+            "it-b06-ideology-n-2",
+            "it-b06-quantitative-adj-2"
+          ]
+        },
+        {
+          "id": "it-c4-s15",
+          "exerciseIds": [
+            "it-b06-indicator-n-2",
+            "it-b06-feedback-n-2",
+            "it-b06-collective-adj-2",
+            "it-b06-arbitrary-adj-2"
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": "You have reached the end of the Italy chapters of this journal. The writer arrived at an ancient harbour, followed the coast by train, climbed to a hill town with an enormous library, rested beside a vast lake, and finished in a city museum. On the way you met an assistant at the port, a librarian, a farmer, and a guide, and you gathered many new words. Some were common and some were rare, and a few were hard. Read these last lines slowly, then look back at the pages. Everything you have learned here is kept on your saved journal page, ready to read again whenever you wish. The road continues elsewhere, but this page is yours."
+}
