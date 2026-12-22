@@ -1,0 +1,2608 @@
+{
+  "batchId": "jp-b01",
+  "countryId": "japan",
+  "version": 1,
+  "review_status": "pending_cross_provider",
+  "source": {
+    "list": "NGSL 1.2",
+    "ranks": [
+      1838,
+      1860
+    ]
+  },
+  "coverage": [
+    {
+      "rank": 1838,
+      "lemma": "prime",
+      "status": "included",
+      "senseIds": [
+        "prime-adj"
+      ]
+    },
+    {
+      "rank": 1839,
+      "lemma": "appointment",
+      "status": "included",
+      "senseIds": [
+        "appointment-n"
+      ]
+    },
+    {
+      "rank": 1840,
+      "lemma": "emphasize",
+      "status": "included",
+      "senseIds": [
+        "emphasize-v"
+      ]
+    },
+    {
+      "rank": 1841,
+      "lemma": "maximum",
+      "status": "included",
+      "senseIds": [
+        "maximum-adj"
+      ]
+    },
+    {
+      "rank": 1842,
+      "lemma": "effectively",
+      "status": "included",
+      "senseIds": [
+        "effectively-adv"
+      ]
+    },
+    {
+      "rank": 1843,
+      "lemma": "elsewhere",
+      "status": "included",
+      "senseIds": [
+        "elsewhere-adv"
+      ]
+    },
+    {
+      "rank": 1844,
+      "lemma": "bother",
+      "status": "included",
+      "senseIds": [
+        "bother-v"
+      ]
+    },
+    {
+      "rank": 1845,
+      "lemma": "initiative",
+      "status": "included",
+      "senseIds": [
+        "initiative-n"
+      ]
+    },
+    {
+      "rank": 1846,
+      "lemma": "sharp",
+      "status": "included",
+      "senseIds": [
+        "sharp-adj",
+        "sharp-adj-2"
+      ]
+    },
+    {
+      "rank": 1847,
+      "lemma": "diet",
+      "status": "included",
+      "senseIds": [
+        "diet-n"
+      ]
+    },
+    {
+      "rank": 1848,
+      "lemma": "motion",
+      "status": "included",
+      "senseIds": [
+        "motion-n",
+        "motion-n-2"
+      ]
+    },
+    {
+      "rank": 1849,
+      "lemma": "gray",
+      "status": "included",
+      "senseIds": [
+        "gray-adj"
+      ]
+    },
+    {
+      "rank": 1850,
+      "lemma": "plastic",
+      "status": "included",
+      "senseIds": [
+        "plastic-n"
+      ]
+    },
+    {
+      "rank": 1851,
+      "lemma": "complicate",
+      "status": "included",
+      "senseIds": [
+        "complicate-v"
+      ]
+    },
+    {
+      "rank": 1852,
+      "lemma": "discipline",
+      "status": "included",
+      "senseIds": [
+        "discipline-n"
+      ]
+    },
+    {
+      "rank": 1853,
+      "lemma": "disappoint",
+      "status": "included",
+      "senseIds": [
+        "disappoint-v"
+      ]
+    },
+    {
+      "rank": 1854,
+      "lemma": "boss",
+      "status": "included",
+      "senseIds": [
+        "boss-n"
+      ]
+    },
+    {
+      "rank": 1855,
+      "lemma": "assumption",
+      "status": "included",
+      "senseIds": [
+        "assumption-n"
+      ]
+    },
+    {
+      "rank": 1856,
+      "lemma": "freeze",
+      "status": "included",
+      "senseIds": [
+        "freeze-v"
+      ]
+    },
+    {
+      "rank": 1857,
+      "lemma": "extreme",
+      "status": "included",
+      "senseIds": [
+        "extreme-adj"
+      ]
+    },
+    {
+      "rank": 1858,
+      "lemma": "passage",
+      "status": "included",
+      "senseIds": [
+        "passage-n",
+        "passage-n-2"
+      ]
+    },
+    {
+      "rank": 1859,
+      "lemma": "reputation",
+      "status": "included",
+      "senseIds": [
+        "reputation-n"
+      ]
+    },
+    {
+      "rank": 1860,
+      "lemma": "forth",
+      "status": "included",
+      "senseIds": [
+        "forth-adv"
+      ]
+    }
+  ],
+  "senses": [
+    {
+      "id": "prime-adj",
+      "lemma": "prime",
+      "pos": "adjective",
+      "example": "The prime reason for taking the early ferry was to reach the port before the market closed."
+    },
+    {
+      "id": "appointment-n",
+      "lemma": "appointment",
+      "pos": "noun",
+      "example": "We had an appointment at the temple office at ten."
+    },
+    {
+      "id": "emphasize-v",
+      "lemma": "emphasize",
+      "pos": "verb",
+      "example": "The guide emphasized that visitors must remove their shoes before entering the hall."
+    },
+    {
+      "id": "maximum-adj",
+      "lemma": "maximum",
+      "pos": "adjective",
+      "example": "The maximum number of guests in the tea room is eight."
+    },
+    {
+      "id": "effectively-adv",
+      "lemma": "effectively",
+      "pos": "adverb",
+      "example": "The thick wool wrap kept out the wind effectively."
+    },
+    {
+      "id": "elsewhere-adv",
+      "lemma": "elsewhere",
+      "pos": "adverb",
+      "example": "The inn near the station was full, so we looked for a room elsewhere."
+    },
+    {
+      "id": "bother-v",
+      "lemma": "bother",
+      "pos": "verb",
+      "example": "Please do not bother the people who are praying in the temple hall."
+    },
+    {
+      "id": "initiative-n",
+      "lemma": "initiative",
+      "pos": "noun",
+      "example": "Mira took the initiative and asked the station worker which platform to use."
+    },
+    {
+      "id": "sharp-adj",
+      "lemma": "sharp",
+      "pos": "adjective",
+      "example": "The fisher cut the rope with a very sharp knife."
+    },
+    {
+      "id": "sharp-adj-2",
+      "lemma": "sharp",
+      "pos": "adjective",
+      "example": "The mountain bus slowed down for a sharp bend in the road."
+    },
+    {
+      "id": "diet-n",
+      "lemma": "diet",
+      "pos": "noun",
+      "example": "Fish and rice are the main part of the diet in the harbour town."
+    },
+    {
+      "id": "motion-n",
+      "lemma": "motion",
+      "pos": "noun",
+      "example": "The gentle motion of the ferry made some passengers sleepy."
+    },
+    {
+      "id": "motion-n-2",
+      "lemma": "motion",
+      "pos": "noun",
+      "example": "At the village meeting, the farmers voted on a motion to repair the old rice terraces."
+    },
+    {
+      "id": "gray-adj",
+      "lemma": "gray",
+      "pos": "adjective",
+      "example": "The harbour looked gray in the early morning mist."
+    },
+    {
+      "id": "plastic-n",
+      "lemma": "plastic",
+      "pos": "noun",
+      "example": "The fish seller kept the catch cold in a plastic box."
+    },
+    {
+      "id": "complicate-v",
+      "lemma": "complicate",
+      "pos": "verb",
+      "example": "Heavy snow can complicate a trip by closing the mountain roads."
+    },
+    {
+      "id": "discipline-n",
+      "lemma": "discipline",
+      "pos": "noun",
+      "example": "Sitting still in the garden for an hour takes a lot of discipline."
+    },
+    {
+      "id": "disappoint-v",
+      "lemma": "disappoint",
+      "pos": "verb",
+      "example": "The empty branches disappointed Mira, who had come to see the cherry flowers."
+    },
+    {
+      "id": "boss-n",
+      "lemma": "boss",
+      "pos": "noun",
+      "example": "The boss of the fish market checked every box before the trucks left."
+    },
+    {
+      "id": "assumption-n",
+      "lemma": "assumption",
+      "pos": "noun",
+      "example": "Our assumption that the shop would be open on the holiday was wrong."
+    },
+    {
+      "id": "freeze-v",
+      "lemma": "freeze",
+      "pos": "verb",
+      "example": "On cold nights the water in the garden pond begins to freeze."
+    },
+    {
+      "id": "extreme-adj",
+      "lemma": "extreme",
+      "pos": "adjective",
+      "example": "The cold on the mountain was extreme, with strong winds and deep snow."
+    },
+    {
+      "id": "passage-n",
+      "lemma": "passage",
+      "pos": "noun",
+      "example": "A narrow wooden passage led from the front hall of the inn to the hot spring."
+    },
+    {
+      "id": "passage-n-2",
+      "lemma": "passage",
+      "pos": "noun",
+      "example": "Mira read a short passage from the old journal about the quiet garden."
+    },
+    {
+      "id": "reputation-n",
+      "lemma": "reputation",
+      "pos": "noun",
+      "example": "The little tea house has a fine reputation among travellers."
+    },
+    {
+      "id": "forth-adv",
+      "lemma": "forth",
+      "pos": "adverb",
+      "example": "The travellers set forth from the village at dawn."
+    }
+  ],
+  "rules": [],
+  "exercises": [
+    {
+      "id": "jp-b01-prime-adj-1",
+      "version": 1,
+      "familyId": "prime-adj-f1",
+      "senseIds": [
+        "prime-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The head of the government has the title \"___ minister\". (adjective, starts with p: the first word of that title, meaning chief)",
+      "acceptedAnswers": [
+        "prime"
+      ]
+    },
+    {
+      "id": "jp-b01-prime-adj-2",
+      "version": 1,
+      "familyId": "prime-adj-f2",
+      "senseIds": [
+        "prime-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Time was the prime worry for the travellers, who had only one hour to change trains. What does prime mean here?",
+      "options": [
+        "Main",
+        "Surprising",
+        "Secret",
+        "Minor"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b01-prime-adj-3",
+      "version": 1,
+      "familyId": "prime-adj-f3",
+      "senseIds": [
+        "prime-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Before the ferry reached the port, the journal's writer listed three reasons for the trip. The prime reason was to see the old capital. Seeing the sea and tasting local food came after that.",
+      "prompt": "According to the passage, what mattered most to the writer?",
+      "options": [
+        "Seeing the sea",
+        "Tasting local food",
+        "Seeing the old capital",
+        "Meeting a friend in the port"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 91,
+        "end": 190
+      }
+    },
+    {
+      "id": "jp-b01-appointment-n-1",
+      "version": 1,
+      "familyId": "appointment-n-f1",
+      "senseIds": [
+        "appointment-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Mira booked a doctor's ___ for nine o'clock on Monday. (noun, starts with a: a fixed time booked to see a doctor or official)",
+      "acceptedAnswers": [
+        "appointment"
+      ]
+    },
+    {
+      "id": "jp-b01-appointment-n-2",
+      "version": 1,
+      "familyId": "appointment-n-f2",
+      "senseIds": [
+        "appointment-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The traveller has an appointment at the clinic at four o'clock. What does the traveller have?",
+      "options": [
+        "A habit of visiting the clinic",
+        "A permit to enter without waiting",
+        "A time arranged to visit the clinic",
+        "A reminder to buy medicine"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "jp-b01-appointment-n-3",
+      "version": 1,
+      "familyId": "appointment-n-f3",
+      "senseIds": [
+        "appointment-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The temple office was closed on Sundays. Mira called on Friday and made an appointment for Monday at nine. The monk would then show Mira the garden.",
+      "prompt": "What did Mira arrange with the temple office?",
+      "options": [
+        "A meeting on Monday at nine",
+        "A tour on Sunday morning",
+        "A ticket for Friday",
+        "A room for the night"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 41,
+        "end": 106
+      }
+    },
+    {
+      "id": "jp-b01-emphasize-v-1",
+      "version": 1,
+      "familyId": "emphasize-v-f1",
+      "senseIds": [
+        "emphasize-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The guide wanted to ___ that visitors must stay on the path. (verb, starts with e: stress that something is important)",
+      "acceptedAnswers": [
+        "emphasise",
+        "emphasize"
+      ]
+    },
+    {
+      "id": "jp-b01-emphasize-v-2",
+      "version": 1,
+      "familyId": "emphasize-v-f2",
+      "senseIds": [
+        "emphasize-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The guide emphasized that the path was slippery after the rain. What did the guide do?",
+      "options": [
+        "Gave special attention to a warning",
+        "Said the path was dry",
+        "Made the path less slippery",
+        "Asked visitors to hurry"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b01-emphasize-v-3",
+      "version": 1,
+      "familyId": "emphasize-v-f3",
+      "senseIds": [
+        "emphasize-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "A notice at the garden gate listed many rules. The owner drew a red line under one of them: no photographs near the old tree. The red line was there to emphasize that rule.",
+      "prompt": "What did the red line do to the rule about photographs?",
+      "options": [
+        "It cancelled the rule",
+        "It showed that the rule was new",
+        "It made the rule stand out as important",
+        "It marked where the old tree stood"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 47,
+        "end": 172
+      }
+    },
+    {
+      "id": "jp-b01-maximum-adj-1",
+      "version": 1,
+      "familyId": "maximum-adj-f1",
+      "senseIds": [
+        "maximum-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The ___ number of guests in the tea room is eight. (adjective, starts with m and ends with -um: the greatest allowed; the opposite of minimum)",
+      "acceptedAnswers": [
+        "maximum"
+      ]
+    },
+    {
+      "id": "jp-b01-maximum-adj-2",
+      "version": 1,
+      "familyId": "maximum-adj-f2",
+      "senseIds": [
+        "maximum-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "A sign says the maximum number of guests in the tea room is eight. How many guests may be in the room?",
+      "options": [
+        "At least eight",
+        "Exactly eight, never fewer",
+        "No more than eight",
+        "Eight or more if they ask"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "jp-b01-maximum-adj-3",
+      "version": 1,
+      "familyId": "maximum-adj-f3",
+      "senseIds": [
+        "maximum-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The mountain bus is small. Its maximum load is twelve passengers, and the driver counts everyone before leaving. At the village stop, thirteen people waited, so one traveller took the next bus.",
+      "prompt": "Why did one traveller take the next bus?",
+      "options": [
+        "The bus could not carry more than twelve people",
+        "The driver refused to sell tickets",
+        "The village stop was closed",
+        "The next bus was faster"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 27,
+        "end": 193
+      }
+    },
+    {
+      "id": "jp-b01-effectively-adv-1",
+      "version": 1,
+      "familyId": "effectively-adv-f1",
+      "senseIds": [
+        "effectively-adv"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The notice warned visitors so ___ that nobody walked on the ice. (adverb, starts with e and ends with -ively: successfully producing the intended result)",
+      "acceptedAnswers": [
+        "effectively"
+      ]
+    },
+    {
+      "id": "jp-b01-effectively-adv-2",
+      "version": 1,
+      "familyId": "effectively-adv-f2",
+      "senseIds": [
+        "effectively-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The new snow fence kept the road clear very effectively. What does this tell us about the fence?",
+      "options": [
+        "It worked well and achieved its purpose",
+        "It was built quickly",
+        "It cost very little",
+        "It looked attractive"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b01-effectively-adv-3",
+      "version": 1,
+      "familyId": "effectively-adv-f3",
+      "senseIds": [
+        "effectively-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Mira tried several plans against the cold wind. A thin scarf let the wind straight through, walking faster only made Mira tired, and a woollen hat left the ears cold. A thick wool wrap from a village shop kept the wind out so effectively that Mira walked for an hour without feeling cold.",
+      "prompt": "Which plan worked well against the wind?",
+      "options": [
+        "A thin scarf",
+        "A woollen hat",
+        "A thick wool wrap",
+        "Walking faster"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 48,
+        "end": 288
+      }
+    },
+    {
+      "id": "jp-b01-elsewhere-adv-1",
+      "version": 1,
+      "familyId": "elsewhere-adv-f1",
+      "senseIds": [
+        "elsewhere-adv"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The temple was full, so we looked ___ for a quiet place to sit. (adverb, starts with e: in another place)",
+      "acceptedAnswers": [
+        "elsewhere"
+      ]
+    },
+    {
+      "id": "jp-b01-elsewhere-adv-2",
+      "version": 1,
+      "familyId": "elsewhere-adv-f2",
+      "senseIds": [
+        "elsewhere-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The inn had no free rooms, so the travellers stayed elsewhere. What does elsewhere mean here?",
+      "options": [
+        "In the same inn",
+        "In every place",
+        "In a different place",
+        "In no place"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "jp-b01-elsewhere-adv-3",
+      "version": 1,
+      "familyId": "elsewhere-adv-f3",
+      "senseIds": [
+        "elsewhere-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Every seat in the tea house was taken. The owner said that guests could wait for a table or drink their tea elsewhere.",
+      "prompt": "What did the owner say guests could do apart from waiting?",
+      "options": [
+        "Have tea in another place",
+        "Sit in the kitchen",
+        "Ask the owner for a free meal",
+        "Come back the next week"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 39,
+        "end": 118
+      }
+    },
+    {
+      "id": "jp-b01-bother-v-1",
+      "version": 1,
+      "familyId": "bother-v-f1",
+      "senseIds": [
+        "bother-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The sign at the temple gate said: \"Visitors are kindly asked not to ___ the monks during morning prayers.\" (verb, starts with b: a polite word for disturbing or interrupting someone)",
+      "acceptedAnswers": [
+        "bother"
+      ]
+    },
+    {
+      "id": "jp-b01-bother-v-2",
+      "version": 1,
+      "familyId": "bother-v-f2",
+      "senseIds": [
+        "bother-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The loud radio bothered the guests in the quiet inn. What did the radio do?",
+      "options": [
+        "It annoyed the guests",
+        "It entertained the guests",
+        "It calmed the guests",
+        "It was too quiet for the guests"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b01-bother-v-3",
+      "version": 1,
+      "familyId": "bother-v-f3",
+      "senseIds": [
+        "bother-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The village was silent at night, so every small sound seemed loud. A dog began to bark near the inn, and the noise bothered the guests trying to sleep. The owner took the dog inside.",
+      "prompt": "Why did the owner take the dog inside?",
+      "options": [
+        "The dog was lost",
+        "The guests wanted to feed it",
+        "Its barking was disturbing the guests",
+        "It had started to snow"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 67,
+        "end": 182
+      }
+    },
+    {
+      "id": "jp-b01-initiative-n-1",
+      "version": 1,
+      "familyId": "initiative-n-f1",
+      "senseIds": [
+        "initiative-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Nobody told Mira what to do, but Mira took the ___ and began to carry the bags. (noun, starts with i: the first step, taken without being told)",
+      "acceptedAnswers": [
+        "initiative"
+      ]
+    },
+    {
+      "id": "jp-b01-initiative-n-2",
+      "version": 1,
+      "familyId": "initiative-n-f2",
+      "senseIds": [
+        "initiative-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "A young cook took the initiative and started washing the dishes without being asked. What did the cook show?",
+      "options": [
+        "Fear of making mistakes",
+        "Respect for older cooks",
+        "Readiness to act without being told",
+        "Skill in making soup"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "jp-b01-initiative-n-3",
+      "version": 1,
+      "familyId": "initiative-n-f3",
+      "senseIds": [
+        "initiative-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The ticket office was crowded, and the queue did not move. One traveller took the initiative and asked the station worker to open a second window. Soon the line became shorter.",
+      "prompt": "How did the traveller take the initiative?",
+      "options": [
+        "Asked for a second window to be opened",
+        "Bought tickets for the whole queue",
+        "Left the station",
+        "Waited quietly"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 59,
+        "end": 146
+      }
+    },
+    {
+      "id": "jp-b01-sharp-adj-1",
+      "version": 1,
+      "familyId": "sharp-adj-f1",
+      "senseIds": [
+        "sharp-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Be careful with this ___ knife. (adjective, starts with s: able to cut easily)",
+      "acceptedAnswers": [
+        "sharp"
+      ]
+    },
+    {
+      "id": "jp-b01-sharp-adj-2",
+      "version": 1,
+      "familyId": "sharp-adj-f2",
+      "senseIds": [
+        "sharp-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The cook kept the knife very sharp. What does this mean?",
+      "options": [
+        "Its edge could cut easily",
+        "Its handle was very long",
+        "Its blade was painted red",
+        "It was kept in a locked box"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b01-sharp-adj-3",
+      "version": 1,
+      "familyId": "sharp-adj-f3",
+      "senseIds": [
+        "sharp-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "In the fishing harbour, an old fisher cut a rope with a small knife. \"A blunt knife is dangerous,\" the fisher said. \"A sharp one cuts cleanly and slips less.\"",
+      "prompt": "What did the fisher say about a sharp knife?",
+      "options": [
+        "It is lighter than a blunt one",
+        "It is cheaper than a blunt one",
+        "It cuts cleanly and slips less",
+        "It is easier to hide"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 69,
+        "end": 158
+      }
+    },
+    {
+      "id": "jp-b01-sharp-adj-2-1",
+      "version": 1,
+      "familyId": "sharp-adj-2-f1",
+      "senseIds": [
+        "sharp-adj-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Slow down at the ___ bend in the mountain road. (adjective, starts with s and ends with -arp: changing direction suddenly)",
+      "acceptedAnswers": [
+        "sharp"
+      ]
+    },
+    {
+      "id": "jp-b01-sharp-adj-2-2",
+      "version": 1,
+      "familyId": "sharp-adj-2-f2",
+      "senseIds": [
+        "sharp-adj-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The temperature showed a sharp drop after sunset. What does sharp mean here?",
+      "options": [
+        "Slow and gentle",
+        "Able to cut",
+        "Sudden and large",
+        "Almost unnoticed"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "jp-b01-sharp-adj-2-3",
+      "version": 1,
+      "familyId": "sharp-adj-2-f3",
+      "senseIds": [
+        "sharp-adj-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The bus climbed slowly up to the mountain village. At one place, the road made a sharp turn around a rock, and the driver had to stop and back up. The passengers held their bags tightly.",
+      "prompt": "Why did the driver have to stop and back up?",
+      "options": [
+        "The road turned very suddenly around a rock",
+        "The road was blocked by snow",
+        "A passenger felt ill",
+        "The bus ran out of fuel"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 51,
+        "end": 146
+      }
+    },
+    {
+      "id": "jp-b01-diet-n-1",
+      "version": 1,
+      "familyId": "diet-n-f1",
+      "senseIds": [
+        "diet-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "People in the fishing village follow a ___ of rice, fish and vegetables, with little meat. (noun, starts with d: the kinds of food a person or group eats regularly, not one single meal or dish)",
+      "acceptedAnswers": [
+        "diet"
+      ]
+    },
+    {
+      "id": "jp-b01-diet-n-2",
+      "version": 1,
+      "familyId": "diet-n-f2",
+      "senseIds": [
+        "diet-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Fish is an important part of the diet in the harbour town. What does this tell us?",
+      "options": [
+        "Many people there often eat fish",
+        "Fish is sold only to visitors",
+        "Fish is too expensive for most people",
+        "Fish is caught only in winter"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b01-diet-n-3",
+      "version": 1,
+      "familyId": "diet-n-f3",
+      "senseIds": [
+        "diet-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The farmer's family lived high in the mountains. Their diet was simple: rice from the terraces, vegetables from the garden and fish from the stream.",
+      "prompt": "Which food was part of the family's diet?",
+      "options": [
+        "Bread from the village bakery",
+        "Meat from the market",
+        "Rice from the terraces",
+        "Fruit from the harbour"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 49,
+        "end": 148
+      }
+    },
+    {
+      "id": "jp-b01-motion-n-1",
+      "version": 1,
+      "familyId": "motion-n-f1",
+      "senseIds": [
+        "motion-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Some travellers get ___ sickness on the ferry. (noun, starts with m: the rocking of a vehicle that makes some people feel ill)",
+      "acceptedAnswers": [
+        "motion"
+      ]
+    },
+    {
+      "id": "jp-b01-motion-n-2",
+      "version": 1,
+      "familyId": "motion-n-f2",
+      "senseIds": [
+        "motion-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The ferry's engine was quiet, but its gentle motion on the waves rocked the sleeping child. What does motion mean here?",
+      "options": [
+        "Feeling",
+        "Proposal",
+        "Movement",
+        "Noise"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "jp-b01-motion-n-3",
+      "version": 1,
+      "familyId": "motion-n-f3",
+      "senseIds": [
+        "motion-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The cable car left the station slowly. At first, its motion was so smooth that the passengers hardly noticed it. Then a strong wind began to swing it from side to side.",
+      "prompt": "What did the passengers hardly notice at first?",
+      "options": [
+        "The movement of the cable car",
+        "The strong wind",
+        "The height of the mountain",
+        "The noise of the station"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 39,
+        "end": 112
+      }
+    },
+    {
+      "id": "jp-b01-motion-n-2-1",
+      "version": 1,
+      "familyId": "motion-n-2-f1",
+      "senseIds": [
+        "motion-n-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "At the harbour meeting, Mr. Sato put forward a ___ to build a new pier, and another member seconded it. (noun, starts with m: a formal proposal that a meeting discusses and votes on)",
+      "acceptedAnswers": [
+        "motion"
+      ]
+    },
+    {
+      "id": "jp-b01-motion-n-2-2",
+      "version": 1,
+      "familyId": "motion-n-2-f2",
+      "senseIds": [
+        "motion-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "At the port meeting, the motion to close the market road on festival days was passed by a large majority. What was passed?",
+      "options": [
+        "A formal proposal that the members voted on",
+        "A sudden movement in the crowd",
+        "A complaint from the market sellers",
+        "A short speech about the festival"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b01-motion-n-2-3",
+      "version": 1,
+      "familyId": "motion-n-2-f3",
+      "senseIds": [
+        "motion-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The fishing families held a meeting in the old net shed by the harbour. One fisherman made a motion to ban night fishing during the winter storms. After a long discussion, most members raised their hands, and the motion was carried.",
+      "prompt": "What did most members at the meeting support?",
+      "options": [
+        "A proposal to ban night fishing during the winter storms",
+        "A plan to build a new net shed",
+        "A move of the boats to a safer harbour",
+        "A demand for higher fish prices"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 72,
+        "end": 232
+      }
+    },
+    {
+      "id": "jp-b01-gray-adj-1",
+      "version": 1,
+      "familyId": "gray-adj-f1",
+      "senseIds": [
+        "gray-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The harbour was ___ and misty before dawn. (adjective, starts with g: the colour between black and white)",
+      "acceptedAnswers": [
+        "grey",
+        "gray"
+      ]
+    },
+    {
+      "id": "jp-b01-gray-adj-2",
+      "version": 1,
+      "familyId": "gray-adj-f2",
+      "senseIds": [
+        "gray-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The sky over the harbour was gray all morning. What colour was the sky?",
+      "options": [
+        "A mix of black and white",
+        "Bright blue",
+        "Deep red",
+        "Pale yellow"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b01-gray-adj-3",
+      "version": 1,
+      "familyId": "gray-adj-f3",
+      "senseIds": [
+        "gray-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The ferry left before dawn. The water looked gray under the low clouds, and the far hills were hard to see. Only a few red lamps shone in the port.",
+      "prompt": "Which description fits the water?",
+      "options": [
+        "Bright blue",
+        "Red like the lamps",
+        "Dull, between black and white",
+        "Deep green"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 28,
+        "end": 107
+      }
+    },
+    {
+      "id": "jp-b01-plastic-n-1",
+      "version": 1,
+      "familyId": "plastic-n-f1",
+      "senseIds": [
+        "plastic-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The bottle is made of ___, not glass. (noun, starts with p: a light man-made material that is shaped when soft)",
+      "acceptedAnswers": [
+        "plastic"
+      ]
+    },
+    {
+      "id": "jp-b01-plastic-n-2",
+      "version": 1,
+      "familyId": "plastic-n-f2",
+      "senseIds": [
+        "plastic-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The fish seller put the fish in a plastic box. What is the box made of?",
+      "options": [
+        "Wood from a local tree",
+        "Stone",
+        "A light man-made material",
+        "Bamboo"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "jp-b01-plastic-n-3",
+      "version": 1,
+      "familyId": "plastic-n-f3",
+      "senseIds": [
+        "plastic-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "At the harbour market, the fish sellers once wrapped everything in paper. Now many of them use plastic boxes, which keep the fish cold and do not leak.",
+      "prompt": "What do many sellers use now for fish?",
+      "options": [
+        "Plastic boxes",
+        "Paper wrapping",
+        "Wooden crates",
+        "Glass jars"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 74,
+        "end": 151
+      }
+    },
+    {
+      "id": "jp-b01-complicate-v-1",
+      "version": 1,
+      "familyId": "complicate-v-f1",
+      "senseIds": [
+        "complicate-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Heavy snow can ___ the journey by closing the roads. (verb, starts with c: make something more difficult)",
+      "acceptedAnswers": [
+        "complicate"
+      ]
+    },
+    {
+      "id": "jp-b01-complicate-v-2",
+      "version": 1,
+      "familyId": "complicate-v-f2",
+      "senseIds": [
+        "complicate-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The rain complicated our plan to climb the hill. What did the rain do?",
+      "options": [
+        "Made the plan harder",
+        "Made the plan simpler",
+        "Made the plan cheaper",
+        "Gave us a better plan"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b01-complicate-v-3",
+      "version": 1,
+      "familyId": "complicate-v-f3",
+      "senseIds": [
+        "complicate-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Mira planned to meet a friend in the old capital at ten. A broken signal delayed the first train for an hour, which complicated the plan. Mira sent a message to say that the meeting must be later.",
+      "prompt": "What was the effect of the broken signal?",
+      "options": [
+        "It cancelled all trains for the day",
+        "It made the journey cheaper",
+        "It made the meeting plan harder to keep",
+        "It moved the meeting to another city"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 0,
+        "end": 137
+      }
+    },
+    {
+      "id": "jp-b01-discipline-n-1",
+      "version": 1,
+      "familyId": "discipline-n-f1",
+      "senseIds": [
+        "discipline-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Practising every morning at five takes great self-___. (noun, starts with d: control that keeps you following a routine)",
+      "acceptedAnswers": [
+        "discipline"
+      ]
+    },
+    {
+      "id": "jp-b01-discipline-n-2",
+      "version": 1,
+      "familyId": "discipline-n-f2",
+      "senseIds": [
+        "discipline-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The monks keep a strict discipline: they wake at five and sit in silence. What does discipline mean here?",
+      "options": [
+        "Freedom to choose each day's plan",
+        "A feeling of being very tired",
+        "Strict control of behaviour by rules",
+        "A wish to make new friends"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "jp-b01-discipline-n-3",
+      "version": 1,
+      "familyId": "discipline-n-f3",
+      "senseIds": [
+        "discipline-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The young judo students bowed before entering the hall. They arrived on time, listened to the teacher and practised the same movements again and again. The teacher said that discipline mattered more than strength.",
+      "prompt": "What did the teacher say mattered more than strength?",
+      "options": [
+        "Self-control and following rules",
+        "Speed in learning new throws",
+        "The size of the students",
+        "Luck in practice"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 213
+      }
+    },
+    {
+      "id": "jp-b01-disappoint-v-1",
+      "version": 1,
+      "familyId": "disappoint-v-f1",
+      "senseIds": [
+        "disappoint-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "I hope the weather will not ___ us on the day of the festival. (verb, starts with d: make someone sad because hopes are not met)",
+      "acceptedAnswers": [
+        "disappoint"
+      ]
+    },
+    {
+      "id": "jp-b01-disappoint-v-2",
+      "version": 1,
+      "familyId": "disappoint-v-f2",
+      "senseIds": [
+        "disappoint-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The cloudy sky disappointed the visitors who wanted to see the mountain. How did the visitors feel?",
+      "options": [
+        "Unhappy because they had hoped for a clear view",
+        "Pleased that the clouds hid the mountain",
+        "Afraid that the clouds would bring a storm",
+        "Calm because the view did not matter to them"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b01-disappoint-v-3",
+      "version": 1,
+      "familyId": "disappoint-v-f3",
+      "senseIds": [
+        "disappoint-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Mira had travelled a long way to see the famous cherry flowers. A week earlier, a storm had blown them all away. The bare branches disappointed Mira, but a tea house nearby offered hot tea.",
+      "prompt": "Why did the bare branches disappoint Mira?",
+      "options": [
+        "Mira disliked tea",
+        "The storm was still blowing",
+        "Mira had come to see the flowers",
+        "The tea house was closed"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 0,
+        "end": 112
+      }
+    },
+    {
+      "id": "jp-b01-boss-n-1",
+      "version": 1,
+      "familyId": "boss-n-f1",
+      "senseIds": [
+        "boss-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "My ___ gave us a day off after the festival. (noun, starts with b: the person in charge of the workers)",
+      "acceptedAnswers": [
+        "boss"
+      ]
+    },
+    {
+      "id": "jp-b01-boss-n-2",
+      "version": 1,
+      "familyId": "boss-n-f2",
+      "senseIds": [
+        "boss-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The boss of the fish market opens the doors at four. Who opens the doors?",
+      "options": [
+        "A customer",
+        "A new worker",
+        "The person in charge",
+        "A visiting guest"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "jp-b01-boss-n-3",
+      "version": 1,
+      "familyId": "boss-n-f3",
+      "senseIds": [
+        "boss-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "At the harbour, the workers sorted fish into boxes. The boss walked between the tables and checked each box. When one box was not full, the boss asked the workers to add more.",
+      "prompt": "Who checked the boxes?",
+      "options": [
+        "The person in charge of the workers",
+        "A new worker who was still learning",
+        "A buyer from the fish market",
+        "The worker who carried the boxes to the market"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 52,
+        "end": 175
+      }
+    },
+    {
+      "id": "jp-b01-assumption-n-1",
+      "version": 1,
+      "familyId": "assumption-n-f1",
+      "senseIds": [
+        "assumption-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "We made the ___ that the shop would be open, but it was closed. (noun, starts with a: something believed without checking)",
+      "acceptedAnswers": [
+        "assumption"
+      ]
+    },
+    {
+      "id": "jp-b01-assumption-n-2",
+      "version": 1,
+      "familyId": "assumption-n-f2",
+      "senseIds": [
+        "assumption-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Our assumption that the train ran every hour was wrong; it ran every two hours. What was the assumption?",
+      "options": [
+        "A belief taken as true without checking",
+        "A written timetable",
+        "A ticket for the train",
+        "A question for the station worker"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b01-assumption-n-3",
+      "version": 1,
+      "familyId": "assumption-n-f3",
+      "senseIds": [
+        "assumption-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Mira carried little cash because of an assumption that the mountain inn took cards. At the desk, the owner pointed to a sign saying cash only. Mira walked to a shop to find a bank machine.",
+      "prompt": "What was Mira's assumption?",
+      "options": [
+        "That the inn was cheap",
+        "That the shop sold maps",
+        "That the inn took cards",
+        "That the owner spoke English"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 0,
+        "end": 83
+      }
+    },
+    {
+      "id": "jp-b01-freeze-v-1",
+      "version": 1,
+      "familyId": "freeze-v-f1",
+      "senseIds": [
+        "freeze-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Water will ___ when the temperature falls below zero. (verb, starts with f: turn into ice)",
+      "acceptedAnswers": [
+        "freeze"
+      ]
+    },
+    {
+      "id": "jp-b01-freeze-v-2",
+      "version": 1,
+      "familyId": "freeze-v-f2",
+      "senseIds": [
+        "freeze-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the cold night, the water in the garden pond began to freeze. What happened to the water?",
+      "options": [
+        "It began to get warmer",
+        "It began to flow away",
+        "It began to turn into ice",
+        "It began to dry up"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "jp-b01-freeze-v-3",
+      "version": 1,
+      "familyId": "freeze-v-f3",
+      "senseIds": [
+        "freeze-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The temperature fell far below zero during the night. By morning, the small stream behind the inn had begun to freeze, and thin ice covered the stones.",
+      "prompt": "What happened to the stream?",
+      "options": [
+        "It began to turn to ice",
+        "It dried up",
+        "It overflowed",
+        "It changed colour"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 54,
+        "end": 151
+      }
+    },
+    {
+      "id": "jp-b01-extreme-adj-1",
+      "version": 1,
+      "familyId": "extreme-adj-f1",
+      "senseIds": [
+        "extreme-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "In the mountains, the winter cold can be ___. (adjective, starts with e: at the very highest or most severe level)",
+      "acceptedAnswers": [
+        "extreme"
+      ]
+    },
+    {
+      "id": "jp-b01-extreme-adj-2",
+      "version": 1,
+      "familyId": "extreme-adj-f2",
+      "senseIds": [
+        "extreme-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The cold on the mountain top was extreme. What does extreme mean here?",
+      "options": [
+        "Much stronger than usual",
+        "Slightly cool",
+        "Pleasant and mild",
+        "Changing every hour"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b01-extreme-adj-3",
+      "version": 1,
+      "familyId": "extreme-adj-f3",
+      "senseIds": [
+        "extreme-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The weather on the mountain was extreme that week. Wind blew snow sideways, and the temperature was far below normal. The bus company stopped all trips.",
+      "prompt": "Why was the weather called extreme?",
+      "options": [
+        "It was a little cooler than usual",
+        "It changed from warm to cold each hour",
+        "It was far more severe than usual",
+        "It was dry and sunny"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 0,
+        "end": 117
+      }
+    },
+    {
+      "id": "jp-b01-passage-n-1",
+      "version": 1,
+      "familyId": "passage-n-f1",
+      "senseIds": [
+        "passage-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "A narrow wooden ___ led from the front hall to the bath. (noun, starts with p and ends with -age: a narrow way inside a building, with a wall on each side)",
+      "acceptedAnswers": [
+        "passage"
+      ]
+    },
+    {
+      "id": "jp-b01-passage-n-2",
+      "version": 1,
+      "familyId": "passage-n-f2",
+      "senseIds": [
+        "passage-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "A dark passage connected the temple's two halls. What is a passage here?",
+      "options": [
+        "A short written text",
+        "A journey by boat",
+        "A narrow way connecting two places",
+        "A wall painting"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "jp-b01-passage-n-3",
+      "version": 1,
+      "familyId": "passage-n-f3",
+      "senseIds": [
+        "passage-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The old inn had many rooms, but the way between them was confusing. A narrow wooden passage led from the front hall to the bath, and it turned twice in the dark. A guest once walked it three times before finding the door.",
+      "prompt": "What was the way from the front hall to the bath like?",
+      "options": [
+        "Narrow and dark, with two turns",
+        "Wide and well lit",
+        "Short and straight",
+        "Open to the sky"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 68,
+        "end": 161
+      }
+    },
+    {
+      "id": "jp-b01-passage-n-2-1",
+      "version": 1,
+      "familyId": "passage-n-2-f1",
+      "senseIds": [
+        "passage-n-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Mira read aloud a ___ from the old journal; it ran over two pages and several paragraphs. (noun, starts with p: a section of a text chosen to be read or quoted, like the texts in a reading test)",
+      "acceptedAnswers": [
+        "passage"
+      ]
+    },
+    {
+      "id": "jp-b01-passage-n-2-2",
+      "version": 1,
+      "familyId": "passage-n-2-f2",
+      "senseIds": [
+        "passage-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Mira read a short passage from the old journal about the quiet garden. What is a passage here?",
+      "options": [
+        "A narrow way inside a building",
+        "A journey by ship",
+        "A short part of a written text",
+        "A picture in the margin"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "jp-b01-passage-n-2-3",
+      "version": 1,
+      "familyId": "passage-n-2-f3",
+      "senseIds": [
+        "passage-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The old journal had many pages about the old capital. One passage described a quiet garden where the writer sat by a pond for an hour. Mira copied that passage into a notebook.",
+      "prompt": "What did Mira copy into a notebook?",
+      "options": [
+        "A map showing the way to the garden",
+        "A list of temple opening times",
+        "Some of the writer's words about a garden",
+        "A picture of the pond"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 54,
+        "end": 176
+      }
+    },
+    {
+      "id": "jp-b01-reputation-n-1",
+      "version": 1,
+      "familyId": "reputation-n-f1",
+      "senseIds": [
+        "reputation-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The old inn has a good ___ for friendly service. (noun, starts with r: what people generally think of someone or something)",
+      "acceptedAnswers": [
+        "reputation"
+      ]
+    },
+    {
+      "id": "jp-b01-reputation-n-2",
+      "version": 1,
+      "familyId": "reputation-n-f2",
+      "senseIds": [
+        "reputation-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The small restaurant has a reputation for fresh fish. What does this mean?",
+      "options": [
+        "It opened only last week",
+        "It is the cheapest in the town",
+        "People generally believe its fish is fresh",
+        "It has the most tables"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "jp-b01-reputation-n-3",
+      "version": 1,
+      "familyId": "reputation-n-f3",
+      "senseIds": [
+        "reputation-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Nobody in the harbour town had heard of the new tea shop. But the old tea shop on the corner had a fine reputation: travellers praised its green tea and its quiet room. Mira decided to try the old one.",
+      "prompt": "Why did Mira choose the old tea shop?",
+      "options": [
+        "Travellers spoke well of it",
+        "It was cheaper",
+        "It was nearer the ferry",
+        "It had a larger menu"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 201
+      }
+    },
+    {
+      "id": "jp-b01-forth-adv-1",
+      "version": 1,
+      "familyId": "forth-adv-f1",
+      "senseIds": [
+        "forth-adv"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The travellers set ___ at dawn on the road to the village. (adverb, starts with f: out and onward on a journey)",
+      "acceptedAnswers": [
+        "forth"
+      ]
+    },
+    {
+      "id": "jp-b01-forth-adv-2",
+      "version": 1,
+      "familyId": "forth-adv-f2",
+      "senseIds": [
+        "forth-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The old journal says: \"We set forth at dawn.\" What does set forth mean?",
+      "options": [
+        "Started a journey",
+        "Finished a journey",
+        "Stopped for breakfast",
+        "Turned back home"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b01-forth-adv-3",
+      "version": 1,
+      "familyId": "forth-adv-f3",
+      "senseIds": [
+        "forth-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "On the last morning, the tall mountains were hidden in cloud. After breakfast, the travellers set forth along the river road. By noon, they had reached the next village.",
+      "prompt": "What did the travellers do after breakfast?",
+      "options": [
+        "Waited for the clouds to clear",
+        "Returned to the inn",
+        "Started out along the river road",
+        "Climbed the tallest mountain"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 62,
+        "end": 125
+      }
+    },
+    {
+      "id": "jp-b01-prime-adj-4",
+      "version": 1,
+      "familyId": "prime-adj-f4",
+      "senseIds": [
+        "prime-adj",
+        "appointment-n",
+        "emphasize-v",
+        "maximum-adj",
+        "effectively-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "main or most important",
+          "senseId": "prime-adj"
+        },
+        {
+          "english": "a time arranged to meet someone",
+          "senseId": "appointment-n"
+        },
+        {
+          "english": "to show that something is especially important",
+          "senseId": "emphasize-v"
+        },
+        {
+          "english": "the greatest amount allowed",
+          "senseId": "maximum-adj"
+        },
+        {
+          "english": "in a way that achieves the wanted result",
+          "senseId": "effectively-adv"
+        }
+      ]
+    },
+    {
+      "id": "jp-b01-elsewhere-adv-4",
+      "version": 1,
+      "familyId": "elsewhere-adv-f4",
+      "senseIds": [
+        "elsewhere-adv",
+        "bother-v",
+        "initiative-n",
+        "sharp-adj",
+        "sharp-adj-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "in or to a different place",
+          "senseId": "elsewhere-adv"
+        },
+        {
+          "english": "to disturb or annoy",
+          "senseId": "bother-v"
+        },
+        {
+          "english": "the readiness to act without being told",
+          "senseId": "initiative-n"
+        },
+        {
+          "english": "able to cut easily",
+          "senseId": "sharp-adj"
+        },
+        {
+          "english": "changing direction or level suddenly, as a bend or drop",
+          "senseId": "sharp-adj-2"
+        }
+      ]
+    },
+    {
+      "id": "jp-b01-diet-n-4",
+      "version": 1,
+      "familyId": "diet-n-f4",
+      "senseIds": [
+        "diet-n",
+        "motion-n",
+        "gray-adj",
+        "plastic-n",
+        "complicate-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "the food a person usually eats",
+          "senseId": "diet-n"
+        },
+        {
+          "english": "the act of moving",
+          "senseId": "motion-n"
+        },
+        {
+          "english": "the colour between black and white",
+          "senseId": "gray-adj"
+        },
+        {
+          "english": "a light man-made material",
+          "senseId": "plastic-n"
+        },
+        {
+          "english": "to make something more difficult",
+          "senseId": "complicate-v"
+        }
+      ]
+    },
+    {
+      "id": "jp-b01-discipline-n-4",
+      "version": 1,
+      "familyId": "discipline-n-f4",
+      "senseIds": [
+        "discipline-n",
+        "disappoint-v",
+        "boss-n",
+        "assumption-n",
+        "freeze-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "control of behaviour by rules and training",
+          "senseId": "discipline-n"
+        },
+        {
+          "english": "to make someone sad by not meeting hopes",
+          "senseId": "disappoint-v"
+        },
+        {
+          "english": "the person in charge of workers",
+          "senseId": "boss-n"
+        },
+        {
+          "english": "something believed without checking",
+          "senseId": "assumption-n"
+        },
+        {
+          "english": "to turn into ice because of cold",
+          "senseId": "freeze-v"
+        }
+      ]
+    },
+    {
+      "id": "jp-b01-extreme-adj-4",
+      "version": 1,
+      "familyId": "extreme-adj-f4",
+      "senseIds": [
+        "extreme-adj",
+        "passage-n",
+        "passage-n-2",
+        "reputation-n",
+        "forth-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "much greater than usual",
+          "senseId": "extreme-adj"
+        },
+        {
+          "english": "a narrow way inside a building",
+          "senseId": "passage-n"
+        },
+        {
+          "english": "a short part of a written text",
+          "senseId": "passage-n-2"
+        },
+        {
+          "english": "what people generally think of someone",
+          "senseId": "reputation-n"
+        },
+        {
+          "english": "out and onward from a place",
+          "senseId": "forth-adv"
+        }
+      ]
+    }
+  ]
+}
