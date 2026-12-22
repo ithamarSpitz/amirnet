@@ -15,7 +15,9 @@ export type TaskKind =
   | "spelling_practice"
   | "spelling_transfer"
   | "game"
-  | "skill_practice";
+  | "skill_practice"
+  | "grammar_lesson"
+  | "grammar_check";
 
 export type PlanTask = {
   id: string;
@@ -26,6 +28,9 @@ export type PlanTask = {
 };
 
 export type DeferralReason = "prior_work_first" | "not_simulation_day" | "backlog" | "over_budget";
+
+/** The day's grammar candidates (DEC-36): at most one lesson and at most two checks, due first. */
+export type GrammarPlanInput = { lesson: PlanTask | null; checks: PlanTask[] };
 
 export type DailyPlanInput = {
   localDay: string;
@@ -46,6 +51,8 @@ export type DailyPlanInput = {
    * from that list.
    */
   gameFor?: (skill: "vocabulary" | "grammar", learnSenseIds: string[], seq: number) => PlanTask | null;
+  /** Grammar lesson and checks; without it no grammar is planned. */
+  grammar?: GrammarPlanInput;
 };
 
 export type DailyPlan = {
@@ -61,6 +68,7 @@ const RECALL_MINUTES = 2;
 const ASSESSMENT_MINUTES = 4;
 export const ASSESSMENT_ID = "assess";
 const MIN_GAP = 2;
+const MAX_GRAMMAR_CHECKS = 2;
 
 type GameSkill = "vocabulary" | "grammar";
 
@@ -81,23 +89,32 @@ function withGames(list: PlanTask[], games: PlanTask[], learnSenseIds: string[])
   const out = [...list];
   for (const g of games) {
     const usesToday = gameSenseIds(g.id).some((id) => learnSenseIds.includes(id));
+    // Grammar tasks come before every game.
+    let lastGrammar = -1;
+    out.forEach((t, i) => {
+      if (isGrammarKind(t.kind)) lastGrammar = i;
+    });
     let at = out.length;
     if (usesToday) {
       let last = -1;
       out.forEach((t, i) => {
         if (t.kind === "same_day_recall") last = i;
       });
-      if (last >= 0) at = last + 1;
+      if (last >= 0) at = Math.max(last, lastGrammar) + 1;
     } else {
       let last = -1;
       out.forEach((t, i) => {
-        if (/^(learn|check):/.test(t.id) || t.kind === "game") last = i;
+        if (/^(learn|check):/.test(t.id) || t.kind === "game" || isGrammarKind(t.kind)) last = i;
       });
       at = last >= 0 ? last + 1 : out.length;
     }
     out.splice(at, 0, g);
   }
   return out;
+}
+
+function isGrammarKind(kind: TaskKind): boolean {
+  return kind === "grammar_lesson" || kind === "grammar_check";
 }
 
 function involvesSense(id: string, senseId: string): boolean {
@@ -291,9 +308,15 @@ export function buildDailyPlan(input: DailyPlanInput): DailyPlan {
     const second = input.gameFor(other, learn, input.seq);
     return second ? [first, second] : [first];
   };
+  // Grammar (DEC-36): checks first, then the lesson; they follow the learn and check tasks.
+  const grammarPlanned: PlanTask[] = [];
+  const grammarOrdered = (): PlanTask[] => [
+    ...grammarPlanned.filter((t) => t.kind === "grammar_check"),
+    ...grammarPlanned.filter((t) => t.kind === "grammar_lesson"),
+  ];
   const assemble = (): PlanTask[] => {
     const games = chooseGames();
-    return withGames(withSameDayRecalls(planned, shows), games, learnSenseIds());
+    return withGames(withSameDayRecalls([...planned, ...grammarOrdered()], shows), games, learnSenseIds());
   };
   // Make room by dropping the newest new material; false when there is none left.
   const trimNew = (): boolean => {
@@ -310,20 +333,33 @@ export function buildDailyPlan(input: DailyPlanInput): DailyPlan {
     newAdded--;
     return true;
   };
+  // One grammar task is guaranteed when any is available: the earliest-due check, else the
+  // lesson. It is planned on backlog days too; the others only fit what is left.
+  const grammarChecks = [...(input.grammar?.checks ?? [])].slice(0, MAX_GRAMMAR_CHECKS);
+  const grammarLesson = input.grammar?.lesson ?? null;
+  const guaranteedGrammar = grammarChecks[0] ?? grammarLesson;
+  if (guaranteedGrammar) grammarPlanned.push(guaranteedGrammar);
   let withRecalls = assemble();
   const hadGame = withRecalls.some((t) => t.kind === "game");
-  // The guaranteed game goes in even when tight: new material makes room, then it stays anyway.
-  while (hadGame && sumMinutes(withRecalls) > budgetMinutes && trimNew()) withRecalls = assemble();
+  // The guaranteed game and grammar task go in even when tight: new material makes room,
+  // then they stay anyway.
+  while (
+    (hadGame || guaranteedGrammar !== null) &&
+    sumMinutes(withRecalls) > budgetMinutes &&
+    trimNew()
+  ) {
+    withRecalls = assemble();
+  }
   const spellPractice = ofKind("spelling_practice").sort(byOrderThenId);
   const spellTransfer = ofKind("spelling_transfer").sort(byOrderThenId);
   const quiet = prior.length === 0 && allFitted;
   const addedPractice: PlanTask[] = [];
   const addedTransfer: PlanTask[] = [];
-  for (const t of spellPractice) {
+  const placePractice = (t: PlanTask): void => {
     const due = input.dueSpelling === t.id;
     if (!due && !quiet) {
       deferred.push({ id: t.id, reason: "backlog" });
-      continue;
+      return;
     }
     if (due) {
       // A due practice always goes in: new material makes room, newest first.
@@ -334,7 +370,21 @@ export function buildDailyPlan(input: DailyPlanInput): DailyPlan {
     } else if (sumMinutes(withRecalls) + sumMinutes(addedPractice) + t.minutes <= budgetMinutes) {
       addedPractice.push(t);
     } else deferred.push({ id: t.id, reason: "over_budget" });
+  };
+  for (const t of spellPractice.filter((x) => input.dueSpelling === x.id)) placePractice(t);
+  // The other grammar tasks (the remaining checks, then the lesson) fit what is left, and
+  // only on a day without backlog.
+  const otherGrammar = [...grammarChecks, ...(grammarLesson ? [grammarLesson] : [])].filter(
+    (t) => t !== guaranteedGrammar,
+  );
+  for (const t of otherGrammar) {
+    if (!quiet) deferred.push({ id: t.id, reason: "backlog" });
+    else if (sumMinutes(withRecalls) + sumMinutes(addedPractice) + t.minutes <= budgetMinutes) {
+      grammarPlanned.push(t);
+      withRecalls = assemble();
+    } else deferred.push({ id: t.id, reason: "over_budget" });
   }
+  for (const t of spellPractice.filter((x) => input.dueSpelling !== x.id)) placePractice(t);
   for (const t of spellTransfer) {
     if (!quiet) deferred.push({ id: t.id, reason: "backlog" });
     else if (sumMinutes(withRecalls) + sumMinutes(addedPractice) + sumMinutes(addedTransfer) + t.minutes <= budgetMinutes) {
@@ -362,7 +412,10 @@ export function buildDailyPlan(input: DailyPlanInput): DailyPlan {
     if (both.filter((t) => t.kind === "game").length === 2 && extra <= budgetMinutes) withRecalls = both;
   }
   withRecalls.push(...addedTransfer, ...addedPractice, ...addedSkill);
-  if (addedTransfer.length + addedPractice.length + addedSkill.length > 0 || withRecalls.some((t) => t.kind === "game")) newAdded += 1;
+  if (
+    addedTransfer.length + addedPractice.length + addedSkill.length > 0 ||
+    withRecalls.some((t) => t.kind === "game" || isGrammarKind(t.kind))
+  ) newAdded += 1;
   // Every learning day with learn, recall or check work ends with one assessment, always last.
   const hasStudy = withRecalls.some((t) => /^(learn|recall|check):/.test(t.id));
   const hasAssessment = withRecalls.some((t) => t.kind === "day_assessment");

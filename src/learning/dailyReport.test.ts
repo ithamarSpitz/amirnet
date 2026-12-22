@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import type { EvidenceEvent } from "../core/mastery";
 import type { PlanAttempt } from "../data/learningStore";
-import { buildDailyReport, buildGamesPart, buildSpellingPart, parseSlot } from "./dailyReport";
+import { buildDailyReport, buildGamesPart, buildGrammarPart, buildSpellingPart, parseSlot } from "./dailyReport";
 
 const P = "plan-1";
 const NOW = new Date("2027-01-10T20:00:00Z");
@@ -328,5 +328,48 @@ describe("game slots", () => {
   it("counts games played and first checks right", () => {
     expect(buildGamesPart({ planId: P, attempts: withGames })).toEqual({ played: 2, checks: { correct: 1, total: 3 } });
     expect(buildGamesPart({ planId: P, attempts })).toEqual({ played: 0, checks: { correct: 0, total: 0 } });
+  });
+});
+
+describe("grammar slots", () => {
+  const lesson = "glesson:ch-g01-a";
+  const check = "gcheck:ch-g01-b";
+  const rule = ["rule:ch-g01-a"];
+  const withGrammar = [
+    ...attempts,
+    att(lesson, "g1", rule, { evidenceType: "comprehension", phase: "initial", outcome: "incorrect" }),
+    att(lesson, "g2", rule, { phase: "initial", outcome: "incorrect" }),
+    att(lesson, "g3", rule, { evidenceType: "comprehension" }),
+    att(check, "g4", ["rule:ch-g01-b"], { phase: "delayed" }),
+  ];
+  it("parses a grammar slot", () => {
+    expect(parseSlot(P, `${P}:${lesson}|x`)).toEqual({ task: lesson, kind: "grammar", round: 0 });
+    expect(parseSlot(P, `${P}:grelesson:r|x`)?.kind).toBe("grammar");
+    expect(parseSlot(P, `${P}:${check}|x`)?.kind).toBe("grammar");
+  });
+  it("keeps grammar answers out of the vocabulary tallies and lists", () => {
+    const base = buildDailyReport({ planId: P, taskIds, attempts, events: [], now: NOW, skillOf: (id) => skills[id] ?? null });
+    const withG = buildDailyReport({
+      planId: P,
+      taskIds: [...taskIds, lesson, check],
+      attempts: withGrammar,
+      events: [],
+      now: NOW,
+      skillOf: (id) => skills[id] ?? "grammar",
+    });
+    expect(withG).toEqual(base);
+  });
+  it("counts lessons and checks done and every item answered", () => {
+    const tasks = [
+      { taskId: lesson, status: "done" as const },
+      { taskId: "grelesson:ch-g01-c", status: "pending" as const },
+      { taskId: check, status: "done" as const },
+    ];
+    expect(buildGrammarPart({ planId: P, attempts: withGrammar, tasks })).toEqual({
+      lessons: 1,
+      checks: 1,
+      items: { correct: 2, total: 4 },
+    });
+    expect(buildGrammarPart({ planId: P, attempts, tasks: [] })).toEqual({ lessons: 0, checks: 0, items: { correct: 0, total: 0 } });
   });
 });

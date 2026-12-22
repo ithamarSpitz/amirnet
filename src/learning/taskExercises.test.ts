@@ -136,3 +136,13 @@ describe("focus tasks", () => {
     expect(sensesShownBy("focus:a+b+c", [], gen)).toEqual([]);
   });
 });
+
+describe("grammar tasks in exercisesForTask and sensesShownBy", () => {
+  it("shows no word for a grammar task and gives no items without grammar exercises", () => {
+    for (const id of ["glesson:ch-g01-a", "grelesson:ch-g01-a", "gcheck:ch-g01-a"]) {
+      expect(sensesShownBy(id, pack.exercises, pack.senses)).toEqual([]);
+      expect(exercisesForTask(id, pack.exercises, [])).toEqual([]);
+      expect(isSetTask(id)).toBe(false);
+    }
+  });
+});

@@ -478,4 +478,15 @@ describe("spelling errors", () => {
       s.store.startLearningDay(0, [{ id: "x", kind: "nope" as never, minutes: 1 }]),
     ).rejects.toThrow();
   });
+
+  it("plans accept the grammar kinds", async () => {
+    const s = setup();
+    const p = await s.store.startLearningDay(0, [
+      { id: "glesson:ch-g01-a", kind: "grammar_lesson", minutes: 6 },
+      { id: "gcheck:ch-g01-b", kind: "grammar_check", minutes: 2 },
+    ]);
+    const plan = await s.store.getPlanBySeq(1);
+    expect(plan!.id).toBe(p);
+    expect(plan!.tasks.map((x) => x.kind)).toEqual(["grammar_lesson", "grammar_check"]);
+  });
 });

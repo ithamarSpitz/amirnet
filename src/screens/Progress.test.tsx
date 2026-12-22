@@ -74,7 +74,42 @@ async function assessedDay() {
   return { store, plan: (await store.getCurrentPlan())! };
 }
 
+/** Two valid initial answers on a grammar rule unit: evidence a vocabulary view must not see. */
+async function addRuleEvidence(store: LearningStore, slotPrefix: string) {
+  for (const [n, type] of (["comprehension", "recall"] as const).entries()) {
+    const opportunityId = await store.allocateOpportunity({
+      taskSlotId: `${slotPrefix}|rule-e${n}`,
+      attemptOrdinal: 1,
+      itemId: `rule-e${n}`,
+      itemVersion: 1,
+      evidenceType: type,
+      phase: "initial",
+      familyId: `rule-f${n}`,
+      senseIds: ["rule:ch-g01-a"],
+    });
+    await store.submitAttempt({
+      opportunityId,
+      operationId: crypto.randomUUID(),
+      outcome: "incorrect",
+      confidence: "knew",
+      aided: false,
+    });
+  }
+}
+
 describe("Progress", () => {
+  it("is not changed by grammar rule evidence", async () => {
+    const { store, plan } = await assessedDay();
+    const first = render(<Progress store={store} pack={pack} />);
+    await screen.findByText(`${t("progress.completedDays")}: 1`);
+    const before = first.container.innerHTML;
+    first.unmount();
+    await addRuleEvidence(store, `${plan.id}:glesson:ch-g01-a`);
+    const second = render(<Progress store={store} pack={pack} />);
+    await screen.findByText(`${t("progress.completedDays")}: 1`);
+    expect(second.container.innerHTML).toBe(before);
+  });
+
   it("opens from the nav and a past day's link opens its report", async () => {
     const { store } = await assessedDay();
     window.location.hash = "#today";

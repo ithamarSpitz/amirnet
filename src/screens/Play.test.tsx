@@ -800,3 +800,180 @@ describe("Play focus tasks", () => {
     expect(screen.queryAllByRole("listitem").length).toBe(0);
   });
 });
+
+describe("Play grammar tasks", () => {
+  const RULE = "ch-g01-a";
+  const rule = {
+    id: RULE,
+    unitId: "ch-g01",
+    stage: 1,
+    title: "sample rule title",
+    body: "sample rule explanation",
+    examples: ["The first example sentence is here.", "The second example sentence is here."] as [string, string],
+    exerciseIds: [],
+  };
+  const licence = { source: "test", licence: "CC0", attribution: "none" };
+  const base = (n: number) => ({
+    id: `${RULE}-e${n}`,
+    version: 1,
+    familyId: `${RULE}-f${n}`,
+    senseIds: [`rule:${RULE}`],
+    skill: "grammar" as const,
+    licence,
+  });
+  const choice = (n: number) => ({
+    ...base(n),
+    template: "cafe" as const,
+    kind: "choice" as const,
+    evidenceType: "comprehension" as const,
+    passage: null,
+    prompt: `choice ${n}`,
+    options: [`right ${n}`, `wrong ${n}`],
+    correctIndex: 0,
+    evidence: null,
+  });
+  const recall = (n: number) => ({
+    ...base(n),
+    template: "word_factory" as const,
+    kind: "typed" as const,
+    evidenceType: "recall" as const,
+    prompt: `typed ${n}`,
+    acceptedAnswers: ["anchor"],
+  });
+  const gpack = {
+    ...pack,
+    grammarRules: [rule],
+    grammarExercises: [choice(1), choice(2), choice(3), recall(4), recall(5), choice(6)],
+  };
+  const LESSON = `glesson:${RULE}`;
+  const CHECK = `gcheck:${RULE}`;
+
+  async function grammarStore(taskId: string, kind: "grammar_lesson" | "grammar_check") {
+    const store = createMemoryStore({ now: () => NOW });
+    await store.saveSettings({ examDate: null, simulationWeekday: 5, reminderTime: "20:00" });
+    await store.savePlan([{ id: taskId, kind, minutes: kind === "grammar_lesson" ? 6 : 2 }]);
+    return store;
+  }
+
+  async function answerItem(wrongTyped = false) {
+    fireEvent.click(await screen.findByText(t("games.start")));
+    const typedInput = screen.queryByLabelText(t("games.typed.label"));
+    if (typedInput) {
+      fireEvent.change(typedInput, { target: { value: wrongTyped ? "nope" : "anchor" } });
+      fireEvent.click(screen.getByText(t("games.typed.submit")));
+    } else {
+      fireEvent.click(await screen.findByText(/^right \d$/));
+    }
+    fireEvent.click(await screen.findByText(t("games.confidence.knew")));
+  }
+
+  it("shows the rule card, then three items of three families with no hints", async () => {
+    const store = await grammarStore(LESSON, "grammar_lesson");
+    const alloc = vi.spyOn(store, "allocateOpportunity");
+    render(<Play store={store} pack={gpack} taskId={LESSON} onDone={() => {}} />);
+    const title = await screen.findByText(rule.title);
+    expect(title.getAttribute("dir")).toBe("rtl");
+    expect(screen.getByText(rule.body)).toBeTruthy();
+    for (const example of rule.examples) {
+      const el = screen.getByText(example);
+      expect(el.getAttribute("lang")).toBe("en");
+      expect(el.getAttribute("dir")).toBe("ltr");
+    }
+    expect(screen.queryByText(t("games.start"))).toBeNull();
+    fireEvent.click(screen.getByText(t("play.grammar.continue")));
+    for (let i = 0; i < 3; i++) {
+      fireEvent.click(await screen.findByText(t("games.start")));
+      expect(screen.queryByText(t("games.hint"))).toBeNull();
+      const typedInput = screen.queryByLabelText(t("games.typed.label"));
+      if (typedInput) {
+        fireEvent.change(typedInput, { target: { value: "anchor" } });
+        fireEvent.click(screen.getByText(t("games.typed.submit")));
+      } else fireEvent.click(await screen.findByText(/^right \d$/));
+      fireEvent.click(await screen.findByText(t("games.confidence.knew")));
+      fireEvent.click(await screen.findByText(t("games.continue")));
+    }
+    await screen.findByText(t("play.complete"));
+    const calls = alloc.mock.calls.map((c) => c[0]);
+    expect(calls.map((c) => [c.phase, c.evidenceType])).toEqual([
+      ["initial", "comprehension"],
+      ["initial", "recall"],
+      ["practice", "comprehension"],
+    ]);
+    expect(new Set(calls.map((c) => c.familyId)).size).toBe(3);
+    for (const c of calls) expect(c.senseIds).toEqual([`rule:${RULE}`]);
+    expect((await store.getCurrentPlan())?.tasks[0]?.status).toBe("done");
+  });
+
+  it("shows the correct answer and the rule title after a wrong typed answer, with no spelling error", async () => {
+    const store = await grammarStore(LESSON, "grammar_lesson");
+    render(<Play store={store} pack={gpack} taskId={LESSON} onDone={() => {}} />);
+    fireEvent.click(await screen.findByText(t("play.grammar.continue")));
+    await answerItem();
+    fireEvent.click(await screen.findByText(t("games.continue")));
+    await answerItem(true);
+    await screen.findByText(t("games.feedback.incorrect"));
+    expect(screen.getByText("anchor")).toBeTruthy();
+    // The rule title is in the feedback of every item.
+    expect(screen.getAllByText(rule.title).length).toBe(1);
+    await new Promise((r) => setTimeout(r, 10));
+    expect((await store.listSpellingErrors()).recent).toEqual([]);
+  });
+
+  it("picks the same items and skips the card after a reload", async () => {
+    const store = await grammarStore(LESSON, "grammar_lesson");
+    const first = render(<Play store={store} pack={gpack} taskId={LESSON} onDone={() => {}} />);
+    fireEvent.click(await screen.findByText(t("play.grammar.continue")));
+    await answerItem();
+    first.unmount();
+    const alloc = vi.spyOn(store, "allocateOpportunity");
+    render(<Play store={store} pack={gpack} taskId={LESSON} onDone={() => {}} />);
+    await screen.findByText(t("games.start"));
+    expect(screen.queryByText(rule.title)).toBeNull();
+    expect(screen.getByText(t("games.progress").replace("{n}", "1").replace("{m}", "2"))).toBeTruthy();
+    expect(alloc).not.toHaveBeenCalled();
+  });
+
+  it("plays a check as one item of a family never seen, delayed, without a rule card", async () => {
+    const store = await grammarStore(CHECK, "grammar_check");
+    for (const [i, n] of [1, 2, 4].entries()) {
+      const opp = await store.allocateOpportunity({
+        taskSlotId: `old:${LESSON}|e${i}`,
+        attemptOrdinal: 1,
+        itemId: `${RULE}-e${n}`,
+        itemVersion: 1,
+        evidenceType: n === 4 ? "recall" : "comprehension",
+        phase: "initial",
+        familyId: `${RULE}-f${n}`,
+        senseIds: [`rule:${RULE}`],
+      });
+      await store.submitAttempt({ opportunityId: opp, operationId: crypto.randomUUID(), outcome: "correct", confidence: "knew", aided: false });
+    }
+    const alloc = vi.spyOn(store, "allocateOpportunity");
+    render(<Play store={store} pack={gpack} taskId={CHECK} onDone={() => {}} />);
+    fireEvent.click(await screen.findByText(t("games.start")));
+    expect(screen.queryByText(rule.title)).toBeNull();
+    expect(screen.queryByText(t("games.hint"))).toBeNull();
+    fireEvent.change(screen.getByLabelText(t("games.typed.label")), { target: { value: "anchor" } });
+    fireEvent.click(screen.getByText(t("games.typed.submit")));
+    fireEvent.click(await screen.findByText(t("games.confidence.knew")));
+    fireEvent.click(await screen.findByText(t("games.continue")));
+    await screen.findByText(t("play.complete"));
+    expect(alloc).toHaveBeenCalledTimes(1);
+    const only = alloc.mock.calls[0]![0];
+    expect(only.familyId).toBe(`${RULE}-f5`);
+    expect(only.phase).toBe("delayed");
+    expect(only.senseIds).toEqual([`rule:${RULE}`]);
+    // Closed after an answer in this plan: a reload offers no item.
+    alloc.mockClear();
+    cleanup();
+    render(<Play store={store} pack={gpack} taskId={CHECK} onDone={() => {}} />);
+    await screen.findByText(t("play.complete"));
+    expect(alloc).not.toHaveBeenCalled();
+  });
+
+  it("shows content missing for an unknown rule", async () => {
+    const store = await grammarStore("glesson:ch-g01-zzz", "grammar_lesson");
+    render(<Play store={store} pack={gpack} taskId="glesson:ch-g01-zzz" onDone={() => {}} />);
+    await screen.findByText(t("play.missing"));
+  });
+});

@@ -1,3 +1,4 @@
+import { withoutRuleEvidence } from "../learning/grammarTasks.ts";
 import "../styles/screens.css";
 import { useEffect, useRef, useState } from "react";
 import type { SamplePack } from "../content/samplePack";
@@ -147,7 +148,7 @@ export function DayAssessment({ store, pack, fallbackPacks = NO_FALLBACK, scope 
       }
       // A finished practice round is replaced by a new one only when it has no answers left.
       const reuse = usable && !(practice && cur.finished);
-      const events = practice ? await store.listEvidenceEvents() : [];
+      const events = practice ? withoutRuleEvidence(await store.listEvidenceEvents()) : [];
       const now = practice ? await store.serverNow() : new Date(0);
 
       const s = updateSession(key, (existing) => {

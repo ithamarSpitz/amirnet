@@ -71,6 +71,8 @@ describe("task kind labels", () => {
       spelling_transfer: true,
       game: true,
       skill_practice: true,
+      grammar_lesson: true,
+      grammar_check: true,
     };
     for (const k of Object.keys(kinds)) {
       const label = t(`today.kind.${k}`);
@@ -410,5 +412,47 @@ describe("Today dashboard", () => {
     const svgs = document.querySelectorAll("svg");
     expect(svgs.length).toBeGreaterThanOrEqual(3);
     for (const svg of svgs) expect(svg.getAttribute("aria-hidden")).toBe("true");
+  });
+});
+
+describe("Today grammar", () => {
+  const grammar = {
+    current: [
+      {
+        id: "ch-g01-a",
+        unitId: "ch-g01",
+        stage: 1,
+        title: "t",
+        body: "b",
+        examples: ["One two three four five six.", "One two three four five seven."] as [string, string],
+        exerciseIds: [],
+      },
+    ],
+    rules: [] as never[],
+    exercises: ["choice", "typed", "choice"].map((kind, i) => ({
+      id: `e${i}`,
+      version: 1,
+      familyId: `f${i}`,
+      senseIds: ["rule:ch-g01-a"],
+      evidenceType: kind === "typed" ? "recall" : "comprehension",
+      skill: "grammar",
+      template: kind === "typed" ? "word_factory" : "cafe",
+      licence: { source: "t", licence: "t", attribution: "t" },
+      kind,
+      prompt: "p",
+      ...(kind === "typed"
+        ? { acceptedAnswers: ["x"] }
+        : { passage: null, options: ["a", "b"], correctIndex: 0, evidence: null }),
+    })) as never[],
+  };
+
+  it("labels the grammar lesson and plans none without grammar data", async () => {
+    const withGrammar = mk();
+    render(<Today store={withGrammar} countryId="switzerland" senseIds={[]} grammar={grammar} fatigue="normal" onFatigue={vi.fn()} />);
+    await screen.findByText(t("today.kind.grammar_lesson"), { selector: "strong" });
+    cleanup();
+    const without = mk();
+    render(<Today store={without} countryId="switzerland" senseIds={[]} fatigue="normal" onFatigue={vi.fn()} />);
+    await screen.findByText(t("today.empty"));
   });
 });

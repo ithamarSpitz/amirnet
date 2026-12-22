@@ -393,3 +393,95 @@ describe("buildDailyPlan skill practice", () => {
     expect(run([], focus()).remainingMinutes).toBe(56);
   });
 });
+
+describe("buildDailyPlan grammar", () => {
+  const day = "2027-02-10";
+  const lesson = (id = "glesson:ch-g01-a"): PlanTask => ({ id, kind: "grammar_lesson", minutes: 6, dueAt: null, order: 0 });
+  const gcheck = (id: string, at: number): PlanTask => ({
+    id,
+    kind: "grammar_check",
+    minutes: 2,
+    dueAt: new Date(2027, 1, at),
+    order: at,
+  });
+  const learn = (id: string): PlanTask => ({ id: `learn:${id}`, kind: "unassigned_new_sense", minutes: 6, dueAt: null, order: 0 });
+  const vocabCheck: PlanTask = { id: "check:c1", kind: "matured_assigned_check", minutes: 3, dueAt: new Date(2027, 1, 1), order: 0 };
+  const plan = (tasks: PlanTask[], grammar?: { lesson: PlanTask | null; checks: PlanTask[] }, requestedMinutes = 60, extra = {}) =>
+    buildDailyPlan({ localDay: day, isSimulationDay: false, requestedMinutes, tasks, grammar, ...extra });
+
+  it("plans nothing without grammar data", () => {
+    const p = plan([learn("a")]);
+    expect(p.tasks.some((x) => x.kind === "grammar_lesson" || x.kind === "grammar_check")).toBe(false);
+  });
+
+  it("puts grammar after the learn and check tasks and before games, spelling and the assessment", () => {
+    const spell: PlanTask = { id: "spell:x", kind: "spelling_practice", minutes: 3, dueAt: null, order: 0 };
+    const p = plan(
+      [vocabCheck, learn("a"), spell],
+      { lesson: lesson(), checks: [gcheck("gcheck:ch-g01-b", 3)] },
+      60,
+      {
+        seq: 2,
+        gameFor: () => ({ id: "game:order:x+y", kind: "game", minutes: 3, dueAt: null, order: 0 }),
+      },
+    );
+    const ids = p.tasks.map((x) => x.id);
+    expect(ids.indexOf("check:c1")).toBeLessThan(ids.indexOf("gcheck:ch-g01-b"));
+    expect(ids.indexOf("learn:a")).toBeLessThan(ids.indexOf("gcheck:ch-g01-b"));
+    expect(ids.indexOf("gcheck:ch-g01-b")).toBeLessThan(ids.indexOf("glesson:ch-g01-a"));
+    expect(ids.indexOf("glesson:ch-g01-a")).toBeLessThan(ids.indexOf("game:order:x+y"));
+    expect(ids.indexOf("game:order:x+y")).toBeLessThan(ids.indexOf("spell:x"));
+    expect(ids[ids.length - 1]).toBe("assess");
+  });
+
+  it("keeps the guaranteed lesson by trimming new vocabulary only", () => {
+    const p = plan([vocabCheck, learn("a"), learn("b")], { lesson: lesson(), checks: [] }, 12);
+    const ids = p.tasks.map((x) => x.id);
+    expect(ids).toContain("check:c1");
+    expect(ids).toContain("glesson:ch-g01-a");
+    expect(ids.filter((id) => id.startsWith("learn:"))).toEqual([]);
+    expect(p.deferred.filter((d) => d.reason === "over_budget").length).toBeGreaterThanOrEqual(1);
+  });
+
+  it("guarantees the earliest-due check, and the lesson only when no check is due", () => {
+    const withCheck = plan([learn("a")], { lesson: lesson(), checks: [gcheck("gcheck:early", 2), gcheck("gcheck:late", 5)] }, 8);
+    const ids = withCheck.tasks.map((x) => x.id);
+    expect(ids).toContain("gcheck:early");
+    expect(ids).not.toContain("glesson:ch-g01-a");
+    const only = plan([], { lesson: lesson(), checks: [] }, 3);
+    expect(only.tasks.map((x) => x.id)).toEqual(["glesson:ch-g01-a"]);
+  });
+
+  it("fits the other grammar tasks into the remaining budget, checks before the lesson", () => {
+    const g = { lesson: lesson(), checks: [gcheck("gcheck:a", 2), gcheck("gcheck:b", 3)] };
+    const tight = plan([], g, 5);
+    expect(tight.tasks.map((x) => x.id)).toEqual(["gcheck:a", "gcheck:b"]);
+    expect(tight.deferred).toContainEqual({ id: "glesson:ch-g01-a", reason: "over_budget" });
+    const roomy = plan([], g, 10);
+    expect(roomy.tasks.map((x) => x.id)).toEqual(["gcheck:a", "gcheck:b", "glesson:ch-g01-a"]);
+  });
+
+  it("plans at most two checks", () => {
+    const g = { lesson: null, checks: [gcheck("gcheck:a", 2), gcheck("gcheck:b", 3), gcheck("gcheck:c", 4)] };
+    expect(plan([], g).tasks.map((x) => x.id)).toEqual(["gcheck:a", "gcheck:b"]);
+  });
+
+  it("plans the guaranteed grammar task on a backlog day and defers the others", () => {
+    const prior: PlanTask = { id: "p1", kind: "prior_learner_action", minutes: 5, dueAt: null, order: 0 };
+    const g = { lesson: lesson(), checks: [gcheck("gcheck:a", 2), gcheck("gcheck:b", 3)] };
+    const p = plan([prior], g);
+    expect(p.tasks.map((x) => x.id)).toEqual(["p1", "gcheck:a"]);
+    expect(p.deferred).toContainEqual({ id: "gcheck:b", reason: "backlog" });
+    expect(p.deferred).toContainEqual({ id: "glesson:ch-g01-a", reason: "backlog" });
+  });
+
+  it("keeps the guaranteed task when nothing can be trimmed, and never trims checks", () => {
+    const p = plan([vocabCheck], { lesson: lesson(), checks: [] }, 8);
+    expect(p.tasks.map((x) => x.id).slice(0, 2)).toEqual(["check:c1", "glesson:ch-g01-a"]);
+    expect(p.remainingMinutes).toBe(0);
+  });
+
+  it("does not create an assessment for grammar alone", () => {
+    expect(plan([], { lesson: lesson(), checks: [] }).tasks.some((x) => x.kind === "day_assessment")).toBe(false);
+  });
+});

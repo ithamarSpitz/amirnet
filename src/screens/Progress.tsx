@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import type { SamplePack } from "../content/samplePack";
 import type { LearningStore } from "../data/learningStore";
 import { t } from "../i18n/index.ts";
+import { withoutRuleEvidence } from "../learning/grammarTasks.ts";
 import { buildDailyReport } from "../learning/dailyReport.ts";
 import { buildProgress, buildSpellingProgress, type Progress as Data, type SpellingRow } from "../learning/progress.ts";
 import { loadSpellingAnalysis } from "../learning/spellingPatterns.ts";
@@ -26,11 +27,13 @@ export function Progress({ store, pack, fallbackPacks = NO_FALLBACK }: Props) {
     setLoad({ status: "loading" });
     (async () => {
       const skills = new Map([pack, ...fallbackPacks].flatMap((p) => p.exercises).map((e) => [e.id, e.skill as string]));
-      const [summaries, events, now] = await Promise.all([
+      const [summaries, allEvents, now] = await Promise.all([
         store.listLearningDays(),
         store.listEvidenceEvents(),
         store.serverNow(),
       ]);
+      // Grammar rule evidence never reaches the vocabulary views.
+      const events = withoutRuleEvidence(allEvents);
       const days = await Promise.all(
         summaries.map(async (s) => {
           const plan = await store.getPlanBySeq(s.seq);

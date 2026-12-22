@@ -10,7 +10,8 @@ import {
   type GenSense,
 } from "./generatedItems";
 import type { SkillStatus } from "./wordSkills";
-import { parseGameTask } from "../games/gameTasks";
+import { parseGameTask, parseRuleToken } from "../games/gameTasks";
+import { grammarExercisesForTask, isGrammarTask } from "./grammarTasks";
 import { parseSpellingTask } from "./spellingPractice";
 
 export type TaskExercise = { exercise: Exercise; phase: "initial" | "delayed" | "practice" };
@@ -48,6 +49,7 @@ export function exercisesForTask(
   senses: GenSense[] = [],
   focusOf?: FocusOf,
 ): TaskExercise[] {
+  if (isGrammarTask(taskId)) return grammarExercisesForTask(taskId, exercises, seenFamilies);
   const focus = parseFocusTask(taskId);
   if (focus) {
     // Every word must be available. Without known statuses a word gets a meaning choice
@@ -133,7 +135,12 @@ export function sensesShownBy(taskId: string, exercises: Exercise[], senses: Gen
     return spelling.senseIds.filter((id) => senses.some((s) => s.id === id));
   }
   const game = parseGameTask(taskId);
-  if (game) return game.senseIds;
+  // A game order item from a rule example (`rx.<ruleId>.<n>`) shows a rule, not a word.
+  if (game) return game.senseIds.map((id) => {
+    const rule = parseRuleToken(id);
+    return rule ? `rule:${rule.ruleId}` : id;
+  });
+  if (isGrammarTask(taskId)) return [];
   // Focus items show a gloss or the options of a gloss question, never a lesson.
   if (parseFocusTask(taskId)) return [];
   const colon = taskId.indexOf(":");

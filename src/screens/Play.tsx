@@ -11,7 +11,9 @@ import { t } from "../i18n/index.ts";
 import { attemptSeed } from "../games/shuffle.ts";
 import { GamePlayer } from "../games/GamePlayer.tsx";
 import type { GameItem, GameResult as GameCheck } from "../games/gameItems.ts";
-import { gameItemsForTask, parseGameTask } from "../games/gameTasks.ts";
+import { gameItemsForTask, parseGameTask, ruleTokenSense } from "../games/gameTasks.ts";
+import type { GrammarRule } from "../content/grammar.ts";
+import { familiesSeenBefore, grammarExercisesForTask, loadGrammarDays, parseGrammarTask } from "../learning/grammarTasks.ts";
 import { finishTask, recordAnswer, recordGameAnswer } from "../learning/attempt.ts";
 import type { ClozeSense } from "../learning/generatedItems.ts";
 import { currentFocusStatuses, type SenseOf } from "../learning/planToday.ts";
@@ -49,7 +51,7 @@ type Load =
   | { status: "loading" }
   | { status: "missing" }
   | { status: "error" }
-  | { status: "ready"; day: string; planId: string; items: TaskExercise[]; source: SamplePack; gameItems?: GameItem[] };
+  | { status: "ready"; day: string; planId: string; items: TaskExercise[]; source: SamplePack; gameItems?: GameItem[]; grammar?: { rule: GrammarRule; card: boolean } };
 
 const NO_FALLBACK: SamplePack[] = [];
 
@@ -124,11 +126,47 @@ function TaskPlay({ store, pack, fallbackPacks = NO_FALLBACK, taskId, senseOf, o
           !answered;
         if (!due) return { status: "ready", day, planId: plan.id, items: none, source: pack } as const;
       }
+      const grammarTask = parseGrammarTask(taskId);
+      if (grammarTask) {
+        const owner = [pack, ...fallbackPacks].find((p) =>
+          p.grammarRules?.some((r) => r.id === grammarTask.ruleId),
+        );
+        const rule = owner?.grammarRules?.find((r) => r.id === grammarTask.ruleId);
+        if (!owner || !rule) return { status: "missing" } as const;
+        const answeredBefore = planAttempts.filter((a) => a.taskSlotId.startsWith(`${plan.id}:${taskId}|`));
+        const exercises = owner.grammarExercises ?? [];
+        // A check uses a family never seen for the rule and is closed by any answer in this
+        // plan; a lesson picks from the families seen before this plan, so a reload picks the
+        // same items.
+        const all =
+          grammarTask.kind === "check"
+            ? grammarExercisesForTask(taskId, exercises, seen)
+            : grammarExercisesForTask(
+                taskId,
+                exercises,
+                familiesSeenBefore(await loadGrammarDays(store), plan.id, rule.id),
+              );
+        if (all.length === 0 && answeredBefore.length === 0) return { status: "missing" } as const;
+        const answeredItems = new Set(answeredBefore.map((a) => a.itemId));
+        const items =
+          grammarTask.kind === "check" && answeredBefore.length > 0
+            ? []
+            : all.filter((it) => !answeredItems.has(it.exercise.id));
+        return {
+          status: "ready",
+          day,
+          planId: plan.id,
+          items,
+          source: owner,
+          grammar: { rule, card: grammarTask.kind !== "check" && answeredBefore.length === 0 },
+        } as const;
+      }
       const game = parseGameTask(taskId);
       if (game) {
         // Game words may come from any pack the app can show, not only the open ones.
         const lookup = senseOf ?? contentSenses();
-        const senses = game.senseIds.map((id) => lookup(id));
+        const rules = [pack, ...fallbackPacks].flatMap((p) => p.grammarRules ?? []);
+        const senses = game.senseIds.map((id) => ruleTokenSense(id, rules) ?? lookup(id));
         if (senses.some((x) => x === undefined)) return { status: "missing" } as const;
         const seed = attemptSeed(`${plan.id}:${taskId}`, taskId, 1, day);
         let gameItems = gameItemsForTask(taskId, senses as ClozeSense[], seed);
@@ -362,6 +400,33 @@ function TaskPlay({ store, pack, fallbackPacks = NO_FALLBACK, taskId, senseOf, o
   if (current === undefined) return <p role="status">{t("play.finishing")}</p>;
   const source = load.source;
   const spelling = parseSpellingTask(taskId);
+  const grammar = load.grammar;
+  if (grammar?.card && !ruleSeen) {
+    return (
+      <section className="card scene">
+        <button type="button" className="secondary" onClick={onDone}>
+          {t("games.exit")}
+        </button>
+        <h2 lang="he" dir="rtl">
+          {grammar.rule.title}
+        </h2>
+        <p lang="he" dir="rtl">
+          {grammar.rule.body}
+        </p>
+        <p>{t("play.grammar.examples")}</p>
+        <ul>
+          {grammar.rule.examples.map((example) => (
+            <li key={example} lang="en" dir="ltr">
+              {example}
+            </li>
+          ))}
+        </ul>
+        <button type="button" onClick={() => setRuleSeen(true)}>
+          {t("play.grammar.continue")}
+        </button>
+      </section>
+    );
+  }
   if (spelling?.kind === "practice" && !ruleSeen) {
     return (
       <section className="card scene">
@@ -425,10 +490,16 @@ function TaskPlay({ store, pack, fallbackPacks = NO_FALLBACK, taskId, senseOf, o
       progress={t("games.progress")
         .replace("{n}", String(index + 1))
         .replace("{m}", String(items.length))}
-      spellingNote={taskId.startsWith("transfer:") ? undefined : makeSpellingNote(patterns)}
-      hints={spelling?.kind !== "transfer"}
-      showCorrect={spelling !== null}
-      feedbackRule={spelling?.kind === "practice" ? t(`spelling.rule.${spelling.category}.short`) : undefined}
+      spellingNote={taskId.startsWith("transfer:") || grammar ? undefined : makeSpellingNote(patterns)}
+      hints={grammar ? false : spelling?.kind !== "transfer"}
+      showCorrect={spelling !== null || grammar !== undefined}
+      feedbackRule={
+        grammar
+          ? grammar.rule.title
+          : spelling?.kind === "practice"
+            ? t(`spelling.rule.${spelling.category}.short`)
+            : undefined
+      }
       onResult={onResult}
       onFinish={() => setIndex((i) => i + 1)}
       onExit={onDone}

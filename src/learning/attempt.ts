@@ -3,6 +3,7 @@ import type { Confidence } from "../core/fsrs";
 import { grade } from "../core/grading";
 import type { LearningStore } from "../data/learningStore";
 import { gradeGame, type GameItem, type GameResult } from "../games/gameItems";
+import { isRuleUnit } from "./grammarTasks";
 import { classifySpelling } from "./spelling";
 
 export type AnswerInput = {
@@ -78,6 +79,8 @@ export async function recordAnswer(
     exercise.kind === "typed" &&
     exercise.evidenceType === "recall" &&
     input.response.kind === "typed" &&
+    // A grammar rule has no spelling profile: the server would store `rule:...` as the sense.
+    !exercise.senseIds.some(isRuleUnit) &&
     isPlanSlot(input.taskId)
   ) {
     const d = classifySpelling(exercise.acceptedAnswers, input.response.text);
