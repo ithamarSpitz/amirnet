@@ -1,0 +1,119 @@
+{
+  "title": "חלקי הדיבור וסדר המילים",
+  "rules": {
+    "ch-g01-word-order": {
+      "title": "סדר המילים במשפט",
+      "body": "באנגלית שום מילה לא באה בין הפועל למושא שלו: We reached the station at noon. בסוף המשפט מקום בא לפני זמן. אפשר גם לפתוח במשפט בזמן: At noon we reached the station. הטעות הנפוצה היא להכניס מקום או זמן בין הפועל למושא."
+    },
+    "ch-g01-adverb-position": {
+      "title": "מקום תואר הפועל",
+      "body": "תואר פועל כמו carefully לא בא בין הפועל למושא. אומרים: cleaned the clock carefully. מילות תדירות כמו always, never ו-rarely באות אחרי be: The lake is always calm. הטעות הנפוצה היא לשים אותן לפני is."
+    },
+    "ch-g01-adjective-adverb": {
+      "title": "שם תואר או תואר פועל",
+      "body": "שם תואר מתאר שם עצם ובא אחרי פעלי קישור כמו be, look ו-smell: The village looks peaceful. תואר פועל שנגמר ב-ly מתאר פעולה: The train moved slowly. הטעות הנפוצה היא לומר looks beautifully במקום looks beautiful."
+    },
+    "ch-g01-questions": {
+      "title": "שאלות עם פועל עזר",
+      "body": "בשאלה עם פועל רגיל משתמשים ב-do, does או did ואחריהם פועל בצורת בסיס: Where did you buy the map? עם be ועם פעלי מודל הפועל בא לפני הנושא: Is the museum open? הטעות הנפוצה היא לשכוח את did או לכתוב closed אחרי did."
+    }
+  },
+  "explanations": {
+    "ch-g01-word-order-3": [
+      "שגוי: 'in the market' נכנס בין הפועל sold למושא bread. בין הפועל למושא שלו לא באה שום מילה אחרת.",
+      "נכון: המושא bread צמוד לפועל, ובסוף המשפט המקום (in the market) בא לפני הזמן (on Saturday).",
+      "שגוי: בסוף המשפט הזמן on Saturday בא לפני המקום in the market. הסדר הרגיל הוא מקום ואז זמן.",
+      "שגוי: ביטוי הזמן on Saturday מפריד בין הפועל sold למושא bread."
+    ],
+    "ch-g01-word-order-4": [
+      "לא נכון: הנושא The boy צמוד לפועל ולא צריך לזוז.",
+      "לא נכון: הפועל photographed במקומו. הבעיה היא במה שבא אחריו.",
+      "נכון: 'from the bridge' (מקום) מפריד בין הפועל photographed למושא the old tower, ולכן הוא עובר לסוף: The boy photographed the old tower from the bridge.",
+      "לא נכון: המושא כבר בסוף המשפט, ואין צורך להזיז אותו. הוא צריך להיות צמוד לפועל, וזה קורה כשמזיזים את from the bridge."
+    ],
+    "ch-g01-word-order-5": [
+      "שגוי: 'at eight' מפריד בין הפועל opened למושא his shop.",
+      "שגוי: 'in Geneva' מפריד בין הפועל opened למושא his shop.",
+      "נכון: המושא his shop צמוד לפועל, ואחריו המקום in Geneva ואז הזמן at eight.",
+      "שגוי: המושא צמוד לפועל, אבל בסוף המשפט הזמן at eight בא לפני המקום in Geneva."
+    ],
+    "ch-g01-word-order-6": [
+      "שגוי: 'at nine' מפריד בין הפועל bought למושא a map.",
+      "שגוי: 'in the shop' מפריד בין הפועל bought למושא a map.",
+      "שגוי: המושא a map צמוד לפועל, אבל הזמן at nine בא לפני המקום in the shop.",
+      "נכון: המושא a map צמוד לפועל, ובסוף המשפט המקום in the shop בא לפני הזמן at nine."
+    ],
+    "ch-g01-adverb-position-3": [
+      "שגוי: תואר הפועל carefully נמצא בין הפועל checked למושא our tickets. מקומו בסוף: checked our tickets carefully.",
+      "שגוי: gently מפריד בין הפועל pushed למושא the heavy door.",
+      "נכון: המושא the soup צמוד לפועל, ותואר הפועל carefully בא בסוף.",
+      "שגוי: quickly מפריד בין הפועל crossed למושא the old bridge."
+    ],
+    "ch-g01-adverb-position-4": [
+      "לא נכון: הנושא במקומו.",
+      "לא נכון: הפועל במקומו. הבעיה היא במילה שבאה אחריו.",
+      "נכון: slowly נמצא בין הפועל opened למושא the old journal. הצורה הנכונה: opened the old journal slowly.",
+      "לא נכון: המושא תקין, אבל חייב לבוא מיד אחרי הפועל."
+    ],
+    "ch-g01-adverb-position-5": [
+      "שגוי: never לפני is. עם be מילת התדירות באה אחרי הפועל: The cable car is never open.",
+      "שגוי: rarely לפני is. עם be מילת התדירות באה אחרי הפועל.",
+      "נכון: עם be מילת התדירות never באה אחרי is.",
+      "שגוי: always לפני is. עם be מילת התדירות באה אחרי הפועל."
+    ],
+    "ch-g01-adverb-position-6": [
+      "נכון: המושא the door צמוד לפועל closed, ותואר הפועל quietly בא בסוף.",
+      "שגוי: quietly מפריד בין הפועל closed למושא the door.",
+      "שגוי: slowly מפריד בין הפועל climbed למושא the stairs.",
+      "שגוי: carefully מפריד בין הפועל put למושא his key."
+    ],
+    "ch-g01-adjective-adverb-3": [
+      "נכון: speak הוא פעולה, ולכן מתארים אותה בתואר פועל quietly.",
+      "שגוי: quiet הוא שם תואר, אבל כאן מתארים את הפעולה spoke, ולכן צריך quietly.",
+      "שגוי: אחרי look (פועל קישור) בא שם תואר: look beautiful.",
+      "שגוי: אחרי smells (פועל קישור) בא שם תואר: smells delicious."
+    ],
+    "ch-g01-adjective-adverb-4": [
+      "לא נכון: הפועל took תקין.",
+      "נכון: את השם train מתאר שם תואר: a slow train. תואר הפועל slowly מתאר פעולה.",
+      "לא נכון: train הוא שם עצם ותקין. הבעיה היא המילה שמתארת אותו.",
+      "לא נכון: הביטוי by the lake תקין."
+    ],
+    "ch-g01-adjective-adverb-5": [
+      "נכון: אחרי felt (פועל קישור) בא שם תואר שמתאר את החדר: felt warm.",
+      "שגוי: warmly הוא תואר פועל, אבל אחרי פועל קישור כמו felt צריך שם תואר.",
+      "שגוי: very warmly הוא תואר פועל עם very, ואחרי פועל קישור צריך שם תואר.",
+      "שגוי: more warmly הוא תואר פועל, ואחרי פועל קישור צריך שם תואר."
+    ],
+    "ch-g01-adjective-adverb-6": [
+      "שגוי: careful הוא שם תואר, אבל כאן מתארים את הפועל worked.",
+      "נכון: תואר הפועל carefully מתאר איך האיש עבד.",
+      "שגוי: very careful הוא עדיין שם תואר. המילה very לא הופכת אותו לתיאור של הפועל worked.",
+      "שגוי: more careful הוא שם תואר בצורת השוואה, ואין כאן השוואה. את הפועל worked מתאר carefully."
+    ],
+    "ch-g01-questions-3": [
+      "שגוי: חסר did, ובשאלה אחרי מילת השאלה בא עזר.",
+      "שגוי: אחרי did הפועל חוזר לצורת הבסיס: close ולא closed.",
+      "נכון: מילת שאלה, ואז did, הנושא ופועל בצורת בסיס.",
+      "שגוי: לא הופכים נושא ופועל רגיל בלי did."
+    ],
+    "ch-g01-questions-4": [
+      "לא נכון: Does תקין כאן. הבעיה היא בצורת הפועל.",
+      "לא נכון: הנושא the shop תקין.",
+      "נכון: אחרי Does הפועל חוזר לצורת בסיס: Does the shop sell maps of the mountains?",
+      "לא נכון: הביטוי maps of the mountains תקין."
+    ],
+    "ch-g01-questions-5": [
+      "שגוי: are לא בא עם הפועל get בצורת בסיס בשאלה כזאת.",
+      "נכון: עם you בהווה משתמשים ב-do ואחריו פועל בצורת בסיס.",
+      "שגוי: does מתאים לנושא כמו he או she, לא ל-you.",
+      "שגוי: is לא מתאים עם you ועם הפועל get."
+    ],
+    "ch-g01-questions-6": [
+      "נכון: בשאלה עם be הפועל is בא לפני הנושא the walk.",
+      "שגוי: does דורש פועל נוסף בצורת בסיס, ואין כאן פועל כזה.",
+      "שגוי: do דורש פועל נוסף בצורת בסיס, ואין כאן פועל כזה.",
+      "שגוי: did דורש פועל נוסף בצורת בסיס, ואין כאן פועל כזה."
+    ]
+  }
+}
