@@ -97,6 +97,17 @@ words where they fit.
 3. Every rule meets Decisions 3-7.
 4. `npm run lint`, `npm run typecheck`, `npm test` and `npm run check:hebrew` pass.
 
+## Review findings to fix
+
+1. `en-g02-modals-obligation-3` ("Since Monday we ___ (be) able to walk to the old town."):
+   the negative "haven't been" is equally correct. Add a polarity cue to the situation (for
+   example "The path has finally opened, and since Monday we ___ (be) able to walk to the
+   old town.") so only the tested form fits.
+2. `en-g02-modals-obligation-1`: "won't have to" also fits. Add a time cue (for example
+   "today only" / entry is free now) so only the present form fits.
+3. Recheck every other typed item in both rules for the same problem: no other polarity,
+   tense or modal may also be correct. Change the situation, not the accepted answers.
+
 ## Rules
 
 - Change only the files in `allowed_paths`. If the format from S14g-T1 rejects valid
