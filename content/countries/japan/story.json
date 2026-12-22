@@ -1,0 +1,1051 @@
+{
+  "countryId": "japan",
+  "version": 1,
+  "review_status": "pending_cross_provider",
+  "opening": "This old journal came to me wrapped in cloth, its corners worn soft by many hands. It has a fine reputation among the few who have read it, and it deserves a slow reading. The writer travelled abroad to Japan long ago, by ferry and fast train, and on foot along quiet roads. As you read, you follow that same road, one short station at a time. Each page holds ordinary things: a classic bowl of hot noodles, a polite clerk, a lamp in a temple window. Do not hurry. Some words will seem unusual at first, but they will return, and each time they will feel more familiar. Take your time, keep a steady discipline, and turn the first page when you are ready.",
+  "chapters": [
+    {
+      "id": "jp-c1",
+      "batchIds": [
+        "jp-b01",
+        "jp-b02"
+      ],
+      "passage": "We crossed on the early ferry, and the sea was gray under a sharp wind. At the busy port a clerk kept an appointment book, and the harbour boss shouted over the cranes. I bought a dish of hot noodles, then boarded the fast train inland. Its motion was smooth, and the maximum speed turned the fields into a blur. A lucky seat by the window gave me room to write. Many passengers wore a warm coat, and I had borrowed one too, because the passage along the platform was cold. Elsewhere in the carriage a man slept, and I did not bother him.",
+      "stations": [
+        {
+          "id": "jp-c1-s1",
+          "exerciseIds": [
+            "jp-b01-prime-adj-1",
+            "jp-b01-appointment-n-1",
+            "jp-b01-emphasize-v-1",
+            "jp-b01-maximum-adj-1",
+            "jp-b01-effectively-adv-1",
+            "jp-b01-elsewhere-adv-1"
+          ]
+        },
+        {
+          "id": "jp-c1-s2",
+          "exerciseIds": [
+            "jp-b01-bother-v-1",
+            "jp-b01-initiative-n-1",
+            "jp-b01-sharp-adj-1",
+            "jp-b01-sharp-adj-2-1",
+            "jp-b01-diet-n-1"
+          ]
+        },
+        {
+          "id": "jp-c1-s3",
+          "exerciseIds": [
+            "jp-b01-motion-n-1",
+            "jp-b01-motion-n-2-1",
+            "jp-b01-gray-adj-1",
+            "jp-b01-plastic-n-1",
+            "jp-b01-complicate-v-1",
+            "jp-b01-discipline-n-1",
+            "jp-b01-disappoint-v-1"
+          ]
+        },
+        {
+          "id": "jp-c1-s4",
+          "exerciseIds": [
+            "jp-b01-boss-n-1",
+            "jp-b01-assumption-n-1",
+            "jp-b01-freeze-v-1",
+            "jp-b01-extreme-adj-1"
+          ]
+        },
+        {
+          "id": "jp-c1-s5",
+          "exerciseIds": [
+            "jp-b01-passage-n-1",
+            "jp-b01-passage-n-2-1",
+            "jp-b01-reputation-n-1",
+            "jp-b01-forth-adv-1",
+            "jp-b02-negotiation-n-1",
+            "jp-b02-mechanism-n-1",
+            "jp-b02-mechanism-n-2-1",
+            "jp-b02-coat-n-1"
+          ]
+        },
+        {
+          "id": "jp-c1-s6",
+          "exerciseIds": [
+            "jp-b02-democracy-n-1",
+            "jp-b02-pocket-n-1",
+            "jp-b02-lucky-adj-1",
+            "jp-b02-crash-v-1",
+            "jp-b02-observation-n-1",
+            "jp-b02-observation-n-2-1"
+          ]
+        },
+        {
+          "id": "jp-c1-s7",
+          "exerciseIds": [
+            "jp-b02-meat-n-1",
+            "jp-b02-concentration-n-1",
+            "jp-b02-concentration-n-2-1",
+            "jp-b02-implication-n-1",
+            "jp-b02-implication-n-2-1"
+          ]
+        },
+        {
+          "id": "jp-c1-s8",
+          "exerciseIds": [
+            "jp-b02-deserve-v-1",
+            "jp-b02-unusual-adj-1",
+            "jp-b02-defend-v-1",
+            "jp-b02-defend-v-2-1",
+            "jp-b02-classic-n-1",
+            "jp-b02-classic-adj-2-1",
+            "jp-b02-king-n-1"
+          ]
+        },
+        {
+          "id": "jp-c1-s9",
+          "exerciseIds": [
+            "jp-b02-interaction-n-1",
+            "jp-b02-repair-v-1",
+            "jp-b02-collapse-v-1",
+            "jp-b02-collapse-v-2-1",
+            "jp-b02-borrow-v-1",
+            "jp-b02-fundamental-adj-1"
+          ]
+        },
+        {
+          "id": "jp-c1-s10",
+          "exerciseIds": [
+            "jp-b02-dish-n-1",
+            "jp-b02-abroad-adv-1",
+            "jp-b01-prime-adj-2",
+            "jp-b01-appointment-n-2",
+            "jp-b01-emphasize-v-2"
+          ]
+        },
+        {
+          "id": "jp-c1-s11",
+          "exerciseIds": [
+            "jp-b01-maximum-adj-2",
+            "jp-b01-effectively-adv-2",
+            "jp-b01-elsewhere-adv-2",
+            "jp-b01-bother-v-2",
+            "jp-b01-initiative-n-2",
+            "jp-b01-sharp-adj-2",
+            "jp-b01-sharp-adj-2-2"
+          ]
+        },
+        {
+          "id": "jp-c1-s12",
+          "exerciseIds": [
+            "jp-b01-diet-n-2",
+            "jp-b01-motion-n-2",
+            "jp-b01-motion-n-2-2",
+            "jp-b01-gray-adj-2"
+          ]
+        },
+        {
+          "id": "jp-c1-s13",
+          "exerciseIds": [
+            "jp-b01-plastic-n-2",
+            "jp-b01-complicate-v-2",
+            "jp-b01-discipline-n-2",
+            "jp-b01-disappoint-v-2",
+            "jp-b01-boss-n-2",
+            "jp-b01-assumption-n-2",
+            "jp-b01-freeze-v-2",
+            "jp-b01-extreme-adj-2"
+          ]
+        },
+        {
+          "id": "jp-c1-s14",
+          "exerciseIds": [
+            "jp-b01-passage-n-2",
+            "jp-b01-passage-n-2-2",
+            "jp-b01-reputation-n-2",
+            "jp-b01-forth-adv-2",
+            "jp-b02-negotiation-n-2",
+            "jp-b02-mechanism-n-2"
+          ]
+        },
+        {
+          "id": "jp-c1-s15",
+          "exerciseIds": [
+            "jp-b02-mechanism-n-2-2",
+            "jp-b02-coat-n-2",
+            "jp-b02-democracy-n-2",
+            "jp-b02-pocket-n-2",
+            "jp-b02-lucky-adj-2"
+          ]
+        },
+        {
+          "id": "jp-c1-s16",
+          "exerciseIds": [
+            "jp-b02-crash-v-2",
+            "jp-b02-observation-n-2",
+            "jp-b02-observation-n-2-2",
+            "jp-b02-meat-n-2",
+            "jp-b02-concentration-n-2",
+            "jp-b02-concentration-n-2-2",
+            "jp-b02-implication-n-2"
+          ]
+        },
+        {
+          "id": "jp-c1-s17",
+          "exerciseIds": [
+            "jp-b02-implication-n-2-2",
+            "jp-b02-deserve-v-2",
+            "jp-b02-unusual-adj-2",
+            "jp-b02-defend-v-2",
+            "jp-b02-defend-v-2-2",
+            "jp-b02-classic-n-2"
+          ]
+        },
+        {
+          "id": "jp-c1-s18",
+          "exerciseIds": [
+            "jp-b02-classic-adj-2-2",
+            "jp-b02-king-n-2",
+            "jp-b02-interaction-n-2",
+            "jp-b02-repair-v-2",
+            "jp-b02-collapse-v-2"
+          ]
+        },
+        {
+          "id": "jp-c1-s19",
+          "exerciseIds": [
+            "jp-b02-collapse-v-2-2",
+            "jp-b02-borrow-v-2",
+            "jp-b02-fundamental-adj-2",
+            "jp-b02-dish-n-2",
+            "jp-b02-abroad-adv-2",
+            "jp-b01-prime-adj-3",
+            "jp-b01-appointment-n-3"
+          ]
+        },
+        {
+          "id": "jp-c1-s20",
+          "exerciseIds": [
+            "jp-b01-emphasize-v-3",
+            "jp-b01-maximum-adj-3",
+            "jp-b01-effectively-adv-3",
+            "jp-b01-elsewhere-adv-3"
+          ]
+        },
+        {
+          "id": "jp-c1-s21",
+          "exerciseIds": [
+            "jp-b01-bother-v-3",
+            "jp-b01-initiative-n-3",
+            "jp-b01-sharp-adj-3",
+            "jp-b01-sharp-adj-2-3",
+            "jp-b01-diet-n-3",
+            "jp-b01-motion-n-3",
+            "jp-b01-motion-n-2-3",
+            "jp-b01-gray-adj-3"
+          ]
+        },
+        {
+          "id": "jp-c1-s22",
+          "exerciseIds": [
+            "jp-b01-plastic-n-3",
+            "jp-b01-complicate-v-3",
+            "jp-b01-discipline-n-3",
+            "jp-b01-disappoint-v-3",
+            "jp-b01-boss-n-3",
+            "jp-b01-assumption-n-3"
+          ]
+        },
+        {
+          "id": "jp-c1-s23",
+          "exerciseIds": [
+            "jp-b01-freeze-v-3",
+            "jp-b01-extreme-adj-3",
+            "jp-b01-passage-n-3",
+            "jp-b01-passage-n-2-3",
+            "jp-b01-reputation-n-3"
+          ]
+        },
+        {
+          "id": "jp-c1-s24",
+          "exerciseIds": [
+            "jp-b01-forth-adv-3",
+            "jp-b02-negotiation-n-3",
+            "jp-b02-mechanism-n-3",
+            "jp-b02-mechanism-n-2-3",
+            "jp-b02-coat-n-3",
+            "jp-b02-democracy-n-3",
+            "jp-b02-pocket-n-3"
+          ]
+        },
+        {
+          "id": "jp-c1-s25",
+          "exerciseIds": [
+            "jp-b02-lucky-adj-3",
+            "jp-b02-crash-v-3",
+            "jp-b02-observation-n-3",
+            "jp-b02-observation-n-2-3",
+            "jp-b02-meat-n-3",
+            "jp-b02-concentration-n-3"
+          ]
+        },
+        {
+          "id": "jp-c1-s26",
+          "exerciseIds": [
+            "jp-b02-concentration-n-2-3",
+            "jp-b02-implication-n-3",
+            "jp-b02-implication-n-2-3",
+            "jp-b02-deserve-v-3",
+            "jp-b02-unusual-adj-3"
+          ]
+        },
+        {
+          "id": "jp-c1-s27",
+          "exerciseIds": [
+            "jp-b02-defend-v-3",
+            "jp-b02-defend-v-2-3",
+            "jp-b02-classic-n-3",
+            "jp-b02-classic-adj-2-3",
+            "jp-b02-king-n-3",
+            "jp-b02-interaction-n-3",
+            "jp-b02-repair-v-3"
+          ]
+        },
+        {
+          "id": "jp-c1-s28",
+          "exerciseIds": [
+            "jp-b02-collapse-v-3",
+            "jp-b02-collapse-v-2-3",
+            "jp-b02-borrow-v-3",
+            "jp-b02-fundamental-adj-3"
+          ]
+        },
+        {
+          "id": "jp-c1-s29",
+          "exerciseIds": [
+            "jp-b02-dish-n-3",
+            "jp-b02-abroad-adv-3",
+            "jp-b01-prime-adj-4",
+            "jp-b01-elsewhere-adv-4",
+            "jp-b01-diet-n-4",
+            "jp-b01-discipline-n-4",
+            "jp-b01-extreme-adj-4",
+            "jp-b02-negotiation-n-4"
+          ]
+        },
+        {
+          "id": "jp-c1-s30",
+          "exerciseIds": [
+            "jp-b02-pocket-n-4",
+            "jp-b02-meat-n-4",
+            "jp-b02-unusual-adj-4",
+            "jp-b02-interaction-n-4",
+            "jp-b02-fundamental-adj-4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jp-c2",
+      "batchIds": [
+        "jp-b03"
+      ],
+      "passage": "The old capital is a city of temples, and I found simple accommodation nearby, in a wooden house with a perfectly kept garden. The climate was mild, and the light on the roofs was soft. A monk, proud of his library, showed me its valuable scrolls. It was an educational visit, and I could distinguish the old script from the new only with his help. The paper doors slid open on a quiet room, where a single lamp seemed to enhance the silence. Approximately forty people may read there each day, yet I heard nothing at all.",
+      "stations": [
+        {
+          "id": "jp-c2-s1",
+          "exerciseIds": [
+            "jp-b03-soul-n-1",
+            "jp-b03-capable-adj-1",
+            "jp-b03-defeat-v-1",
+            "jp-b03-presidential-adj-1",
+            "jp-b03-perfectly-adv-1",
+            "jp-b03-enhance-v-1"
+          ]
+        },
+        {
+          "id": "jp-c2-s2",
+          "exerciseIds": [
+            "jp-b03-proud-adj-1",
+            "jp-b03-emergency-n-1",
+            "jp-b03-educational-adj-1",
+            "jp-b03-distinguish-v-1",
+            "jp-b03-substantial-adj-1"
+          ]
+        },
+        {
+          "id": "jp-c2-s3",
+          "exerciseIds": [
+            "jp-b03-nearby-adv-1",
+            "jp-b03-manufacturer-n-1",
+            "jp-b03-slide-v-1",
+            "jp-b03-slide-n-2-1",
+            "jp-b03-valuable-adj-1",
+            "jp-b03-valuable-adj-2-1",
+            "jp-b03-personally-adv-1"
+          ]
+        },
+        {
+          "id": "jp-c2-s4",
+          "exerciseIds": [
+            "jp-b03-personally-adv-2-1",
+            "jp-b03-breast-n-1",
+            "jp-b03-cope-v-1",
+            "jp-b03-approximately-adv-1"
+          ]
+        },
+        {
+          "id": "jp-c2-s5",
+          "exerciseIds": [
+            "jp-b03-accommodation-n-1",
+            "jp-b03-highlight-n-1",
+            "jp-b03-highlight-v-2-1",
+            "jp-b03-reporter-n-1",
+            "jp-b03-climate-n-1",
+            "jp-b03-soul-n-2",
+            "jp-b03-capable-adj-2",
+            "jp-b03-defeat-v-2"
+          ]
+        },
+        {
+          "id": "jp-c2-s6",
+          "exerciseIds": [
+            "jp-b03-presidential-adj-2",
+            "jp-b03-perfectly-adv-2",
+            "jp-b03-enhance-v-2",
+            "jp-b03-proud-adj-2",
+            "jp-b03-emergency-n-2",
+            "jp-b03-educational-adj-2"
+          ]
+        },
+        {
+          "id": "jp-c2-s7",
+          "exerciseIds": [
+            "jp-b03-distinguish-v-2",
+            "jp-b03-substantial-adj-2",
+            "jp-b03-nearby-adv-2",
+            "jp-b03-manufacturer-n-2",
+            "jp-b03-slide-v-2"
+          ]
+        },
+        {
+          "id": "jp-c2-s8",
+          "exerciseIds": [
+            "jp-b03-slide-n-2-2",
+            "jp-b03-valuable-adj-2",
+            "jp-b03-valuable-adj-2-2",
+            "jp-b03-personally-adv-2",
+            "jp-b03-personally-adv-2-2",
+            "jp-b03-breast-n-2",
+            "jp-b03-cope-v-2"
+          ]
+        },
+        {
+          "id": "jp-c2-s9",
+          "exerciseIds": [
+            "jp-b03-approximately-adv-2",
+            "jp-b03-accommodation-n-2",
+            "jp-b03-highlight-n-2",
+            "jp-b03-highlight-v-2-2",
+            "jp-b03-reporter-n-2",
+            "jp-b03-climate-n-2"
+          ]
+        },
+        {
+          "id": "jp-c2-s10",
+          "exerciseIds": [
+            "jp-b03-soul-n-3",
+            "jp-b03-capable-adj-3",
+            "jp-b03-defeat-v-3",
+            "jp-b03-presidential-adj-3",
+            "jp-b03-perfectly-adv-3"
+          ]
+        },
+        {
+          "id": "jp-c2-s11",
+          "exerciseIds": [
+            "jp-b03-enhance-v-3",
+            "jp-b03-proud-adj-3",
+            "jp-b03-emergency-n-3",
+            "jp-b03-educational-adj-3",
+            "jp-b03-distinguish-v-3",
+            "jp-b03-substantial-adj-3",
+            "jp-b03-nearby-adv-3"
+          ]
+        },
+        {
+          "id": "jp-c2-s12",
+          "exerciseIds": [
+            "jp-b03-manufacturer-n-3",
+            "jp-b03-slide-v-3",
+            "jp-b03-slide-n-2-3",
+            "jp-b03-valuable-adj-3"
+          ]
+        },
+        {
+          "id": "jp-c2-s13",
+          "exerciseIds": [
+            "jp-b03-valuable-adj-2-3",
+            "jp-b03-personally-adv-3",
+            "jp-b03-personally-adv-2-3",
+            "jp-b03-breast-n-3",
+            "jp-b03-cope-v-3",
+            "jp-b03-approximately-adv-3",
+            "jp-b03-accommodation-n-3",
+            "jp-b03-highlight-n-3"
+          ]
+        },
+        {
+          "id": "jp-c2-s14",
+          "exerciseIds": [
+            "jp-b03-highlight-v-2-3",
+            "jp-b03-reporter-n-3",
+            "jp-b03-climate-n-3",
+            "jp-b03-soul-n-4",
+            "jp-b03-perfectly-adv-4"
+          ]
+        },
+        {
+          "id": "jp-c2-s15",
+          "exerciseIds": [
+            "jp-b03-educational-adj-4",
+            "jp-b03-manufacturer-n-4",
+            "jp-b03-breast-n-4",
+            "jp-b03-highlight-n-4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jp-c3",
+      "batchIds": [
+        "jp-b04",
+        "jp-b05"
+      ],
+      "passage": "High in the southern mountains I found a village far from any urban noise. Its beauty was plain: rice terraces climbing the slopes, and brown roofs under the snow. The hot spring eased my illness, and I could breathe deeply again. The inn was originally a farmhouse, and the owners preserve its massive beams. One night a sudden gust made the lantern swing by the door. With a warm shirt and sufficient rice, I felt great comfort. As an exception, the innkeeper let me occupy the upper room.",
+      "stations": [
+        {
+          "id": "jp-c3-s1",
+          "exerciseIds": [
+            "jp-b04-shirt-n-1",
+            "jp-b04-exception-n-1",
+            "jp-b04-corporation-n-1",
+            "jp-b04-chip-n-1",
+            "jp-b04-winner-n-1",
+            "jp-b04-encounter-v-1"
+          ]
+        },
+        {
+          "id": "jp-c3-s2",
+          "exerciseIds": [
+            "jp-b04-brown-adj-1",
+            "jp-b04-breathe-v-1",
+            "jp-b04-excuse-n-1",
+            "jp-b04-partly-adv-1",
+            "jp-b04-tennis-n-1"
+          ]
+        },
+        {
+          "id": "jp-c3-s3",
+          "exerciseIds": [
+            "jp-b04-urban-adj-1",
+            "jp-b04-confuse-v-1",
+            "jp-b04-southern-adj-1",
+            "jp-b04-output-n-1",
+            "jp-b04-beauty-n-1",
+            "jp-b04-massive-adj-1",
+            "jp-b04-install-v-1"
+          ]
+        },
+        {
+          "id": "jp-c3-s4",
+          "exerciseIds": [
+            "jp-b04-calculate-v-1",
+            "jp-b04-mouse-n-1",
+            "jp-b04-mouse-n-2-1",
+            "jp-b04-mathematics-n-1"
+          ]
+        },
+        {
+          "id": "jp-c3-s5",
+          "exerciseIds": [
+            "jp-b04-upper-adj-1",
+            "jp-b05-creation-n-1",
+            "jp-b05-occupy-v-1",
+            "jp-b05-outline-n-1",
+            "jp-b05-outline-n-2-1",
+            "jp-b05-sufficient-adj-1",
+            "jp-b05-update-v-1",
+            "jp-b05-luck-n-1"
+          ]
+        },
+        {
+          "id": "jp-c3-s6",
+          "exerciseIds": [
+            "jp-b05-preserve-v-1",
+            "jp-b05-split-v-1",
+            "jp-b05-swing-v-1",
+            "jp-b05-illness-n-1",
+            "jp-b05-journalist-n-1",
+            "jp-b05-sudden-adj-1"
+          ]
+        },
+        {
+          "id": "jp-c3-s7",
+          "exerciseIds": [
+            "jp-b05-advertisement-n-1",
+            "jp-b05-consistent-adj-1",
+            "jp-b05-originally-adv-1",
+            "jp-b05-aside-adv-1",
+            "jp-b05-comfort-n-1"
+          ]
+        },
+        {
+          "id": "jp-c3-s8",
+          "exerciseIds": [
+            "jp-b05-secondly-adv-1",
+            "jp-b05-severe-adj-1",
+            "jp-b05-gene-n-1",
+            "jp-b05-prospect-n-1",
+            "jp-b05-snow-n-1",
+            "jp-b04-shirt-n-2",
+            "jp-b04-exception-n-2"
+          ]
+        },
+        {
+          "id": "jp-c3-s9",
+          "exerciseIds": [
+            "jp-b04-corporation-n-2",
+            "jp-b04-chip-n-2",
+            "jp-b04-winner-n-2",
+            "jp-b04-encounter-v-2",
+            "jp-b04-brown-adj-2",
+            "jp-b04-breathe-v-2"
+          ]
+        },
+        {
+          "id": "jp-c3-s10",
+          "exerciseIds": [
+            "jp-b04-excuse-n-2",
+            "jp-b04-partly-adv-2",
+            "jp-b04-tennis-n-2",
+            "jp-b04-urban-adj-2",
+            "jp-b04-confuse-v-2"
+          ]
+        },
+        {
+          "id": "jp-c3-s11",
+          "exerciseIds": [
+            "jp-b04-southern-adj-2",
+            "jp-b04-output-n-2",
+            "jp-b04-beauty-n-2",
+            "jp-b04-massive-adj-2",
+            "jp-b04-install-v-2",
+            "jp-b04-calculate-v-2",
+            "jp-b04-mouse-n-2"
+          ]
+        },
+        {
+          "id": "jp-c3-s12",
+          "exerciseIds": [
+            "jp-b04-mouse-n-2-2",
+            "jp-b04-mathematics-n-2",
+            "jp-b04-upper-adj-2",
+            "jp-b05-creation-n-2"
+          ]
+        },
+        {
+          "id": "jp-c3-s13",
+          "exerciseIds": [
+            "jp-b05-occupy-v-2",
+            "jp-b05-outline-n-2",
+            "jp-b05-outline-n-2-2",
+            "jp-b05-sufficient-adj-2",
+            "jp-b05-update-v-2",
+            "jp-b05-luck-n-2",
+            "jp-b05-preserve-v-2",
+            "jp-b05-split-v-2"
+          ]
+        },
+        {
+          "id": "jp-c3-s14",
+          "exerciseIds": [
+            "jp-b05-swing-v-2",
+            "jp-b05-illness-n-2",
+            "jp-b05-journalist-n-2",
+            "jp-b05-sudden-adj-2",
+            "jp-b05-advertisement-n-2",
+            "jp-b05-consistent-adj-2"
+          ]
+        },
+        {
+          "id": "jp-c3-s15",
+          "exerciseIds": [
+            "jp-b05-originally-adv-2",
+            "jp-b05-aside-adv-2",
+            "jp-b05-comfort-n-2",
+            "jp-b05-secondly-adv-2",
+            "jp-b05-severe-adj-2"
+          ]
+        },
+        {
+          "id": "jp-c3-s16",
+          "exerciseIds": [
+            "jp-b05-gene-n-2",
+            "jp-b05-prospect-n-2",
+            "jp-b05-snow-n-2",
+            "jp-b04-shirt-n-3",
+            "jp-b04-exception-n-3",
+            "jp-b04-corporation-n-3",
+            "jp-b04-chip-n-3"
+          ]
+        },
+        {
+          "id": "jp-c3-s17",
+          "exerciseIds": [
+            "jp-b04-winner-n-3",
+            "jp-b04-encounter-v-3",
+            "jp-b04-brown-adj-3",
+            "jp-b04-breathe-v-3",
+            "jp-b04-excuse-n-3",
+            "jp-b04-partly-adv-3"
+          ]
+        },
+        {
+          "id": "jp-c3-s18",
+          "exerciseIds": [
+            "jp-b04-tennis-n-3",
+            "jp-b04-urban-adj-3",
+            "jp-b04-confuse-v-3",
+            "jp-b04-southern-adj-3",
+            "jp-b04-output-n-3"
+          ]
+        },
+        {
+          "id": "jp-c3-s19",
+          "exerciseIds": [
+            "jp-b04-beauty-n-3",
+            "jp-b04-massive-adj-3",
+            "jp-b04-install-v-3",
+            "jp-b04-calculate-v-3",
+            "jp-b04-mouse-n-3",
+            "jp-b04-mouse-n-2-3",
+            "jp-b04-mathematics-n-3"
+          ]
+        },
+        {
+          "id": "jp-c3-s20",
+          "exerciseIds": [
+            "jp-b04-upper-adj-3",
+            "jp-b05-creation-n-3",
+            "jp-b05-occupy-v-3",
+            "jp-b05-outline-n-3"
+          ]
+        },
+        {
+          "id": "jp-c3-s21",
+          "exerciseIds": [
+            "jp-b05-outline-n-2-3",
+            "jp-b05-sufficient-adj-3",
+            "jp-b05-update-v-3",
+            "jp-b05-luck-n-3",
+            "jp-b05-preserve-v-3",
+            "jp-b05-split-v-3",
+            "jp-b05-swing-v-3",
+            "jp-b05-illness-n-3"
+          ]
+        },
+        {
+          "id": "jp-c3-s22",
+          "exerciseIds": [
+            "jp-b05-journalist-n-3",
+            "jp-b05-sudden-adj-3",
+            "jp-b05-advertisement-n-3",
+            "jp-b05-consistent-adj-3",
+            "jp-b05-originally-adv-3",
+            "jp-b05-aside-adv-3"
+          ]
+        },
+        {
+          "id": "jp-c3-s23",
+          "exerciseIds": [
+            "jp-b05-comfort-n-3",
+            "jp-b05-secondly-adv-3",
+            "jp-b05-severe-adj-3",
+            "jp-b05-gene-n-3",
+            "jp-b05-prospect-n-3"
+          ]
+        },
+        {
+          "id": "jp-c3-s24",
+          "exerciseIds": [
+            "jp-b05-snow-n-3",
+            "jp-b04-shirt-n-4",
+            "jp-b04-winner-n-4",
+            "jp-b04-excuse-n-4",
+            "jp-b04-confuse-v-4",
+            "jp-b04-massive-adj-4",
+            "jp-b04-mouse-n-2-4"
+          ]
+        },
+        {
+          "id": "jp-c3-s25",
+          "exerciseIds": [
+            "jp-b05-creation-n-4",
+            "jp-b05-update-v-4",
+            "jp-b05-illness-n-4",
+            "jp-b05-originally-adv-4",
+            "jp-b05-severe-adj-4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jp-c4",
+      "batchIds": [
+        "jp-b06"
+      ],
+      "passage": "In the modern city, the university museum stood among towers of glass. Inside, a diagram on the wall explained the migration of birds, and an array of old tools lay in cases. A guide gave an estimation of the age of each object, and she pointed to a vertical shaft of light that fell from the roof. Visitors of diverse ages walked through the halls simultaneously, speaking softly. The compact gallery at the end held a comparable display of maps, and I stayed there until closing time.",
+      "stations": [
+        {
+          "id": "jp-c4-s1",
+          "exerciseIds": [
+            "jp-b06-fraction-n-1",
+            "jp-b06-estimation-n-1",
+            "jp-b06-deviation-n-1",
+            "jp-b06-compact-adj-1",
+            "jp-b06-diagram-n-1",
+            "jp-b06-thereby-adv-1"
+          ]
+        },
+        {
+          "id": "jp-c4-s2",
+          "exerciseIds": [
+            "jp-b06-defect-n-1",
+            "jp-b06-separation-n-1",
+            "jp-b06-sufficiently-adv-1",
+            "jp-b06-valid-adj-1",
+            "jp-b06-valid-adj-2-1"
+          ]
+        },
+        {
+          "id": "jp-c4-s3",
+          "exerciseIds": [
+            "jp-b06-interface-n-1",
+            "jp-b06-interface-n-2-1",
+            "jp-b06-vertical-adj-1",
+            "jp-b06-embed-v-1",
+            "jp-b06-utility-n-1",
+            "jp-b06-aggregate-n-1",
+            "jp-b06-equality-n-1"
+          ]
+        },
+        {
+          "id": "jp-c4-s4",
+          "exerciseIds": [
+            "jp-b06-organ-n-1",
+            "jp-b06-gradient-n-1",
+            "jp-b06-methodology-n-1",
+            "jp-b06-entity-n-1"
+          ]
+        },
+        {
+          "id": "jp-c4-s5",
+          "exerciseIds": [
+            "jp-b06-fiber-n-1",
+            "jp-b06-paradigm-n-1",
+            "jp-b06-infinite-adj-1",
+            "jp-b06-diverse-adj-1",
+            "jp-b06-continuity-n-1",
+            "jp-b06-variability-n-1",
+            "jp-b06-outer-adj-1",
+            "jp-b06-notation-n-1"
+          ]
+        },
+        {
+          "id": "jp-c4-s6",
+          "exerciseIds": [
+            "jp-b06-probe-v-1",
+            "jp-b06-migration-n-1",
+            "jp-b06-likelihood-n-1",
+            "jp-b06-comparable-adj-1",
+            "jp-b06-magnitude-n-1",
+            "jp-b06-array-n-1"
+          ]
+        },
+        {
+          "id": "jp-c4-s7",
+          "exerciseIds": [
+            "jp-b06-inference-n-1",
+            "jp-b06-simultaneously-adv-1",
+            "jp-b06-disturbance-n-1",
+            "jp-b06-hierarchy-n-1",
+            "jp-b06-fraction-n-2"
+          ]
+        },
+        {
+          "id": "jp-c4-s8",
+          "exerciseIds": [
+            "jp-b06-estimation-n-2",
+            "jp-b06-deviation-n-2",
+            "jp-b06-compact-adj-2",
+            "jp-b06-diagram-n-2",
+            "jp-b06-thereby-adv-2",
+            "jp-b06-defect-n-2",
+            "jp-b06-separation-n-2"
+          ]
+        },
+        {
+          "id": "jp-c4-s9",
+          "exerciseIds": [
+            "jp-b06-sufficiently-adv-2",
+            "jp-b06-valid-adj-2",
+            "jp-b06-valid-adj-2-2",
+            "jp-b06-interface-n-2",
+            "jp-b06-interface-n-2-2",
+            "jp-b06-vertical-adj-2"
+          ]
+        },
+        {
+          "id": "jp-c4-s10",
+          "exerciseIds": [
+            "jp-b06-embed-v-2",
+            "jp-b06-utility-n-2",
+            "jp-b06-aggregate-n-2",
+            "jp-b06-equality-n-2",
+            "jp-b06-organ-n-2"
+          ]
+        },
+        {
+          "id": "jp-c4-s11",
+          "exerciseIds": [
+            "jp-b06-gradient-n-2",
+            "jp-b06-methodology-n-2",
+            "jp-b06-entity-n-2",
+            "jp-b06-fiber-n-2",
+            "jp-b06-paradigm-n-2",
+            "jp-b06-infinite-adj-2",
+            "jp-b06-diverse-adj-2"
+          ]
+        },
+        {
+          "id": "jp-c4-s12",
+          "exerciseIds": [
+            "jp-b06-continuity-n-2",
+            "jp-b06-variability-n-2",
+            "jp-b06-outer-adj-2",
+            "jp-b06-notation-n-2"
+          ]
+        },
+        {
+          "id": "jp-c4-s13",
+          "exerciseIds": [
+            "jp-b06-probe-v-2",
+            "jp-b06-migration-n-2",
+            "jp-b06-likelihood-n-2",
+            "jp-b06-comparable-adj-2",
+            "jp-b06-magnitude-n-2",
+            "jp-b06-array-n-2",
+            "jp-b06-inference-n-2",
+            "jp-b06-simultaneously-adv-2"
+          ]
+        },
+        {
+          "id": "jp-c4-s14",
+          "exerciseIds": [
+            "jp-b06-disturbance-n-2",
+            "jp-b06-hierarchy-n-2",
+            "jp-b06-fraction-n-3",
+            "jp-b06-estimation-n-3",
+            "jp-b06-deviation-n-3",
+            "jp-b06-compact-adj-3"
+          ]
+        },
+        {
+          "id": "jp-c4-s15",
+          "exerciseIds": [
+            "jp-b06-diagram-n-3",
+            "jp-b06-thereby-adv-3",
+            "jp-b06-defect-n-3",
+            "jp-b06-separation-n-3",
+            "jp-b06-sufficiently-adv-3"
+          ]
+        },
+        {
+          "id": "jp-c4-s16",
+          "exerciseIds": [
+            "jp-b06-valid-adj-3",
+            "jp-b06-valid-adj-2-3",
+            "jp-b06-interface-n-3",
+            "jp-b06-interface-n-2-3",
+            "jp-b06-vertical-adj-3",
+            "jp-b06-embed-v-3",
+            "jp-b06-utility-n-3"
+          ]
+        },
+        {
+          "id": "jp-c4-s17",
+          "exerciseIds": [
+            "jp-b06-aggregate-n-3",
+            "jp-b06-equality-n-3",
+            "jp-b06-organ-n-3",
+            "jp-b06-gradient-n-3",
+            "jp-b06-methodology-n-3",
+            "jp-b06-entity-n-3"
+          ]
+        },
+        {
+          "id": "jp-c4-s18",
+          "exerciseIds": [
+            "jp-b06-fiber-n-3",
+            "jp-b06-paradigm-n-3",
+            "jp-b06-infinite-adj-3",
+            "jp-b06-diverse-adj-3",
+            "jp-b06-continuity-n-3"
+          ]
+        },
+        {
+          "id": "jp-c4-s19",
+          "exerciseIds": [
+            "jp-b06-variability-n-3",
+            "jp-b06-outer-adj-3",
+            "jp-b06-notation-n-3",
+            "jp-b06-probe-v-3",
+            "jp-b06-migration-n-3",
+            "jp-b06-likelihood-n-3",
+            "jp-b06-comparable-adj-3"
+          ]
+        },
+        {
+          "id": "jp-c4-s20",
+          "exerciseIds": [
+            "jp-b06-magnitude-n-3",
+            "jp-b06-array-n-3",
+            "jp-b06-inference-n-3",
+            "jp-b06-simultaneously-adv-3"
+          ]
+        },
+        {
+          "id": "jp-c4-s21",
+          "exerciseIds": [
+            "jp-b06-disturbance-n-3",
+            "jp-b06-hierarchy-n-3",
+            "jp-b06-fraction-n-4",
+            "jp-b06-diagram-n-4",
+            "jp-b06-sufficiently-adv-4",
+            "jp-b06-embed-v-4",
+            "jp-b06-equality-n-4"
+          ]
+        },
+        {
+          "id": "jp-c4-s22",
+          "exerciseIds": [
+            "jp-b06-entity-n-4",
+            "jp-b06-diverse-adj-4",
+            "jp-b06-notation-n-4",
+            "jp-b06-magnitude-n-4"
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": "Here the Japan pages of this journal come to an end. The writer crossed the sea on a ferry, rode a fast train inland, and walked among the temples of an old capital. Later came a mountain village with hot springs, and last, a museum in a modern city. Along the way you met a busy harbour boss, a proud monk, and an innkeeper with a warm room, and you gathered many new words. Some were classic and simple; others were rare and unusual. Your effort deserves a rest, so look back over the pages slowly. Everything you learned here is kept on your saved journal page, ready to be read again whenever you wish. The road goes on elsewhere, but this page is yours."
+}
