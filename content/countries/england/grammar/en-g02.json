@@ -1,0 +1,563 @@
+{
+  "unitId": "en-g02",
+  "countryId": "england",
+  "version": 1,
+  "review_status": "pending_cross_provider",
+  "stage": 5,
+  "rules": [
+    {
+      "id": "en-g02-passive",
+      "examples": [
+        "The bread is baked in the harbour every morning.",
+        "The bread was baked in the harbour before the rain began."
+      ]
+    },
+    {
+      "id": "en-g02-modals-obligation",
+      "examples": [
+        "You mustn't walk on the old pier, because it is not safe.",
+        "You don't have to buy a ticket for the market, because it is free."
+      ]
+    },
+    {
+      "id": "en-g02-modals-possibility",
+      "examples": [
+        "The clerk's lamp is lit, so he must be in the office.",
+        "The ferry might be late because of the rain."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en-g02-passive-1",
+      "version": 1,
+      "familyId": "en-g02-passive-f1",
+      "senseIds": [
+        "rule:en-g02-passive"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the missing words: Last week a new map ___ (place) inside the old journal, and it is still there today.",
+      "acceptedAnswers": [
+        "was placed"
+      ]
+    },
+    {
+      "id": "en-g02-passive-2",
+      "version": 1,
+      "familyId": "en-g02-passive-f2",
+      "senseIds": [
+        "rule:en-g02-passive"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the missing words: The journal is safe now: since Monday it ___ (keep) in a locked case at the station.",
+      "acceptedAnswers": [
+        "has been kept",
+        "'s been kept"
+      ]
+    },
+    {
+      "id": "en-g02-passive-3",
+      "version": 1,
+      "familyId": "en-g02-passive-f3",
+      "senseIds": [
+        "rule:en-g02-passive"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the missing words: The quay is always bright at night, because every evening the lamps along it ___ (light).",
+      "acceptedAnswers": [
+        "are lit",
+        "are lighted",
+        "'re lit",
+        "'re lighted"
+      ]
+    },
+    {
+      "id": "en-g02-passive-4",
+      "version": 1,
+      "familyId": "en-g02-passive-f4",
+      "senseIds": [
+        "rule:en-g02-passive"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Choose the words that complete the sentence: Yesterday the letters ___ to the clerk at the harbour.",
+      "options": [
+        "were sent",
+        "are sent",
+        "have been sent",
+        "were send"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-g02-passive-5",
+      "version": 1,
+      "familyId": "en-g02-passive-f5",
+      "senseIds": [
+        "rule:en-g02-passive"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "One part of this sentence is wrong. Which part? Since the storm began, the road to the old town has been close for repairs.",
+      "options": [
+        "Since the storm began",
+        "the road to the old town",
+        "has been close",
+        "for repairs"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-g02-passive-6",
+      "version": 1,
+      "familyId": "en-g02-passive-f6",
+      "senseIds": [
+        "rule:en-g02-passive"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "The boat is repaired last winter.",
+        "The boat has been repaired last winter.",
+        "The boat was repaired last winter.",
+        "The boat was repair last winter."
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-g02-passive-7",
+      "version": 1,
+      "familyId": "en-g02-passive-f7",
+      "senseIds": [
+        "rule:en-g02-passive"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Mira reached the harbour office on Tuesday morning. The clerk told her that the last two tickets for the Friday boat ___ the day before.",
+      "prompt": "Which option completes the passage?",
+      "options": [
+        "are sold",
+        "was sold",
+        "were sold",
+        "have been sold"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 52,
+        "end": 136
+      }
+    },
+    {
+      "id": "en-g02-modals-obligation-1",
+      "version": 1,
+      "familyId": "en-g02-modals-obligation-f1",
+      "senseIds": [
+        "rule:en-g02-modals-obligation"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the missing words: The museum is free at the moment, so right now visitors ___ (have) to pay at the gate.",
+      "acceptedAnswers": [
+        "do not have",
+        "don't have"
+      ]
+    },
+    {
+      "id": "en-g02-modals-obligation-2",
+      "version": 1,
+      "familyId": "en-g02-modals-obligation-f2",
+      "senseIds": [
+        "rule:en-g02-modals-obligation"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the missing words, using the word in brackets: Children ___ (must) go near the edge of the quay. It is forbidden, because it is very dangerous.",
+      "acceptedAnswers": [
+        "must not",
+        "mustn't"
+      ]
+    },
+    {
+      "id": "en-g02-modals-obligation-3",
+      "version": 1,
+      "familyId": "en-g02-modals-obligation-f3",
+      "senseIds": [
+        "rule:en-g02-modals-obligation"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the missing words: The path has finally opened, and since Monday we ___ (be) able to walk to the old town.",
+      "acceptedAnswers": [
+        "have been",
+        "'ve been"
+      ]
+    },
+    {
+      "id": "en-g02-modals-obligation-4",
+      "version": 1,
+      "familyId": "en-g02-modals-obligation-f4",
+      "senseIds": [
+        "rule:en-g02-modals-obligation"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Choose the words that complete the sign: Danger! Visitors ___ swim here.",
+      "options": [
+        "mustn't",
+        "don't have to",
+        "must",
+        "have to"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-g02-modals-obligation-5",
+      "version": 1,
+      "familyId": "en-g02-modals-obligation-f5",
+      "senseIds": [
+        "rule:en-g02-modals-obligation"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Choose the words that complete the sentence: Tickets are free on Sundays, so you ___ buy one at the ticket office.",
+      "options": [
+        "mustn't",
+        "must",
+        "don't have to",
+        "have to"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-g02-modals-obligation-6",
+      "version": 1,
+      "familyId": "en-g02-modals-obligation-f6",
+      "senseIds": [
+        "rule:en-g02-modals-obligation"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "One part of this sentence is wrong. Which part? Last year Tom can swim across the harbour, but now the water is too cold.",
+      "options": [
+        "Last year",
+        "can swim",
+        "across the harbour",
+        "too cold"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "en-g02-modals-obligation-7",
+      "version": 1,
+      "familyId": "en-g02-modals-obligation-f7",
+      "senseIds": [
+        "rule:en-g02-modals-obligation"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "Next week the ferry will been able to carry cars again.",
+        "Next week the ferry will be able carry cars again.",
+        "Next week the ferry will able to carry cars again.",
+        "Next week the ferry will be able to carry cars again."
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "en-g02-modals-possibility-1",
+      "version": 1,
+      "familyId": "en-g02-modals-possibility-f1",
+      "senseIds": [
+        "rule:en-g02-modals-possibility"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the missing word, using the word in brackets: The clerk left for London an hour ago, so I am sure he ___ (can) be in his office now.",
+      "acceptedAnswers": [
+        "cannot",
+        "can not",
+        "can't",
+        "could not",
+        "couldn't"
+      ]
+    },
+    {
+      "id": "en-g02-modals-possibility-2",
+      "version": 1,
+      "familyId": "en-g02-modals-possibility-f2",
+      "senseIds": [
+        "rule:en-g02-modals-possibility"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the missing words: The journal is very wet, so I am sure someone ___ (must) left it out in the rain.",
+      "acceptedAnswers": [
+        "must have",
+        "must've"
+      ]
+    },
+    {
+      "id": "en-g02-modals-possibility-3",
+      "version": 1,
+      "familyId": "en-g02-modals-possibility-f3",
+      "senseIds": [
+        "rule:en-g02-modals-possibility"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the missing word: Mira does not know where the key is. She saw the clerk near his desk this morning, so it ___ (may) be in the desk, but she cannot be sure.",
+      "acceptedAnswers": [
+        "may",
+        "might",
+        "could"
+      ]
+    },
+    {
+      "id": "en-g02-modals-possibility-4",
+      "version": 1,
+      "familyId": "en-g02-modals-possibility-f4",
+      "senseIds": [
+        "rule:en-g02-modals-possibility"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Choose the word that completes the sentence: The streets are wet. It ___ have rained in the night, but I am not sure.",
+      "options": [
+        "may",
+        "must",
+        "can't",
+        "mustn't"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-g02-modals-possibility-5",
+      "version": 1,
+      "familyId": "en-g02-modals-possibility-f5",
+      "senseIds": [
+        "rule:en-g02-modals-possibility"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Choose the word that completes the sentence: Tom was asleep from the moment the afternoon parade began until it ended, so he ___ have seen it.",
+      "options": [
+        "must",
+        "may",
+        "can't",
+        "mustn't"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-g02-modals-possibility-6",
+      "version": 1,
+      "familyId": "en-g02-modals-possibility-f6",
+      "senseIds": [
+        "rule:en-g02-modals-possibility"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "One part of this sentence is wrong. Which part? The old clerk looks tired, so he must have work all night.",
+      "options": [
+        "The old clerk",
+        "looks tired",
+        "must have work",
+        "all night"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-g02-modals-possibility-7",
+      "version": 1,
+      "familyId": "en-g02-modals-possibility-f7",
+      "senseIds": [
+        "rule:en-g02-modals-possibility"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "She has lived here for years, so she can't know the old town well.",
+        "She has lived here for years, so she must know the old town well.",
+        "She has lived here for years, so she mustn't know the old town well.",
+        "She has lived here for years, so she must knows the old town well."
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    }
+  ],
+  "excluded_by_review": []
+}
