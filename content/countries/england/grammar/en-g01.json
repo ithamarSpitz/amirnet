@@ -1,0 +1,560 @@
+{
+  "unitId": "en-g01",
+  "countryId": "england",
+  "version": 1,
+  "stage": 4,
+  "review_status": "pending_cross_provider",
+  "rules": [
+    {
+      "id": "en-g01-contrast",
+      "examples": [
+        "Although the rain was heavy, we walked to the harbour.",
+        "Despite the rain, we walked to the harbour."
+      ]
+    },
+    {
+      "id": "en-g01-cause-result",
+      "examples": [
+        "We stayed at the inn because the rain was heavy.",
+        "We stayed at the inn because of the heavy rain."
+      ]
+    },
+    {
+      "id": "en-g01-addition-sequence",
+      "examples": [
+        "The inn was cheap; moreover, the beds were warm and clean.",
+        "First we bought bread, and then we walked along the quay."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en-g01-contrast-1",
+      "version": 1,
+      "familyId": "en-g01-contrast-f1",
+      "senseIds": [
+        "rule:en-g01-contrast"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "___ the tea was cold, the old clerk drank it. (starts with a)",
+      "acceptedAnswers": [
+        "although",
+        "even though",
+        "though"
+      ]
+    },
+    {
+      "id": "en-g01-contrast-2",
+      "version": 1,
+      "familyId": "en-g01-contrast-f2",
+      "senseIds": [
+        "rule:en-g01-contrast"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The children played on the beach ___ the cold wind. (starts with d)",
+      "acceptedAnswers": [
+        "despite",
+        "in spite of"
+      ]
+    },
+    {
+      "id": "en-g01-contrast-3",
+      "version": 1,
+      "familyId": "en-g01-contrast-f3",
+      "senseIds": [
+        "rule:en-g01-contrast"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The train was slow. ___, we arrived before dark. (starts with h)",
+      "acceptedAnswers": [
+        "however"
+      ]
+    },
+    {
+      "id": "en-g01-contrast-4",
+      "version": 1,
+      "familyId": "en-g01-contrast-f4",
+      "senseIds": [
+        "rule:en-g01-contrast"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "___ the rain was heavy, the market stayed open.",
+      "options": [
+        "Despite",
+        "Although",
+        "Because",
+        "Instead of"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "en-g01-contrast-5",
+      "version": 1,
+      "familyId": "en-g01-contrast-f5",
+      "senseIds": [
+        "rule:en-g01-contrast"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The old baker sold bread ___ his sore hands.",
+      "options": [
+        "although",
+        "however",
+        "despite",
+        "because"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-g01-contrast-6",
+      "version": 1,
+      "familyId": "en-g01-contrast-f6",
+      "senseIds": [
+        "rule:en-g01-contrast"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In spite of the clerk was kind, he refused to change my ticket.\nOnly the linking word or phrase is wrong. Which part is it?",
+      "options": [
+        "In spite of",
+        "the clerk",
+        "was kind",
+        "refused"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "en-g01-contrast-7",
+      "version": 1,
+      "familyId": "en-g01-contrast-f7",
+      "senseIds": [
+        "rule:en-g01-contrast"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The ferry should have left at noon, but a thick fog covered the bay. The captain watched the sky for an hour. ___ the fog, he decided to sail, and by evening we saw the lights of the harbour.",
+      "prompt": "Which option best completes the gap?",
+      "options": [
+        "Although",
+        "In spite of",
+        "Because",
+        "However"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 0,
+        "end": 191
+      }
+    },
+    {
+      "id": "en-g01-cause-result-1",
+      "version": 1,
+      "familyId": "en-g01-cause-result-f1",
+      "senseIds": [
+        "rule:en-g01-cause-result"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The bridge was closed, ___ we took the ferry. (starts with s)",
+      "acceptedAnswers": [
+        "so"
+      ]
+    },
+    {
+      "id": "en-g01-cause-result-2",
+      "version": 1,
+      "familyId": "en-g01-cause-result-f2",
+      "senseIds": [
+        "rule:en-g01-cause-result"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The market closed early ___ the heavy rain. (starts with b)",
+      "acceptedAnswers": [
+        "because of",
+        "due to"
+      ]
+    },
+    {
+      "id": "en-g01-cause-result-3",
+      "version": 1,
+      "familyId": "en-g01-cause-result-f3",
+      "senseIds": [
+        "rule:en-g01-cause-result"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The road was flooded. ___, the train was late. (starts with a)",
+      "acceptedAnswers": [
+        "as a result"
+      ]
+    },
+    {
+      "id": "en-g01-cause-result-4",
+      "version": 1,
+      "familyId": "en-g01-cause-result-f4",
+      "senseIds": [
+        "rule:en-g01-cause-result"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "We could not sit outside ___ the wind was cold.",
+      "options": [
+        "because of",
+        "because",
+        "so",
+        "however"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "en-g01-cause-result-5",
+      "version": 1,
+      "familyId": "en-g01-cause-result-f5",
+      "senseIds": [
+        "rule:en-g01-cause-result"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The clerk was late ___ a broken clock.",
+      "options": [
+        "because",
+        "due to",
+        "so",
+        "however"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "en-g01-cause-result-6",
+      "version": 1,
+      "familyId": "en-g01-cause-result-f6",
+      "senseIds": [
+        "rule:en-g01-cause-result"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence is written correctly?",
+      "options": [
+        "The shop was closed, as a result we ate bread on the quay.",
+        "The shop was closed. As a result, we ate bread on the quay.",
+        "The shop was closed, then we ate bread on the quay.",
+        "The shop was closed, in addition we ate bread on the quay."
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "en-g01-cause-result-7",
+      "version": 1,
+      "familyId": "en-g01-cause-result-f7",
+      "senseIds": [
+        "rule:en-g01-cause-result"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "A strike had closed the station office that morning. I stood on the empty platform with my bags. ___ the strike, no porter came to help me.",
+      "prompt": "Which option best completes the gap?",
+      "options": [
+        "Because",
+        "Therefore",
+        "Because of",
+        "However"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 0,
+        "end": 139
+      }
+    },
+    {
+      "id": "en-g01-addition-sequence-1",
+      "version": 1,
+      "familyId": "en-g01-addition-sequence-f1",
+      "senseIds": [
+        "rule:en-g01-addition-sequence"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The inn was cheap. ___, the beds were clean. (starts with m)",
+      "acceptedAnswers": [
+        "moreover"
+      ]
+    },
+    {
+      "id": "en-g01-addition-sequence-2",
+      "version": 1,
+      "familyId": "en-g01-addition-sequence-f2",
+      "senseIds": [
+        "rule:en-g01-addition-sequence"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "First, I bought a ticket. ___ I found a seat by the window. Finally, I opened my journal. (starts with t)",
+      "acceptedAnswers": [
+        "then",
+        "after that"
+      ]
+    },
+    {
+      "id": "en-g01-addition-sequence-3",
+      "version": 1,
+      "familyId": "en-g01-addition-sequence-f3",
+      "senseIds": [
+        "rule:en-g01-addition-sequence"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "First I washed, then I ate, and ___ I packed my bag. (starts with f)",
+      "acceptedAnswers": [
+        "finally"
+      ]
+    },
+    {
+      "id": "en-g01-addition-sequence-4",
+      "version": 1,
+      "familyId": "en-g01-addition-sequence-f4",
+      "senseIds": [
+        "rule:en-g01-addition-sequence"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The inn was cheap and warm. ___, the owner gave us a free breakfast.",
+      "options": [
+        "However",
+        "Moreover",
+        "Because of",
+        "Although"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "en-g01-addition-sequence-5",
+      "version": 1,
+      "familyId": "en-g01-addition-sequence-f5",
+      "senseIds": [
+        "rule:en-g01-addition-sequence"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "First I filled the kettle. ___ I made the tea. Finally, I sat by the window.",
+      "options": [
+        "Because",
+        "Then",
+        "However",
+        "Although"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "en-g01-addition-sequence-6",
+      "version": 1,
+      "familyId": "en-g01-addition-sequence-f6",
+      "senseIds": [
+        "rule:en-g01-addition-sequence"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The baker sells bread, and he ___ sells hot tea.",
+      "options": [
+        "although",
+        "so",
+        "also",
+        "despite"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "en-g01-addition-sequence-7",
+      "version": 1,
+      "familyId": "en-g01-addition-sequence-f7",
+      "senseIds": [
+        "rule:en-g01-addition-sequence"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "At dawn I packed my bag and paid the clerk. ___ I walked to the station and bought a ticket. Finally, the train arrived, and I found a seat.",
+      "prompt": "Which option best completes the gap?",
+      "options": [
+        "Because",
+        "Then",
+        "However",
+        "Although"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 0,
+        "end": 92
+      }
+    }
+  ],
+  "excluded_by_review": []
+}
