@@ -1,0 +1,4173 @@
+{
+  "batchId": "jp-b06",
+  "countryId": "japan",
+  "version": 1,
+  "review_status": "pending_cross_provider",
+  "source": {
+    "list": "NAWL 1.2",
+    "ranks": [
+      181,
+      240
+    ]
+  },
+  "coverage": [
+    {
+      "rank": 181,
+      "lemma": "fraction",
+      "status": "included",
+      "senseIds": [
+        "fraction-n"
+      ]
+    },
+    {
+      "rank": 182,
+      "lemma": "estimation",
+      "status": "included",
+      "senseIds": [
+        "estimation-n"
+      ]
+    },
+    {
+      "rank": 183,
+      "lemma": "nonlinear",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 184,
+      "lemma": "deviation",
+      "status": "included",
+      "senseIds": [
+        "deviation-n"
+      ]
+    },
+    {
+      "rank": 185,
+      "lemma": "compact",
+      "status": "included",
+      "senseIds": [
+        "compact-adj"
+      ]
+    },
+    {
+      "rank": 186,
+      "lemma": "diagram",
+      "status": "included",
+      "senseIds": [
+        "diagram-n"
+      ]
+    },
+    {
+      "rank": 187,
+      "lemma": "tropical",
+      "status": "excluded",
+      "reason": "over_cap"
+    },
+    {
+      "rank": 188,
+      "lemma": "morphology",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 189,
+      "lemma": "thereby",
+      "status": "included",
+      "senseIds": [
+        "thereby-adv"
+      ]
+    },
+    {
+      "rank": 190,
+      "lemma": "syntax",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 191,
+      "lemma": "defect",
+      "status": "included",
+      "senseIds": [
+        "defect-n"
+      ]
+    },
+    {
+      "rank": 192,
+      "lemma": "separation",
+      "status": "included",
+      "senseIds": [
+        "separation-n"
+      ]
+    },
+    {
+      "rank": 193,
+      "lemma": "convergence",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 194,
+      "lemma": "sufficiently",
+      "status": "included",
+      "senseIds": [
+        "sufficiently-adv"
+      ]
+    },
+    {
+      "rank": 195,
+      "lemma": "valid",
+      "status": "included",
+      "senseIds": [
+        "valid-adj",
+        "valid-adj-2"
+      ]
+    },
+    {
+      "rank": 196,
+      "lemma": "interface",
+      "status": "included",
+      "senseIds": [
+        "interface-n",
+        "interface-n-2"
+      ]
+    },
+    {
+      "rank": 197,
+      "lemma": "radiation",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 198,
+      "lemma": "vertical",
+      "status": "included",
+      "senseIds": [
+        "vertical-adj"
+      ]
+    },
+    {
+      "rank": 199,
+      "lemma": "embed",
+      "status": "included",
+      "senseIds": [
+        "embed-v"
+      ]
+    },
+    {
+      "rank": 200,
+      "lemma": "acute",
+      "status": "excluded",
+      "reason": "over_cap"
+    },
+    {
+      "rank": 201,
+      "lemma": "utility",
+      "status": "included",
+      "senseIds": [
+        "utility-n"
+      ]
+    },
+    {
+      "rank": 202,
+      "lemma": "complement",
+      "status": "excluded",
+      "reason": "over_cap"
+    },
+    {
+      "rank": 203,
+      "lemma": "leaf",
+      "status": "excluded",
+      "reason": "too_basic"
+    },
+    {
+      "rank": 204,
+      "lemma": "verbal",
+      "status": "excluded",
+      "reason": "over_cap"
+    },
+    {
+      "rank": 205,
+      "lemma": "aggregate",
+      "status": "included",
+      "senseIds": [
+        "aggregate-n"
+      ]
+    },
+    {
+      "rank": 206,
+      "lemma": "equality",
+      "status": "included",
+      "senseIds": [
+        "equality-n"
+      ]
+    },
+    {
+      "rank": 207,
+      "lemma": "corpus",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 208,
+      "lemma": "organ",
+      "status": "included",
+      "senseIds": [
+        "organ-n"
+      ]
+    },
+    {
+      "rank": 209,
+      "lemma": "gradient",
+      "status": "included",
+      "senseIds": [
+        "gradient-n"
+      ]
+    },
+    {
+      "rank": 210,
+      "lemma": "methodology",
+      "status": "included",
+      "senseIds": [
+        "methodology-n"
+      ]
+    },
+    {
+      "rank": 211,
+      "lemma": "entity",
+      "status": "included",
+      "senseIds": [
+        "entity-n"
+      ]
+    },
+    {
+      "rank": 212,
+      "lemma": "tumor",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 213,
+      "lemma": "fiber",
+      "status": "included",
+      "senseIds": [
+        "fiber-n"
+      ]
+    },
+    {
+      "rank": 214,
+      "lemma": "paradigm",
+      "status": "included",
+      "senseIds": [
+        "paradigm-n"
+      ]
+    },
+    {
+      "rank": 215,
+      "lemma": "psychology",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 216,
+      "lemma": "infinite",
+      "status": "included",
+      "senseIds": [
+        "infinite-adj"
+      ]
+    },
+    {
+      "rank": 217,
+      "lemma": "diverse",
+      "status": "included",
+      "senseIds": [
+        "diverse-adj"
+      ]
+    },
+    {
+      "rank": 218,
+      "lemma": "diagnostic",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 219,
+      "lemma": "continuity",
+      "status": "included",
+      "senseIds": [
+        "continuity-n"
+      ]
+    },
+    {
+      "rank": 220,
+      "lemma": "variability",
+      "status": "included",
+      "senseIds": [
+        "variability-n"
+      ]
+    },
+    {
+      "rank": 221,
+      "lemma": "outer",
+      "status": "included",
+      "senseIds": [
+        "outer-adj"
+      ]
+    },
+    {
+      "rank": 222,
+      "lemma": "notation",
+      "status": "included",
+      "senseIds": [
+        "notation-n"
+      ]
+    },
+    {
+      "rank": 223,
+      "lemma": "probe",
+      "status": "included",
+      "senseIds": [
+        "probe-v"
+      ]
+    },
+    {
+      "rank": 224,
+      "lemma": "migration",
+      "status": "included",
+      "senseIds": [
+        "migration-n"
+      ]
+    },
+    {
+      "rank": 225,
+      "lemma": "mathematical",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 226,
+      "lemma": "likelihood",
+      "status": "included",
+      "senseIds": [
+        "likelihood-n"
+      ]
+    },
+    {
+      "rank": 227,
+      "lemma": "comparable",
+      "status": "included",
+      "senseIds": [
+        "comparable-adj"
+      ]
+    },
+    {
+      "rank": 228,
+      "lemma": "magnitude",
+      "status": "included",
+      "senseIds": [
+        "magnitude-n"
+      ]
+    },
+    {
+      "rank": 229,
+      "lemma": "array",
+      "status": "included",
+      "senseIds": [
+        "array-n"
+      ]
+    },
+    {
+      "rank": 230,
+      "lemma": "inclusion",
+      "status": "excluded",
+      "reason": "over_cap"
+    },
+    {
+      "rank": 231,
+      "lemma": "emission",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 232,
+      "lemma": "inference",
+      "status": "included",
+      "senseIds": [
+        "inference-n"
+      ]
+    },
+    {
+      "rank": 233,
+      "lemma": "non",
+      "status": "excluded",
+      "reason": "over_cap"
+    },
+    {
+      "rank": 234,
+      "lemma": "consciousness",
+      "status": "excluded",
+      "reason": "over_cap"
+    },
+    {
+      "rank": 235,
+      "lemma": "simultaneously",
+      "status": "included",
+      "senseIds": [
+        "simultaneously-adv"
+      ]
+    },
+    {
+      "rank": 236,
+      "lemma": "disturbance",
+      "status": "included",
+      "senseIds": [
+        "disturbance-n"
+      ]
+    },
+    {
+      "rank": 237,
+      "lemma": "hierarchy",
+      "status": "included",
+      "senseIds": [
+        "hierarchy-n"
+      ]
+    },
+    {
+      "rank": 238,
+      "lemma": "rotation",
+      "status": "excluded",
+      "reason": "over_cap"
+    },
+    {
+      "rank": 239,
+      "lemma": "validity",
+      "status": "excluded",
+      "reason": "over_cap"
+    },
+    {
+      "rank": 240,
+      "lemma": "periodic",
+      "status": "excluded",
+      "reason": "over_cap"
+    }
+  ],
+  "senses": [
+    {
+      "id": "fraction-n",
+      "lemma": "fraction",
+      "pos": "noun",
+      "example": "Only a fraction of the passengers on the ferry stayed in the port city for the night."
+    },
+    {
+      "id": "estimation-n",
+      "lemma": "estimation",
+      "pos": "noun",
+      "example": "The guide's careful estimation of the climbing time saved the travellers from being caught on the mountain after dark."
+    },
+    {
+      "id": "deviation-n",
+      "lemma": "deviation",
+      "pos": "noun",
+      "example": "The fast train ran on time, with no deviation from the printed timetable."
+    },
+    {
+      "id": "compact-adj",
+      "lemma": "compact",
+      "pos": "adjective",
+      "example": "The traveller packed a compact bag that fitted easily on the crowded train."
+    },
+    {
+      "id": "diagram-n",
+      "lemma": "diagram",
+      "pos": "noun",
+      "example": "In the journal, a simple diagram showed how the old temple roof was built."
+    },
+    {
+      "id": "thereby-adv",
+      "lemma": "thereby",
+      "pos": "adverb",
+      "example": "The village closed the old bridge, thereby protecting walkers from the icy river."
+    },
+    {
+      "id": "defect-n",
+      "lemma": "defect",
+      "pos": "noun",
+      "example": "The shopkeeper showed a small defect in the old teapot, a crack near the handle."
+    },
+    {
+      "id": "separation-n",
+      "lemma": "separation",
+      "pos": "noun",
+      "example": "A low wooden fence marked the separation between the rice terrace and the road."
+    },
+    {
+      "id": "sufficiently-adv",
+      "lemma": "sufficiently",
+      "pos": "adverb",
+      "example": "The old coat was sufficiently warm for a walk through the snow."
+    },
+    {
+      "id": "valid-adj",
+      "lemma": "valid",
+      "pos": "adjective",
+      "example": "The ticket to the old castle was valid for one day only."
+    },
+    {
+      "id": "valid-adj-2",
+      "lemma": "valid",
+      "pos": "adjective",
+      "example": "The journal writer's claim that the harbour was once much deeper turned out to be valid, because old drawings showed large ships anchored there."
+    },
+    {
+      "id": "interface-n",
+      "lemma": "interface",
+      "pos": "noun",
+      "example": "The ticket machine had a simple interface with large buttons and clear pictures."
+    },
+    {
+      "id": "interface-n-2",
+      "lemma": "interface",
+      "pos": "noun",
+      "example": "The old journal described the fishing harbour as the interface between the town and the sea."
+    },
+    {
+      "id": "vertical-adj",
+      "lemma": "vertical",
+      "pos": "adjective",
+      "example": "A vertical cliff of dark rock rose behind the mountain village."
+    },
+    {
+      "id": "embed-v",
+      "lemma": "embed",
+      "pos": "verb",
+      "example": "The builders embed each wooden post deep in the ground so the fence will stand in the snow."
+    },
+    {
+      "id": "utility-n",
+      "lemma": "utility",
+      "pos": "noun",
+      "example": "The old stone lamp had little utility after the village got electric lights."
+    },
+    {
+      "id": "aggregate-n",
+      "lemma": "aggregate",
+      "pos": "noun",
+      "example": "The market stall sold an aggregate of small stones, sand and clay for garden paths."
+    },
+    {
+      "id": "equality-n",
+      "lemma": "equality",
+      "pos": "noun",
+      "example": "The guide spoke about equality, saying every visitor pays the same price for the garden."
+    },
+    {
+      "id": "organ-n",
+      "lemma": "organ",
+      "pos": "noun",
+      "example": "In the mountain village, the old doctor pointed to a drawing of the heart and called it the most important organ in the body."
+    },
+    {
+      "id": "gradient-n",
+      "lemma": "gradient",
+      "pos": "noun",
+      "example": "The road to the mountain village has a steep gradient, so the bus climbs slowly."
+    },
+    {
+      "id": "methodology-n",
+      "lemma": "methodology",
+      "pos": "noun",
+      "example": "The rice farmers explained their methodology: first they flood the terrace, then they plant by hand."
+    },
+    {
+      "id": "entity-n",
+      "lemma": "entity",
+      "pos": "noun",
+      "example": "The old temple is a separate entity from the village, with its own land and its own rules."
+    },
+    {
+      "id": "fiber-n",
+      "lemma": "fiber",
+      "pos": "noun",
+      "example": "The rope was made from strong fibre taken from the stems of a mountain plant."
+    },
+    {
+      "id": "paradigm-n",
+      "lemma": "paradigm",
+      "pos": "noun",
+      "example": "For many years, the stone garden was the paradigm for quiet gardens in the old capital, and most later gardens followed its pattern."
+    },
+    {
+      "id": "infinite-adj",
+      "lemma": "infinite",
+      "pos": "adjective",
+      "example": "On the snowy mountain, the white fields seemed infinite under the night sky."
+    },
+    {
+      "id": "diverse-adj",
+      "lemma": "diverse",
+      "pos": "adjective",
+      "example": "The market in the old capital sold diverse goods: silk, tea, paper and iron tools."
+    },
+    {
+      "id": "continuity-n",
+      "lemma": "continuity",
+      "pos": "noun",
+      "example": "Repeating the same ceremony every spring gives the temple a strong sense of continuity with its past."
+    },
+    {
+      "id": "variability-n",
+      "lemma": "variability",
+      "pos": "noun",
+      "example": "The variability of the mountain weather surprised the traveller: sun, snow and fog all came in one day."
+    },
+    {
+      "id": "outer-adj",
+      "lemma": "outer",
+      "pos": "adjective",
+      "example": "The outer wall of the old castle faces the sea, and the inner garden lies behind it."
+    },
+    {
+      "id": "notation-n",
+      "lemma": "notation",
+      "pos": "noun",
+      "example": "The old map had a notation in the corner: small signs for temples, bridges and hot springs."
+    },
+    {
+      "id": "probe-v",
+      "lemma": "probe",
+      "pos": "verb",
+      "example": "The guide used a long stick to probe the snow for hidden holes along the path."
+    },
+    {
+      "id": "migration-n",
+      "lemma": "migration",
+      "pos": "noun",
+      "example": "Every winter the migration of cranes brings visitors to the quiet coast."
+    },
+    {
+      "id": "likelihood-n",
+      "lemma": "likelihood",
+      "pos": "noun",
+      "example": "After the heavy snow, the likelihood of a late train was high."
+    },
+    {
+      "id": "comparable-adj",
+      "lemma": "comparable",
+      "pos": "adjective",
+      "example": "The two temples are comparable in size, so visitors often confuse them."
+    },
+    {
+      "id": "magnitude-n",
+      "lemma": "magnitude",
+      "pos": "noun",
+      "example": "The traveller was amazed by the magnitude of the great bell, which was taller than three people."
+    },
+    {
+      "id": "array-n",
+      "lemma": "array",
+      "pos": "noun",
+      "example": "The shop in the old capital had a bright array of paper lanterns hanging from the ceiling."
+    },
+    {
+      "id": "inference-n",
+      "lemma": "inference",
+      "pos": "noun",
+      "example": "From the worn stone steps, I drew the inference that pilgrims had climbed to the temple for centuries."
+    },
+    {
+      "id": "simultaneously-adv",
+      "lemma": "simultaneously",
+      "pos": "adverb",
+      "example": "The two bells rang simultaneously at dawn, one from each side of the valley."
+    },
+    {
+      "id": "disturbance-n",
+      "lemma": "disturbance",
+      "pos": "noun",
+      "example": "A sudden disturbance outside the inn woke the traveller before dawn."
+    },
+    {
+      "id": "hierarchy-n",
+      "lemma": "hierarchy",
+      "pos": "noun",
+      "example": "In the old temple the monks follow a strict hierarchy, from the young helpers to the head priest."
+    }
+  ],
+  "rules": [],
+  "exercises": [
+    {
+      "id": "jp-b06-fraction-n-1",
+      "version": 1,
+      "familyId": "fraction-n-f1",
+      "senseIds": [
+        "fraction-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Only a ___ of the passengers stayed in the port city. (noun, starts with \"f\": a part of a whole number or amount)",
+      "acceptedAnswers": [
+        "fraction"
+      ]
+    },
+    {
+      "id": "jp-b06-fraction-n-2",
+      "version": 1,
+      "familyId": "fraction-n-f2",
+      "senseIds": [
+        "fraction-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The ferry reached the busy port at dawn. Hundreds of people crowded the deck, but only a fraction of them went on to the mountains. Most of the others stayed in the port city.",
+      "prompt": "In the passage, what does “a fraction of them” mean?",
+      "options": [
+        "only some of the people",
+        "all of the people",
+        "none of the people",
+        "the people who worked on the ferry"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 41,
+        "end": 175
+      }
+    },
+    {
+      "id": "jp-b06-fraction-n-3",
+      "version": 1,
+      "familyId": "fraction-n-f3",
+      "senseIds": [
+        "fraction-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the sentence “A fraction of the rice harvest was sold at the village market.”, what does “fraction” mean?",
+      "options": [
+        "the whole harvest",
+        "the price of the harvest",
+        "the first harvest of the year",
+        "a part of the whole harvest"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b06-estimation-n-1",
+      "version": 1,
+      "familyId": "estimation-n-f1",
+      "senseIds": [
+        "estimation-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Careful ___ of how long the climb would take helped us plan the day. (noun, starts with \"es\", ends in -mation: the act of judging roughly how much or how long)",
+      "acceptedAnswers": [
+        "estimation"
+      ]
+    },
+    {
+      "id": "jp-b06-estimation-n-2",
+      "version": 1,
+      "familyId": "estimation-n-f2",
+      "senseIds": [
+        "estimation-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The old map showed a path from the station to the temple gate. The guide made a quick estimation of the walk from the map and said it would take about two hours. In fact it took three, because the path climbed steeply through the trees.",
+      "prompt": "What did the guide do in making an “estimation” of the walk?",
+      "options": [
+        "measured the whole path exactly with a clock",
+        "judged roughly how long the walk would take",
+        "promised the visitors that the path was perfectly safe",
+        "complained that the old map was out of date"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 63,
+        "end": 236
+      }
+    },
+    {
+      "id": "jp-b06-estimation-n-3",
+      "version": 1,
+      "familyId": "estimation-n-f3",
+      "senseIds": [
+        "estimation-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the sentence “Estimation of the rice harvest is hard before the grain has been cut.”, what does “estimation” mean?",
+      "options": [
+        "an exact count of all the sacks of rice in the barn",
+        "the act of judging roughly how much there will be",
+        "a complaint about the weather",
+        "a plan for selling the rice"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b06-deviation-n-1",
+      "version": 1,
+      "familyId": "deviation-n-f1",
+      "senseIds": [
+        "deviation-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The fast train ran with no ___ from the timetable. (noun ending in -tion, starts with \"d\": a departure from the usual or planned course)",
+      "acceptedAnswers": [
+        "deviation"
+      ]
+    },
+    {
+      "id": "jp-b06-deviation-n-2",
+      "version": 1,
+      "familyId": "deviation-n-f2",
+      "senseIds": [
+        "deviation-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The conductor checked the printed timetable twice. The train made a deviation from its usual route because of work on the line near the mountains. Passengers were told to expect a short delay.",
+      "prompt": "What did the train do in the passage?",
+      "options": [
+        "It left its usual route.",
+        "It followed its usual route exactly.",
+        "It stopped at every village.",
+        "It arrived earlier than planned."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 51,
+        "end": 146
+      }
+    },
+    {
+      "id": "jp-b06-deviation-n-3",
+      "version": 1,
+      "familyId": "deviation-n-f3",
+      "senseIds": [
+        "deviation-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the sentence “The map shows a deviation from the old road at the river.”, what does “deviation” mean?",
+      "options": [
+        "a bridge built over the river",
+        "a sign warning travellers that they must keep to the main road",
+        "a mark showing the end of the road",
+        "a place where the route turns away from the usual course"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b06-compact-adj-1",
+      "version": 1,
+      "familyId": "compact-adj-f1",
+      "senseIds": [
+        "compact-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The inn gave me a ___ room, small but well organised. (adjective, starts with \"c\": small and arranged to take little space)",
+      "acceptedAnswers": [
+        "compact"
+      ]
+    },
+    {
+      "id": "jp-b06-compact-adj-2",
+      "version": 1,
+      "familyId": "compact-adj-f2",
+      "senseIds": [
+        "compact-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The inn in the old capital was famous for its tiny rooms. Mine was compact, with a bed that folded into the wall and a small desk by the window. Everything fitted neatly, and there was still space to walk.",
+      "prompt": "What does “compact” tell us about the room?",
+      "options": [
+        "It was large and empty.",
+        "It was dark and noisy.",
+        "It was small but neatly arranged.",
+        "It was old and slightly damaged by damp."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 58,
+        "end": 205
+      }
+    },
+    {
+      "id": "jp-b06-compact-adj-3",
+      "version": 1,
+      "familyId": "compact-adj-f3",
+      "senseIds": [
+        "compact-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the sentence “The compact kitchen had a stove, a sink and a table in one small corner.”, what does “compact” mean?",
+      "options": [
+        "large and well equipped for a big family",
+        "small and arranged to save space",
+        "crowded and untidy",
+        "plain and cheaply built"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b06-diagram-n-1",
+      "version": 1,
+      "familyId": "diagram-n-f1",
+      "senseIds": [
+        "diagram-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The guide drew a ___ of the temple roof to show how it was built. (noun, starts with \"d\", ends in -gram: a simple drawing with lines that explains how something is built or works)",
+      "acceptedAnswers": [
+        "diagram"
+      ]
+    },
+    {
+      "id": "jp-b06-diagram-n-2",
+      "version": 1,
+      "familyId": "diagram-n-f2",
+      "senseIds": [
+        "diagram-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The temple roof looked impossible to build without nails. The guide drew a diagram on a piece of paper, with lines showing how the wooden beams fitted together. The traveller copied it carefully into the journal.",
+      "prompt": "Why did the guide draw a diagram?",
+      "options": [
+        "to show how the beams fitted together",
+        "to show the way to the station from the temple gate",
+        "to count the visitors",
+        "to advertise the temple"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 58,
+        "end": 160
+      }
+    },
+    {
+      "id": "jp-b06-diagram-n-3",
+      "version": 1,
+      "familyId": "diagram-n-f3",
+      "senseIds": [
+        "diagram-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the sentence “The diagram in the guidebook showed how water flows through the garden.”, what is a “diagram”?",
+      "options": [
+        "a long story about the garden",
+        "a list of all the visitors who came to the garden",
+        "a photograph taken at sunset",
+        "a simple drawing that explains something"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b06-thereby-adv-1",
+      "version": 1,
+      "familyId": "thereby-adv-f1",
+      "senseIds": [
+        "thereby-adv"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The village closed the old bridge, ___ protecting walkers from the ice. (adverb, starts with \"t\" and ends with \"-by\": by that action, as a result)",
+      "acceptedAnswers": [
+        "thereby"
+      ]
+    },
+    {
+      "id": "jp-b06-thereby-adv-2",
+      "version": 1,
+      "familyId": "thereby-adv-f2",
+      "senseIds": [
+        "thereby-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Snow had covered the mountain road overnight. The bus company stopped all trips, thereby keeping its drivers out of danger. Travellers waited in the village hall for news.",
+      "prompt": "What does “thereby” show in the second sentence?",
+      "options": [
+        "The drivers were already in danger before the snow began to fall.",
+        "The drivers disagreed with the company.",
+        "Stopping the trips was the way the drivers were kept safe.",
+        "The trips began again in the afternoon."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 46,
+        "end": 123
+      }
+    },
+    {
+      "id": "jp-b06-thereby-adv-3",
+      "version": 1,
+      "familyId": "thereby-adv-f3",
+      "senseIds": [
+        "thereby-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the sentence “The guide shut the gate early, thereby keeping the deer out of the temple garden.”, what does “thereby” mean?",
+      "options": [
+        "by doing this; as a result of this",
+        "in spite of doing this",
+        "before doing this",
+        "instead of doing this"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b06-defect-n-1",
+      "version": 1,
+      "familyId": "defect-n-f1",
+      "senseIds": [
+        "defect-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The shopkeeper pointed out a small ___ in the teapot, a crack near the handle. (noun, starts with \"d\", ends in -ect: a fault that stops something from being perfect)",
+      "acceptedAnswers": [
+        "defect"
+      ]
+    },
+    {
+      "id": "jp-b06-defect-n-2",
+      "version": 1,
+      "familyId": "defect-n-f2",
+      "senseIds": [
+        "defect-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The tea shop in the old capital sold cups and pots made by local potters. One teapot had a defect: a thin crack ran down its side. The shopkeeper offered a lower price and wrapped it in paper.",
+      "prompt": "What was the defect in the teapot?",
+      "options": [
+        "a thin crack in its side",
+        "its high price in the tea shop",
+        "its large size",
+        "a missing lid"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 74,
+        "end": 192
+      }
+    },
+    {
+      "id": "jp-b06-defect-n-3",
+      "version": 1,
+      "familyId": "defect-n-f3",
+      "senseIds": [
+        "defect-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the sentence “The inspector found a defect in the rope bridge, so it was closed.”, what does “defect” mean?",
+      "options": [
+        "a name given to a bridge",
+        "a rule about crossing",
+        "a kind of repair work done on the old rope bridge",
+        "a fault that makes something unsafe or imperfect"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b06-separation-n-1",
+      "version": 1,
+      "familyId": "separation-n-f1",
+      "senseIds": [
+        "separation-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "A low fence marked the ___ between the rice terrace and the road. (noun, starts with \"s\": a division that keeps two things apart)",
+      "acceptedAnswers": [
+        "separation"
+      ]
+    },
+    {
+      "id": "jp-b06-separation-n-2",
+      "version": 1,
+      "familyId": "separation-n-f2",
+      "senseIds": [
+        "separation-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The mountain village had a hot spring with two pools. A stone wall formed the separation between the pool for men and the pool for women. Steam rose over the wall into the cold air.",
+      "prompt": "What does the stone wall do?",
+      "options": [
+        "It joins the two pools together.",
+        "It keeps the steam in.",
+        "It keeps the two pools apart.",
+        "It warms the cold air."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 54,
+        "end": 137
+      }
+    },
+    {
+      "id": "jp-b06-separation-n-3",
+      "version": 1,
+      "familyId": "separation-n-f3",
+      "senseIds": [
+        "separation-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the sentence “A hedge of tall bamboo formed the separation between the inn garden and the footpath.”, what does “separation” mean?",
+      "options": [
+        "a path that joins the two places",
+        "a division that keeps two things apart",
+        "an area that is shared by both places",
+        "a gate that opens between the two places"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b06-sufficiently-adv-1",
+      "version": 1,
+      "familyId": "sufficiently-adv-f1",
+      "senseIds": [
+        "sufficiently-adv"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The old coat was ___ warm for the snowy walk. (adverb, starts with \"s\": to the degree that is enough)",
+      "acceptedAnswers": [
+        "sufficiently"
+      ]
+    },
+    {
+      "id": "jp-b06-sufficiently-adv-2",
+      "version": 1,
+      "familyId": "sufficiently-adv-f2",
+      "senseIds": [
+        "sufficiently-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Snow began to fall as the bus climbed toward the village. The traveller wore a thick coat that was sufficiently warm for the short walk to the inn. Even so, a hot drink was welcome at the door.",
+      "prompt": "What does “sufficiently warm” mean in the passage?",
+      "options": [
+        "warm enough for the walk",
+        "too hot to wear on a snowy walk",
+        "not warm at all",
+        "warmer than the inn"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 58,
+        "end": 147
+      }
+    },
+    {
+      "id": "jp-b06-sufficiently-adv-3",
+      "version": 1,
+      "familyId": "sufficiently-adv-f3",
+      "senseIds": [
+        "sufficiently-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the sentence “The path was sufficiently dry for us to cross the garden.”, what does “sufficiently” mean?",
+      "options": [
+        "slightly less than was needed",
+        "far more than needed",
+        "not at all",
+        "enough for what was needed"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b06-valid-adj-1",
+      "version": 1,
+      "familyId": "valid-adj-f1",
+      "senseIds": [
+        "valid-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "My train pass is ___ for seven days. (adjective, starts with \"v\": officially accepted for use)",
+      "acceptedAnswers": [
+        "valid"
+      ]
+    },
+    {
+      "id": "jp-b06-valid-adj-2",
+      "version": 1,
+      "familyId": "valid-adj-f2",
+      "senseIds": [
+        "valid-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "At the station the clerk looked closely at my rail pass. The pass was valid until the end of the month, so I could ride any fast train. I thanked the clerk and hurried to the platform.",
+      "prompt": "What does “valid” mean for the rail pass?",
+      "options": [
+        "It had been lost.",
+        "It cost too much.",
+        "It could still be used.",
+        "It was written in a foreign language."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 57,
+        "end": 135
+      }
+    },
+    {
+      "id": "jp-b06-valid-adj-3",
+      "version": 1,
+      "familyId": "valid-adj-f3",
+      "senseIds": [
+        "valid-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the sentence “The guard checked that every ticket was valid before the train left.”, what does “valid” mean?",
+      "options": [
+        "very old",
+        "officially accepted for use",
+        "brightly coloured",
+        "bought at a lower price than usual"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b06-valid-adj-2-1",
+      "version": 1,
+      "familyId": "valid-adj-2-f1",
+      "senseIds": [
+        "valid-adj-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "That is a ___ argument, because each step follows from facts we can check on the map. (adjective, starts with \"v\": logically sound and well-founded)",
+      "acceptedAnswers": [
+        "valid"
+      ]
+    },
+    {
+      "id": "jp-b06-valid-adj-2-2",
+      "version": 1,
+      "familyId": "valid-adj-2-f2",
+      "senseIds": [
+        "valid-adj-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "In the fishing harbour, an old man told me that the bay had once been much deeper. At first I doubted him. But my journal had a drawing of large ships anchored where only small boats can float today, so his claim seemed valid.",
+      "prompt": "What does “valid” mean in the passage?",
+      "options": [
+        "supported by good reasons or evidence",
+        "difficult to understand",
+        "impossible to check",
+        "known to everyone in the town"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 226
+      }
+    },
+    {
+      "id": "jp-b06-valid-adj-2-3",
+      "version": 1,
+      "familyId": "valid-adj-2-f3",
+      "senseIds": [
+        "valid-adj-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the sentence “Your point about the old map is valid, but we still need to check the date.”, what does “valid” mean?",
+      "options": [
+        "reasonable and based on good grounds",
+        "officially accepted for use",
+        "too long and detailed",
+        "not related to the topic"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b06-interface-n-1",
+      "version": 1,
+      "familyId": "interface-n-f1",
+      "senseIds": [
+        "interface-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The ticket machine had a simple ___ with large buttons. (noun, starts with \"i\": the screen or controls through which a person uses a machine)",
+      "acceptedAnswers": [
+        "interface"
+      ]
+    },
+    {
+      "id": "jp-b06-interface-n-2",
+      "version": 1,
+      "familyId": "interface-n-f2",
+      "senseIds": [
+        "interface-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The ticket machine at the station was new. Its interface showed a map of the country and a few big buttons. Even a first-time visitor could buy a ticket in a minute.",
+      "prompt": "What does “interface” mean in the passage?",
+      "options": [
+        "the screen and buttons used to operate the machine",
+        "the metal box that protects the machine from the rain",
+        "the price of a ticket",
+        "the queue in front of the machine"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 43,
+        "end": 165
+      }
+    },
+    {
+      "id": "jp-b06-interface-n-3",
+      "version": 1,
+      "familyId": "interface-n-f3",
+      "senseIds": [
+        "interface-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the sentence “The interface of the museum's touch-screen guide was easy to use, even for children.”, what does “interface” mean?",
+      "options": [
+        "the room where it is kept",
+        "the cost of using it for one whole day",
+        "the people who made it",
+        "the way a person controls and uses it"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b06-interface-n-2-1",
+      "version": 1,
+      "familyId": "interface-n-2-f1",
+      "senseIds": [
+        "interface-n-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "In the fishing harbour I met a scientist who measures how heat passes across the ___ between the ocean and the air. (noun, starts with \"i\": the surface or zone where two different systems meet and affect each other)",
+      "acceptedAnswers": [
+        "interface"
+      ]
+    },
+    {
+      "id": "jp-b06-interface-n-2-2",
+      "version": 1,
+      "familyId": "interface-n-2-f2",
+      "senseIds": [
+        "interface-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The fishing harbour was busy before sunrise. Boats brought fish into the town, and the town sent ice, fuel and food out to the boats. The old journal called the harbour the interface between the town and the sea.",
+      "prompt": "What does “interface” mean in the passage?",
+      "options": [
+        "a place where two different worlds meet and act on each other",
+        "a wall built to keep the sea away from the town",
+        "the screen or controls used to work a machine",
+        "a long road leading away from the coast"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 45,
+        "end": 212
+      }
+    },
+    {
+      "id": "jp-b06-interface-n-2-3",
+      "version": 1,
+      "familyId": "interface-n-2-f3",
+      "senseIds": [
+        "interface-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the sentence “My journal notes focus on the interface between old fishing customs and modern trade.”, what does “interface” mean?",
+      "options": [
+        "the area where the two meet and affect each other",
+        "the screen or controls used to work a machine",
+        "the gap that keeps the two completely apart",
+        "the long history of only one of them"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b06-vertical-adj-1",
+      "version": 1,
+      "familyId": "vertical-adj-f1",
+      "senseIds": [
+        "vertical-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "A ___ cliff rose straight up behind the village. (adjective, starts with \"v\": going straight up and down, not sloping or flat)",
+      "acceptedAnswers": [
+        "vertical"
+      ]
+    },
+    {
+      "id": "jp-b06-vertical-adj-2",
+      "version": 1,
+      "familyId": "vertical-adj-f2",
+      "senseIds": [
+        "vertical-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The path to the hot spring ended at a wooden ladder. The ladder was fixed against a vertical wall of rock, and each step was wet with spray. The traveller climbed slowly with both hands on the rungs.",
+      "prompt": "What does “vertical” tell us about the rock wall?",
+      "options": [
+        "It sloped gently.",
+        "It lay flat on the ground.",
+        "It went straight up.",
+        "It curved around the pool."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 53,
+        "end": 140
+      }
+    },
+    {
+      "id": "jp-b06-vertical-adj-3",
+      "version": 1,
+      "familyId": "vertical-adj-f3",
+      "senseIds": [
+        "vertical-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the sentence “The artist drew a vertical line from the top of the page to the bottom.”, what does “vertical” mean?",
+      "options": [
+        "going from one side to the other side",
+        "going straight up and down",
+        "bending in a circle",
+        "drawn very lightly"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b06-embed-v-1",
+      "version": 1,
+      "familyId": "embed-v-f1",
+      "senseIds": [
+        "embed-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Builders ___ each post deep in the ground so it stays firm. (verb, starts with \"e\": fix something firmly inside a surrounding material)",
+      "acceptedAnswers": [
+        "embed"
+      ]
+    },
+    {
+      "id": "jp-b06-embed-v-2",
+      "version": 1,
+      "familyId": "embed-v-f2",
+      "senseIds": [
+        "embed-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Heavy snow falls on the mountain village every winter. Before the first snow, the farmers embed tall wooden poles deep in the ground around their houses. The poles hold up straw screens that protect the walls from wind and snow.",
+      "prompt": "What do the farmers do when they “embed” the poles?",
+      "options": [
+        "They fix them firmly in the ground.",
+        "They lean them against the walls of the houses.",
+        "They lay them flat on top of the snow.",
+        "They tie them together into bundles."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 55,
+        "end": 153
+      }
+    },
+    {
+      "id": "jp-b06-embed-v-3",
+      "version": 1,
+      "familyId": "embed-v-f3",
+      "senseIds": [
+        "embed-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the sentence “The guide showed us a shell that was embedded in the old stone wall.”, what does “embedded” mean?",
+      "options": [
+        "resting loosely on top",
+        "hidden under a thick woollen cloth until the spring",
+        "washed clean by rain",
+        "fixed firmly inside the surrounding material"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b06-utility-n-1",
+      "version": 1,
+      "familyId": "utility-n-f1",
+      "senseIds": [
+        "utility-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The old lantern had little ___ once the village had electric lights. (noun ending in -ity, starts with \"u\": the quality of being useful for a practical purpose)",
+      "acceptedAnswers": [
+        "utility"
+      ]
+    },
+    {
+      "id": "jp-b06-utility-n-2",
+      "version": 1,
+      "familyId": "utility-n-f2",
+      "senseIds": [
+        "utility-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The old harbour had many wooden boxes along the pier. Some were only decoration, but the largest had real utility: fishermen kept their ropes and nets inside it. The traveller sat on it while watching the boats.",
+      "prompt": "What does “real utility” mean for the largest box?",
+      "options": [
+        "It was very beautiful.",
+        "It was very old, as old as the village itself.",
+        "It was useful for a practical purpose.",
+        "It was empty."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 54,
+        "end": 161
+      }
+    },
+    {
+      "id": "jp-b06-utility-n-3",
+      "version": 1,
+      "familyId": "utility-n-f3",
+      "senseIds": [
+        "utility-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the sentence “The guidebook explained the utility of each tool in the workshop.”, what does “utility” mean?",
+      "options": [
+        "how old it is",
+        "how useful it is for a practical purpose",
+        "how much it costs to buy and to repair it every year",
+        "where it was made"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b06-aggregate-n-1",
+      "version": 1,
+      "familyId": "aggregate-n-f1",
+      "senseIds": [
+        "aggregate-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The stall sold an ___ of small stones and sand for garden paths. (noun, starts with \"a\" and the singular ends with \"-gate\": a mass formed by many separate pieces gathered together)",
+      "acceptedAnswers": [
+        "aggregate"
+      ]
+    },
+    {
+      "id": "jp-b06-aggregate-n-2",
+      "version": 1,
+      "familyId": "aggregate-n-f2",
+      "senseIds": [
+        "aggregate-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The path in the temple garden looked as if it was made of one grey stone. In fact it was an aggregate of tiny pebbles pressed together with clay. Rain had washed some of the pebbles loose near the gate.",
+      "prompt": "What does “an aggregate of tiny pebbles” mean?",
+      "options": [
+        "one large stone",
+        "a layer of fresh paint",
+        "a mass made of many small pieces",
+        "a long wooden board used for the floor"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 74,
+        "end": 145
+      }
+    },
+    {
+      "id": "jp-b06-aggregate-n-3",
+      "version": 1,
+      "familyId": "aggregate-n-f3",
+      "senseIds": [
+        "aggregate-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the sentence “The harbour wall was an aggregate of rocks, shells and hard clay.”, what does “aggregate” mean?",
+      "options": [
+        "a single piece of rock",
+        "a whole made of many separate pieces",
+        "a thin coat of paint that covers the surface",
+        "a gap where rocks have fallen out"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b06-equality-n-1",
+      "version": 1,
+      "familyId": "equality-n-f1",
+      "senseIds": [
+        "equality-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "At the hot spring, rich and poor guests wait in the same line, a sign of ___. (noun, starts with \"e\", formed from \"equal\": the state of everyone having the same rights and treatment)",
+      "acceptedAnswers": [
+        "equality"
+      ]
+    },
+    {
+      "id": "jp-b06-equality-n-2",
+      "version": 1,
+      "familyId": "equality-n-f2",
+      "senseIds": [
+        "equality-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "At the village hot spring, a notice hung by the door. It said that all visitors, young or old, rich or poor, must wait their turn. The old keeper called this rule equality, and everyone seemed to agree.",
+      "prompt": "What does “equality” mean in the passage?",
+      "options": [
+        "Everyone is treated the same way.",
+        "Only the rich enter first.",
+        "Only old people may use the spring.",
+        "The spring is free for everyone."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 54,
+        "end": 202
+      }
+    },
+    {
+      "id": "jp-b06-equality-n-3",
+      "version": 1,
+      "familyId": "equality-n-f3",
+      "senseIds": [
+        "equality-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the sentence “The village school teaches equality: every child has the same chance to speak.”, what does “equality” mean?",
+      "options": [
+        "a prize for the best student",
+        "a rule that children must be silent in class",
+        "a lesson about numbers",
+        "the same chances and treatment for everyone"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b06-organ-n-1",
+      "version": 1,
+      "familyId": "organ-n-f1",
+      "senseIds": [
+        "organ-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The old doctor in the mountain village drew the heart, an important ___ of the body. (noun, starts with \"o\": a part of the body with a particular job)",
+      "acceptedAnswers": [
+        "organ"
+      ]
+    },
+    {
+      "id": "jp-b06-organ-n-2",
+      "version": 1,
+      "familyId": "organ-n-f2",
+      "senseIds": [
+        "organ-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "In the mountain village, an old doctor kept a book about the body. One page showed a drawing of the heart, which he called the most important organ. He said that it pumps blood to every part of the body.",
+      "prompt": "What is an “organ” in the passage?",
+      "options": [
+        "a tool used by doctors in the old hospital",
+        "a kind of medicine",
+        "a part of the body with its own job",
+        "a room in a hospital"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 67,
+        "end": 203
+      }
+    },
+    {
+      "id": "jp-b06-organ-n-3",
+      "version": 1,
+      "familyId": "organ-n-f3",
+      "senseIds": [
+        "organ-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the sentence “The village doctor explained that the lungs are organs we use to breathe.”, what does “organs” mean?",
+      "options": [
+        "musical instruments",
+        "parts of the body that do particular jobs",
+        "exercises that help us to breathe more easily",
+        "bones that protect the chest"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b06-gradient-n-1",
+      "version": 1,
+      "familyId": "gradient-n-f1",
+      "senseIds": [
+        "gradient-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The road to the village has a steep ___, so the bus climbs slowly. (noun ending in -ent, starts with \"g\": how steeply a road or slope goes up or down)",
+      "acceptedAnswers": [
+        "gradient"
+      ]
+    },
+    {
+      "id": "jp-b06-gradient-n-2",
+      "version": 1,
+      "familyId": "gradient-n-f2",
+      "senseIds": [
+        "gradient-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The railway to the mountain village was built a century ago. On the steepest part the gradient is so great that the train needs a special middle rail. Passengers hold their cups tightly on this stretch.",
+      "prompt": "What does “gradient” mean in the passage?",
+      "options": [
+        "how steeply the track rises",
+        "how fast the train goes",
+        "how many passengers travel on it each day",
+        "how old the railway is"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 61,
+        "end": 150
+      }
+    },
+    {
+      "id": "jp-b06-gradient-n-3",
+      "version": 1,
+      "familyId": "gradient-n-f3",
+      "senseIds": [
+        "gradient-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the sentence “The walkers slowed down because the gradient became steeper near the top.”, what does “gradient” mean?",
+      "options": [
+        "the colour of the path",
+        "the length of the journey",
+        "the weight of the bags",
+        "the steepness of a slope"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b06-methodology-n-1",
+      "version": 1,
+      "familyId": "methodology-n-f1",
+      "senseIds": [
+        "methodology-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The farmers explained their ___: first flood the field, then plant by hand. (noun, starts with \"m\" and ends with \"-ology\": a planned system of methods used for a task)",
+      "acceptedAnswers": [
+        "methodology"
+      ]
+    },
+    {
+      "id": "jp-b06-methodology-n-2",
+      "version": 1,
+      "familyId": "methodology-n-f2",
+      "senseIds": [
+        "methodology-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The old map-maker of the harbour town had a careful way of working. His methodology was always the same: he walked the coast, measured each bay, and drew the lines in ink only on the third day. Because of this system, his maps were famous for their accuracy.",
+      "prompt": "What is the map-maker's “methodology”?",
+      "options": [
+        "the name of his shop",
+        "a tool for drawing straight lines on a map",
+        "his planned system of working",
+        "a kind of ink"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 68,
+        "end": 258
+      }
+    },
+    {
+      "id": "jp-b06-methodology-n-3",
+      "version": 1,
+      "familyId": "methodology-n-f3",
+      "senseIds": [
+        "methodology-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the sentence “The teacher's methodology was clear: read the text, discuss it, then write a summary.”, what does “methodology” mean?",
+      "options": [
+        "the subject being taught",
+        "a planned set of steps for doing something",
+        "a book about travel and the history of the region",
+        "a test at the end of term"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b06-entity-n-1",
+      "version": 1,
+      "familyId": "entity-n-f1",
+      "senseIds": [
+        "entity-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The temple is a separate ___ from the town, with its own land and rules. (noun, starts with \"e\": something that exists as a separate unit)",
+      "acceptedAnswers": [
+        "entity"
+      ]
+    },
+    {
+      "id": "jp-b06-entity-n-2",
+      "version": 1,
+      "familyId": "entity-n-f2",
+      "senseIds": [
+        "entity-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The traveller wished to know who owned the old garden. The keeper replied that a foundation owned it. The foundation was a separate legal entity, with its own bank account and its own council. It was neither part of the town nor of the temple next door.",
+      "prompt": "What does “entity” mean in the passage?",
+      "options": [
+        "something that exists as a separate unit",
+        "a kind of gate",
+        "a person who works as a guide in the old town",
+        "a tax paid each year"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 102,
+        "end": 253
+      }
+    },
+    {
+      "id": "jp-b06-entity-n-3",
+      "version": 1,
+      "familyId": "entity-n-f3",
+      "senseIds": [
+        "entity-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the sentence “The harbour authority is a separate entity from the city council.”, what does “entity” mean?",
+      "options": [
+        "a small boat",
+        "a kind of building",
+        "a rule made by the town council each year",
+        "an organisation that exists on its own"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b06-fiber-n-1",
+      "version": 1,
+      "familyId": "fiber-n-f1",
+      "senseIds": [
+        "fiber-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The rope was twisted from strong plant ___. (noun, starts with \"f\": a thin thread of natural material used to make rope or cloth)",
+      "acceptedAnswers": [
+        "fibre",
+        "fibres",
+        "fiber",
+        "fibers"
+      ]
+    },
+    {
+      "id": "jp-b06-fiber-n-2",
+      "version": 1,
+      "familyId": "fiber-n-f2",
+      "senseIds": [
+        "fiber-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The old woman of the mountain village sat at a loom by the window. She made cloth from the fibre of a local plant, pulling the thin threads apart with her fingers. Then she twisted them together and wove them into a belt.",
+      "prompt": "What is the “fibre” in the passage?",
+      "options": [
+        "a kind of paint",
+        "a heavy stone",
+        "a thin thread of plant material",
+        "a sharp tool for cutting thick wood and rope"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 67,
+        "end": 163
+      }
+    },
+    {
+      "id": "jp-b06-fiber-n-3",
+      "version": 1,
+      "familyId": "fiber-n-f3",
+      "senseIds": [
+        "fiber-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the sentence “Silk is a soft fibre that can be spun into very fine thread.”, what does “fibre” mean?",
+      "options": [
+        "a hard metal",
+        "a thin thread-like material",
+        "a liquid used for dyeing cloth",
+        "a kind of tree"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b06-paradigm-n-1",
+      "version": 1,
+      "familyId": "paradigm-n-f1",
+      "senseIds": [
+        "paradigm-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The stone garden became the ___ for quiet gardens: most later gardens follow its pattern. (noun, starts with \"p\", ends in -digm: a typical pattern or model that shows how something is usually done)",
+      "acceptedAnswers": [
+        "paradigm"
+      ]
+    },
+    {
+      "id": "jp-b06-paradigm-n-2",
+      "version": 1,
+      "familyId": "paradigm-n-f2",
+      "senseIds": [
+        "paradigm-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Many gardens in the old capital copy the temple garden near the river. Its raked sand, mossy rocks and single pine became the paradigm of a quiet garden. Visitors from the north often come only to see it.",
+      "prompt": "What does “paradigm” mean in the passage?",
+      "options": [
+        "a typical pattern or model that others follow",
+        "a garden that nobody in the old capital wants to visit",
+        "a private house",
+        "a famous visitor"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 153
+      }
+    },
+    {
+      "id": "jp-b06-paradigm-n-3",
+      "version": 1,
+      "familyId": "paradigm-n-f3",
+      "senseIds": [
+        "paradigm-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the sentence “The old inn became the paradigm for inns in the valley: the others copied its rooms, meals and service.”, what does “paradigm” mean?",
+      "options": [
+        "a mistake that the other inns in the valley carefully avoid",
+        "a rival that others try to beat",
+        "a law that others must obey",
+        "a typical pattern or model that others follow"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b06-infinite-adj-1",
+      "version": 1,
+      "familyId": "infinite-adj-f1",
+      "senseIds": [
+        "infinite-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The white fields looked ___, with no end in sight. (adjective, starts with \"in\", ends in -ite: without any end or limit)",
+      "acceptedAnswers": [
+        "infinite"
+      ]
+    },
+    {
+      "id": "jp-b06-infinite-adj-2",
+      "version": 1,
+      "familyId": "infinite-adj-f2",
+      "senseIds": [
+        "infinite-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The night train crossed a wide plain of snow. The traveller looked out and saw white fields that seemed infinite, without a house or a tree to mark the distance. At last a small light appeared far ahead.",
+      "prompt": "What does “infinite” suggest about the fields?",
+      "options": [
+        "They were very small.",
+        "They were full of houses and small farms.",
+        "They seemed to have no end.",
+        "They were bright green."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 46,
+        "end": 161
+      }
+    },
+    {
+      "id": "jp-b06-infinite-adj-3",
+      "version": 1,
+      "familyId": "infinite-adj-f3",
+      "senseIds": [
+        "infinite-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the sentence “The old map-maker seemed to have infinite patience for tiny details.”, what does “infinite” mean?",
+      "options": [
+        "rather limited",
+        "without any limit",
+        "slightly more than usual",
+        "quickly used up"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b06-diverse-adj-1",
+      "version": 1,
+      "familyId": "diverse-adj-f1",
+      "senseIds": [
+        "diverse-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The market sold ___ goods: silk, tea, paper and iron tools. (adjective, ends in -se, starts with \"d\": of many different kinds)",
+      "acceptedAnswers": [
+        "diverse"
+      ]
+    },
+    {
+      "id": "jp-b06-diverse-adj-2",
+      "version": 1,
+      "familyId": "diverse-adj-f2",
+      "senseIds": [
+        "diverse-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The fishing harbour had a busy morning market. The stalls offered diverse fish, from tiny silver ones to huge red ones. Buyers walked slowly past each table before they chose.",
+      "prompt": "What does “diverse” tell us about the fish?",
+      "options": [
+        "They were of many different kinds.",
+        "They were all the same size.",
+        "They were not fresh enough to be sold.",
+        "They were very cheap."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 47,
+        "end": 119
+      }
+    },
+    {
+      "id": "jp-b06-diverse-adj-3",
+      "version": 1,
+      "familyId": "diverse-adj-f3",
+      "senseIds": [
+        "diverse-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the sentence “The mountain village welcomes a diverse group of visitors from many countries.”, what does “diverse” mean?",
+      "options": [
+        "all from the same family",
+        "all of the same age, like a school class",
+        "too large for the village",
+        "made up of many different kinds"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b06-continuity-n-1",
+      "version": 1,
+      "familyId": "continuity-n-f1",
+      "senseIds": [
+        "continuity-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The ceremony gives the temple ___ with the past. (noun, starts with \"c\", ends in -ity: the state of going on without a break)",
+      "acceptedAnswers": [
+        "continuity"
+      ]
+    },
+    {
+      "id": "jp-b06-continuity-n-2",
+      "version": 1,
+      "familyId": "continuity-n-f2",
+      "senseIds": [
+        "continuity-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The temple in the old capital is more than a thousand years old. Although the roof has been rebuilt many times, the monks stress continuity: every beam is cut in the old way. So the building looks almost the same as it did long ago.",
+      "prompt": "What does “continuity” mean in the passage?",
+      "options": [
+        "a sudden change of plans",
+        "a new fashion",
+        "going on without a break from the past",
+        "the cost of repairs to the old temple roof"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 65,
+        "end": 232
+      }
+    },
+    {
+      "id": "jp-b06-continuity-n-3",
+      "version": 1,
+      "familyId": "continuity-n-f3",
+      "senseIds": [
+        "continuity-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the sentence “Each generation of the innkeeper's family has added pages to the same guest book, which gives the family a sense of continuity.”, what does “continuity” mean?",
+      "options": [
+        "sudden change",
+        "an unbroken link that goes on through time",
+        "secrecy",
+        "rivalry between the older and younger generations"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b06-variability-n-1",
+      "version": 1,
+      "familyId": "variability-n-f1",
+      "senseIds": [
+        "variability-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The ___ of the mountain weather surprised us: sun, snow and fog in one day. (noun, starts with \"v\", ends in -ability: how much something changes from time to time)",
+      "acceptedAnswers": [
+        "variability"
+      ]
+    },
+    {
+      "id": "jp-b06-variability-n-2",
+      "version": 1,
+      "familyId": "variability-n-f2",
+      "senseIds": [
+        "variability-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The traveller had been warned about the mountain weather. The variability was greater than expected: at dawn the sky was clear, by noon snow was falling, and by evening a thick fog covered the road. Everyone at the inn spoke about it over dinner.",
+      "prompt": "What does “variability” mean here?",
+      "options": [
+        "how much the weather changed",
+        "how cold the weather was",
+        "how far the road was",
+        "how many guests were at the inn"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 58,
+        "end": 198
+      }
+    },
+    {
+      "id": "jp-b06-variability-n-3",
+      "version": 1,
+      "familyId": "variability-n-f3",
+      "senseIds": [
+        "variability-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the sentence “The variability of the fish catch made it hard for the harbour to plan.”, what does “variability” mean?",
+      "options": [
+        "how big the boats were",
+        "the price of fish at the harbour market each week",
+        "the age of the fishermen",
+        "how much the size of the catch changed"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b06-outer-adj-1",
+      "version": 1,
+      "familyId": "outer-adj-f1",
+      "senseIds": [
+        "outer-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The ___ wall of the castle faces the sea. (adjective, starts with \"o\", ends in -er: on the outside, far from the centre)",
+      "acceptedAnswers": [
+        "outer"
+      ]
+    },
+    {
+      "id": "jp-b06-outer-adj-2",
+      "version": 1,
+      "familyId": "outer-adj-f2",
+      "senseIds": [
+        "outer-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The old castle had two walls around its tower. The outer wall was thick and grey and faced the cold sea, while the inner wall, low and white, stood close to the tower and guarded the garden. Visitors passed through both gates to reach it.",
+      "prompt": "Which wall was the “outer” wall?",
+      "options": [
+        "the one that guarded the garden",
+        "the one that stood very close to the tower",
+        "the one on the outside, facing the sea",
+        "the one that was low and white"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 47,
+        "end": 190
+      }
+    },
+    {
+      "id": "jp-b06-outer-adj-3",
+      "version": 1,
+      "familyId": "outer-adj-f3",
+      "senseIds": [
+        "outer-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the sentence “Snow covered the outer edge of the village, but the centre stayed clear.”, what does “outer” mean?",
+      "options": [
+        "nearest to the centre",
+        "farthest from the centre",
+        "highest on the hillside",
+        "most crowded with people"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b06-notation-n-1",
+      "version": 1,
+      "familyId": "notation-n-f1",
+      "senseIds": [
+        "notation-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The map used a ___ of small signs for temples and bridges. (noun, starts with \"n\", ends in -tion: a system of written signs or symbols)",
+      "acceptedAnswers": [
+        "notation"
+      ]
+    },
+    {
+      "id": "jp-b06-notation-n-2",
+      "version": 1,
+      "familyId": "notation-n-f2",
+      "senseIds": [
+        "notation-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The journal kept an old map of the mountain region. In the corner was a notation: a triangle meant a temple, a wavy line meant a river, and a small circle meant a hot spring. The traveller learned it in a few minutes.",
+      "prompt": "What is the “notation” on the map?",
+      "options": [
+        "a set of signs with fixed meanings",
+        "a long story about the river and the old bridge",
+        "a list of prices",
+        "a warning about the weather"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 52,
+        "end": 174
+      }
+    },
+    {
+      "id": "jp-b06-notation-n-3",
+      "version": 1,
+      "familyId": "notation-n-f3",
+      "senseIds": [
+        "notation-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the sentence “The musician wrote the tune in a simple notation that anyone could read.”, what does “notation” mean?",
+      "options": [
+        "a loud sound",
+        "a kind of instrument",
+        "a large hall where concerts are held",
+        "a system of written symbols"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b06-probe-v-1",
+      "version": 1,
+      "familyId": "probe-v-f1",
+      "senseIds": [
+        "probe-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The guide used a stick to ___ the snow for hidden holes. (verb, starts with \"p\", ends in -be: to test carefully to find out what is there)",
+      "acceptedAnswers": [
+        "probe"
+      ]
+    },
+    {
+      "id": "jp-b06-probe-v-2",
+      "version": 1,
+      "familyId": "probe-v-f2",
+      "senseIds": [
+        "probe-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Fresh snow hid the edge of the mountain path. The guide stopped often to probe the ground with a long stick before taking a step. Only when the stick met solid rock did the group follow.",
+      "prompt": "Why did the guide “probe” the ground?",
+      "options": [
+        "to push the snow aside to clear a path for the other travellers",
+        "to leave a mark for later visitors",
+        "to test it carefully to find out what was under the snow",
+        "to warm the ground"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 46,
+        "end": 186
+      }
+    },
+    {
+      "id": "jp-b06-probe-v-3",
+      "version": 1,
+      "familyId": "probe-v-f3",
+      "senseIds": [
+        "probe-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the sentence “The doctor decided to probe the cause of the fever.”, what does “probe” mean?",
+      "options": [
+        "to ignore it completely and walk straight on",
+        "to examine carefully to find out",
+        "to explain to the patient",
+        "to guess without checking"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b06-migration-n-1",
+      "version": 1,
+      "familyId": "migration-n-f1",
+      "senseIds": [
+        "migration-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Each autumn the cranes begin their long ___ to the warm south. (noun, starts with \"m\", ends in -tion: the seasonal journey that birds make between regions)",
+      "acceptedAnswers": [
+        "migration"
+      ]
+    },
+    {
+      "id": "jp-b06-migration-n-2",
+      "version": 1,
+      "familyId": "migration-n-f2",
+      "senseIds": [
+        "migration-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "In late autumn the sky above the fishing harbour filled with large white birds. The migration of the cranes, which fly each year from the cold north to the warm south, lasts several weeks. Local people come down to the shore to watch.",
+      "prompt": "What does “migration” mean in the passage?",
+      "options": [
+        "moving from one region to another",
+        "building a nest high in the old pine trees",
+        "searching for fish",
+        "sleeping through the winter"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 80,
+        "end": 188
+      }
+    },
+    {
+      "id": "jp-b06-migration-n-3",
+      "version": 1,
+      "familyId": "migration-n-f3",
+      "senseIds": [
+        "migration-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the sentence “The migration of workers from the mountains to the city, where most of them settled, changed the village.”, what does “migration” mean?",
+      "options": [
+        "a strike by workers in the city over their low pay and long hours",
+        "a holiday when workers visit their families",
+        "the building of a road",
+        "the movement of people from one area to another"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b06-likelihood-n-1",
+      "version": 1,
+      "familyId": "likelihood-n-f1",
+      "senseIds": [
+        "likelihood-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "After the snow, the ___ of a late train was high. (noun, starts with \"l\": how probable it is that something will happen)",
+      "acceptedAnswers": [
+        "likelihood"
+      ]
+    },
+    {
+      "id": "jp-b06-likelihood-n-2",
+      "version": 1,
+      "familyId": "likelihood-n-f2",
+      "senseIds": [
+        "likelihood-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Dark clouds gathered over the fishing harbour. The harbour master said the likelihood of rain by evening was very high, so the boats came home early. The traveller watched the nets being pulled up the beach.",
+      "prompt": "What does “likelihood” mean in the passage?",
+      "options": [
+        "how heavy something is when it is carried",
+        "how old something is",
+        "how probable something is",
+        "how loud something is"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 47,
+        "end": 149
+      }
+    },
+    {
+      "id": "jp-b06-likelihood-n-3",
+      "version": 1,
+      "familyId": "likelihood-n-f3",
+      "senseIds": [
+        "likelihood-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the sentence “There is little likelihood that the road will open before morning.”, what does “likelihood” mean?",
+      "options": [
+        "a promise made by a driver to the passengers",
+        "the chance that something will happen",
+        "a map of the road",
+        "the length of the road"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b06-comparable-adj-1",
+      "version": 1,
+      "familyId": "comparable-adj-f1",
+      "senseIds": [
+        "comparable-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The two temples are ___ in size, so visitors confuse them. (adjective, starts with \"c\", ends in -able: similar enough to be fairly set side by side)",
+      "acceptedAnswers": [
+        "comparable"
+      ]
+    },
+    {
+      "id": "jp-b06-comparable-adj-2",
+      "version": 1,
+      "familyId": "comparable-adj-f2",
+      "senseIds": [
+        "comparable-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The traveller visited two inns in the mountain village. The two rooms were comparable in size and price, but only one had a view of the rice terraces. So the traveller chose the one by the window.",
+      "prompt": "What does “comparable” mean for the two rooms?",
+      "options": [
+        "They were similar enough to compare.",
+        "They were exactly the same in every way.",
+        "They were completely different.",
+        "They were both unavailable."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 56,
+        "end": 150
+      }
+    },
+    {
+      "id": "jp-b06-comparable-adj-3",
+      "version": 1,
+      "familyId": "comparable-adj-f3",
+      "senseIds": [
+        "comparable-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the sentence “The fares on the two train lines are comparable.”, what does “comparable” mean?",
+      "options": [
+        "much higher on one of the lines than on the other",
+        "too high for most ordinary travellers",
+        "going up a little every year",
+        "close enough in size or value to be compared"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b06-magnitude-n-1",
+      "version": 1,
+      "familyId": "magnitude-n-f1",
+      "senseIds": [
+        "magnitude-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The ___ of the great bell amazed us: it was taller than three people. (noun, starts with \"m\", ends in -tude: the great size or importance of something)",
+      "acceptedAnswers": [
+        "magnitude"
+      ]
+    },
+    {
+      "id": "jp-b06-magnitude-n-2",
+      "version": 1,
+      "familyId": "magnitude-n-f2",
+      "senseIds": [
+        "magnitude-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "At the edge of the old capital stood a huge temple bell. The magnitude of the bell was clear only when the traveller stood beside it, for it was taller than three people. Its deep sound could be heard across the whole valley.",
+      "prompt": "What does “magnitude” mean in the passage?",
+      "options": [
+        "the colour of something",
+        "the age of something",
+        "the great size of something",
+        "the deep, loud sound of something"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 57,
+        "end": 170
+      }
+    },
+    {
+      "id": "jp-b06-magnitude-n-3",
+      "version": 1,
+      "familyId": "magnitude-n-f3",
+      "senseIds": [
+        "magnitude-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the sentence “Nobody understood the magnitude of the storm until the harbour was flooded.”, what does “magnitude” mean?",
+      "options": [
+        "how long it had lasted yesterday",
+        "how large and serious it was",
+        "what name it was given",
+        "where it began"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b06-array-n-1",
+      "version": 1,
+      "familyId": "array-n-f1",
+      "senseIds": [
+        "array-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The shop had a bright ___ of lanterns hanging from the ceiling. (noun, starts with \"a\", five letters in the singular: a large, well-ordered display of things)",
+      "acceptedAnswers": [
+        "array"
+      ]
+    },
+    {
+      "id": "jp-b06-array-n-2",
+      "version": 1,
+      "familyId": "array-n-f2",
+      "senseIds": [
+        "array-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The night market in the old capital was crowded. At one stall there was a bright array of paper lanterns, arranged by colour from red to deep blue. Children stopped to stare at them.",
+      "prompt": "What is an “array” of lanterns?",
+      "options": [
+        "many lanterns shown in an ordered way",
+        "one broken lantern lying on the stall floor",
+        "a plan to build lanterns",
+        "a lantern that gives no light"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 49,
+        "end": 147
+      }
+    },
+    {
+      "id": "jp-b06-array-n-3",
+      "version": 1,
+      "familyId": "array-n-f3",
+      "senseIds": [
+        "array-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the sentence “The fish market offered an impressive array of seafood on ice.”, what does “array” mean?",
+      "options": [
+        "a long queue of customers",
+        "a small number of items on one table",
+        "a special price for buyers",
+        "a large and well-ordered display"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b06-inference-n-1",
+      "version": 1,
+      "familyId": "inference-n-f1",
+      "senseIds": [
+        "inference-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "From the worn stone steps, I drew the ___ that pilgrims had climbed to the temple for centuries. (noun, starts with \"i\": a conclusion reached by reasoning from evidence)",
+      "acceptedAnswers": [
+        "inference"
+      ]
+    },
+    {
+      "id": "jp-b06-inference-n-2",
+      "version": 1,
+      "familyId": "inference-n-f2",
+      "senseIds": [
+        "inference-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Snow had fallen all night in the mountain village. In the morning I saw small footprints leading from the forest to the hot spring and back again. My inference was that monkeys had come down to bathe in the warm water.",
+      "prompt": "What does “inference” mean in the passage?",
+      "options": [
+        "a conclusion the traveller drew from the footprints",
+        "a photo the traveller took of the monkeys",
+        "a rule that visitors to the hot spring must follow",
+        "a story that the villagers told the traveller"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 51,
+        "end": 218
+      }
+    },
+    {
+      "id": "jp-b06-inference-n-3",
+      "version": 1,
+      "familyId": "inference-n-f3",
+      "senseIds": [
+        "inference-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the sentence “The journal gives no date, but the inference is that it was written before the railway came.”, what does “inference” mean?",
+      "options": [
+        "a conclusion reached by reasoning",
+        "a fact that the writer states clearly",
+        "a rumour that people in the town repeat",
+        "a mistake made when the journal was printed"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b06-simultaneously-adv-1",
+      "version": 1,
+      "familyId": "simultaneously-adv-f1",
+      "senseIds": [
+        "simultaneously-adv"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Two bells rang ___ at dawn, one from each side of the valley. (adverb, starts with \"s\": at exactly the same time)",
+      "acceptedAnswers": [
+        "simultaneously"
+      ]
+    },
+    {
+      "id": "jp-b06-simultaneously-adv-2",
+      "version": 1,
+      "familyId": "simultaneously-adv-f2",
+      "senseIds": [
+        "simultaneously-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "At dawn the whole mountain village seemed to wake at once. Two bells rang simultaneously, one from the temple and one from the school, and the dogs began to bark. A moment later the first bus started its engine.",
+      "prompt": "What does “simultaneously” show about the bells?",
+      "options": [
+        "They rang one after the other.",
+        "They rang for a whole hour.",
+        "They rang at the same moment.",
+        "They did not ring at all."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 59,
+        "end": 162
+      }
+    },
+    {
+      "id": "jp-b06-simultaneously-adv-3",
+      "version": 1,
+      "familyId": "simultaneously-adv-f3",
+      "senseIds": [
+        "simultaneously-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the sentence “The guide spoke to the group and simultaneously pointed to the map.”, what does “simultaneously” mean?",
+      "options": [
+        "a moment later",
+        "at the same time",
+        "after a long delay",
+        "instead of speaking"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b06-disturbance-n-1",
+      "version": 1,
+      "familyId": "disturbance-n-f1",
+      "senseIds": [
+        "disturbance-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "A sudden ___ outside the inn woke us before dawn. (noun, starts with \"d\" and ends in \"-ance\": something that interrupts peace or order)",
+      "acceptedAnswers": [
+        "disturbance"
+      ]
+    },
+    {
+      "id": "jp-b06-disturbance-n-2",
+      "version": 1,
+      "familyId": "disturbance-n-f2",
+      "senseIds": [
+        "disturbance-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The mountain village was usually silent after dark. A loud disturbance in the street woke the whole inn: a lorry had slipped on the ice and blocked the road. By morning the lorry had been pulled free.",
+      "prompt": "What was the “disturbance”?",
+      "options": [
+        "something that broke the quiet of the night",
+        "a small gift from the innkeeper to the guests",
+        "a new train timetable",
+        "a festival in the village hall"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 52,
+        "end": 157
+      }
+    },
+    {
+      "id": "jp-b06-disturbance-n-3",
+      "version": 1,
+      "familyId": "disturbance-n-f3",
+      "senseIds": [
+        "disturbance-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the sentence “Please avoid any disturbance in the garden, where visitors come for peace.”, what does “disturbance” mean?",
+      "options": [
+        "a short rest on a bench",
+        "a guided walk through the old town at noon",
+        "an entrance fee",
+        "noise or action that spoils the calm"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b06-hierarchy-n-1",
+      "version": 1,
+      "familyId": "hierarchy-n-f1",
+      "senseIds": [
+        "hierarchy-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The monks follow a strict ___, from young helpers to the head priest. (noun, starts with \"h\": a system of ranks from lowest to highest)",
+      "acceptedAnswers": [
+        "hierarchy"
+      ]
+    },
+    {
+      "id": "jp-b06-hierarchy-n-2",
+      "version": 1,
+      "familyId": "hierarchy-n-f2",
+      "senseIds": [
+        "hierarchy-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The temple on the hill had a clear order of work. Every monk knew their place in the hierarchy: the youngest swept the stairs, the older ones cooked, and the head priest led the morning prayers. Visitors were asked to respect this order.",
+      "prompt": "What does “hierarchy” mean in the passage?",
+      "options": [
+        "a list of temple rules written for visitors",
+        "a group of friends who share equal duties",
+        "an order of ranks with different jobs",
+        "a plan to repair the stairs"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 50,
+        "end": 194
+      }
+    },
+    {
+      "id": "jp-b06-hierarchy-n-3",
+      "version": 1,
+      "familyId": "hierarchy-n-f3",
+      "senseIds": [
+        "hierarchy-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the sentence “The company has a clear hierarchy, with managers above workers.”, what does “hierarchy” mean?",
+      "options": [
+        "a group of friends who are all equal in rank",
+        "a system of ranks from lowest to highest",
+        "a very old building",
+        "a daily timetable"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b06-fraction-n-4",
+      "version": 1,
+      "familyId": "fraction-n-f4",
+      "senseIds": [
+        "fraction-n",
+        "estimation-n",
+        "deviation-n",
+        "compact-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "a part of a whole number or amount",
+          "senseId": "fraction-n"
+        },
+        {
+          "english": "the act of judging roughly how much or how long",
+          "senseId": "estimation-n"
+        },
+        {
+          "english": "a departure from the usual or planned course",
+          "senseId": "deviation-n"
+        },
+        {
+          "english": "small and arranged to take little space",
+          "senseId": "compact-adj"
+        }
+      ]
+    },
+    {
+      "id": "jp-b06-diagram-n-4",
+      "version": 1,
+      "familyId": "diagram-n-f4",
+      "senseIds": [
+        "diagram-n",
+        "thereby-adv",
+        "defect-n",
+        "separation-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "a simple drawing that explains how something is built or works",
+          "senseId": "diagram-n"
+        },
+        {
+          "english": "by that action; as a direct result",
+          "senseId": "thereby-adv"
+        },
+        {
+          "english": "a fault that stops something from being perfect",
+          "senseId": "defect-n"
+        },
+        {
+          "english": "a division that keeps two things apart",
+          "senseId": "separation-n"
+        }
+      ]
+    },
+    {
+      "id": "jp-b06-sufficiently-adv-4",
+      "version": 1,
+      "familyId": "sufficiently-adv-f4",
+      "senseIds": [
+        "sufficiently-adv",
+        "valid-adj",
+        "interface-n",
+        "vertical-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "to the degree that is enough",
+          "senseId": "sufficiently-adv"
+        },
+        {
+          "english": "officially accepted for use; acceptable under the rules",
+          "senseId": "valid-adj"
+        },
+        {
+          "english": "the screen or controls through which a person uses a machine",
+          "senseId": "interface-n"
+        },
+        {
+          "english": "going straight up and down",
+          "senseId": "vertical-adj"
+        }
+      ]
+    },
+    {
+      "id": "jp-b06-embed-v-4",
+      "version": 1,
+      "familyId": "embed-v-f4",
+      "senseIds": [
+        "embed-v",
+        "utility-n",
+        "inference-n",
+        "aggregate-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "to fix something firmly inside a surrounding material",
+          "senseId": "embed-v"
+        },
+        {
+          "english": "the quality of being useful for a practical purpose",
+          "senseId": "utility-n"
+        },
+        {
+          "english": "a conclusion reached by reasoning from evidence",
+          "senseId": "inference-n"
+        },
+        {
+          "english": "a mass formed by many separate pieces gathered together",
+          "senseId": "aggregate-n"
+        }
+      ]
+    },
+    {
+      "id": "jp-b06-equality-n-4",
+      "version": 1,
+      "familyId": "equality-n-f4",
+      "senseIds": [
+        "equality-n",
+        "organ-n",
+        "gradient-n",
+        "methodology-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "the state of everyone having the same treatment or rights",
+          "senseId": "equality-n"
+        },
+        {
+          "english": "a part of the body that has a particular job",
+          "senseId": "organ-n"
+        },
+        {
+          "english": "how steeply a road or slope goes up or down",
+          "senseId": "gradient-n"
+        },
+        {
+          "english": "a planned system of methods used for a task",
+          "senseId": "methodology-n"
+        }
+      ]
+    },
+    {
+      "id": "jp-b06-entity-n-4",
+      "version": 1,
+      "familyId": "entity-n-f4",
+      "senseIds": [
+        "entity-n",
+        "fiber-n",
+        "paradigm-n",
+        "infinite-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "something that exists as a separate unit",
+          "senseId": "entity-n"
+        },
+        {
+          "english": "a thin thread of natural material used to make rope or cloth",
+          "senseId": "fiber-n"
+        },
+        {
+          "english": "a typical pattern or model that others follow",
+          "senseId": "paradigm-n"
+        },
+        {
+          "english": "without any end or limit",
+          "senseId": "infinite-adj"
+        }
+      ]
+    },
+    {
+      "id": "jp-b06-diverse-adj-4",
+      "version": 1,
+      "familyId": "diverse-adj-f4",
+      "senseIds": [
+        "diverse-adj",
+        "continuity-n",
+        "variability-n",
+        "outer-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "of many different kinds",
+          "senseId": "diverse-adj"
+        },
+        {
+          "english": "the state of going on without a break",
+          "senseId": "continuity-n"
+        },
+        {
+          "english": "how much something changes from time to time",
+          "senseId": "variability-n"
+        },
+        {
+          "english": "on the outside, far from the centre",
+          "senseId": "outer-adj"
+        }
+      ]
+    },
+    {
+      "id": "jp-b06-notation-n-4",
+      "version": 1,
+      "familyId": "notation-n-f4",
+      "senseIds": [
+        "notation-n",
+        "probe-v",
+        "migration-n",
+        "likelihood-n",
+        "comparable-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "a system of written signs or symbols",
+          "senseId": "notation-n"
+        },
+        {
+          "english": "to explore or test carefully to find out what is there",
+          "senseId": "probe-v"
+        },
+        {
+          "english": "the movement of animals or people from one region to another",
+          "senseId": "migration-n"
+        },
+        {
+          "english": "how probable it is that something will happen",
+          "senseId": "likelihood-n"
+        },
+        {
+          "english": "similar enough to be fairly set side by side",
+          "senseId": "comparable-adj"
+        }
+      ]
+    },
+    {
+      "id": "jp-b06-magnitude-n-4",
+      "version": 1,
+      "familyId": "magnitude-n-f4",
+      "senseIds": [
+        "magnitude-n",
+        "array-n",
+        "simultaneously-adv",
+        "disturbance-n",
+        "hierarchy-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "the great size or importance of something",
+          "senseId": "magnitude-n"
+        },
+        {
+          "english": "a large, well-ordered display of things",
+          "senseId": "array-n"
+        },
+        {
+          "english": "at exactly the same time",
+          "senseId": "simultaneously-adv"
+        },
+        {
+          "english": "something that interrupts peace or order",
+          "senseId": "disturbance-n"
+        },
+        {
+          "english": "a system of ranks from lowest to highest",
+          "senseId": "hierarchy-n"
+        }
+      ]
+    }
+  ]
+}
