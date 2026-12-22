@@ -33,6 +33,7 @@ import {
 import type { Exercise } from "../content/exercise.ts";
 import type { GenSense } from "../learning/generatedItems.ts";
 import { parseSpellingTask } from "../learning/spellingPractice.ts";
+import { MixedText } from "../i18n/MixedText.tsx";
 
 type Props = {
   store: LearningStore;
@@ -408,10 +409,10 @@ function TaskPlay({ store, pack, fallbackPacks = NO_FALLBACK, taskId, senseOf, o
           {t("games.exit")}
         </button>
         <h2 lang="he" dir="rtl">
-          {grammar.rule.title}
+          <MixedText text={grammar.rule.title} />
         </h2>
         <p lang="he" dir="rtl">
-          {grammar.rule.body}
+          <MixedText text={grammar.rule.body} />
         </p>
         <p>{t("play.grammar.examples")}</p>
         <ul>

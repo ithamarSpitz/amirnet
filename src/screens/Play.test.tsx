@@ -871,9 +871,9 @@ describe("Play grammar tasks", () => {
     const store = await grammarStore(LESSON, "grammar_lesson");
     const alloc = vi.spyOn(store, "allocateOpportunity");
     render(<Play store={store} pack={gpack} taskId={LESSON} onDone={() => {}} />);
-    const title = await screen.findByText(rule.title);
+    const title = await screen.findByRole("heading", { name: rule.title });
     expect(title.getAttribute("dir")).toBe("rtl");
-    expect(screen.getByText(rule.body)).toBeTruthy();
+    expect(screen.getByText((_, el) => el?.tagName === "P" && el.textContent === rule.body)).toBeTruthy();
     for (const example of rule.examples) {
       const el = screen.getByText(example);
       expect(el.getAttribute("lang")).toBe("en");

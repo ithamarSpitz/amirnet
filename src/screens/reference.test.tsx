@@ -281,6 +281,35 @@ describe("Notebook", () => {
   });
 });
 
+describe("Notebook keeps English in order inside Hebrew rule text", () => {
+  it("isolates each English run of a grammar rule's title and body left-to-right", async () => {
+    // Hebrew letters as escapes: only `src/locales/he/**` may hold Hebrew characters.
+    const he = "\u05d0\u05d7\u05e8\u05d9";
+    const grammarRules = [
+      {
+        id: "ch-g01-mixed",
+        unitId: "ch-g01",
+        stage: 1,
+        title: `${he} going to ${he} will`,
+        body: `${he} be: The lake is always calm. ${he} is.`,
+        examples: ["The lake is always calm.", "We are going to swim."] as [string, string],
+        exerciseIds: [],
+      },
+    ];
+    const { container } = render(
+      <Notebook pack={{ ...pack, rules: [], grammarRules }} store={newStore()} />,
+    );
+    await screen.findByText(t("notebook.grammar.title"));
+    const item = container.querySelector("[data-rule='ch-g01-mixed']")!;
+    const runs = (selector: string) =>
+      [...item.querySelectorAll(`${selector} bdi`)].map((node) => [node.textContent, node.getAttribute("dir")]);
+    expect(runs("h3")).toEqual([["going to", "ltr"], ["will", "ltr"]]);
+    expect(runs("p")).toEqual([["be: The lake is always calm.", "ltr"], ["is", "ltr"]]);
+    expect(item.querySelector("h3")?.textContent).toBe(grammarRules[0]!.title);
+    expect(item.querySelector("p")?.textContent).toBe(grammarRules[0]!.body);
+  });
+});
+
 describe("Dictionary reports the sentences it shows", () => {
   it("records the example of every displayed entry for the current learning day", async () => {
     const { listShown } = await import("../learning/shownSentences.ts");

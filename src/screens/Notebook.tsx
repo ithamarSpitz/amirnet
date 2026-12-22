@@ -3,6 +3,7 @@ import { evaluateSense, type EvidenceEvent } from "../core/mastery.ts";
 import type { SamplePack } from "../content/samplePack.ts";
 import type { LearningStore } from "../data/learningStore.ts";
 import { t } from "../i18n/index.ts";
+import { MixedText } from "../i18n/MixedText.tsx";
 
 type Props = { pack: SamplePack; store: LearningStore };
 type RuleState = "unseen" | "learned" | "progress";
@@ -80,8 +81,12 @@ export function Notebook({ pack, store }: Props) {
         <ul>
           {pack.rules.map((rule) => (
             <li key={rule.id} data-rule={rule.id}>
-              <h2>{rule.title}</h2>
-              <p>{rule.body}</p>
+              <h2>
+                <MixedText text={rule.title} />
+              </h2>
+              <p>
+                <MixedText text={rule.body} />
+              </p>
               <p>
                 {t("notebook.words")}: {" "}
                 {rule.senseIds.map((id, index) => (
@@ -104,8 +109,12 @@ export function Notebook({ pack, store }: Props) {
           <ul>
             {pack.grammarRules?.map((rule) => (
               <li key={rule.id} data-rule={rule.id}>
-                <h3>{rule.title}</h3>
-                <p>{rule.body}</p>
+                <h3>
+                  <MixedText text={rule.title} />
+                </h3>
+                <p>
+                  <MixedText text={rule.body} />
+                </p>
                 {rule.examples.map((example, index) => (
                   <p key={`${rule.id}-example-${index}`} lang="en" dir="ltr">
                     {example}
