@@ -2,7 +2,7 @@
   "batchId": "jp-b05",
   "countryId": "japan",
   "version": 1,
-  "review_status": "pending_cross_provider",
+  "review_status": "passed",
   "source": {
     "list": "NGSL 1.2",
     "ranks": [
@@ -2351,6 +2351,12 @@
           "senseId": "snow-n"
         }
       ]
+    }
+  ],
+  "excluded_by_review": [
+    {
+      "id": "jp-b05-sufficient-adj-1",
+      "finding": "sweep-claude-2026-12-22-jp-b05-jp-b05-sufficient-adj-1: The Hebrew gloss is misleading: \"[Hebrew phrase]\" means \"properly\"; it should mean \"as much as is needed\"."
     }
   ]
 }

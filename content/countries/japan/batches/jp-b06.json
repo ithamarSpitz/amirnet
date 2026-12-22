@@ -2,7 +2,7 @@
   "batchId": "jp-b06",
   "countryId": "japan",
   "version": 1,
-  "review_status": "pending_cross_provider",
+  "review_status": "passed",
   "source": {
     "list": "NAWL 1.2",
     "ranks": [
@@ -4168,6 +4168,12 @@
           "senseId": "hierarchy-n"
         }
       ]
+    }
+  ],
+  "excluded_by_review": [
+    {
+      "id": "jp-b06-defect-n-2",
+      "finding": "sweep-claude-2026-12-22-jp-b06-jp-b06-defect-n-2: The Hebrew feedback for distractor 2 talks about a low price, but the option says \"its high price\"."
     }
   ]
 }

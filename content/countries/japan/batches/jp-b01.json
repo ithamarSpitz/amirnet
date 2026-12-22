@@ -2,7 +2,7 @@
   "batchId": "jp-b01",
   "countryId": "japan",
   "version": 1,
-  "review_status": "pending_cross_provider",
+  "review_status": "passed",
   "source": {
     "list": "NGSL 1.2",
     "ranks": [

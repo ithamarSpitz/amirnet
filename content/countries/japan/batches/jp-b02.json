@@ -2,7 +2,7 @@
   "batchId": "jp-b02",
   "countryId": "japan",
   "version": 1,
-  "review_status": "pending_cross_provider",
+  "review_status": "passed",
   "source": {
     "list": "NGSL 1.2",
     "ranks": [
@@ -2952,6 +2952,12 @@
           "senseId": "abroad-adv"
         }
       ]
+    }
+  ],
+  "excluded_by_review": [
+    {
+      "id": "jp-b02-king-n-2",
+      "finding": "sweep-claude-2026-12-22-jp-b02-jp-b02-king-n-2: The key is the only option that does not answer \"Whose seat...?\" with a possessive, so its form gives it away."
     }
   ]
 }

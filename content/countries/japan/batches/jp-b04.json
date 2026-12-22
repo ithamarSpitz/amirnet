@@ -2,7 +2,7 @@
   "batchId": "jp-b04",
   "countryId": "japan",
   "version": 1,
-  "review_status": "pending_cross_provider",
+  "review_status": "passed",
   "source": {
     "list": "NGSL 1.2",
     "ranks": [
@@ -2371,6 +2371,16 @@
           "senseId": "upper-adj"
         }
       ]
+    }
+  ],
+  "excluded_by_review": [
+    {
+      "id": "jp-b04-chip-n-1",
+      "finding": "sweep-claude-2026-12-22-jp-b04-jp-b04-chip-n-1: \"A chip of wood flew off the axe\" says the wood came off the axe itself; it should come off the log being chopped."
+    },
+    {
+      "id": "jp-b04-massive-adj-2",
+      "finding": "sweep-claude-2026-12-22-jp-b04-jp-b04-massive-adj-2: The Hebrew explanation for option 3 is ungrammatical and garbled (the English word is misplaced in the Hebrew sentence)."
     }
   ]
 }
