@@ -1,0 +1,1690 @@
+{
+  "batchId": "it-b04",
+  "countryId": "italy",
+  "version": 1,
+  "review_status": "passed",
+  "source": {
+    "list": "NGSL 1.2",
+    "ranks": [
+      1794,
+      1815
+    ]
+  },
+  "coverage": [
+    {
+      "rank": 1794,
+      "lemma": "online",
+      "status": "included",
+      "senseIds": [
+        "online-adj"
+      ]
+    },
+    {
+      "rank": 1795,
+      "lemma": "phrase",
+      "status": "included",
+      "senseIds": [
+        "phrase-n"
+      ]
+    },
+    {
+      "rank": 1796,
+      "lemma": "pilot",
+      "status": "included",
+      "senseIds": [
+        "pilot-n",
+        "pilot-n-2"
+      ]
+    },
+    {
+      "rank": 1797,
+      "lemma": "stable",
+      "status": "included",
+      "senseIds": [
+        "stable-adj"
+      ]
+    },
+    {
+      "rank": 1798,
+      "lemma": "merely",
+      "status": "included",
+      "senseIds": [
+        "merely-adv"
+      ]
+    },
+    {
+      "rank": 1799,
+      "lemma": "resolution",
+      "status": "included",
+      "senseIds": [
+        "resolution-n"
+      ]
+    },
+    {
+      "rank": 1800,
+      "lemma": "communicate",
+      "status": "included",
+      "senseIds": [
+        "communicate-v"
+      ]
+    },
+    {
+      "rank": 1801,
+      "lemma": "injury",
+      "status": "included",
+      "senseIds": [
+        "injury-n"
+      ]
+    },
+    {
+      "rank": 1802,
+      "lemma": "vast",
+      "status": "included",
+      "senseIds": [
+        "vast-adj"
+      ]
+    },
+    {
+      "rank": 1803,
+      "lemma": "exhibition",
+      "status": "included",
+      "senseIds": [
+        "exhibition-n"
+      ]
+    },
+    {
+      "rank": 1804,
+      "lemma": "producer",
+      "status": "included",
+      "senseIds": [
+        "producer-n"
+      ]
+    },
+    {
+      "rank": 1805,
+      "lemma": "regional",
+      "status": "included",
+      "senseIds": [
+        "regional-adj"
+      ]
+    },
+    {
+      "rank": 1806,
+      "lemma": "immediate",
+      "status": "included",
+      "senseIds": [
+        "immediate-adj"
+      ]
+    },
+    {
+      "rank": 1807,
+      "lemma": "incident",
+      "status": "included",
+      "senseIds": [
+        "incident-n"
+      ]
+    },
+    {
+      "rank": 1808,
+      "lemma": "childhood",
+      "status": "included",
+      "senseIds": [
+        "childhood-n"
+      ]
+    },
+    {
+      "rank": 1809,
+      "lemma": "draft",
+      "status": "included",
+      "senseIds": [
+        "draft-n"
+      ]
+    },
+    {
+      "rank": 1810,
+      "lemma": "slip",
+      "status": "included",
+      "senseIds": [
+        "slip-v"
+      ]
+    },
+    {
+      "rank": 1811,
+      "lemma": "accompany",
+      "status": "included",
+      "senseIds": [
+        "accompany-v"
+      ]
+    },
+    {
+      "rank": 1812,
+      "lemma": "politician",
+      "status": "included",
+      "senseIds": [
+        "politician-n"
+      ]
+    },
+    {
+      "rank": 1813,
+      "lemma": "angry",
+      "status": "included",
+      "senseIds": [
+        "angry-adj"
+      ]
+    },
+    {
+      "rank": 1814,
+      "lemma": "knock",
+      "status": "included",
+      "senseIds": [
+        "knock-v"
+      ]
+    },
+    {
+      "rank": 1815,
+      "lemma": "seed",
+      "status": "included",
+      "senseIds": [
+        "seed-n"
+      ]
+    }
+  ],
+  "senses": [
+    {
+      "id": "online-adj",
+      "lemma": "online",
+      "pos": "adjective",
+      "example": "The hill-town library keeps its oldest map catalogue online."
+    },
+    {
+      "id": "phrase-n",
+      "lemma": "phrase",
+      "pos": "noun",
+      "example": "A useful Italian phrase was written beside the harbour sketch."
+    },
+    {
+      "id": "pilot-n",
+      "lemma": "pilot",
+      "pos": "noun",
+      "example": "The harbour pilot guided the ship safely between the rocks."
+    },
+    {
+      "id": "pilot-n-2",
+      "lemma": "pilot",
+      "pos": "noun",
+      "example": "The seaplane pilot landed gently on the lake beside the ferry pier."
+    },
+    {
+      "id": "stable-adj",
+      "lemma": "stable",
+      "pos": "adjective",
+      "example": "The weather became stable enough for the slow coastal train to leave."
+    },
+    {
+      "id": "merely-adv",
+      "lemma": "merely",
+      "pos": "adverb",
+      "example": "The faded line was merely a stain, not a road on the old map."
+    },
+    {
+      "id": "resolution-n",
+      "lemma": "resolution",
+      "pos": "noun",
+      "example": "Mira made a resolution to copy one journal page every evening."
+    },
+    {
+      "id": "communicate-v",
+      "lemma": "communicate",
+      "pos": "verb",
+      "example": "The station master used hand signals to communicate with the driver."
+    },
+    {
+      "id": "injury-n",
+      "lemma": "injury",
+      "pos": "noun",
+      "example": "A doctor checked Mira's ankle injury after the steep climb."
+    },
+    {
+      "id": "vast-adj",
+      "lemma": "vast",
+      "pos": "adjective",
+      "example": "From the hill town, Mira could see a vast plain beyond the olive groves."
+    },
+    {
+      "id": "exhibition-n",
+      "lemma": "exhibition",
+      "pos": "noun",
+      "example": "The university library held an exhibition of maps from early sea voyages."
+    },
+    {
+      "id": "producer-n",
+      "lemma": "producer",
+      "pos": "noun",
+      "example": "At the village market, an olive-oil producer explained how the fruit was pressed."
+    },
+    {
+      "id": "regional-adj",
+      "lemma": "regional",
+      "pos": "adjective",
+      "example": "The café served a regional cheese made only in the surrounding hills."
+    },
+    {
+      "id": "immediate-adj",
+      "lemma": "immediate",
+      "pos": "adjective",
+      "example": "The dark summer sky was an immediate warning to leave the lake."
+    },
+    {
+      "id": "incident-n",
+      "lemma": "incident",
+      "pos": "noun",
+      "example": "The journal described an incident in which lightning struck the old bell tower."
+    },
+    {
+      "id": "childhood-n",
+      "lemma": "childhood",
+      "pos": "noun",
+      "example": "The bookseller remembered spending her childhood beside the lake."
+    },
+    {
+      "id": "draft-n",
+      "lemma": "draft",
+      "pos": "noun",
+      "example": "Mira wrote a first draft of her notes before copying them into the journal."
+    },
+    {
+      "id": "slip-v",
+      "lemma": "slip",
+      "pos": "verb",
+      "example": "Wet stones made it easy to slip on the path through the olive grove."
+    },
+    {
+      "id": "accompany-v",
+      "lemma": "accompany",
+      "pos": "verb",
+      "example": "The librarian offered to accompany Mira to the locked map room."
+    },
+    {
+      "id": "politician-n",
+      "lemma": "politician",
+      "pos": "noun",
+      "example": "A local politician spoke at the opening of the market hall."
+    },
+    {
+      "id": "angry-adj",
+      "lemma": "angry",
+      "pos": "adjective",
+      "example": "The farmer was angry when a cart damaged his young olive trees."
+    },
+    {
+      "id": "knock-v",
+      "lemma": "knock",
+      "pos": "verb",
+      "example": "Mira had to knock twice before the keeper opened the archive door."
+    },
+    {
+      "id": "seed-n",
+      "lemma": "seed",
+      "pos": "noun",
+      "example": "A market seller gave Mira a tomato seed to press inside the journal."
+    }
+  ],
+  "rules": [],
+  "exercises": [
+    {
+      "id": "it-b04-online-adj-1",
+      "version": 1,
+      "familyId": "online-adj-f1",
+      "senseIds": [
+        "online-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The library catalogue is ___, so Mira can read it on the internet. (adjective, starts with o: available through the internet)",
+      "acceptedAnswers": [
+        "online"
+      ]
+    },
+    {
+      "id": "it-b04-online-adj-2",
+      "version": 1,
+      "familyId": "online-adj-f2",
+      "senseIds": [
+        "online-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The hill-town archive closed early on Sundays. Its catalogue remained online, so Mira checked the map record from her room.",
+      "prompt": "How could Mira check the record after the archive closed?",
+      "options": [
+        "She viewed its internet catalogue.",
+        "She entered through a side door.",
+        "She asked the train driver for it.",
+        "She waited inside until Monday."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 123
+      }
+    },
+    {
+      "id": "it-b04-phrase-n-1",
+      "version": 1,
+      "familyId": "phrase-n-f1",
+      "senseIds": [
+        "phrase-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Mira copied a short ___ from the journal into her notebook. (noun, starts with p: a small group of words)",
+      "acceptedAnswers": [
+        "phrase"
+      ]
+    },
+    {
+      "id": "it-b04-phrase-n-2",
+      "version": 1,
+      "familyId": "phrase-n-f2",
+      "senseIds": [
+        "phrase-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The waiter taught Mira a useful two-word ___ for thanking the cook.",
+      "options": [
+        "phrase",
+        "chapter",
+        "accent",
+        "letter"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b04-pilot-n-1",
+      "version": 1,
+      "familyId": "pilot-n-f1",
+      "senseIds": [
+        "pilot-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "A harbour ___ came aboard to guide the ship safely to its dock. (noun, starts with p: a person who guides a vessel)",
+      "acceptedAnswers": [
+        "pilot"
+      ]
+    },
+    {
+      "id": "it-b04-pilot-n-2",
+      "version": 1,
+      "familyId": "pilot-n-f2",
+      "senseIds": [
+        "pilot-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Because the entrance was narrow and rocky, a local ___ came aboard to steer the ship into the harbour.",
+      "options": [
+        "pilot",
+        "porter",
+        "fisher",
+        "inspector"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b04-pilot-n-2-1",
+      "version": 1,
+      "familyId": "pilot-n-2-f1",
+      "senseIds": [
+        "pilot-n-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The ___ flew the small seaplane across the lake and landed it beside the pier. (noun, starts with p: a person who flies an aircraft)",
+      "acceptedAnswers": [
+        "pilot"
+      ]
+    },
+    {
+      "id": "it-b04-pilot-n-2-2",
+      "version": 1,
+      "familyId": "pilot-n-2-f2",
+      "senseIds": [
+        "pilot-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The seaplane could not take off, because the only person trained to fly it, its ___, was still at the café.",
+      "options": [
+        "pilot",
+        "passenger",
+        "mechanic",
+        "steward"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b04-stable-adj-1",
+      "version": 1,
+      "familyId": "stable-adj-f1",
+      "senseIds": [
+        "stable-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Since the old journal was written, the region has stayed politically ___, with no sudden changes of government. (adjective, starts with s: firm and unlikely to change suddenly)",
+      "acceptedAnswers": [
+        "stable"
+      ]
+    },
+    {
+      "id": "it-b04-stable-adj-2",
+      "version": 1,
+      "familyId": "stable-adj-f2",
+      "senseIds": [
+        "stable-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The lake level stayed ___ all week, neither rising nor falling by more than a centimetre.",
+      "options": [
+        "stable",
+        "changeable",
+        "unpredictable",
+        "variable"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b04-merely-adv-1",
+      "version": 1,
+      "familyId": "merely-adv-f1",
+      "senseIds": [
+        "merely-adv"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The mark was ___ a stain, not a secret symbol. (adverb, starts with m: only and nothing more)",
+      "acceptedAnswers": [
+        "merely"
+      ]
+    },
+    {
+      "id": "it-b04-merely-adv-2",
+      "version": 1,
+      "familyId": "merely-adv-f2",
+      "senseIds": [
+        "merely-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "When the librarian says, \"It is merely a copy,\" what does she mean?",
+      "options": [
+        "It is only a copy, not the original.",
+        "It is probably the original.",
+        "It is a damaged copy.",
+        "It is a newly discovered original."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b04-resolution-n-1",
+      "version": 1,
+      "familyId": "resolution-n-f1",
+      "senseIds": [
+        "resolution-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Mira made a ___ to write in the journal every evening. (noun, starts with r: a firm decision to do something)",
+      "acceptedAnswers": [
+        "resolution"
+      ]
+    },
+    {
+      "id": "it-b04-resolution-n-2",
+      "version": 1,
+      "familyId": "resolution-n-f2",
+      "senseIds": [
+        "resolution-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Mira often left her notes unfinished at night. At the lake, she made a resolution to complete one full page each night before sleeping.",
+      "prompt": "What did Mira firmly decide to do?",
+      "options": [
+        "Complete one page each night.",
+        "Stop writing while in Italy.",
+        "Read only in the mornings.",
+        "Send every page to the librarian."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 135
+      }
+    },
+    {
+      "id": "it-b04-communicate-v-1",
+      "version": 1,
+      "familyId": "communicate-v-f1",
+      "senseIds": [
+        "communicate-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The workers use hand signals to ___ when the station is noisy. (verb, starts with c: exchange or convey information)",
+      "acceptedAnswers": [
+        "communicate"
+      ]
+    },
+    {
+      "id": "it-b04-communicate-v-2",
+      "version": 1,
+      "familyId": "communicate-v-f2",
+      "senseIds": [
+        "communicate-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "When the phone signal failed, the two stations used flags to ___ with each other.",
+      "options": [
+        "communicate",
+        "compete",
+        "argue",
+        "celebrate"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b04-injury-n-1",
+      "version": 1,
+      "familyId": "injury-n-f1",
+      "senseIds": [
+        "injury-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The fall caused a minor ankle ___. (noun, starts with i: physical harm to the body)",
+      "acceptedAnswers": [
+        "injury"
+      ]
+    },
+    {
+      "id": "it-b04-injury-n-2",
+      "version": 1,
+      "familyId": "injury-n-f2",
+      "senseIds": [
+        "injury-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "After a crate fell on his foot, the market worker went to a clinic with a painful ___ in his foot.",
+      "options": [
+        "injury",
+        "fever",
+        "cough",
+        "allergy"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b04-vast-adj-1",
+      "version": 1,
+      "familyId": "vast-adj-f1",
+      "senseIds": [
+        "vast-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "A ___ plain stretched far beyond the olive groves. (adjective, starts with v: extremely large in area)",
+      "acceptedAnswers": [
+        "vast"
+      ]
+    },
+    {
+      "id": "it-b04-vast-adj-2",
+      "version": 1,
+      "familyId": "vast-adj-f2",
+      "senseIds": [
+        "vast-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which landscape is best described as vast?",
+      "options": [
+        "A plain extending beyond the horizon",
+        "A narrow courtyard behind one house",
+        "A small garden beside the café",
+        "A short path between two trees"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b04-exhibition-n-1",
+      "version": 1,
+      "familyId": "exhibition-n-f1",
+      "senseIds": [
+        "exhibition-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The library's new ___ has forty exhibits, each an old map in its own glass case, and it will run for six weeks. (noun, starts with e and ends in -ion: a public show of objects for visitors)",
+      "acceptedAnswers": [
+        "exhibition"
+      ]
+    },
+    {
+      "id": "it-b04-exhibition-n-2",
+      "version": 1,
+      "familyId": "exhibition-n-f2",
+      "senseIds": [
+        "exhibition-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The university normally stored its oldest maps in a locked room. This month, an exhibition placed twelve of them in glass cases for visitors to see.",
+      "prompt": "What changed this month?",
+      "options": [
+        "Visitors could view twelve old maps.",
+        "Students could borrow every old map.",
+        "The maps were moved to the village market.",
+        "The locked room was turned into a classroom."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 148
+      }
+    },
+    {
+      "id": "it-b04-producer-n-1",
+      "version": 1,
+      "familyId": "producer-n-f1",
+      "senseIds": [
+        "producer-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The olive-oil ___ grows the fruit and sells the finished oil. (noun, starts with p: a person or company that makes goods)",
+      "acceptedAnswers": [
+        "producer"
+      ]
+    },
+    {
+      "id": "it-b04-producer-n-2",
+      "version": 1,
+      "familyId": "producer-n-f2",
+      "senseIds": [
+        "producer-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The label names the farm that made the cheese, so buyers can identify the ___.",
+      "options": [
+        "producer",
+        "customer",
+        "designer",
+        "driver"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b04-regional-adj-1",
+      "version": 1,
+      "familyId": "regional-adj-f1",
+      "senseIds": [
+        "regional-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The market sells ___ foods from this part of Italy. (adjective, starts with r: connected with a particular area)",
+      "acceptedAnswers": [
+        "regional"
+      ]
+    },
+    {
+      "id": "it-b04-regional-adj-2",
+      "version": 1,
+      "familyId": "regional-adj-f2",
+      "senseIds": [
+        "regional-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The small hill-town museum studies only the customs of the surrounding provinces, not those of Italy as a whole, so it is a centre for ___ history.",
+      "options": [
+        "regional",
+        "national",
+        "foreign",
+        "global"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b04-immediate-adj-1",
+      "version": 1,
+      "familyId": "immediate-adj-f1",
+      "senseIds": [
+        "immediate-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The lightning created an ___ need to leave the open field. (adjective, starts with i: requiring action at once)",
+      "acceptedAnswers": [
+        "immediate"
+      ]
+    },
+    {
+      "id": "it-b04-immediate-adj-2",
+      "version": 1,
+      "familyId": "immediate-adj-f2",
+      "senseIds": [
+        "immediate-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which response to the approaching storm is immediate?",
+      "options": [
+        "Leaving the lake at once",
+        "Discussing it the following week",
+        "Waiting until next summer",
+        "Planning to check tomorrow evening"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b04-incident-n-1",
+      "version": 1,
+      "familyId": "incident-n-f1",
+      "senseIds": [
+        "incident-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The journal records an unusual ___ involving a cart and the village fountain. (noun, starts with i: a particular event)",
+      "acceptedAnswers": [
+        "incident"
+      ]
+    },
+    {
+      "id": "it-b04-incident-n-2",
+      "version": 1,
+      "familyId": "incident-n-f2",
+      "senseIds": [
+        "incident-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The market was calm until a loose cart rolled into the fountain. The journal describes the incident but says that nobody was hurt.",
+      "prompt": "Which event does the journal describe as the incident?",
+      "options": [
+        "A cart rolling into the fountain",
+        "A shopper being seriously hurt",
+        "The market closing for a festival",
+        "A fountain being built beside the road"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 130
+      }
+    },
+    {
+      "id": "it-b04-childhood-n-1",
+      "version": 1,
+      "familyId": "childhood-n-f1",
+      "senseIds": [
+        "childhood-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "She spent her ___ in a small house beside the lake. (noun, starts with c: the period when a person is a child)",
+      "acceptedAnswers": [
+        "childhood"
+      ]
+    },
+    {
+      "id": "it-b04-childhood-n-2",
+      "version": 1,
+      "familyId": "childhood-n-f2",
+      "senseIds": [
+        "childhood-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "When the bookseller talks about her childhood, which time is she remembering?",
+      "options": [
+        "The years when she was a child",
+        "Her first week as a bookseller",
+        "The trip she will take next year",
+        "Her years after retirement"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b04-draft-n-1",
+      "version": 1,
+      "familyId": "draft-n-f1",
+      "senseIds": [
+        "draft-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Mira corrected the first ___ before writing the final journal entry. (noun, starts with d: a preliminary version of a text)",
+      "acceptedAnswers": [
+        "draft"
+      ]
+    },
+    {
+      "id": "it-b04-draft-n-2",
+      "version": 1,
+      "familyId": "draft-n-f2",
+      "senseIds": [
+        "draft-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Mira's first account of the storm had several missing details. She revised that draft before copying a complete version into the journal.",
+      "prompt": "Why did Mira revise the draft?",
+      "options": [
+        "It was an incomplete early version.",
+        "It was the librarian's final version.",
+        "It was a map drawn by the farmer.",
+        "It was a letter already sent abroad."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 137
+      }
+    },
+    {
+      "id": "it-b04-slip-v-1",
+      "version": 1,
+      "familyId": "slip-v-f1",
+      "senseIds": [
+        "slip-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Wet leaves cover the olive-grove path, so walk slowly or you may ___ and fall. (verb, starts with s, 4 letters: slide by accident on a smooth surface; the adjective 'slippery' comes from it)",
+      "acceptedAnswers": [
+        "slip"
+      ]
+    },
+    {
+      "id": "it-b04-slip-v-2",
+      "version": 1,
+      "familyId": "slip-v-f2",
+      "senseIds": [
+        "slip-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The rain made the market steps smooth, so Mira held the rail so she would not ___ and fall.",
+      "options": [
+        "slip",
+        "hurry",
+        "kneel",
+        "jump"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b04-accompany-v-1",
+      "version": 1,
+      "familyId": "accompany-v-f1",
+      "senseIds": [
+        "accompany-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The librarian will ___ Mira to the map room so she does not go alone. (verb, starts with a: go somewhere with someone)",
+      "acceptedAnswers": [
+        "accompany"
+      ]
+    },
+    {
+      "id": "it-b04-accompany-v-2",
+      "version": 1,
+      "familyId": "accompany-v-f2",
+      "senseIds": [
+        "accompany-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Because visitors may not enter the archive alone, a member of staff must ___ them.",
+      "options": [
+        "accompany",
+        "replace",
+        "question",
+        "avoid"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b04-politician-n-1",
+      "version": 1,
+      "familyId": "politician-n-f1",
+      "senseIds": [
+        "politician-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "A local ___ who serves on the council opened the new market hall. (noun, starts with p: a person active in government)",
+      "acceptedAnswers": [
+        "politician"
+      ]
+    },
+    {
+      "id": "it-b04-politician-n-2",
+      "version": 1,
+      "familyId": "politician-n-f2",
+      "senseIds": [
+        "politician-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which person is a politician?",
+      "options": [
+        "An elected council member",
+        "A farmer selling tomatoes",
+        "A pilot guiding a ship",
+        "A librarian repairing a book"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b04-angry-adj-1",
+      "version": 1,
+      "familyId": "angry-adj-f1",
+      "senseIds": [
+        "angry-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Red-faced and shouting, the farmer was ___ at the boys who had broken his young trees. (adjective, starts with a: filled with rage)",
+      "acceptedAnswers": [
+        "angry"
+      ]
+    },
+    {
+      "id": "it-b04-angry-adj-2",
+      "version": 1,
+      "familyId": "angry-adj-f2",
+      "senseIds": [
+        "angry-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The farmer shouted after finding his trees damaged. How did he probably feel?",
+      "options": [
+        "Angry",
+        "Grateful",
+        "Relaxed",
+        "Amused"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b04-knock-v-1",
+      "version": 1,
+      "familyId": "knock-v-f1",
+      "senseIds": [
+        "knock-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Please ___ on the wooden door before entering the map room. (verb, starts with k: hit a door to attract attention)",
+      "acceptedAnswers": [
+        "knock"
+      ]
+    },
+    {
+      "id": "it-b04-knock-v-2",
+      "version": 1,
+      "familyId": "knock-v-f2",
+      "senseIds": [
+        "knock-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The archive door had no bell, so Mira raised her hand to ___ on it and let the keeper know she had arrived.",
+      "options": [
+        "knock",
+        "push",
+        "paint",
+        "lean"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b04-seed-n-1",
+      "version": 1,
+      "familyId": "seed-n-f1",
+      "senseIds": [
+        "seed-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The seller gave Mira one tomato ___ to plant at home. (noun, starts with s: the small part of a plant from which a new plant grows)",
+      "acceptedAnswers": [
+        "seed"
+      ]
+    },
+    {
+      "id": "it-b04-seed-n-2",
+      "version": 1,
+      "familyId": "seed-n-f2",
+      "senseIds": [
+        "seed-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The market gardener saved a seed from her best tomato. She told Mira to plant it in spring so that it could grow into a new plant.",
+      "prompt": "Why did the gardener save the seed?",
+      "options": [
+        "To grow another tomato plant",
+        "To repair a broken market stall",
+        "To flavour the olive oil immediately",
+        "To mark a route on the old map"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 130
+      }
+    },
+    {
+      "id": "it-b04-online-adj-3",
+      "version": 1,
+      "familyId": "online-adj-f3",
+      "senseIds": [
+        "online-adj",
+        "phrase-n",
+        "pilot-n",
+        "stable-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "available through the internet",
+          "senseId": "online-adj"
+        },
+        {
+          "english": "a small group of words",
+          "senseId": "phrase-n"
+        },
+        {
+          "english": "a person who guides a vessel",
+          "senseId": "pilot-n"
+        },
+        {
+          "english": "steady and unlikely to change",
+          "senseId": "stable-adj"
+        }
+      ]
+    },
+    {
+      "id": "it-b04-merely-adv-3",
+      "version": 1,
+      "familyId": "merely-adv-f3",
+      "senseIds": [
+        "merely-adv",
+        "resolution-n",
+        "communicate-v",
+        "injury-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "only and nothing more",
+          "senseId": "merely-adv"
+        },
+        {
+          "english": "a firm decision to do something",
+          "senseId": "resolution-n"
+        },
+        {
+          "english": "to exchange or convey information",
+          "senseId": "communicate-v"
+        },
+        {
+          "english": "physical harm to the body",
+          "senseId": "injury-n"
+        }
+      ]
+    },
+    {
+      "id": "it-b04-vast-adj-3",
+      "version": 1,
+      "familyId": "vast-adj-f3",
+      "senseIds": [
+        "vast-adj",
+        "exhibition-n",
+        "producer-n",
+        "regional-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "extremely large in area",
+          "senseId": "vast-adj"
+        },
+        {
+          "english": "a public display of objects",
+          "senseId": "exhibition-n"
+        },
+        {
+          "english": "a person or company that makes goods",
+          "senseId": "producer-n"
+        },
+        {
+          "english": "connected with a particular area",
+          "senseId": "regional-adj"
+        }
+      ]
+    },
+    {
+      "id": "it-b04-immediate-adj-3",
+      "version": 1,
+      "familyId": "immediate-adj-f3",
+      "senseIds": [
+        "immediate-adj",
+        "incident-n",
+        "childhood-n",
+        "draft-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "happening or needed at once",
+          "senseId": "immediate-adj"
+        },
+        {
+          "english": "a particular event",
+          "senseId": "incident-n"
+        },
+        {
+          "english": "the period when a person is a child",
+          "senseId": "childhood-n"
+        },
+        {
+          "english": "a preliminary version of a text",
+          "senseId": "draft-n"
+        }
+      ]
+    },
+    {
+      "id": "it-b04-slip-v-3",
+      "version": 1,
+      "familyId": "slip-v-f3",
+      "senseIds": [
+        "slip-v",
+        "accompany-v",
+        "politician-n",
+        "pilot-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "to slide accidentally and lose balance",
+          "senseId": "slip-v"
+        },
+        {
+          "english": "to go somewhere with someone",
+          "senseId": "accompany-v"
+        },
+        {
+          "english": "a person active in government",
+          "senseId": "politician-n"
+        },
+        {
+          "english": "a person who flies an aircraft",
+          "senseId": "pilot-n-2"
+        }
+      ]
+    },
+    {
+      "id": "it-b04-angry-adj-3",
+      "version": 1,
+      "familyId": "angry-adj-f3",
+      "senseIds": [
+        "angry-adj",
+        "knock-v",
+        "seed-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "feeling strong displeasure",
+          "senseId": "angry-adj"
+        },
+        {
+          "english": "to hit a door to attract attention",
+          "senseId": "knock-v"
+        },
+        {
+          "english": "the small part from which a plant grows",
+          "senseId": "seed-n"
+        }
+      ]
+    }
+  ],
+  "excluded_by_review": [
+    {
+      "id": "it-b04-exhibition-n-2",
+      "finding": "sweep-claude-2026-12-22-it-b04-it-b04-exhibition-n-2: Hebrew grammar error in the correct-option explanation: \"[Hebrew word]\" should be the feminine \"[Hebrew word]\"."
+    },
+    {
+      "id": "it-b04-slip-v-2",
+      "finding": "sweep-claude-2026-12-22-it-b04-it-b04-slip-v-2: The stem says the rain made the steps \"smooth\", which is wrong for wet steps (it should be \"slippery\" or \"wet\"); the double \"so … so\" also reads awkwardly."
+    }
+  ]
+}

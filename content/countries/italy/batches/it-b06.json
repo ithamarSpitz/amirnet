@@ -1,0 +1,2932 @@
+{
+  "batchId": "it-b06",
+  "countryId": "italy",
+  "version": 1,
+  "review_status": "passed",
+  "source": {
+    "list": "NAWL 1.2",
+    "ranks": [
+      121,
+      180
+    ]
+  },
+  "coverage": [
+    {
+      "rank": 121,
+      "lemma": "threshold",
+      "status": "included",
+      "senseIds": [
+        "threshold-n"
+      ]
+    },
+    {
+      "rank": 122,
+      "lemma": "syndrome",
+      "status": "excluded",
+      "reason": "over_cap"
+    },
+    {
+      "rank": 123,
+      "lemma": "comparative",
+      "status": "included",
+      "senseIds": [
+        "comparative-adj"
+      ]
+    },
+    {
+      "rank": 124,
+      "lemma": "activate",
+      "status": "included",
+      "senseIds": [
+        "activate-v"
+      ]
+    },
+    {
+      "rank": 125,
+      "lemma": "adolescent",
+      "status": "included",
+      "senseIds": [
+        "adolescent-n"
+      ]
+    },
+    {
+      "rank": 126,
+      "lemma": "vocabulary",
+      "status": "included",
+      "senseIds": [
+        "vocabulary-n"
+      ]
+    },
+    {
+      "rank": 127,
+      "lemma": "utterance",
+      "status": "included",
+      "senseIds": [
+        "utterance-n"
+      ]
+    },
+    {
+      "rank": 128,
+      "lemma": "encode",
+      "status": "included",
+      "senseIds": [
+        "encode-v"
+      ]
+    },
+    {
+      "rank": 129,
+      "lemma": "facilitate",
+      "status": "included",
+      "senseIds": [
+        "facilitate-v"
+      ]
+    },
+    {
+      "rank": 130,
+      "lemma": "incidence",
+      "status": "included",
+      "senseIds": [
+        "incidence-n"
+      ]
+    },
+    {
+      "rank": 131,
+      "lemma": "induction",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 132,
+      "lemma": "trajectory",
+      "status": "included",
+      "senseIds": [
+        "trajectory-n"
+      ]
+    },
+    {
+      "rank": 133,
+      "lemma": "manuscript",
+      "status": "included",
+      "senseIds": [
+        "manuscript-n"
+      ]
+    },
+    {
+      "rank": 134,
+      "lemma": "commonly",
+      "status": "included",
+      "senseIds": [
+        "commonly-adv"
+      ]
+    },
+    {
+      "rank": 135,
+      "lemma": "grammatical",
+      "status": "included",
+      "senseIds": [
+        "grammatical-adj"
+      ]
+    },
+    {
+      "rank": 136,
+      "lemma": "accuracy",
+      "status": "included",
+      "senseIds": [
+        "accuracy-n"
+      ]
+    },
+    {
+      "rank": 137,
+      "lemma": "amplitude",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 138,
+      "lemma": "adaptation",
+      "status": "included",
+      "senseIds": [
+        "adaptation-n"
+      ]
+    },
+    {
+      "rank": 139,
+      "lemma": "cortex",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 140,
+      "lemma": "minimal",
+      "status": "included",
+      "senseIds": [
+        "minimal-adj"
+      ]
+    },
+    {
+      "rank": 141,
+      "lemma": "systematic",
+      "status": "included",
+      "senseIds": [
+        "systematic-adj"
+      ]
+    },
+    {
+      "rank": 142,
+      "lemma": "horizontal",
+      "status": "excluded",
+      "reason": "over_cap"
+    },
+    {
+      "rank": 143,
+      "lemma": "synthesis",
+      "status": "included",
+      "senseIds": [
+        "synthesis-n"
+      ]
+    },
+    {
+      "rank": 144,
+      "lemma": "projection",
+      "status": "included",
+      "senseIds": [
+        "projection-n"
+      ]
+    },
+    {
+      "rank": 145,
+      "lemma": "diameter",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 146,
+      "lemma": "cone",
+      "status": "excluded",
+      "reason": "over_cap"
+    },
+    {
+      "rank": 147,
+      "lemma": "dependence",
+      "status": "included",
+      "senseIds": [
+        "dependence-n"
+      ]
+    },
+    {
+      "rank": 148,
+      "lemma": "organism",
+      "status": "included",
+      "senseIds": [
+        "organism-n"
+      ]
+    },
+    {
+      "rank": 149,
+      "lemma": "emergence",
+      "status": "included",
+      "senseIds": [
+        "emergence-n"
+      ]
+    },
+    {
+      "rank": 150,
+      "lemma": "overlap",
+      "status": "included",
+      "senseIds": [
+        "overlap-n"
+      ]
+    },
+    {
+      "rank": 151,
+      "lemma": "substitution",
+      "status": "included",
+      "senseIds": [
+        "substitution-n"
+      ]
+    },
+    {
+      "rank": 152,
+      "lemma": "explicitly",
+      "status": "included",
+      "senseIds": [
+        "explicitly-adv"
+      ]
+    },
+    {
+      "rank": 153,
+      "lemma": "evident",
+      "status": "included",
+      "senseIds": [
+        "evident-adj"
+      ]
+    },
+    {
+      "rank": 154,
+      "lemma": "conceptual",
+      "status": "included",
+      "senseIds": [
+        "conceptual-adj"
+      ]
+    },
+    {
+      "rank": 155,
+      "lemma": "detection",
+      "status": "included",
+      "senseIds": [
+        "detection-n"
+      ]
+    },
+    {
+      "rank": 156,
+      "lemma": "interact",
+      "status": "included",
+      "senseIds": [
+        "interact-v"
+      ]
+    },
+    {
+      "rank": 157,
+      "lemma": "neural",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 158,
+      "lemma": "chronic",
+      "status": "included",
+      "senseIds": [
+        "chronic-adj"
+      ]
+    },
+    {
+      "rank": 159,
+      "lemma": "integral",
+      "status": "included",
+      "senseIds": [
+        "integral-adj"
+      ]
+    },
+    {
+      "rank": 160,
+      "lemma": "enzyme",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 161,
+      "lemma": "conception",
+      "status": "included",
+      "senseIds": [
+        "conception-n"
+      ]
+    },
+    {
+      "rank": 162,
+      "lemma": "ex",
+      "status": "excluded",
+      "reason": "too_basic"
+    },
+    {
+      "rank": 163,
+      "lemma": "ideology",
+      "status": "included",
+      "senseIds": [
+        "ideology-n"
+      ]
+    },
+    {
+      "rank": 164,
+      "lemma": "sperm",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 165,
+      "lemma": "quantitative",
+      "status": "included",
+      "senseIds": [
+        "quantitative-adj"
+      ]
+    },
+    {
+      "rank": 166,
+      "lemma": "sphere",
+      "status": "excluded",
+      "reason": "over_cap"
+    },
+    {
+      "rank": 167,
+      "lemma": "instability",
+      "status": "excluded",
+      "reason": "over_cap"
+    },
+    {
+      "rank": 168,
+      "lemma": "mediate",
+      "status": "excluded",
+      "reason": "over_cap"
+    },
+    {
+      "rank": 169,
+      "lemma": "specification",
+      "status": "excluded",
+      "reason": "over_cap"
+    },
+    {
+      "rank": 170,
+      "lemma": "classify",
+      "status": "excluded",
+      "reason": "over_cap"
+    },
+    {
+      "rank": 171,
+      "lemma": "physician",
+      "status": "excluded",
+      "reason": "over_cap"
+    },
+    {
+      "rank": 172,
+      "lemma": "computation",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 173,
+      "lemma": "oral",
+      "status": "excluded",
+      "reason": "over_cap"
+    },
+    {
+      "rank": 174,
+      "lemma": "mid",
+      "status": "excluded",
+      "reason": "too_basic"
+    },
+    {
+      "rank": 175,
+      "lemma": "indicator",
+      "status": "included",
+      "senseIds": [
+        "indicator-n"
+      ]
+    },
+    {
+      "rank": 176,
+      "lemma": "variant",
+      "status": "excluded",
+      "reason": "over_cap"
+    },
+    {
+      "rank": 177,
+      "lemma": "evolutionary",
+      "status": "excluded",
+      "reason": "technical"
+    },
+    {
+      "rank": 178,
+      "lemma": "feedback",
+      "status": "included",
+      "senseIds": [
+        "feedback-n"
+      ]
+    },
+    {
+      "rank": 179,
+      "lemma": "collective",
+      "status": "included",
+      "senseIds": [
+        "collective-adj"
+      ]
+    },
+    {
+      "rank": 180,
+      "lemma": "arbitrary",
+      "status": "included",
+      "senseIds": [
+        "arbitrary-adj"
+      ]
+    }
+  ],
+  "senses": [
+    {
+      "id": "threshold-n",
+      "lemma": "threshold",
+      "pos": "noun",
+      "example": "At the harbour, the wind crossed the safety threshold for small boats."
+    },
+    {
+      "id": "comparative-adj",
+      "lemma": "comparative",
+      "pos": "adjective",
+      "example": "The journal offered a comparative account of two coastal towns."
+    },
+    {
+      "id": "activate-v",
+      "lemma": "activate",
+      "pos": "verb",
+      "example": "The porter pressed a switch to activate the platform sign."
+    },
+    {
+      "id": "adolescent-n",
+      "lemma": "adolescent",
+      "pos": "noun",
+      "example": "An adolescent at the village market helped his family weigh olives."
+    },
+    {
+      "id": "vocabulary-n",
+      "lemma": "vocabulary",
+      "pos": "noun",
+      "example": "The traveller added railway vocabulary to the back of the journal."
+    },
+    {
+      "id": "utterance-n",
+      "lemma": "utterance",
+      "pos": "noun",
+      "example": "The guide's final utterance was almost lost in the station noise."
+    },
+    {
+      "id": "encode-v",
+      "lemma": "encode",
+      "pos": "verb",
+      "example": "The librarian used colours to encode each manuscript's condition."
+    },
+    {
+      "id": "facilitate-v",
+      "lemma": "facilitate",
+      "pos": "verb",
+      "example": "A new footbridge will facilitate access to the hill town."
+    },
+    {
+      "id": "incidence-n",
+      "lemma": "incidence",
+      "pos": "noun",
+      "example": "The physician studied the incidence of fever after the summer floods."
+    },
+    {
+      "id": "trajectory-n",
+      "lemma": "trajectory",
+      "pos": "noun",
+      "example": "On the old map, a dotted line marked the balloon's trajectory over the lake."
+    },
+    {
+      "id": "manuscript-n",
+      "lemma": "manuscript",
+      "pos": "noun",
+      "example": "The librarian placed the fragile manuscript beneath a glass cover."
+    },
+    {
+      "id": "commonly-adv",
+      "lemma": "commonly",
+      "pos": "adverb",
+      "example": "This herb is commonly sold beside olives in the village market."
+    },
+    {
+      "id": "grammatical-adj",
+      "lemma": "grammatical",
+      "pos": "adjective",
+      "example": "The teacher confirmed that the journal sentence was grammatical."
+    },
+    {
+      "id": "accuracy-n",
+      "lemma": "accuracy",
+      "pos": "noun",
+      "example": "The surveyor checked the accuracy of the journal's distances."
+    },
+    {
+      "id": "adaptation-n",
+      "lemma": "adaptation",
+      "pos": "noun",
+      "example": "The market's shaded stalls were an adaptation to hotter summers."
+    },
+    {
+      "id": "minimal-adj",
+      "lemma": "minimal",
+      "pos": "adjective",
+      "example": "Damage to the library was minimal after the storm."
+    },
+    {
+      "id": "systematic-adj",
+      "lemma": "systematic",
+      "pos": "adjective",
+      "example": "The librarian made a systematic search of every shelf."
+    },
+    {
+      "id": "synthesis-n",
+      "lemma": "synthesis",
+      "pos": "noun",
+      "example": "Her journal page was a synthesis of interviews, maps, and observations."
+    },
+    {
+      "id": "projection-n",
+      "lemma": "projection",
+      "pos": "noun",
+      "example": "The lake authority's projection showed lower water levels by August."
+    },
+    {
+      "id": "dependence-n",
+      "lemma": "dependence",
+      "pos": "noun",
+      "example": "The hill town's dependence on one slow railway became clear during the strike."
+    },
+    {
+      "id": "organism-n",
+      "lemma": "organism",
+      "pos": "noun",
+      "example": "A tiny organism in the lake water was visible through the microscope."
+    },
+    {
+      "id": "emergence-n",
+      "lemma": "emergence",
+      "pos": "noun",
+      "example": "The emergence of dark clouds sent the market traders indoors."
+    },
+    {
+      "id": "overlap-n",
+      "lemma": "overlap",
+      "pos": "noun",
+      "example": "There was considerable overlap between the two maps' coastal routes."
+    },
+    {
+      "id": "substitution-n",
+      "lemma": "substitution",
+      "pos": "noun",
+      "example": "The substitution of a bus for the cancelled train delayed the journey."
+    },
+    {
+      "id": "explicitly-adv",
+      "lemma": "explicitly",
+      "pos": "adverb",
+      "example": "The notice explicitly prohibited entry to the flooded tunnel."
+    },
+    {
+      "id": "evident-adj",
+      "lemma": "evident",
+      "pos": "adjective",
+      "example": "The age of the map was evident from its faded ink and torn edges."
+    },
+    {
+      "id": "conceptual-adj",
+      "lemma": "conceptual",
+      "pos": "adjective",
+      "example": "The exhibit included a conceptual map of trade relationships, not a map of roads."
+    },
+    {
+      "id": "detection-n",
+      "lemma": "detection",
+      "pos": "noun",
+      "example": "Early detection of smoke allowed the librarian to protect the books."
+    },
+    {
+      "id": "interact-v",
+      "lemma": "interact",
+      "pos": "verb",
+      "example": "At the market, travellers interact with farmers and craftspeople."
+    },
+    {
+      "id": "chronic-adj",
+      "lemma": "chronic",
+      "pos": "adjective",
+      "example": "The coastal railway suffered from chronic delays after years of poor maintenance."
+    },
+    {
+      "id": "integral-adj",
+      "lemma": "integral",
+      "pos": "adjective",
+      "example": "The old university is an integral part of the hill town's identity."
+    },
+    {
+      "id": "conception-n",
+      "lemma": "conception",
+      "pos": "noun",
+      "example": "The journal changed her conception of Italy as she met people beyond the famous cities."
+    },
+    {
+      "id": "ideology-n",
+      "lemma": "ideology",
+      "pos": "noun",
+      "example": "A university display examined the ideology behind an old political poster."
+    },
+    {
+      "id": "quantitative-adj",
+      "lemma": "quantitative",
+      "pos": "adjective",
+      "example": "The researcher added quantitative data on rainfall to the journal."
+    },
+    {
+      "id": "indicator-n",
+      "lemma": "indicator",
+      "pos": "noun",
+      "example": "Falling water pressure was an indicator of a leak near the fountain."
+    },
+    {
+      "id": "feedback-n",
+      "lemma": "feedback",
+      "pos": "noun",
+      "example": "The guide gave feedback on the traveller's description of the library."
+    },
+    {
+      "id": "collective-adj",
+      "lemma": "collective",
+      "pos": "adjective",
+      "example": "Repairing the storm-damaged market was a collective effort by the village."
+    },
+    {
+      "id": "arbitrary-adj",
+      "lemma": "arbitrary",
+      "pos": "adjective",
+      "example": "The archivist rejected an arbitrary arrangement and sorted the maps by date."
+    }
+  ],
+  "rules": [],
+  "exercises": [
+    {
+      "id": "it-b06-threshold-n-1",
+      "version": 1,
+      "familyId": "threshold-n-f1",
+      "senseIds": [
+        "threshold-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The harbour closes when the wind reaches the safety ___. (noun, starts with \"t\": the level at which something begins or changes)",
+      "acceptedAnswers": [
+        "threshold"
+      ]
+    },
+    {
+      "id": "it-b06-threshold-n-2",
+      "version": 1,
+      "familyId": "threshold-n-f2",
+      "senseIds": [
+        "threshold-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "By midday the wind had grown stronger. The harbour master explained that once it crossed the safety threshold, no small boat could leave port. The traveller watched the last fishing boats come in.",
+      "prompt": "In the passage, what is the “safety threshold”?",
+      "options": [
+        "the water depth below which boats cannot enter the harbour",
+        "the wind strength above which small boats must stay in port",
+        "the number of boats allowed in the harbour at once",
+        "the hour after which no boat may leave"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 0,
+        "end": 142
+      }
+    },
+    {
+      "id": "it-b06-comparative-adj-1",
+      "version": 1,
+      "familyId": "comparative-adj-f1",
+      "senseIds": [
+        "comparative-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The student wrote a ___ study of the two old maps. (adjective, starts with \"c\": based on comparing similarities and differences)",
+      "acceptedAnswers": [
+        "comparative"
+      ]
+    },
+    {
+      "id": "it-b06-comparative-adj-2",
+      "version": 1,
+      "familyId": "comparative-adj-f2",
+      "senseIds": [
+        "comparative-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the journal sentence “The journal offered a comparative account of two coastal towns.”, what does “comparative” mean?",
+      "options": [
+        "describing only one town in detail",
+        "listing the towns in alphabetical order",
+        "praising both towns without criticism",
+        "based on examining similarities and differences"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "it-b06-activate-v-1",
+      "version": 1,
+      "familyId": "activate-v-f1",
+      "senseIds": [
+        "activate-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Press this button to ___ the station display. (verb, starts with \"a\": to make a device start working)",
+      "acceptedAnswers": [
+        "activate"
+      ]
+    },
+    {
+      "id": "it-b06-activate-v-2",
+      "version": 1,
+      "familyId": "activate-v-f2",
+      "senseIds": [
+        "activate-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The station was dark when the traveller arrived. The porter explained that the platform sign had been switched off all night to save power. He pressed a switch to activate it, and the destinations lit up one by one.",
+      "prompt": "What does “activate” mean in the last sentence?",
+      "options": [
+        "to make something start working",
+        "to switch something off",
+        "to repair something that is broken",
+        "to change what something displays"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 49,
+        "end": 215
+      }
+    },
+    {
+      "id": "it-b06-adolescent-n-1",
+      "version": 1,
+      "familyId": "adolescent-n-f1",
+      "senseIds": [
+        "adolescent-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The library opened a reading room for every ___ in the town. (noun, starts with \"a\": a young person growing from a child into an adult)",
+      "acceptedAnswers": [
+        "adolescent"
+      ]
+    },
+    {
+      "id": "it-b06-adolescent-n-2",
+      "version": 1,
+      "familyId": "adolescent-n-f2",
+      "senseIds": [
+        "adolescent-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the journal sentence “An adolescent at the village market helped his family weigh olives.”, what does “adolescent” mean?",
+      "options": [
+        "an adult who owns a market stall",
+        "a young child learning to count",
+        "a young person growing from a child into an adult",
+        "a trader who buys olives to resell"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "it-b06-vocabulary-n-1",
+      "version": 1,
+      "familyId": "vocabulary-n-f1",
+      "senseIds": [
+        "vocabulary-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "She kept a list of new ___ from the university tour. (noun, starts with \"v\": the words a person knows or that belong to a subject)",
+      "acceptedAnswers": [
+        "vocabulary"
+      ]
+    },
+    {
+      "id": "it-b06-vocabulary-n-2",
+      "version": 1,
+      "familyId": "vocabulary-n-f2",
+      "senseIds": [
+        "vocabulary-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the journal sentence “The traveller added railway vocabulary to the back of the journal.”, what does “vocabulary” mean?",
+      "options": [
+        "the rules for building sentences",
+        "the words that belong to a particular subject",
+        "the sounds of a spoken accent",
+        "the timetable of a railway line"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "it-b06-utterance-n-1",
+      "version": 1,
+      "familyId": "utterance-n-f1",
+      "senseIds": [
+        "utterance-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The recorder captured each ___ during the oral-history interview. (noun, starts with \"u\": something said aloud, a word or group of words)",
+      "acceptedAnswers": [
+        "utterance"
+      ]
+    },
+    {
+      "id": "it-b06-utterance-n-2",
+      "version": 1,
+      "familyId": "utterance-n-f2",
+      "senseIds": [
+        "utterance-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the journal sentence “The guide's final utterance was almost lost in the station noise.”, what does “utterance” mean?",
+      "options": [
+        "a note written on a ticket",
+        "a signal given with a lamp",
+        "a decision made by the station manager",
+        "something said aloud, such as a word or phrase"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "it-b06-encode-v-1",
+      "version": 1,
+      "familyId": "encode-v-f1",
+      "senseIds": [
+        "encode-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The mapmaker used symbols to ___ information about road quality. (verb, starts with \"en\": to put information into a system of signs or symbols)",
+      "acceptedAnswers": [
+        "encode"
+      ]
+    },
+    {
+      "id": "it-b06-encode-v-2",
+      "version": 1,
+      "familyId": "encode-v-f2",
+      "senseIds": [
+        "encode-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the journal sentence “The librarian used colours to encode each manuscript's condition.”, what does “encode” mean?",
+      "options": [
+        "to put information into a system of signs or symbols",
+        "to list information in alphabetical order",
+        "to protect a manuscript from damage",
+        "to copy information onto a new page"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b06-facilitate-v-1",
+      "version": 1,
+      "familyId": "facilitate-v-f1",
+      "senseIds": [
+        "facilitate-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Clear labels ___ the use of the archive. (verb, starts with \"f\": to make a process easier)",
+      "acceptedAnswers": [
+        "facilitate"
+      ]
+    },
+    {
+      "id": "it-b06-facilitate-v-2",
+      "version": 1,
+      "familyId": "facilitate-v-f2",
+      "senseIds": [
+        "facilitate-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The hill town could be reached only by a steep, muddy path. Last spring the council built a footbridge over the stream. The mayor said it would facilitate access for visitors and market traders.",
+      "prompt": "What does “facilitate” mean in the last sentence?",
+      "options": [
+        "to make something more expensive",
+        "to stop something from happening",
+        "to make something easier to do",
+        "to allow only a few people to do something"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 0,
+        "end": 194
+      }
+    },
+    {
+      "id": "it-b06-incidence-n-1",
+      "version": 1,
+      "familyId": "incidence-n-f1",
+      "senseIds": [
+        "incidence-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The clinic compared the ___ of fever in spring and summer. (noun, starts with \"i\": how often something happens in a group or place)",
+      "acceptedAnswers": [
+        "incidence"
+      ]
+    },
+    {
+      "id": "it-b06-incidence-n-2",
+      "version": 1,
+      "familyId": "incidence-n-f2",
+      "senseIds": [
+        "incidence-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "After the summer floods, the physician in the hill town kept a careful record. In June only two villagers had a fever, but by September there were thirty. She wrote that the incidence of fever had risen sharply.",
+      "prompt": "What does “incidence” mean in the last sentence?",
+      "options": [
+        "the cause of an illness",
+        "the rate at which something happens",
+        "the treatment given for an illness",
+        "the seriousness of an illness"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 79,
+        "end": 211
+      }
+    },
+    {
+      "id": "it-b06-trajectory-n-1",
+      "version": 1,
+      "familyId": "trajectory-n-f1",
+      "senseIds": [
+        "trajectory-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The old chart showed the balloon's curved ___ across the lake. (noun, starts with \"t\": the path of something moving through the air)",
+      "acceptedAnswers": [
+        "trajectory"
+      ]
+    },
+    {
+      "id": "it-b06-trajectory-n-2",
+      "version": 1,
+      "familyId": "trajectory-n-f2",
+      "senseIds": [
+        "trajectory-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The old map showed a dotted line curving over the lake. A note beside it said that the balloon had left the shore at dawn and come down near the far village. The dotted line marked its trajectory.",
+      "prompt": "What does “trajectory” mean in the last sentence?",
+      "options": [
+        "the speed of a moving object",
+        "the place where a journey ends",
+        "the length of time a flight lasts",
+        "the path followed by a moving object"
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 0,
+        "end": 196
+      }
+    },
+    {
+      "id": "it-b06-manuscript-n-1",
+      "version": 1,
+      "familyId": "manuscript-n-f1",
+      "senseIds": [
+        "manuscript-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "She wore gloves before opening the medieval ___. (noun, starts with \"m\": an old text written by hand)",
+      "acceptedAnswers": [
+        "manuscript"
+      ]
+    },
+    {
+      "id": "it-b06-manuscript-n-2",
+      "version": 1,
+      "familyId": "manuscript-n-f2",
+      "senseIds": [
+        "manuscript-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the journal sentence “The librarian placed the fragile manuscript beneath a glass cover.”, what does “manuscript” mean?",
+      "options": [
+        "a text written by hand, not printed",
+        "a printed newspaper from the same year",
+        "a map drawn on a large sheet",
+        "a catalogue of every book in the library"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b06-commonly-adv-1",
+      "version": 1,
+      "familyId": "commonly-adv-f1",
+      "senseIds": [
+        "commonly-adv"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Olive oil is ___ used in this region, and almost every kitchen has a bottle. (adverb, starts with \"com\": in a usual, widespread way)",
+      "acceptedAnswers": [
+        "commonly"
+      ]
+    },
+    {
+      "id": "it-b06-commonly-adv-2",
+      "version": 1,
+      "familyId": "commonly-adv-f2",
+      "senseIds": [
+        "commonly-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the journal sentence “This herb is commonly sold beside olives in the village market.”, what does “commonly” mean?",
+      "options": [
+        "only at certain times of year",
+        "by one seller only, in small amounts",
+        "in a usual, widespread way",
+        "at a much higher price than elsewhere"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "it-b06-grammatical-adj-1",
+      "version": 1,
+      "familyId": "grammatical-adj-f1",
+      "senseIds": [
+        "grammatical-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The editor checked whether every English sentence was ___. (adjective, starts with \"g\": following the rules of a language)",
+      "acceptedAnswers": [
+        "grammatical"
+      ]
+    },
+    {
+      "id": "it-b06-grammatical-adj-2",
+      "version": 1,
+      "familyId": "grammatical-adj-f2",
+      "senseIds": [
+        "grammatical-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the journal sentence “The teacher confirmed that the journal sentence was grammatical.”, what does “grammatical” mean?",
+      "options": [
+        "written in neat handwriting",
+        "following the rules of the language",
+        "true according to the facts",
+        "old-fashioned in style"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "it-b06-accuracy-n-1",
+      "version": 1,
+      "familyId": "accuracy-n-f1",
+      "senseIds": [
+        "accuracy-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "She compared both maps to test the ___ of their measurements. (noun, starts with \"a\": how correct and exact something is)",
+      "acceptedAnswers": [
+        "accuracy"
+      ]
+    },
+    {
+      "id": "it-b06-accuracy-n-2",
+      "version": 1,
+      "familyId": "accuracy-n-f2",
+      "senseIds": [
+        "accuracy-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the journal sentence “The surveyor checked the accuracy of the journal's distances.”, what does “accuracy” mean?",
+      "options": [
+        "how quickly something was measured",
+        "how many times something was measured",
+        "how much space something covers",
+        "how correct and exact something is"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "it-b06-adaptation-n-1",
+      "version": 1,
+      "familyId": "adaptation-n-f1",
+      "senseIds": [
+        "adaptation-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The raised doorway was an ___ to frequent flooding. (noun, starts with \"ada\": a change that makes something suit new conditions)",
+      "acceptedAnswers": [
+        "adaptation"
+      ]
+    },
+    {
+      "id": "it-b06-adaptation-n-2",
+      "version": 1,
+      "familyId": "adaptation-n-f2",
+      "senseIds": [
+        "adaptation-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Summers in the village had grown hotter every year. The traders now set up their stalls under wide cloth roofs, and the old square felt cooler by noon. One trader called the shade an adaptation to the heat.",
+      "prompt": "What does “adaptation” mean in the last sentence?",
+      "options": [
+        "a change made to suit new conditions",
+        "a decoration meant to attract buyers",
+        "a repair made after storm damage",
+        "a copy of an older design, made exactly the same"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 206
+      }
+    },
+    {
+      "id": "it-b06-minimal-adj-1",
+      "version": 1,
+      "familyId": "minimal-adj-f1",
+      "senseIds": [
+        "minimal-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The storm did ___ damage to the library, so the books stayed dry. (adjective, starts with \"m\" and ends in \"-al\": very small in amount)",
+      "acceptedAnswers": [
+        "minimal"
+      ]
+    },
+    {
+      "id": "it-b06-minimal-adj-2",
+      "version": 1,
+      "familyId": "minimal-adj-f2",
+      "senseIds": [
+        "minimal-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the journal sentence “Damage to the library was minimal after the storm.”, what does “minimal” mean?",
+      "options": [
+        "difficult to repair",
+        "caused by flooding",
+        "very small in amount",
+        "noticed only by the librarian"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "it-b06-systematic-adj-1",
+      "version": 1,
+      "familyId": "systematic-adj-f1",
+      "senseIds": [
+        "systematic-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "They made a ___ search of the archive, checking every shelf in order. (adjective, starts with \"s\": done in an organised, step-by-step way)",
+      "acceptedAnswers": [
+        "systematic"
+      ]
+    },
+    {
+      "id": "it-b06-systematic-adj-2",
+      "version": 1,
+      "familyId": "systematic-adj-f2",
+      "senseIds": [
+        "systematic-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The librarian had lost the key to the map cabinet. She did not simply look wherever she remembered going that morning. Instead she made a systematic search, starting at the first shelf and moving along the room one shelf at a time.",
+      "prompt": "What does “systematic” mean in the last sentence?",
+      "options": [
+        "relying on a guess about where to look",
+        "following an organised, step-by-step plan",
+        "done as fast as possible",
+        "shared between several librarians"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 51,
+        "end": 231
+      }
+    },
+    {
+      "id": "it-b06-synthesis-n-1",
+      "version": 1,
+      "familyId": "synthesis-n-f1",
+      "senseIds": [
+        "synthesis-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The final chapter was a ___ that joined the findings of three separate studies into one argument. (noun, starts with \"syn\": a new whole made by combining ideas or information)",
+      "acceptedAnswers": [
+        "synthesis"
+      ]
+    },
+    {
+      "id": "it-b06-synthesis-n-2",
+      "version": 1,
+      "familyId": "synthesis-n-f2",
+      "senseIds": [
+        "synthesis-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the journal sentence “Her journal page was a synthesis of interviews, maps, and observations.”, what does “synthesis” mean?",
+      "options": [
+        "a shortened version of a single source",
+        "a list of questions for later study",
+        "a copy of one earlier page",
+        "a whole made by combining different sources"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "it-b06-projection-n-1",
+      "version": 1,
+      "familyId": "projection-n-f1",
+      "senseIds": [
+        "projection-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The council published a ___ of next summer's visitor numbers, based on this year's figures. (noun, starts with \"proj\": an estimate of what will happen in the future, based on current data)",
+      "acceptedAnswers": [
+        "projection"
+      ]
+    },
+    {
+      "id": "it-b06-projection-n-2",
+      "version": 1,
+      "familyId": "projection-n-f2",
+      "senseIds": [
+        "projection-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the journal sentence “The lake authority's projection showed lower water levels by August.”, what does “projection” mean?",
+      "options": [
+        "an estimate of future figures based on current data",
+        "a record of past water levels",
+        "a rule limiting how much water may be taken",
+        "a warning sent to the nearby villages"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b06-dependence-n-1",
+      "version": 1,
+      "familyId": "dependence-n-f1",
+      "senseIds": [
+        "dependence-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The drought exposed the farms' ___ on water from the lake. (noun, starts with \"d\" and ends in \"-ence\": the state of needing something to survive or work)",
+      "acceptedAnswers": [
+        "dependence"
+      ]
+    },
+    {
+      "id": "it-b06-dependence-n-2",
+      "version": 1,
+      "familyId": "dependence-n-f2",
+      "senseIds": [
+        "dependence-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The hill town had no road in winter, and every sack of flour came up by train. When a strike stopped the railway, the shops emptied within three days. The mayor admitted that the town's dependence on one slow line had never been so clear.",
+      "prompt": "What does “dependence” mean in the last sentence?",
+      "options": [
+        "being able to manage without something",
+        "having control over something",
+        "needing something in order to manage",
+        "paying regularly for something"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 79,
+        "end": 238
+      }
+    },
+    {
+      "id": "it-b06-organism-n-1",
+      "version": 1,
+      "familyId": "organism-n-f1",
+      "senseIds": [
+        "organism-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The biologist examined each ___ found in the water sample. (noun, starts with \"o\": an individual living thing)",
+      "acceptedAnswers": [
+        "organism"
+      ]
+    },
+    {
+      "id": "it-b06-organism-n-2",
+      "version": 1,
+      "familyId": "organism-n-f2",
+      "senseIds": [
+        "organism-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the journal sentence “A tiny organism in the lake water was visible through the microscope.”, what does “organism” mean?",
+      "options": [
+        "a tiny grain of sand",
+        "a living thing, such as a plant or an animal",
+        "a mineral dissolved in the water",
+        "a chemical added to clean the water"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "it-b06-emergence-n-1",
+      "version": 1,
+      "familyId": "emergence-n-f1",
+      "senseIds": [
+        "emergence-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The journal describes the ___ of the town as a centre of learning. (noun, starts with \"em\": the process of coming into being or becoming known)",
+      "acceptedAnswers": [
+        "emergence"
+      ]
+    },
+    {
+      "id": "it-b06-emergence-n-2",
+      "version": 1,
+      "familyId": "emergence-n-f2",
+      "senseIds": [
+        "emergence-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The morning at the market was bright and warm. Just before noon, the emergence of dark clouds above the hills sent the traders hurrying indoors with their cheese. By the time the first drops fell, the square was empty.",
+      "prompt": "What does “emergence” mean in the second sentence?",
+      "options": [
+        "the gradual disappearance of something",
+        "the sudden loud arrival of something",
+        "the long-expected return of something",
+        "the first appearance of something"
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 0,
+        "end": 162
+      }
+    },
+    {
+      "id": "it-b06-overlap-n-1",
+      "version": 1,
+      "familyId": "overlap-n-f1",
+      "senseIds": [
+        "overlap-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The curator found an ___ between the journal and the captain's letter. (noun, starts with \"o\": a shared part between two things)",
+      "acceptedAnswers": [
+        "overlap"
+      ]
+    },
+    {
+      "id": "it-b06-overlap-n-2",
+      "version": 1,
+      "familyId": "overlap-n-f2",
+      "senseIds": [
+        "overlap-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the journal sentence “There was considerable overlap between the two maps' coastal routes.”, what does “overlap” mean?",
+      "options": [
+        "a part that two things share",
+        "a gap that separates two things",
+        "a mistake made while copying",
+        "a difference in scale"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b06-substitution-n-1",
+      "version": 1,
+      "familyId": "substitution-n-f1",
+      "senseIds": [
+        "substitution-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The recipe allows the ___ of local herbs for imported ones. (noun, starts with \"s\": the act of using one thing in place of another)",
+      "acceptedAnswers": [
+        "substitution"
+      ]
+    },
+    {
+      "id": "it-b06-substitution-n-2",
+      "version": 1,
+      "familyId": "substitution-n-f2",
+      "senseIds": [
+        "substitution-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the journal sentence “The substitution of a bus for the cancelled train delayed the journey.”, what does “substitution” mean?",
+      "options": [
+        "the addition of a second thing to the first",
+        "the cancelling of a service",
+        "the use of one thing in place of another",
+        "the repair of a vehicle"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "it-b06-explicitly-adv-1",
+      "version": 1,
+      "familyId": "explicitly-adv-f1",
+      "senseIds": [
+        "explicitly-adv"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The librarian ___ asked visitors not to touch the manuscript. (adverb, starts with \"expl\": in a clear, direct way that leaves no doubt)",
+      "acceptedAnswers": [
+        "explicitly"
+      ]
+    },
+    {
+      "id": "it-b06-explicitly-adv-2",
+      "version": 1,
+      "familyId": "explicitly-adv-f2",
+      "senseIds": [
+        "explicitly-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "A small sign hung at the entrance to the old tunnel. It did not merely suggest caution; it explicitly prohibited entry after the floods. The traveller, who had hoped to take a shortcut, walked round by the road.",
+      "prompt": "What does “explicitly” mean in the second sentence?",
+      "options": [
+        "in a polite and friendly way",
+        "in a clear and direct way",
+        "in a hidden way, without telling anyone",
+        "for the first time"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 53,
+        "end": 136
+      }
+    },
+    {
+      "id": "it-b06-evident-adj-1",
+      "version": 1,
+      "familyId": "evident-adj-f1",
+      "senseIds": [
+        "evident-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "From the wet stones, it was ___ that the storm had reached the village. (adjective, starts with \"e\": easy to see or understand)",
+      "acceptedAnswers": [
+        "evident"
+      ]
+    },
+    {
+      "id": "it-b06-evident-adj-2",
+      "version": 1,
+      "familyId": "evident-adj-f2",
+      "senseIds": [
+        "evident-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The traveller found an old map in the library. No date was written on it, but its age was evident. The ink had faded to brown, and the edges were torn and soft.",
+      "prompt": "What does “evident” mean in the second sentence?",
+      "options": [
+        "difficult to prove without a date",
+        "written clearly on the map",
+        "visible only to an expert",
+        "easy to see or understand"
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 47,
+        "end": 160
+      }
+    },
+    {
+      "id": "it-b06-conceptual-adj-1",
+      "version": 1,
+      "familyId": "conceptual-adj-f1",
+      "senseIds": [
+        "conceptual-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The lecture presented a ___ model of how knowledge spreads. (adjective, starts with \"c\": relating to ideas rather than to physical things)",
+      "acceptedAnswers": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "it-b06-conceptual-adj-2",
+      "version": 1,
+      "familyId": "conceptual-adj-f2",
+      "senseIds": [
+        "conceptual-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the journal sentence “The exhibit included a conceptual map of trade relationships, not a map of roads.”, what does “conceptual” mean?",
+      "options": [
+        "showing ideas or relationships, not physical places",
+        "showing the exact distances between towns",
+        "made long ago by an unknown mapmaker",
+        "designed to help travellers find their way"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b06-detection-n-1",
+      "version": 1,
+      "familyId": "detection-n-f1",
+      "senseIds": [
+        "detection-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "A new sensor improved the ___ of rising lake water. (noun, starts with \"det\": the act of noticing that something is present)",
+      "acceptedAnswers": [
+        "detection"
+      ]
+    },
+    {
+      "id": "it-b06-detection-n-2",
+      "version": 1,
+      "familyId": "detection-n-f2",
+      "senseIds": [
+        "detection-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Late one night, a faint smell of smoke drifted into the reading room. The night guard noticed it at once and ran to the back shelves. Early detection of the fire meant that only one shelf was damaged.",
+      "prompt": "In the last sentence, what does “early detection” refer to?",
+      "options": [
+        "the guard putting out the fire with water",
+        "the librarian moving the books to safety",
+        "the guard noticing the smoke soon after it began",
+        "the fire brigade arriving at the library"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 0,
+        "end": 200
+      }
+    },
+    {
+      "id": "it-b06-interact-v-1",
+      "version": 1,
+      "familyId": "interact-v-f1",
+      "senseIds": [
+        "interact-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Visitors can ___ with local students during the library tour. (verb, starts with \"i\": to talk or work with others and affect each other)",
+      "acceptedAnswers": [
+        "interact"
+      ]
+    },
+    {
+      "id": "it-b06-interact-v-2",
+      "version": 1,
+      "familyId": "interact-v-f2",
+      "senseIds": [
+        "interact-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the journal sentence “At the market, travellers interact with farmers and craftspeople.”, what does “interact” mean?",
+      "options": [
+        "to watch other people from a distance",
+        "to talk and deal with other people",
+        "to compete with other people for goods",
+        "to give orders to other people"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "it-b06-chronic-adj-1",
+      "version": 1,
+      "familyId": "chronic-adj-f1",
+      "senseIds": [
+        "chronic-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The physician treated villagers with ___ breathing problems. (adjective, starts with \"ch\": lasting a long time or often returning)",
+      "acceptedAnswers": [
+        "chronic"
+      ]
+    },
+    {
+      "id": "it-b06-chronic-adj-2",
+      "version": 1,
+      "familyId": "chronic-adj-f2",
+      "senseIds": [
+        "chronic-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The coastal railway had a bad reputation. Trains had been late almost every week since repairs were postponed years ago. The station master called the delays chronic and said no new timetable could fix them.",
+      "prompt": "What does “chronic” mean in the last sentence?",
+      "options": [
+        "caused only by summer storms",
+        "limited to one unusual day",
+        "easy to correct with a new timetable",
+        "lasting for a long time and often returning"
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 42,
+        "end": 207
+      }
+    },
+    {
+      "id": "it-b06-integral-adj-1",
+      "version": 1,
+      "familyId": "integral-adj-f1",
+      "senseIds": [
+        "integral-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Olive farming remains ___ to the village economy. (adjective, starts with \"int\": necessary as a basic part of the whole)",
+      "acceptedAnswers": [
+        "integral"
+      ]
+    },
+    {
+      "id": "it-b06-integral-adj-2",
+      "version": 1,
+      "familyId": "integral-adj-f2",
+      "senseIds": [
+        "integral-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the journal sentence “The old university is an integral part of the hill town's identity.”, what does “integral” mean?",
+      "options": [
+        "forming a necessary part of the whole",
+        "interesting but not necessary",
+        "added to the town only recently",
+        "separate from the rest of the town"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-b06-conception-n-1",
+      "version": 1,
+      "familyId": "conception-n-f1",
+      "senseIds": [
+        "conception-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Travelling in the hills changed her ___ of what a quiet village could be. (noun, starts with \"conc\" and ends in \"-ion\": the idea or understanding someone has of something)",
+      "acceptedAnswers": [
+        "conception"
+      ]
+    },
+    {
+      "id": "it-b06-conception-n-2",
+      "version": 1,
+      "familyId": "conception-n-f2",
+      "senseIds": [
+        "conception-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the journal sentence “The journal changed her conception of Italy as she met people beyond the famous cities.”, what does “conception” mean?",
+      "options": [
+        "a fear of an unknown place",
+        "a plan for a future journey",
+        "an idea or understanding of something",
+        "a memory of an earlier visit"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "it-b06-ideology-n-1",
+      "version": 1,
+      "familyId": "ideology-n-f1",
+      "senseIds": [
+        "ideology-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The historian explained how ___ shaped the mapmaker's labels. (noun, starts with \"i\": a system of political or social beliefs)",
+      "acceptedAnswers": [
+        "ideology"
+      ]
+    },
+    {
+      "id": "it-b06-ideology-n-2",
+      "version": 1,
+      "familyId": "ideology-n-f2",
+      "senseIds": [
+        "ideology-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the journal sentence “A university display examined the ideology behind an old political poster.”, what does “ideology” mean?",
+      "options": [
+        "a method for printing posters in colour",
+        "a set of political or social beliefs",
+        "a list of the people who saw it",
+        "a style of drawing used by the artist"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "it-b06-quantitative-adj-1",
+      "version": 1,
+      "familyId": "quantitative-adj-f1",
+      "senseIds": [
+        "quantitative-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The report gives a ___ comparison of olive harvests in kilograms. (adjective, starts with \"q\": based on numbers or amounts)",
+      "acceptedAnswers": [
+        "quantitative"
+      ]
+    },
+    {
+      "id": "it-b06-quantitative-adj-2",
+      "version": 1,
+      "familyId": "quantitative-adj-f2",
+      "senseIds": [
+        "quantitative-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the journal sentence “The researcher added quantitative data on rainfall to the journal.”, what does “quantitative” mean?",
+      "options": [
+        "described in words, with no measurements",
+        "copied from another report",
+        "collected in a single afternoon",
+        "expressed in numbers or amounts"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "it-b06-indicator-n-1",
+      "version": 1,
+      "familyId": "indicator-n-f1",
+      "senseIds": [
+        "indicator-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Falling pressure was the main ___ of a leak. (noun, starts with \"i\" and ends in \"-or\": something that shows the state of something else)",
+      "acceptedAnswers": [
+        "indicator"
+      ]
+    },
+    {
+      "id": "it-b06-indicator-n-2",
+      "version": 1,
+      "familyId": "indicator-n-f2",
+      "senseIds": [
+        "indicator-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The fountain in the village square had always run strongly. One morning the traveller noticed that the water barely rose above the stone. The old caretaker said that falling pressure was an indicator of a leak somewhere in the pipes.",
+      "prompt": "What does “indicator” mean in the last sentence?",
+      "options": [
+        "a sign that shows something is happening",
+        "the cause that produces something",
+        "a tool used to repair something",
+        "a person who inspects something"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 60,
+        "end": 233
+      }
+    },
+    {
+      "id": "it-b06-feedback-n-1",
+      "version": 1,
+      "familyId": "feedback-n-f1",
+      "senseIds": [
+        "feedback-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "She revised her map after receiving ___ from local residents. (noun, starts with \"f\": comments about how well something works or could be improved)",
+      "acceptedAnswers": [
+        "feedback"
+      ]
+    },
+    {
+      "id": "it-b06-feedback-n-2",
+      "version": 1,
+      "familyId": "feedback-n-f2",
+      "senseIds": [
+        "feedback-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The traveller wrote a short description of the old library and showed it to the guide. The guide's feedback was mixed: she praised the opening but called the part about the reading room confusing. The traveller rewrote that part the same evening.",
+      "prompt": "What does “feedback” mean in the second sentence?",
+      "options": [
+        "a reward for finishing a task",
+        "a copy of the original text",
+        "comments on how well something was done",
+        "a warning about a deadline"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 87,
+        "end": 196
+      }
+    },
+    {
+      "id": "it-b06-collective-adj-1",
+      "version": 1,
+      "familyId": "collective-adj-f1",
+      "senseIds": [
+        "collective-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The archive preserves the town's ___ memory through many residents' letters. (adjective, starts with \"coll\": shared by a whole group)",
+      "acceptedAnswers": [
+        "collective"
+      ]
+    },
+    {
+      "id": "it-b06-collective-adj-2",
+      "version": 1,
+      "familyId": "collective-adj-f2",
+      "senseIds": [
+        "collective-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In the journal sentence “Repairing the storm-damaged market was a collective effort by the village.”, what does “collective” mean?",
+      "options": [
+        "led and decided by one person",
+        "done by people acting together as a group",
+        "paid for by money from outside the village",
+        "carried out slowly over many years"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "it-b06-arbitrary-adj-1",
+      "version": 1,
+      "familyId": "arbitrary-adj-f1",
+      "senseIds": [
+        "arbitrary-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Choosing records without any rule would be an ___ method. (adjective, starts with \"a\": based on chance or whim rather than a clear reason)",
+      "acceptedAnswers": [
+        "arbitrary"
+      ]
+    },
+    {
+      "id": "it-b06-arbitrary-adj-2",
+      "version": 1,
+      "familyId": "arbitrary-adj-f2",
+      "senseIds": [
+        "arbitrary-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Someone had once filed the old maps wherever there happened to be space. The archivist rejected such an arbitrary arrangement and sorted them by date, so any visitor could find a map by its year.",
+      "prompt": "What does “arbitrary” mean in the second sentence?",
+      "options": [
+        "chosen by following a strict rule",
+        "meant to protect valuable items",
+        "organised by the age of each item",
+        "decided by chance, not by a clear reason"
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 0,
+        "end": 195
+      }
+    },
+    {
+      "id": "it-b06-threshold-n-3",
+      "version": 1,
+      "familyId": "threshold-n-f3",
+      "senseIds": [
+        "threshold-n",
+        "comparative-adj",
+        "activate-v",
+        "adolescent-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "the level at which something begins or changes",
+          "senseId": "threshold-n"
+        },
+        {
+          "english": "based on examining similarities and differences",
+          "senseId": "comparative-adj"
+        },
+        {
+          "english": "to make something start working",
+          "senseId": "activate-v"
+        },
+        {
+          "english": "a young person developing from a child into an adult",
+          "senseId": "adolescent-n"
+        }
+      ]
+    },
+    {
+      "id": "it-b06-vocabulary-n-3",
+      "version": 1,
+      "familyId": "vocabulary-n-f3",
+      "senseIds": [
+        "vocabulary-n",
+        "utterance-n",
+        "encode-v",
+        "facilitate-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "the words known or used by a person or in a subject",
+          "senseId": "vocabulary-n"
+        },
+        {
+          "english": "a spoken word or group of words",
+          "senseId": "utterance-n"
+        },
+        {
+          "english": "to put information into a particular system or form",
+          "senseId": "encode-v"
+        },
+        {
+          "english": "to make an action or process easier",
+          "senseId": "facilitate-v"
+        }
+      ]
+    },
+    {
+      "id": "it-b06-incidence-n-3",
+      "version": 1,
+      "familyId": "incidence-n-f3",
+      "senseIds": [
+        "incidence-n",
+        "trajectory-n",
+        "manuscript-n",
+        "commonly-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "the rate at which something occurs",
+          "senseId": "incidence-n"
+        },
+        {
+          "english": "the path followed by a moving object or a developing process",
+          "senseId": "trajectory-n"
+        },
+        {
+          "english": "a handwritten or unpublished text",
+          "senseId": "manuscript-n"
+        },
+        {
+          "english": "often or by many people",
+          "senseId": "commonly-adv"
+        }
+      ]
+    },
+    {
+      "id": "it-b06-grammatical-adj-3",
+      "version": 1,
+      "familyId": "grammatical-adj-f3",
+      "senseIds": [
+        "grammatical-adj",
+        "accuracy-n",
+        "adaptation-n",
+        "minimal-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "following the rules of a language",
+          "senseId": "grammatical-adj"
+        },
+        {
+          "english": "the quality of being correct and exact",
+          "senseId": "accuracy-n"
+        },
+        {
+          "english": "a change that makes something suitable for new conditions",
+          "senseId": "adaptation-n"
+        },
+        {
+          "english": "very small in amount or degree",
+          "senseId": "minimal-adj"
+        }
+      ]
+    },
+    {
+      "id": "it-b06-systematic-adj-3",
+      "version": 1,
+      "familyId": "systematic-adj-f3",
+      "senseIds": [
+        "systematic-adj",
+        "synthesis-n",
+        "projection-n",
+        "dependence-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "done according to an organised method",
+          "senseId": "systematic-adj"
+        },
+        {
+          "english": "a combination of ideas or information into a new whole",
+          "senseId": "synthesis-n"
+        },
+        {
+          "english": "an estimate of what may happen in the future",
+          "senseId": "projection-n"
+        },
+        {
+          "english": "the state of needing someone or something for support",
+          "senseId": "dependence-n"
+        }
+      ]
+    },
+    {
+      "id": "it-b06-organism-n-3",
+      "version": 1,
+      "familyId": "organism-n-f3",
+      "senseIds": [
+        "organism-n",
+        "emergence-n",
+        "overlap-n",
+        "substitution-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "an individual living thing",
+          "senseId": "organism-n"
+        },
+        {
+          "english": "the process of appearing or becoming known",
+          "senseId": "emergence-n"
+        },
+        {
+          "english": "a shared part or area between two things",
+          "senseId": "overlap-n"
+        },
+        {
+          "english": "the act of replacing one thing with another",
+          "senseId": "substitution-n"
+        }
+      ]
+    },
+    {
+      "id": "it-b06-explicitly-adv-3",
+      "version": 1,
+      "familyId": "explicitly-adv-f3",
+      "senseIds": [
+        "explicitly-adv",
+        "evident-adj",
+        "conceptual-adj",
+        "detection-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "in a clear and direct way",
+          "senseId": "explicitly-adv"
+        },
+        {
+          "english": "clear enough to be easily seen or understood",
+          "senseId": "evident-adj"
+        },
+        {
+          "english": "related to ideas rather than physical objects",
+          "senseId": "conceptual-adj"
+        },
+        {
+          "english": "the act of discovering that something is present",
+          "senseId": "detection-n"
+        }
+      ]
+    },
+    {
+      "id": "it-b06-interact-v-3",
+      "version": 1,
+      "familyId": "interact-v-f3",
+      "senseIds": [
+        "interact-v",
+        "chronic-adj",
+        "integral-adj",
+        "conception-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "to communicate or affect one another",
+          "senseId": "interact-v"
+        },
+        {
+          "english": "continuing for a long time or repeatedly returning",
+          "senseId": "chronic-adj"
+        },
+        {
+          "english": "essential to making something complete",
+          "senseId": "integral-adj"
+        },
+        {
+          "english": "an idea of what something is or should be",
+          "senseId": "conception-n"
+        }
+      ]
+    },
+    {
+      "id": "it-b06-ideology-n-3",
+      "version": 1,
+      "familyId": "ideology-n-f3",
+      "senseIds": [
+        "ideology-n",
+        "quantitative-adj",
+        "indicator-n",
+        "feedback-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "a system of political or social ideas",
+          "senseId": "ideology-n"
+        },
+        {
+          "english": "based on numbers or amounts",
+          "senseId": "quantitative-adj"
+        },
+        {
+          "english": "a sign or measure that shows a condition or change",
+          "senseId": "indicator-n"
+        },
+        {
+          "english": "comments or information used to improve performance",
+          "senseId": "feedback-n"
+        }
+      ]
+    },
+    {
+      "id": "it-b06-collective-adj-3",
+      "version": 1,
+      "familyId": "collective-adj-f3",
+      "senseIds": [
+        "collective-adj",
+        "arbitrary-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "shared or done by a group",
+          "senseId": "collective-adj"
+        },
+        {
+          "english": "based on personal choice rather than a clear reason or system",
+          "senseId": "arbitrary-adj"
+        }
+      ]
+    }
+  ],
+  "excluded_by_review": [
+    {
+      "id": "it-b06-comparative-adj-2",
+      "finding": "sweep-claude-2026-12-22-it-b06-it-b06-comparative-adj-2: The Hebrew explanation renders \"account\" as \"[Hebrew word]\" (bill/calculation) instead of \"[Hebrew word]/[Hebrew word]\" (description/report), which mistranslates the sentence."
+    }
+  ]
+}
