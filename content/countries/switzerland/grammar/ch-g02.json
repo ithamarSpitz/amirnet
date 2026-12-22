@@ -3,8 +3,12 @@
   "countryId": "switzerland",
   "version": 1,
   "stage": 2,
-  "review_status": "pending_cross_provider",
-  "excluded_by_review": [],
+  "review_status": "passed",
+  "excluded_by_review": [
+    {"id": "ch-g02-past-simple-continuous-1", "finding": "sweep-claude-2026-12-22-ch-g02-ch-g02-past-simple-continuous-1: The key accepts only \"were waiting\", but \"While we waited for the ferry, it began to rain\" is also correct and should be accepted."},
+    {"id": "ch-g02-past-simple-continuous-5", "finding": "sweep-claude-2026-12-22-ch-g02-ch-g02-past-simple-continuous-5: The Hebrew feedback for option 4 says \"was\" is missing before \"eating\", but the subject is \"We\", so the missing word is \"were\"."},
+    {"id": "ch-g02-future-forms-5", "finding": "sweep-claude-2026-12-22-ch-g02-ch-g02-future-forms-5: The prompt asks \"Which sentence is correct?\", and option 1 (\"We will take the boat on Sunday.\") is also correct English, so there are two defensible answers."}
+  ],
   "rules": [
     {
       "id": "ch-g02-present-simple-continuous",

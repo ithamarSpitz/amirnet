@@ -2,7 +2,7 @@
   "unitId": "en-g02",
   "countryId": "england",
   "version": 1,
-  "review_status": "pending_cross_provider",
+  "review_status": "passed",
   "stage": 5,
   "rules": [
     {
@@ -559,5 +559,7 @@
       "evidence": null
     }
   ],
-  "excluded_by_review": []
+  "excluded_by_review": [
+    {"id": "en-g02-modals-obligation-7", "finding": "sweep-claude-2026-12-22-en-g02-en-g02-modals-obligation-7: The Hebrew feedback for the correct option says \"you don't use can for the future\" ([Hebrew word]-can). That is misleading, because can does express future possibility or arrangement (\"Next week the ferry can carry cars again\" is fine English)."}
+  ]
 }

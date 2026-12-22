@@ -3,7 +3,7 @@
   "countryId": "england",
   "version": 1,
   "stage": 4,
-  "review_status": "pending_cross_provider",
+  "review_status": "passed",
   "rules": [
     {
       "id": "en-g01-contrast",
@@ -556,5 +556,7 @@
       }
     }
   ],
-  "excluded_by_review": []
+  "excluded_by_review": [
+    {"id": "en-g01-cause-result-3", "finding": "sweep-claude-2026-12-22-en-g01-en-g01-cause-result-3: The hint \"starts with a\" also fits \"as a consequence\", which is just as correct here, but only \"as a result\" is accepted."}
+  ]
 }

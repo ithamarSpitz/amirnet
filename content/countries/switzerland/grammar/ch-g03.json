@@ -2,7 +2,7 @@
   "unitId": "ch-g03",
   "countryId": "switzerland",
   "version": 1,
-  "review_status": "pending_cross_provider",
+  "review_status": "passed",
   "stage": 3,
   "rules": [
     {

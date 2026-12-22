@@ -2,7 +2,7 @@
   "unitId": "ch-g01",
   "countryId": "switzerland",
   "version": 1,
-  "review_status": "pending_cross_provider",
+  "review_status": "passed",
   "stage": 1,
   "rules": [
     {
@@ -648,5 +648,11 @@
       }
     }
   ],
-  "excluded_by_review": []
+  "excluded_by_review": [
+    {"id": "ch-g01-word-order-2", "finding": "sweep-claude-2026-12-22-ch-g01-ch-g01-word-order-2: \"My brother bought a ticket today in Bern\" is also natural, correct English. Place-before-time is a tendency, not a rule, so the typed key should also accept \"today in Bern\"."},
+    {"id": "ch-g01-word-order-3", "finding": "sweep-claude-2026-12-22-ch-g01-ch-g01-word-order-3: Option C, \"The old man sold bread on Saturday in the market.\", is grammatical, so the item has two defensible answers."},
+    {"id": "ch-g01-word-order-5", "finding": "sweep-claude-2026-12-22-ch-g01-ch-g01-word-order-5: Option D, \"his shop at eight in Geneva\", is grammatical, so the item has two defensible answers."},
+    {"id": "ch-g01-word-order-6", "finding": "sweep-claude-2026-12-22-ch-g01-ch-g01-word-order-6: Option C, \"bought a map at nine in the shop\", is grammatical, and the evidence span doesn't decide between C and D, so the item has two defensible answers."},
+    {"id": "ch-g01-adjective-adverb-2", "finding": "sweep-claude-2026-12-22-ch-g01-ch-g01-adjective-adverb-2: \"The weather became calmer by the evening\" is equally natural and correct, and it is still an adjective, but the typed key accepts only \"calm\"."}
+  ]
 }

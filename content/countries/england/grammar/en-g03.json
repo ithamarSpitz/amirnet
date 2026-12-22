@@ -2,7 +2,7 @@
   "unitId": "en-g03",
   "countryId": "england",
   "version": 1,
-  "review_status": "pending_cross_provider",
+  "review_status": "passed",
   "stage": 5,
   "rules": [
     {
@@ -491,5 +491,8 @@
       }
     }
   ],
-  "excluded_by_review": []
+  "excluded_by_review": [
+    {"id": "en-g03-negation-1", "finding": "sweep-claude-2026-12-22-en-g03-en-g03-negation-1: \"doesn't open the office because it is closed\" is circular, and \"cannot open\" or \"won't open\" fits just as well but is not accepted"},
+    {"id": "en-g03-negation-2", "finding": "sweep-claude-2026-12-22-en-g03-en-g03-negation-2: \"couldn't find\" / \"could not find\" is just as correct (and more natural after \"We searched every stall\") but is not accepted"}
+  ]
 }
