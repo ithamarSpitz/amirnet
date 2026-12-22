@@ -1,0 +1,2700 @@
+{
+  "batchId": "jp-b03",
+  "countryId": "japan",
+  "version": 1,
+  "review_status": "pending_cross_provider",
+  "source": {
+    "list": "NGSL 1.2",
+    "ranks": [
+      1884,
+      1906
+    ]
+  },
+  "coverage": [
+    {
+      "rank": 1884,
+      "lemma": "soul",
+      "status": "included",
+      "senseIds": [
+        "soul-n"
+      ]
+    },
+    {
+      "rank": 1885,
+      "lemma": "capable",
+      "status": "included",
+      "senseIds": [
+        "capable-adj"
+      ]
+    },
+    {
+      "rank": 1886,
+      "lemma": "defeat",
+      "status": "included",
+      "senseIds": [
+        "defeat-v"
+      ]
+    },
+    {
+      "rank": 1887,
+      "lemma": "presidential",
+      "status": "included",
+      "senseIds": [
+        "presidential-adj"
+      ]
+    },
+    {
+      "rank": 1888,
+      "lemma": "perfectly",
+      "status": "included",
+      "senseIds": [
+        "perfectly-adv"
+      ]
+    },
+    {
+      "rank": 1889,
+      "lemma": "enhance",
+      "status": "included",
+      "senseIds": [
+        "enhance-v"
+      ]
+    },
+    {
+      "rank": 1890,
+      "lemma": "proud",
+      "status": "included",
+      "senseIds": [
+        "proud-adj"
+      ]
+    },
+    {
+      "rank": 1891,
+      "lemma": "emergency",
+      "status": "included",
+      "senseIds": [
+        "emergency-n"
+      ]
+    },
+    {
+      "rank": 1892,
+      "lemma": "educational",
+      "status": "included",
+      "senseIds": [
+        "educational-adj"
+      ]
+    },
+    {
+      "rank": 1893,
+      "lemma": "distinguish",
+      "status": "included",
+      "senseIds": [
+        "distinguish-v"
+      ]
+    },
+    {
+      "rank": 1894,
+      "lemma": "substantial",
+      "status": "included",
+      "senseIds": [
+        "substantial-adj"
+      ]
+    },
+    {
+      "rank": 1895,
+      "lemma": "nearby",
+      "status": "included",
+      "senseIds": [
+        "nearby-adv"
+      ]
+    },
+    {
+      "rank": 1896,
+      "lemma": "manufacturer",
+      "status": "included",
+      "senseIds": [
+        "manufacturer-n"
+      ]
+    },
+    {
+      "rank": 1897,
+      "lemma": "slide",
+      "status": "included",
+      "senseIds": [
+        "slide-v",
+        "slide-n-2"
+      ]
+    },
+    {
+      "rank": 1898,
+      "lemma": "valuable",
+      "status": "included",
+      "senseIds": [
+        "valuable-adj",
+        "valuable-adj-2"
+      ]
+    },
+    {
+      "rank": 1899,
+      "lemma": "personally",
+      "status": "included",
+      "senseIds": [
+        "personally-adv",
+        "personally-adv-2"
+      ]
+    },
+    {
+      "rank": 1900,
+      "lemma": "breast",
+      "status": "included",
+      "senseIds": [
+        "breast-n"
+      ]
+    },
+    {
+      "rank": 1901,
+      "lemma": "cope",
+      "status": "included",
+      "senseIds": [
+        "cope-v"
+      ]
+    },
+    {
+      "rank": 1902,
+      "lemma": "approximately",
+      "status": "included",
+      "senseIds": [
+        "approximately-adv"
+      ]
+    },
+    {
+      "rank": 1903,
+      "lemma": "accommodation",
+      "status": "included",
+      "senseIds": [
+        "accommodation-n"
+      ]
+    },
+    {
+      "rank": 1904,
+      "lemma": "highlight",
+      "status": "included",
+      "senseIds": [
+        "highlight-n",
+        "highlight-v-2"
+      ]
+    },
+    {
+      "rank": 1905,
+      "lemma": "reporter",
+      "status": "included",
+      "senseIds": [
+        "reporter-n"
+      ]
+    },
+    {
+      "rank": 1906,
+      "lemma": "climate",
+      "status": "included",
+      "senseIds": [
+        "climate-n"
+      ]
+    }
+  ],
+  "senses": [
+    {
+      "id": "soul-n",
+      "lemma": "soul",
+      "pos": "noun",
+      "example": "At the quiet temple, a monk said a short prayer for the soul of the old traveller who wrote the journal."
+    },
+    {
+      "id": "capable-adj",
+      "lemma": "capable",
+      "pos": "adjective",
+      "example": "The old ferry looked small, but it was capable of crossing the rough bay in any weather."
+    },
+    {
+      "id": "defeat-v",
+      "lemma": "defeat",
+      "pos": "verb",
+      "example": "The younger crew hoped to defeat the older crew in the yearly boat race at the harbour."
+    },
+    {
+      "id": "presidential-adj",
+      "lemma": "presidential",
+      "pos": "adjective",
+      "example": "A presidential visit closed the harbour road for an hour, so Mira waited beside the ferry steps."
+    },
+    {
+      "id": "perfectly-adv",
+      "lemma": "perfectly",
+      "pos": "adverb",
+      "example": "The paper lantern hung perfectly still in the windless temple garden."
+    },
+    {
+      "id": "enhance-v",
+      "lemma": "enhance",
+      "pos": "verb",
+      "example": "Warm lamps along the garden path enhance the colours of the autumn leaves."
+    },
+    {
+      "id": "proud-adj",
+      "lemma": "proud",
+      "pos": "adjective",
+      "example": "The fisherman was proud of the strong net the whole family had made."
+    },
+    {
+      "id": "emergency-n",
+      "lemma": "emergency",
+      "pos": "noun",
+      "example": "A bell rang on the ferry, and the crew calmly began the emergency drill."
+    },
+    {
+      "id": "educational-adj",
+      "lemma": "educational",
+      "pos": "adjective",
+      "example": "The museum in the old capital offered an educational tour about silk and paper."
+    },
+    {
+      "id": "distinguish-v",
+      "lemma": "distinguish",
+      "pos": "verb",
+      "example": "In the thick snow, the walkers could not distinguish the path from the frozen stream."
+    },
+    {
+      "id": "substantial-adj",
+      "lemma": "substantial",
+      "pos": "adjective",
+      "example": "The inn served a substantial breakfast of rice, fish and soup."
+    },
+    {
+      "id": "nearby-adv",
+      "lemma": "nearby",
+      "pos": "adverb",
+      "example": "Mira found a small inn nearby, only a short walk from the station."
+    },
+    {
+      "id": "manufacturer-n",
+      "lemma": "manufacturer",
+      "pos": "noun",
+      "example": "The teapot's manufacturer, a family workshop in the old capital, still signs each piece by hand."
+    },
+    {
+      "id": "slide-v",
+      "lemma": "slide",
+      "pos": "verb",
+      "example": "The paper door slid open, and Mira stepped into the warm room."
+    },
+    {
+      "id": "slide-n-2",
+      "lemma": "slide",
+      "pos": "noun",
+      "example": "The guide clicked to the next slide, and a photograph of the old harbour filled the screen."
+    },
+    {
+      "id": "valuable-adj",
+      "lemma": "valuable",
+      "pos": "adjective",
+      "example": "The map in the shop was old and valuable, so the owner kept it in a glass case."
+    },
+    {
+      "id": "valuable-adj-2",
+      "lemma": "valuable",
+      "pos": "adjective",
+      "example": "The retired teacher's advice was valuable, because it saved Mira a whole day."
+    },
+    {
+      "id": "personally-adv",
+      "lemma": "personally",
+      "pos": "adverb",
+      "example": "The innkeeper personally carried the heavy bags up to the room."
+    },
+    {
+      "id": "personally-adv-2",
+      "lemma": "personally",
+      "pos": "adverb",
+      "example": "Personally, Mira liked the quiet garden more than the busy market."
+    },
+    {
+      "id": "breast-n",
+      "lemma": "breast",
+      "pos": "noun",
+      "example": "A small bird with an orange breast sat on the stone lantern."
+    },
+    {
+      "id": "cope-v",
+      "lemma": "cope",
+      "pos": "verb",
+      "example": "The small village had to cope with three days of heavy snow."
+    },
+    {
+      "id": "approximately-adv",
+      "lemma": "approximately",
+      "pos": "adverb",
+      "example": "The walk from the station to the hot spring takes approximately forty minutes."
+    },
+    {
+      "id": "accommodation-n",
+      "lemma": "accommodation",
+      "pos": "noun",
+      "example": "Mira booked simple accommodation near the temple, a room with a view of the garden."
+    },
+    {
+      "id": "highlight-n",
+      "lemma": "highlight",
+      "pos": "noun",
+      "example": "The highlight of the day was the sunrise over the rice terraces."
+    },
+    {
+      "id": "highlight-v-2",
+      "lemma": "highlight",
+      "pos": "verb",
+      "example": "The guide used a red pen to highlight the old ferry route on Mira's map."
+    },
+    {
+      "id": "reporter-n",
+      "lemma": "reporter",
+      "pos": "noun",
+      "example": "A reporter from the local paper asked Mira about the old journal."
+    },
+    {
+      "id": "climate-n",
+      "lemma": "climate",
+      "pos": "noun",
+      "example": "The climate in the north is cold, with snow for much of the winter."
+    }
+  ],
+  "rules": [],
+  "exercises": [
+    {
+      "id": "jp-b03-soul-n-1",
+      "version": 1,
+      "familyId": "soul-n-f1",
+      "senseIds": [
+        "soul-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The monk lit a candle and said a prayer for the ___ of the journal's first writer. (noun, 4 letters, starts with s: the spiritual part of a person)",
+      "acceptedAnswers": [
+        "soul"
+      ]
+    },
+    {
+      "id": "jp-b03-soul-n-2",
+      "version": 1,
+      "familyId": "soul-n-f2",
+      "senseIds": [
+        "soul-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The monk prayed for the soul of the old writer. What is the soul in this sentence?",
+      "options": [
+        "The writer's old journal",
+        "The spiritual part of the writer, which many believe lives on",
+        "The writer's family home",
+        "The writer's long journey"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b03-soul-n-3",
+      "version": 1,
+      "familyId": "soul-n-f3",
+      "senseIds": [
+        "soul-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Mira climbed the stone steps of the temple at dusk. A monk lit a lamp and said a prayer for the soul of the traveller who had once written the journal. The garden below was silent except for the sound of water.",
+      "prompt": "For what did the monk say a prayer?",
+      "options": [
+        "For the safety of the temple garden",
+        "For good weather on the steps",
+        "For the spirit of the traveller who wrote the journal",
+        "For the lamp to stay lit"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 52,
+        "end": 151
+      }
+    },
+    {
+      "id": "jp-b03-capable-adj-1",
+      "version": 1,
+      "familyId": "capable-adj-f1",
+      "senseIds": [
+        "capable-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "After years at sea, the crew was ___ of handling the roughest storm. (adjective, 7 letters, starts with c: having the skill to do something)",
+      "acceptedAnswers": [
+        "capable"
+      ]
+    },
+    {
+      "id": "jp-b03-capable-adj-2",
+      "version": 1,
+      "familyId": "capable-adj-f2",
+      "senseIds": [
+        "capable-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The guide is capable of leading the group through the busy port. What does this say about the guide?",
+      "options": [
+        "The guide has the ability to lead the group.",
+        "The guide refuses to lead the group.",
+        "The guide has permission to lead the group.",
+        "The guide is too tired to lead the group."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b03-capable-adj-3",
+      "version": 1,
+      "familyId": "capable-adj-f3",
+      "senseIds": [
+        "capable-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Mira reached the busy port at dawn and looked for a way to the island. The ferry captain was capable of steering through thick fog, so the passengers did not worry. Cranes were already lifting boxes onto the dock.",
+      "prompt": "Why did the passengers not worry about the fog?",
+      "options": [
+        "The captain had promised to turn back.",
+        "The cranes would guide the ferry.",
+        "The fog would clear before the ferry left.",
+        "The captain had the skill to steer through it."
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 71,
+        "end": 164
+      }
+    },
+    {
+      "id": "jp-b03-defeat-v-1",
+      "version": 1,
+      "familyId": "defeat-v-f1",
+      "senseIds": [
+        "defeat-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Every spring, the fishing crews race to see which team will ___ the others. (verb, 6 letters, starts with d: to beat an opponent in a contest)",
+      "acceptedAnswers": [
+        "defeat"
+      ]
+    },
+    {
+      "id": "jp-b03-defeat-v-2",
+      "version": 1,
+      "familyId": "defeat-v-f2",
+      "senseIds": [
+        "defeat-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The home team managed to defeat the visitors in the harbour game. Who won?",
+      "options": [
+        "The home team won.",
+        "The visitors won.",
+        "Neither team won.",
+        "The game was cancelled."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b03-defeat-v-3",
+      "version": 1,
+      "familyId": "defeat-v-f3",
+      "senseIds": [
+        "defeat-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "At the fishing harbour, two crews raced their boats to the red buoy. The younger crew rowed hard and defeated the older crew by a few seconds. Both crews shared a pot of hot tea on the pier afterwards.",
+      "prompt": "What happened in the race?",
+      "options": [
+        "The older crew finished first.",
+        "The younger crew beat the older crew.",
+        "Both crews crossed the line together.",
+        "The race stopped before the buoy."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 69,
+        "end": 142
+      }
+    },
+    {
+      "id": "jp-b03-presidential-adj-1",
+      "version": 1,
+      "familyId": "presidential-adj-f1",
+      "senseIds": [
+        "presidential-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Police closed the harbour road for a ___ visit. (adjective, 12 letters, starts with p: connected with a country's president)",
+      "acceptedAnswers": [
+        "presidential"
+      ]
+    },
+    {
+      "id": "jp-b03-presidential-adj-2",
+      "version": 1,
+      "familyId": "presidential-adj-f2",
+      "senseIds": [
+        "presidential-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "A presidential car is waiting at the port gate. Whose car is it?",
+      "options": [
+        "A car used by the ferry company",
+        "A car used by the port workers",
+        "A car used by a president",
+        "A car used by tourists"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "jp-b03-presidential-adj-3",
+      "version": 1,
+      "familyId": "presidential-adj-f3",
+      "senseIds": [
+        "presidential-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Mira stepped off the ferry into a crowd waiting behind a rope. A presidential visit was planned for noon. Flags hung along the street, and police stood at every corner.",
+      "prompt": "Why were there flags and police in the street?",
+      "options": [
+        "A president was going to visit the harbour.",
+        "A sports team was arriving from abroad.",
+        "A temple festival was about to begin.",
+        "A new ferry was about to open."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 63,
+        "end": 105
+      }
+    },
+    {
+      "id": "jp-b03-perfectly-adv-1",
+      "version": 1,
+      "familyId": "perfectly-adv-f1",
+      "senseIds": [
+        "perfectly-adv"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The paper lantern hung ___ still in the windless temple garden. (adverb, 9 letters, starts with p: completely, to the highest degree)",
+      "acceptedAnswers": [
+        "perfectly"
+      ]
+    },
+    {
+      "id": "jp-b03-perfectly-adv-2",
+      "version": 1,
+      "familyId": "perfectly-adv-f2",
+      "senseIds": [
+        "perfectly-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The fish was perfectly cooked. What does this say about the fish?",
+      "options": [
+        "It was cooked exactly right.",
+        "It was cooked almost right.",
+        "It was cooked for too long.",
+        "It was cooked very quickly."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b03-perfectly-adv-3",
+      "version": 1,
+      "familyId": "perfectly-adv-f3",
+      "senseIds": [
+        "perfectly-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The mountain village sat beside rice terraces that curved like steps. In the still morning, the water in each terrace reflected the sky perfectly. Mira took out the journal and compared the view with an old drawing.",
+      "prompt": "What does the passage say about the reflection of the sky?",
+      "options": [
+        "The water was too muddy to show the sky.",
+        "The water showed the sky with no flaws.",
+        "Wind broke the reflection into pieces.",
+        "The sky could not be seen at all."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 70,
+        "end": 146
+      }
+    },
+    {
+      "id": "jp-b03-enhance-v-1",
+      "version": 1,
+      "familyId": "enhance-v-f1",
+      "senseIds": [
+        "enhance-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "In the old capital, a shop owner said that a good wooden frame can ___ the value of an old print. (verb, 7 letters, starts with en: to increase the quality or worth of something)",
+      "acceptedAnswers": [
+        "enhance"
+      ]
+    },
+    {
+      "id": "jp-b03-enhance-v-2",
+      "version": 1,
+      "familyId": "enhance-v-f2",
+      "senseIds": [
+        "enhance-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The new lights enhance the old temple. What do the lights do?",
+      "options": [
+        "They improve how the temple looks.",
+        "They hide the temple at night.",
+        "They make the temple harder to find.",
+        "They show the age of the temple."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b03-enhance-v-3",
+      "version": 1,
+      "familyId": "enhance-v-f3",
+      "senseIds": [
+        "enhance-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The garden in the old capital was famous for its moss. A guide explained that rain would enhance the green of the moss, so visitors came on wet mornings. Mira brought an umbrella and waited by the pond.",
+      "prompt": "Why did visitors come on wet mornings?",
+      "options": [
+        "Rain washed the moss off the stones.",
+        "Rain kept other visitors away, so the garden was quiet.",
+        "Rain filled the pond for boat rides.",
+        "Rain made the moss look even better."
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 55,
+        "end": 153
+      }
+    },
+    {
+      "id": "jp-b03-proud-adj-1",
+      "version": 1,
+      "familyId": "proud-adj-f1",
+      "senseIds": [
+        "proud-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The young crew felt ___ of their first big catch. (adjective, 5 letters, starts with p: pleased about something done well)",
+      "acceptedAnswers": [
+        "proud"
+      ]
+    },
+    {
+      "id": "jp-b03-proud-adj-2",
+      "version": 1,
+      "familyId": "proud-adj-f2",
+      "senseIds": [
+        "proud-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The captain was proud of the crew. How did the captain feel?",
+      "options": [
+        "Pleased about what the crew had done",
+        "Worried about what the crew might do",
+        "Angry that the crew had failed",
+        "Surprised that the crew had arrived"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b03-proud-adj-3",
+      "version": 1,
+      "familyId": "proud-adj-f3",
+      "senseIds": [
+        "proud-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "At the fishing harbour, the oldest boat was painted bright blue each spring. The owner stood beside it, proud of every plank, because the family had rebuilt it by hand. Mira sketched the boat in the margin of the journal.",
+      "prompt": "Why was the owner proud of the boat?",
+      "options": [
+        "It had won a race that morning.",
+        "The family had rebuilt it by hand.",
+        "It was the largest boat in the harbour.",
+        "Mira had painted it blue."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 77,
+        "end": 168
+      }
+    },
+    {
+      "id": "jp-b03-emergency-n-1",
+      "version": 1,
+      "familyId": "emergency-n-f1",
+      "senseIds": [
+        "emergency-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The crew practises what to do in an ___ at sea. (noun, 9 letters, starts with e: a sudden dangerous situation that needs quick action)",
+      "acceptedAnswers": [
+        "emergency"
+      ]
+    },
+    {
+      "id": "jp-b03-emergency-n-2",
+      "version": 1,
+      "familyId": "emergency-n-f2",
+      "senseIds": [
+        "emergency-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which of these is an emergency?",
+      "options": [
+        "A passenger suddenly falls ill and needs a doctor at once.",
+        "A train leaves five minutes late.",
+        "A shop closes for lunch.",
+        "A traveller cannot choose a seat."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b03-emergency-n-3",
+      "version": 1,
+      "familyId": "emergency-n-f3",
+      "senseIds": [
+        "emergency-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The bus stopped on the snowy mountain road. A passenger suddenly fell ill, so the driver told everyone it was an emergency and called the village clinic. A small car arrived within minutes.",
+      "prompt": "How did the driver treat the passenger's illness?",
+      "options": [
+        "As a small delay to ignore",
+        "As a reason to cancel the whole journey",
+        "As a situation that needed quick action",
+        "As a normal part of the trip"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 44,
+        "end": 153
+      }
+    },
+    {
+      "id": "jp-b03-educational-adj-1",
+      "version": 1,
+      "familyId": "educational-adj-f1",
+      "senseIds": [
+        "educational-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Children can learn how paper is made on an ___ tour. (adjective, 11 letters, starts with e: helping people learn)",
+      "acceptedAnswers": [
+        "educational"
+      ]
+    },
+    {
+      "id": "jp-b03-educational-adj-2",
+      "version": 1,
+      "familyId": "educational-adj-f2",
+      "senseIds": [
+        "educational-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The museum runs an educational programme for schools. What is the aim of the programme?",
+      "options": [
+        "To help students learn something",
+        "To sell tickets to tourists",
+        "To repair old buildings",
+        "To hold a sports competition"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b03-educational-adj-3",
+      "version": 1,
+      "familyId": "educational-adj-f3",
+      "senseIds": [
+        "educational-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Near the hot spring village, a small workshop showed visitors how paper was made from tree bark. The tour was educational, because visitors learned why each step took so many days. Afterwards, everyone could try making a sheet.",
+      "prompt": "Why was the tour called educational?",
+      "options": [
+        "Visitors paid nothing for it.",
+        "Visitors learned how paper is made.",
+        "Visitors walked around the village.",
+        "Visitors only watched and could not take part."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 0,
+        "end": 180
+      }
+    },
+    {
+      "id": "jp-b03-distinguish-v-1",
+      "version": 1,
+      "familyId": "distinguish-v-f1",
+      "senseIds": [
+        "distinguish-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "In the dim light, nobody could ___ one temple bell from another. (verb, 11 letters, starts with d: to recognise that two things are different)",
+      "acceptedAnswers": [
+        "distinguish"
+      ]
+    },
+    {
+      "id": "jp-b03-distinguish-v-2",
+      "version": 1,
+      "familyId": "distinguish-v-f2",
+      "senseIds": [
+        "distinguish-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The guide could easily distinguish the real map from the copy. What could the guide do?",
+      "options": [
+        "See that the real map was different from the copy",
+        "Draw another copy of the map",
+        "Buy the real map",
+        "Hide the real map"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b03-distinguish-v-3",
+      "version": 1,
+      "familyId": "distinguish-v-f3",
+      "senseIds": [
+        "distinguish-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Two stone lanterns stood at the gate of the old garden. They looked alike, but the gardener could distinguish them at once. Mira had to look for several minutes before seeing the difference.",
+      "prompt": "What could the gardener do at once?",
+      "options": [
+        "Tell that the two lanterns were different",
+        "Move the lanterns to another gate",
+        "Light both lanterns",
+        "Build a third lantern"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 56,
+        "end": 123
+      }
+    },
+    {
+      "id": "jp-b03-substantial-adj-1",
+      "version": 1,
+      "familyId": "substantial-adj-f1",
+      "senseIds": [
+        "substantial-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "After a long walk, we ate a ___ breakfast. (adjective, 11 letters, starts with s: large and filling)",
+      "acceptedAnswers": [
+        "substantial"
+      ]
+    },
+    {
+      "id": "jp-b03-substantial-adj-2",
+      "version": 1,
+      "familyId": "substantial-adj-f2",
+      "senseIds": [
+        "substantial-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "We had a substantial lunch at the inn. What was the lunch like?",
+      "options": [
+        "Large and filling",
+        "Small and light",
+        "Cold and old",
+        "Late and quick"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b03-substantial-adj-3",
+      "version": 1,
+      "familyId": "substantial-adj-f3",
+      "senseIds": [
+        "substantial-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The mountain inn was warm after the snowy walk. The cook brought a substantial meal of rice, fish and vegetable soup. Mira could not finish it and wrapped the rest for the next day.",
+      "prompt": "What does the passage suggest about the meal?",
+      "options": [
+        "It was a large meal.",
+        "It was only a light snack.",
+        "It was served cold.",
+        "It was cooked by the traveller."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 48,
+        "end": 181
+      }
+    },
+    {
+      "id": "jp-b03-nearby-adv-1",
+      "version": 1,
+      "familyId": "nearby-adv-f1",
+      "senseIds": [
+        "nearby-adv"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The station was closed, but a small inn was ___, only two streets away. (adverb, 6 letters, starts with n: close to where you are)",
+      "acceptedAnswers": [
+        "nearby"
+      ]
+    },
+    {
+      "id": "jp-b03-nearby-adv-2",
+      "version": 1,
+      "familyId": "nearby-adv-f2",
+      "senseIds": [
+        "nearby-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "There is a hot spring nearby. Where is the hot spring?",
+      "options": [
+        "A short distance from here",
+        "On another island",
+        "Far from the village",
+        "Several hours away by train"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b03-nearby-adv-3",
+      "version": 1,
+      "familyId": "nearby-adv-f3",
+      "senseIds": [
+        "nearby-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "After the fast train, Mira stepped out into a cold valley village. The ticket office was closed, but an old man pointed to a bus stop nearby. Mira walked there and waited under the roof beside the road.",
+      "prompt": "Where was the bus stop?",
+      "options": [
+        "A short walk away",
+        "Hours away from the village",
+        "At the next station",
+        "Inside the ticket office"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 67,
+        "end": 141
+      }
+    },
+    {
+      "id": "jp-b03-manufacturer-n-1",
+      "version": 1,
+      "familyId": "manufacturer-n-f1",
+      "senseIds": [
+        "manufacturer-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The name of the ___ was stamped on the bottom of the pot. (noun, 12 letters, starts with m: a company that makes goods in large numbers)",
+      "acceptedAnswers": [
+        "manufacturer"
+      ]
+    },
+    {
+      "id": "jp-b03-manufacturer-n-2",
+      "version": 1,
+      "familyId": "manufacturer-n-f2",
+      "senseIds": [
+        "manufacturer-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The label says the lamp's manufacturer is a company near the port. What does the label say?",
+      "options": [
+        "A company near the port made the lamp.",
+        "A shop near the port sold the lamp.",
+        "A ship near the port carried the lamp.",
+        "A museum near the port displays the lamp."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b03-manufacturer-n-3",
+      "version": 1,
+      "familyId": "manufacturer-n-f3",
+      "senseIds": [
+        "manufacturer-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "In the old capital, Mira bought a paper lantern from a small stall. A tag on the lantern named the manufacturer, a workshop two streets from the temple. Mira decided to visit the workshop the next morning.",
+      "prompt": "What did the tag on the lantern name?",
+      "options": [
+        "The stall owner who sold the lantern",
+        "The temple that ordered the lantern",
+        "The workshop that made the lantern",
+        "The traveller who bought the lantern"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 68,
+        "end": 152
+      }
+    },
+    {
+      "id": "jp-b03-slide-v-1",
+      "version": 1,
+      "familyId": "slide-v-f1",
+      "senseIds": [
+        "slide-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The paper door began to ___ sideways along its wooden track. (verb, 5 letters, starts with sl: to move smoothly along a surface while touching it)",
+      "acceptedAnswers": [
+        "slide"
+      ]
+    },
+    {
+      "id": "jp-b03-slide-v-2",
+      "version": 1,
+      "familyId": "slide-v-f2",
+      "senseIds": [
+        "slide-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The sledge began to slide down the snowy hill. How did it move?",
+      "options": [
+        "Smoothly over the snow",
+        "It jumped over every bump.",
+        "It stopped suddenly.",
+        "It was carried up the hill."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b03-slide-v-3",
+      "version": 1,
+      "familyId": "slide-v-f3",
+      "senseIds": [
+        "slide-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Snow fell all afternoon over the mountain village. Children pulled small sledges to the top of the lane and let them slide down to the bridge. Mira watched from the doorway of the inn.",
+      "prompt": "What did the sledges do on the lane?",
+      "options": [
+        "They moved smoothly down the snow.",
+        "They stayed at the top of the lane.",
+        "They fell into the river.",
+        "They climbed up to the inn."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 51,
+        "end": 142
+      }
+    },
+    {
+      "id": "jp-b03-slide-n-2-1",
+      "version": 1,
+      "familyId": "slide-n-2-f1",
+      "senseIds": [
+        "slide-n-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The guide clicked to the next ___ and a new photograph appeared on the screen. (noun, 5 letters, starts with s: one picture or page shown in a talk)",
+      "acceptedAnswers": [
+        "slide"
+      ]
+    },
+    {
+      "id": "jp-b03-slide-n-2-2",
+      "version": 1,
+      "familyId": "slide-n-2-f2",
+      "senseIds": [
+        "slide-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Read the sentence: \"The guide clicked to the next slide, and a photograph of the old harbour filled the screen.\" What is a slide in this sentence?",
+      "options": [
+        "One page of pictures or text shown on a screen during a talk",
+        "A printed map that the guide hands to each visitor",
+        "A short recording of the guide's voice",
+        "A smooth slope that children play on"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b03-slide-n-2-3",
+      "version": 1,
+      "familyId": "slide-n-2-f3",
+      "senseIds": [
+        "slide-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Before the harbour tour, the guide gave a short talk in a small hall. Each slide showed a photograph of a different fishing boat. Mira wrote down the names of the boats.",
+      "prompt": "What did the slides in the guide's talk show?",
+      "options": [
+        "Photographs of fishing boats",
+        "Maps of the old capital",
+        "Prices of fish at the market",
+        "Names of the passengers"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 70,
+        "end": 129
+      }
+    },
+    {
+      "id": "jp-b03-valuable-adj-1",
+      "version": 1,
+      "familyId": "valuable-adj-f1",
+      "senseIds": [
+        "valuable-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The old map was too ___ to leave on a table. (adjective, 8 letters, starts with v: worth a lot of money)",
+      "acceptedAnswers": [
+        "valuable"
+      ]
+    },
+    {
+      "id": "jp-b03-valuable-adj-2",
+      "version": 1,
+      "familyId": "valuable-adj-f2",
+      "senseIds": [
+        "valuable-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The antique map is valuable. What does this mean?",
+      "options": [
+        "It is worth a lot.",
+        "It is easy to read.",
+        "It is difficult to fold.",
+        "It is nearly new."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b03-valuable-adj-3",
+      "version": 1,
+      "familyId": "valuable-adj-f3",
+      "senseIds": [
+        "valuable-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "In a shop beside the temple wall, an old man unrolled a faded map. The owner kept it in a locked box because it was valuable. Mira thanked the owner and looked at it for a long time.",
+      "prompt": "Why did the owner keep the map in a locked box?",
+      "options": [
+        "It was too new to show.",
+        "It was worth a lot of money.",
+        "It was torn in half.",
+        "It was a gift for Mira."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 67,
+        "end": 125
+      }
+    },
+    {
+      "id": "jp-b03-valuable-adj-2-1",
+      "version": 1,
+      "familyId": "valuable-adj-2-f1",
+      "senseIds": [
+        "valuable-adj-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The guide's advice was ___ because it helped us avoid the crowds. (adjective, 8 letters, starts with v: very useful)",
+      "acceptedAnswers": [
+        "valuable"
+      ]
+    },
+    {
+      "id": "jp-b03-valuable-adj-2-2",
+      "version": 1,
+      "familyId": "valuable-adj-2-f2",
+      "senseIds": [
+        "valuable-adj-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Mira found the old journal's advice valuable. What does this mean?",
+      "options": [
+        "She found it very useful.",
+        "She found it hard to read.",
+        "She thought it was too old to trust.",
+        "She planned to sell it."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b03-valuable-adj-2-3",
+      "version": 1,
+      "familyId": "valuable-adj-2-f3",
+      "senseIds": [
+        "valuable-adj-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "On the fast train inland, Mira talked with a retired teacher. The teacher explained which stops had quiet gardens and which were crowded. The advice was valuable, and it saved Mira a day of walking in the wrong places.",
+      "prompt": "Why did Mira find the teacher's advice valuable?",
+      "options": [
+        "It helped her avoid wasting time.",
+        "It was worth a lot of money.",
+        "It made her trip longer.",
+        "It came from an old book."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 62,
+        "end": 218
+      }
+    },
+    {
+      "id": "jp-b03-personally-adv-1",
+      "version": 1,
+      "familyId": "personally-adv-f1",
+      "senseIds": [
+        "personally-adv"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The owner ___ carried our bags upstairs instead of sending a helper. (adverb, 10 letters, starts with p: by that person, not by someone else)",
+      "acceptedAnswers": [
+        "personally"
+      ]
+    },
+    {
+      "id": "jp-b03-personally-adv-2",
+      "version": 1,
+      "familyId": "personally-adv-f2",
+      "senseIds": [
+        "personally-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The captain thanked each passenger personally. How did the captain thank them?",
+      "options": [
+        "Face to face, one by one",
+        "By a loud announcement to everyone",
+        "By a letter sent weeks later",
+        "Through a crew member"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b03-personally-adv-3",
+      "version": 1,
+      "familyId": "personally-adv-f3",
+      "senseIds": [
+        "personally-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "At the end of the voyage, the ferry captain stood at the gangway. The captain thanked every passenger personally and shook each hand. Mira was the last to leave, carrying the old journal.",
+      "prompt": "How did the captain thank the passengers?",
+      "options": [
+        "In person, one passenger at a time",
+        "With a speech over the speakers",
+        "By giving every passenger a gift",
+        "By asking a crew member to do it"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 66,
+        "end": 133
+      }
+    },
+    {
+      "id": "jp-b03-personally-adv-2-1",
+      "version": 1,
+      "familyId": "personally-adv-2-f1",
+      "senseIds": [
+        "personally-adv-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Many visitors like the busy market, but ___ I prefer the quiet garden. (adverb, 10 letters, starts with p: speaking for myself, giving my own view)",
+      "acceptedAnswers": [
+        "personally"
+      ]
+    },
+    {
+      "id": "jp-b03-personally-adv-2-2",
+      "version": 1,
+      "familyId": "personally-adv-2-f2",
+      "senseIds": [
+        "personally-adv-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Personally, Mira liked the quiet garden best. What does \"Personally\" show?",
+      "options": [
+        "It shows that this is Mira's own opinion.",
+        "It shows that Mira went to the garden alone.",
+        "It shows that most visitors agreed with Mira.",
+        "It shows that the garden belongs to Mira."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b03-personally-adv-2-3",
+      "version": 1,
+      "familyId": "personally-adv-2-f3",
+      "senseIds": [
+        "personally-adv-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "At the hot spring inn, three travellers talked about the day. Two of them liked the busy market best. Personally, Mira preferred the quiet temple garden, because it was calm and green.",
+      "prompt": "What does \"Personally\" tell us about the last sentence?",
+      "options": [
+        "It gives Mira's own opinion, which differs from the other two.",
+        "It says Mira visited the garden in person.",
+        "It says the garden is private.",
+        "It says the other travellers agreed with Mira."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 62,
+        "end": 184
+      }
+    },
+    {
+      "id": "jp-b03-breast-n-1",
+      "version": 1,
+      "familyId": "breast-n-f1",
+      "senseIds": [
+        "breast-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "A small bird with a bright orange ___ hopped across the snow. (noun, 6 letters, starts with b: the front part of a bird's body, below the neck)",
+      "acceptedAnswers": [
+        "breast"
+      ]
+    },
+    {
+      "id": "jp-b03-breast-n-2",
+      "version": 1,
+      "familyId": "breast-n-f2",
+      "senseIds": [
+        "breast-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The bird had a white breast. Which part of the bird was white?",
+      "options": [
+        "The front of its body, below the neck",
+        "Its wings",
+        "Its tail",
+        "Its beak"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b03-breast-n-3",
+      "version": 1,
+      "familyId": "breast-n-f3",
+      "senseIds": [
+        "breast-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "In the temple garden, Mira watched a small bird drink from a stone basin. Its wings were grey, but its breast was bright red. When it flew into the cedar tree, the red patch was the last thing visible.",
+      "prompt": "Which part of the bird was red?",
+      "options": [
+        "The front of its body",
+        "Its wings",
+        "Its feet",
+        "Its tail"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 74,
+        "end": 125
+      }
+    },
+    {
+      "id": "jp-b03-cope-v-1",
+      "version": 1,
+      "familyId": "cope-v-f1",
+      "senseIds": [
+        "cope-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Many mountain farmers learn to ___ with long, cold winters. (verb, 4 letters, starts with c: to deal successfully with a difficult situation)",
+      "acceptedAnswers": [
+        "cope"
+      ]
+    },
+    {
+      "id": "jp-b03-cope-v-2",
+      "version": 1,
+      "familyId": "cope-v-f2",
+      "senseIds": [
+        "cope-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The villagers coped well with the snow. What does this mean?",
+      "options": [
+        "They managed the difficulty successfully.",
+        "They left the village because of the snow.",
+        "They were surprised by the snow.",
+        "They ignored the snow completely."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b03-cope-v-3",
+      "version": 1,
+      "familyId": "cope-v-f3",
+      "senseIds": [
+        "cope-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Snow closed the mountain road for two days. The villagers shared firewood and rice, and the older residents ran a kitchen for the whole street. Mira saw how well they could cope when the road stayed closed.",
+      "prompt": "What does the passage say about the villagers?",
+      "options": [
+        "They managed the hard situation by working together.",
+        "They left the village until the road opened.",
+        "They stopped speaking to each other.",
+        "They asked Mira to leave the village."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 44,
+        "end": 206
+      }
+    },
+    {
+      "id": "jp-b03-approximately-adv-1",
+      "version": 1,
+      "familyId": "approximately-adv-f1",
+      "senseIds": [
+        "approximately-adv"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The walk to the hot spring takes ___ forty minutes. (adverb, 13 letters, starts with a: not exactly, but close to that number)",
+      "acceptedAnswers": [
+        "approximately"
+      ]
+    },
+    {
+      "id": "jp-b03-approximately-adv-2",
+      "version": 1,
+      "familyId": "approximately-adv-f2",
+      "senseIds": [
+        "approximately-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The train takes approximately two hours. How long does the trip take?",
+      "options": [
+        "About two hours, give or take a little",
+        "Exactly two hours",
+        "More than four hours",
+        "Less than one hour"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b03-approximately-adv-3",
+      "version": 1,
+      "familyId": "approximately-adv-f3",
+      "senseIds": [
+        "approximately-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The fast train from the port to the old capital was clean and quiet. The timetable said the trip took approximately two hours, depending on the weather. Mira checked the clock and turned back to the window.",
+      "prompt": "What does the timetable say about the length of the trip?",
+      "options": [
+        "It is exactly two hours.",
+        "It is close to two hours, but not exact.",
+        "It is much less than two hours.",
+        "It changes every hour."
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 69,
+        "end": 152
+      }
+    },
+    {
+      "id": "jp-b03-accommodation-n-1",
+      "version": 1,
+      "familyId": "accommodation-n-f1",
+      "senseIds": [
+        "accommodation-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "We need ___ for three nights near the station. (noun, 13 letters, starts with a: a place to stay, such as a room at an inn)",
+      "acceptedAnswers": [
+        "accommodation"
+      ]
+    },
+    {
+      "id": "jp-b03-accommodation-n-2",
+      "version": 1,
+      "familyId": "accommodation-n-f2",
+      "senseIds": [
+        "accommodation-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which of these is accommodation?",
+      "options": [
+        "A room at an inn for the night",
+        "A ticket for the fast train",
+        "A map of the old capital",
+        "A bowl of noodles"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b03-accommodation-n-3",
+      "version": 1,
+      "familyId": "accommodation-n-f3",
+      "senseIds": [
+        "accommodation-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "When the snow began, Mira hurried through the village looking for accommodation. Most of the inns were already full of travellers. At the end of the lane, a small guesthouse still had one room and a warm bath.",
+      "prompt": "What was Mira looking for?",
+      "options": [
+        "A place to stay for the night",
+        "A bus to the coast",
+        "A shop selling warm coats",
+        "A guide for the next walk"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 80
+      }
+    },
+    {
+      "id": "jp-b03-highlight-n-1",
+      "version": 1,
+      "familyId": "highlight-n-f1",
+      "senseIds": [
+        "highlight-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The ___ of the trip was the sunrise over the rice terraces. (one word, noun, 9 letters, starts with h: the best or most memorable part)",
+      "acceptedAnswers": [
+        "highlight"
+      ]
+    },
+    {
+      "id": "jp-b03-highlight-n-2",
+      "version": 1,
+      "familyId": "highlight-n-f2",
+      "senseIds": [
+        "highlight-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The hot spring was the highlight of the trip. What does this mean?",
+      "options": [
+        "It was the best part of the trip.",
+        "It was the first stop of the trip.",
+        "It was the cheapest part of the trip.",
+        "It was the shortest part of the trip."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b03-highlight-n-3",
+      "version": 1,
+      "familyId": "highlight-n-f3",
+      "senseIds": [
+        "highlight-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Mira kept a list of everything seen on the trip. There were many fine moments, from the fast trains to the quiet gardens. But the highlight was the night in the mountain village, when snow fell over the hot springs.",
+      "prompt": "Which part of the trip was the best?",
+      "options": [
+        "The night in the mountain village",
+        "The ride on the fast trains",
+        "The walks in the quiet gardens",
+        "The writing of the list"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 122,
+        "end": 215
+      }
+    },
+    {
+      "id": "jp-b03-highlight-v-2-1",
+      "version": 1,
+      "familyId": "highlight-v-2-f1",
+      "senseIds": [
+        "highlight-v-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The guide used a yellow pen to ___ the station on the map. (verb, 9 letters, starts with h: to mark something so it is easy to see)",
+      "acceptedAnswers": [
+        "highlight"
+      ]
+    },
+    {
+      "id": "jp-b03-highlight-v-2-2",
+      "version": 1,
+      "familyId": "highlight-v-2-f2",
+      "senseIds": [
+        "highlight-v-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The guide highlighted the temple on the map. What did the guide do?",
+      "options": [
+        "Marked it so it was easy to see",
+        "Rubbed it out of the map",
+        "Added a new road to it",
+        "Copied it onto a second map"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b03-highlight-v-2-3",
+      "version": 1,
+      "familyId": "highlight-v-2-f3",
+      "senseIds": [
+        "highlight-v-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Mira joined a short walk through the old capital with a local guide. At the first temple, the guide used a red pen to highlight three gardens on Mira's map. Mira visited each one before evening.",
+      "prompt": "What did the guide do to the three gardens on the map?",
+      "options": [
+        "Marked them so they were easy to see.",
+        "Drew a path between them.",
+        "Crossed them out.",
+        "Wrote their names in a book."
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 69,
+        "end": 156
+      }
+    },
+    {
+      "id": "jp-b03-reporter-n-1",
+      "version": 1,
+      "familyId": "reporter-n-f1",
+      "senseIds": [
+        "reporter-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "A ___ from the local newspaper asked the fishermen about the storm. (noun, 8 letters, starts with r: a person who gathers and writes news)",
+      "acceptedAnswers": [
+        "reporter"
+      ]
+    },
+    {
+      "id": "jp-b03-reporter-n-2",
+      "version": 1,
+      "familyId": "reporter-n-f2",
+      "senseIds": [
+        "reporter-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "A reporter came to the harbour. Why did this person come?",
+      "options": [
+        "To gather news for a paper or programme",
+        "To repair the boats",
+        "To sell fish at the market",
+        "To check passenger tickets"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b03-reporter-n-3",
+      "version": 1,
+      "familyId": "reporter-n-f3",
+      "senseIds": [
+        "reporter-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "A reporter waited on the pier when the fishing boats came in. The reporter wanted to hear how the crews had survived the storm, and wrote down every answer in a notebook. The crews were tired but happy to talk.",
+      "prompt": "What was the reporter doing?",
+      "options": [
+        "Collecting information for a news story",
+        "Helping to unload the fish",
+        "Counting the boats for the harbour office",
+        "Waiting for a ferry to the island"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 62,
+        "end": 170
+      }
+    },
+    {
+      "id": "jp-b03-climate-n-1",
+      "version": 1,
+      "familyId": "climate-n-f1",
+      "senseIds": [
+        "climate-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The ___ in the north is cold, with snow for months. (noun, 7 letters, starts with c: the usual weather of a place over many years)",
+      "acceptedAnswers": [
+        "climate"
+      ]
+    },
+    {
+      "id": "jp-b03-climate-n-2",
+      "version": 1,
+      "familyId": "climate-n-f2",
+      "senseIds": [
+        "climate-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The climate of the mountain village is cold and snowy. What does climate describe?",
+      "options": [
+        "The usual weather of the place over many years",
+        "The weather on one afternoon",
+        "The height of the mountains",
+        "The people who live there"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "jp-b03-climate-n-3",
+      "version": 1,
+      "familyId": "climate-n-f3",
+      "senseIds": [
+        "climate-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The old journal described a mild climate on the southern coast, where oranges grew in winter. In the mountain village, however, the winter weather was far harsher. Mira packed a thick coat before taking the slow train inland.",
+      "prompt": "What does the journal say about the southern coast?",
+      "options": [
+        "It has snow every winter.",
+        "It is colder than the mountains.",
+        "Its usual weather is mild.",
+        "It is too hot for any fruit."
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 0,
+        "end": 93
+      }
+    },
+    {
+      "id": "jp-b03-soul-n-4",
+      "version": 1,
+      "familyId": "soul-n-f4",
+      "senseIds": [
+        "soul-n",
+        "capable-adj",
+        "defeat-v",
+        "presidential-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "the spiritual part of a person",
+          "senseId": "soul-n"
+        },
+        {
+          "english": "having the skill to do something",
+          "senseId": "capable-adj"
+        },
+        {
+          "english": "to beat an opponent",
+          "senseId": "defeat-v"
+        },
+        {
+          "english": "connected with a country's president",
+          "senseId": "presidential-adj"
+        }
+      ]
+    },
+    {
+      "id": "jp-b03-perfectly-adv-4",
+      "version": 1,
+      "familyId": "perfectly-adv-f4",
+      "senseIds": [
+        "perfectly-adv",
+        "enhance-v",
+        "proud-adj",
+        "emergency-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "with no flaws at all",
+          "senseId": "perfectly-adv"
+        },
+        {
+          "english": "to make something better",
+          "senseId": "enhance-v"
+        },
+        {
+          "english": "pleased about what you or others have done",
+          "senseId": "proud-adj"
+        },
+        {
+          "english": "a sudden danger that needs quick action",
+          "senseId": "emergency-n"
+        }
+      ]
+    },
+    {
+      "id": "jp-b03-educational-adj-4",
+      "version": 1,
+      "familyId": "educational-adj-f4",
+      "senseIds": [
+        "educational-adj",
+        "distinguish-v",
+        "substantial-adj",
+        "nearby-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "helping people learn",
+          "senseId": "educational-adj"
+        },
+        {
+          "english": "to see the difference between two things",
+          "senseId": "distinguish-v"
+        },
+        {
+          "english": "large in amount",
+          "senseId": "substantial-adj"
+        },
+        {
+          "english": "a short distance away",
+          "senseId": "nearby-adv"
+        }
+      ]
+    },
+    {
+      "id": "jp-b03-manufacturer-n-4",
+      "version": 1,
+      "familyId": "manufacturer-n-f4",
+      "senseIds": [
+        "manufacturer-n",
+        "slide-v",
+        "valuable-adj",
+        "personally-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "a company that makes goods",
+          "senseId": "manufacturer-n"
+        },
+        {
+          "english": "to move smoothly over a surface",
+          "senseId": "slide-v"
+        },
+        {
+          "english": "worth a lot of money",
+          "senseId": "valuable-adj"
+        },
+        {
+          "english": "done in person, by oneself",
+          "senseId": "personally-adv"
+        }
+      ]
+    },
+    {
+      "id": "jp-b03-breast-n-4",
+      "version": 1,
+      "familyId": "breast-n-f4",
+      "senseIds": [
+        "breast-n",
+        "cope-v",
+        "approximately-adv",
+        "accommodation-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "the upper front part of the body",
+          "senseId": "breast-n"
+        },
+        {
+          "english": "to deal with a hard situation",
+          "senseId": "cope-v"
+        },
+        {
+          "english": "about, but not exactly",
+          "senseId": "approximately-adv"
+        },
+        {
+          "english": "a place to stay",
+          "senseId": "accommodation-n"
+        }
+      ]
+    },
+    {
+      "id": "jp-b03-highlight-n-4",
+      "version": 1,
+      "familyId": "highlight-n-f4",
+      "senseIds": [
+        "highlight-n",
+        "reporter-n",
+        "climate-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "the best part of an event",
+          "senseId": "highlight-n"
+        },
+        {
+          "english": "someone who gathers news",
+          "senseId": "reporter-n"
+        },
+        {
+          "english": "the usual weather of a place",
+          "senseId": "climate-n"
+        }
+      ]
+    }
+  ],
+  "excluded_by_review": []
+}
