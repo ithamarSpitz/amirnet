@@ -1,0 +1,2356 @@
+{
+  "batchId": "jp-b05",
+  "countryId": "japan",
+  "version": 1,
+  "review_status": "pending_cross_provider",
+  "source": {
+    "list": "NGSL 1.2",
+    "ranks": [
+      1929,
+      1950
+    ]
+  },
+  "coverage": [
+    {
+      "rank": 1929,
+      "lemma": "creation",
+      "status": "included",
+      "senseIds": [
+        "creation-n"
+      ]
+    },
+    {
+      "rank": 1930,
+      "lemma": "occupy",
+      "status": "included",
+      "senseIds": [
+        "occupy-v"
+      ]
+    },
+    {
+      "rank": 1931,
+      "lemma": "outline",
+      "status": "included",
+      "senseIds": [
+        "outline-n",
+        "outline-n-2"
+      ]
+    },
+    {
+      "rank": 1932,
+      "lemma": "sufficient",
+      "status": "included",
+      "senseIds": [
+        "sufficient-adj"
+      ]
+    },
+    {
+      "rank": 1933,
+      "lemma": "update",
+      "status": "included",
+      "senseIds": [
+        "update-v"
+      ]
+    },
+    {
+      "rank": 1934,
+      "lemma": "luck",
+      "status": "included",
+      "senseIds": [
+        "luck-n"
+      ]
+    },
+    {
+      "rank": 1935,
+      "lemma": "preserve",
+      "status": "included",
+      "senseIds": [
+        "preserve-v"
+      ]
+    },
+    {
+      "rank": 1936,
+      "lemma": "split",
+      "status": "included",
+      "senseIds": [
+        "split-v"
+      ]
+    },
+    {
+      "rank": 1937,
+      "lemma": "swing",
+      "status": "included",
+      "senseIds": [
+        "swing-v"
+      ]
+    },
+    {
+      "rank": 1938,
+      "lemma": "illness",
+      "status": "included",
+      "senseIds": [
+        "illness-n"
+      ]
+    },
+    {
+      "rank": 1939,
+      "lemma": "journalist",
+      "status": "included",
+      "senseIds": [
+        "journalist-n"
+      ]
+    },
+    {
+      "rank": 1940,
+      "lemma": "sudden",
+      "status": "included",
+      "senseIds": [
+        "sudden-adj"
+      ]
+    },
+    {
+      "rank": 1941,
+      "lemma": "advertisement",
+      "status": "included",
+      "senseIds": [
+        "advertisement-n"
+      ]
+    },
+    {
+      "rank": 1942,
+      "lemma": "consistent",
+      "status": "included",
+      "senseIds": [
+        "consistent-adj"
+      ]
+    },
+    {
+      "rank": 1943,
+      "lemma": "originally",
+      "status": "included",
+      "senseIds": [
+        "originally-adv"
+      ]
+    },
+    {
+      "rank": 1944,
+      "lemma": "aside",
+      "status": "included",
+      "senseIds": [
+        "aside-adv"
+      ]
+    },
+    {
+      "rank": 1945,
+      "lemma": "comfort",
+      "status": "included",
+      "senseIds": [
+        "comfort-n"
+      ]
+    },
+    {
+      "rank": 1946,
+      "lemma": "secondly",
+      "status": "included",
+      "senseIds": [
+        "secondly-adv"
+      ]
+    },
+    {
+      "rank": 1947,
+      "lemma": "severe",
+      "status": "included",
+      "senseIds": [
+        "severe-adj"
+      ]
+    },
+    {
+      "rank": 1948,
+      "lemma": "gene",
+      "status": "included",
+      "senseIds": [
+        "gene-n"
+      ]
+    },
+    {
+      "rank": 1949,
+      "lemma": "prospect",
+      "status": "included",
+      "senseIds": [
+        "prospect-n"
+      ]
+    },
+    {
+      "rank": 1950,
+      "lemma": "snow",
+      "status": "included",
+      "senseIds": [
+        "snow-n"
+      ]
+    }
+  ],
+  "senses": [
+    {
+      "id": "creation-n",
+      "lemma": "creation",
+      "pos": "noun",
+      "example": "In the old port, the traveller admired a lantern that was the creation of a local artist."
+    },
+    {
+      "id": "occupy-v",
+      "lemma": "occupy",
+      "pos": "verb",
+      "example": "Crowds of travellers occupy every bench in the waiting hall of the busy port."
+    },
+    {
+      "id": "outline-n",
+      "lemma": "outline",
+      "pos": "noun",
+      "example": "The guide gave the group a short outline of the day before the fast train left."
+    },
+    {
+      "id": "outline-n-2",
+      "lemma": "outline",
+      "pos": "noun",
+      "example": "In the mist, the traveller saw only the dark outline of the mountain."
+    },
+    {
+      "id": "sufficient-adj",
+      "lemma": "sufficient",
+      "pos": "adjective",
+      "example": "The traveller carried sufficient food for the long train ride inland."
+    },
+    {
+      "id": "update-v",
+      "lemma": "update",
+      "pos": "verb",
+      "example": "At night, the traveller would update the journal with new notes about the old capital."
+    },
+    {
+      "id": "luck-n",
+      "lemma": "luck",
+      "pos": "noun",
+      "example": "By luck, a small tea house stood beside the garden gate when the rain began."
+    },
+    {
+      "id": "preserve-v",
+      "lemma": "preserve",
+      "pos": "verb",
+      "example": "The old capital pays workers to preserve its wooden temples."
+    },
+    {
+      "id": "split-v",
+      "lemma": "split",
+      "pos": "verb",
+      "example": "Near the hot springs, the path split in two, and one way led to the rice terraces."
+    },
+    {
+      "id": "swing-v",
+      "lemma": "swing",
+      "pos": "verb",
+      "example": "The paper lantern began to swing in the sea wind outside the harbour inn."
+    },
+    {
+      "id": "illness-n",
+      "lemma": "illness",
+      "pos": "noun",
+      "example": "A long illness kept the old ferry captain in bed for a week."
+    },
+    {
+      "id": "journalist-n",
+      "lemma": "journalist",
+      "pos": "noun",
+      "example": "A journalist at the fishing harbour asked the traveller about the old journal."
+    },
+    {
+      "id": "sudden-adj",
+      "lemma": "sudden",
+      "pos": "adjective",
+      "example": "A sudden wind pulled the old map from the traveller's hand."
+    },
+    {
+      "id": "advertisement-n",
+      "lemma": "advertisement",
+      "pos": "noun",
+      "example": "On the station wall hung an advertisement for a hot spring inn."
+    },
+    {
+      "id": "consistent-adj",
+      "lemma": "consistent",
+      "pos": "adjective",
+      "example": "The ferry service was consistent: it left at eight every morning."
+    },
+    {
+      "id": "originally-adv",
+      "lemma": "originally",
+      "pos": "adverb",
+      "example": "The temple was originally a small wooden hall, but it grew over the years."
+    },
+    {
+      "id": "aside-adv",
+      "lemma": "aside",
+      "pos": "adverb",
+      "example": "The traveller stepped aside to let a farmer's cart pass on the narrow path."
+    },
+    {
+      "id": "comfort-n",
+      "lemma": "comfort",
+      "pos": "noun",
+      "example": "The warm bath and soft bed at the inn brought the traveller great comfort."
+    },
+    {
+      "id": "secondly-adv",
+      "lemma": "secondly",
+      "pos": "adverb",
+      "example": "Secondly, the harbour's old lighthouse gives the best view of the bay."
+    },
+    {
+      "id": "severe-adj",
+      "lemma": "severe",
+      "pos": "adjective",
+      "example": "The winter in the mountain village was severe, and snow closed the road."
+    },
+    {
+      "id": "gene-n",
+      "lemma": "gene",
+      "pos": "noun",
+      "example": "A museum near the station explained a gene that helps rice grow in cold water."
+    },
+    {
+      "id": "prospect-n",
+      "lemma": "prospect",
+      "pos": "noun",
+      "example": "The prospect of seeing snow for the first time kept the traveller awake."
+    },
+    {
+      "id": "snow-n",
+      "lemma": "snow",
+      "pos": "noun",
+      "example": "Thick snow covered the roofs of the mountain village by afternoon."
+    }
+  ],
+  "rules": [],
+  "exercises": [
+    {
+      "id": "jp-b05-creation-n-1",
+      "version": 1,
+      "familyId": "creation-n-f1",
+      "senseIds": [
+        "creation-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Visitors admired the artist's newest ___, a paper lantern shaped like a crane. (noun, starts with c: something new that a person has made)",
+      "acceptedAnswers": [
+        "creation",
+        "creations"
+      ]
+    },
+    {
+      "id": "jp-b05-creation-n-2",
+      "version": 1,
+      "familyId": "creation-n-f2",
+      "senseIds": [
+        "creation-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "In the old port, the traveller visited a small workshop. The paper cranes on the shelf were the creation of a local student, who had folded each one by hand. The traveller bought one as a gift.",
+      "prompt": "Where did the paper cranes come from?",
+      "options": [
+        "A local student made them by hand",
+        "The traveller folded them on the ferry",
+        "A factory produced them in large numbers",
+        "They were an old gift from the journal's writer"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 57,
+        "end": 157
+      }
+    },
+    {
+      "id": "jp-b05-creation-n-3",
+      "version": 1,
+      "familyId": "creation-n-f3",
+      "senseIds": [
+        "creation-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "In a workshop in the old capital, the potter shaped a new tea bowl by hand from fresh clay. It is the potter's finest ___ so far.",
+      "options": [
+        "purchase",
+        "creation",
+        "repair",
+        "discovery"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b05-occupy-v-1",
+      "version": 1,
+      "familyId": "occupy-v-f1",
+      "senseIds": [
+        "occupy-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Ten large tables ___ most of the café's floor. (verb, starts with o: take up a space or an area)",
+      "acceptedAnswers": [
+        "occupy",
+        "occupies",
+        "occupied",
+        "occupying"
+      ]
+    },
+    {
+      "id": "jp-b05-occupy-v-2",
+      "version": 1,
+      "familyId": "occupy-v-f2",
+      "senseIds": [
+        "occupy-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The night ferry reached the busy port at dawn. Crowds of travellers occupied every bench in the waiting hall, so the traveller stood by the window. Outside, cranes were already lifting boxes from the ships.",
+      "prompt": "What does the passage say about the benches in the waiting hall?",
+      "options": [
+        "Workers had taken all of them away",
+        "Nobody wanted to use them",
+        "Crowds of travellers were using all of them",
+        "They were all too wet to use"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 47,
+        "end": 147
+      }
+    },
+    {
+      "id": "jp-b05-occupy-v-3",
+      "version": 1,
+      "familyId": "occupy-v-f3",
+      "senseIds": [
+        "occupy-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The market stalls ___ the entire square, leaving no room for the bus to turn.",
+      "options": [
+        "decorate",
+        "brighten",
+        "serve",
+        "occupy"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b05-outline-n-1",
+      "version": 1,
+      "familyId": "outline-n-f1",
+      "senseIds": [
+        "outline-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Before the trip, the traveller wrote a short ___ of the route: ferry, train, temple, village. (noun, 7 letters, starts with o: a brief description of the main points)",
+      "acceptedAnswers": [
+        "outline",
+        "outlines"
+      ]
+    },
+    {
+      "id": "jp-b05-outline-n-2",
+      "version": 1,
+      "familyId": "outline-n-f2",
+      "senseIds": [
+        "outline-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Before the train left, the guide gave the group a short outline of the day. First came the temple, then lunch, and last the garden. The traveller wrote the three stops in the journal.",
+      "prompt": "What did the guide's outline give the group?",
+      "options": [
+        "The main stops of the day",
+        "A map of the whole city",
+        "The names of the other guests",
+        "A list of things to buy"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 131
+      }
+    },
+    {
+      "id": "jp-b05-outline-n-3",
+      "version": 1,
+      "familyId": "outline-n-f3",
+      "senseIds": [
+        "outline-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The teacher gave the class a short ___ of the story before they read it, mentioning only the main events.",
+      "options": [
+        "ending",
+        "outline",
+        "title",
+        "translation"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b05-outline-n-2-1",
+      "version": 1,
+      "familyId": "outline-n-2-f1",
+      "senseIds": [
+        "outline-n-2"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "In the mist, only the dark ___ of the mountain could be seen. (noun, 7 letters, starts with o: the line showing the outer shape of something)",
+      "acceptedAnswers": [
+        "outline",
+        "outlines"
+      ]
+    },
+    {
+      "id": "jp-b05-outline-n-2-2",
+      "version": 1,
+      "familyId": "outline-n-2-f2",
+      "senseIds": [
+        "outline-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "A thick mist covered the harbour. The traveller could not see the boats clearly, only the dark outline of each hull against the pale water. A horn sounded twice.",
+      "prompt": "What could the traveller see of the boats?",
+      "options": [
+        "Every detail of the paint",
+        "The names on the sides",
+        "Only the shape of each hull",
+        "Only their bright lights"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 34,
+        "end": 139
+      }
+    },
+    {
+      "id": "jp-b05-outline-n-2-3",
+      "version": 1,
+      "familyId": "outline-n-2-f3",
+      "senseIds": [
+        "outline-n-2"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "At sunset, the traveller could not see the doors or windows of the temple, only its black ___ against the orange sky.",
+      "options": [
+        "reflection",
+        "interior",
+        "decoration",
+        "outline"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b05-sufficient-adj-1",
+      "version": 1,
+      "familyId": "sufficient-adj-f1",
+      "senseIds": [
+        "sufficient-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "We carried ___ food for two days of walking. (adjective, 10 letters, starts with s: as much as is needed)",
+      "acceptedAnswers": [
+        "sufficient"
+      ]
+    },
+    {
+      "id": "jp-b05-sufficient-adj-2",
+      "version": 1,
+      "familyId": "sufficient-adj-f2",
+      "senseIds": [
+        "sufficient-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The kiosk at the station sold hot tea. The traveller had only three coins, which were not sufficient for the large cup, so the small cup had to do. It was still warm and sweet.",
+      "prompt": "Why did the traveller buy the small cup?",
+      "options": [
+        "The coins were not enough for the large one",
+        "The large cup was sold out",
+        "The traveller did not like sweet tea",
+        "The kiosk had already closed"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 39,
+        "end": 147
+      }
+    },
+    {
+      "id": "jp-b05-sufficient-adj-3",
+      "version": 1,
+      "familyId": "sufficient-adj-f3",
+      "senseIds": [
+        "sufficient-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Two small rice balls were not ___ for a whole day of walking, so the traveller bought three more.",
+      "options": [
+        "efficient",
+        "sufficient",
+        "significant",
+        "convenient"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b05-update-v-1",
+      "version": 1,
+      "familyId": "update-v-f1",
+      "senseIds": [
+        "update-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The traveller will ___ the travel notes every night. (verb, starts with u: add the newest information to)",
+      "acceptedAnswers": [
+        "update",
+        "updates",
+        "updated",
+        "updating"
+      ]
+    },
+    {
+      "id": "jp-b05-update-v-2",
+      "version": 1,
+      "familyId": "update-v-f2",
+      "senseIds": [
+        "update-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "A new timetable was pinned to the station wall. The clerk had to update the old notice, because the afternoon train now left at four instead of three. The traveller changed the plans for the day.",
+      "prompt": "Why did the clerk update the notice?",
+      "options": [
+        "The train had been cancelled",
+        "The station was closing",
+        "The train time had changed",
+        "The ticket price had gone up"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 48,
+        "end": 150
+      }
+    },
+    {
+      "id": "jp-b05-update-v-3",
+      "version": 1,
+      "familyId": "update-v-f3",
+      "senseIds": [
+        "update-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The museum will ___ its map of the old capital to show the new bus lines.",
+      "options": [
+        "copy",
+        "frame",
+        "hang",
+        "update"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b05-luck-n-1",
+      "version": 1,
+      "familyId": "luck-n-f1",
+      "senseIds": [
+        "luck-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "It was pure ___ that the last train waited at the platform. (noun, 4 letters, starts with l: chance that brings something good)",
+      "acceptedAnswers": [
+        "luck"
+      ]
+    },
+    {
+      "id": "jp-b05-luck-n-2",
+      "version": 1,
+      "familyId": "luck-n-f2",
+      "senseIds": [
+        "luck-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The traveller reached the quiet garden just as it began to rain. By luck, a small tea house stood beside the gate, and its owner waved the traveller inside. They drank tea until the sky cleared.",
+      "prompt": "How did the traveller find shelter from the rain?",
+      "options": [
+        "A tea house happened to be beside the gate",
+        "The journal marked a tea house on the map",
+        "A guide led the traveller there",
+        "A room had been booked earlier"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 156
+      }
+    },
+    {
+      "id": "jp-b05-luck-n-3",
+      "version": 1,
+      "familyId": "luck-n-f3",
+      "senseIds": [
+        "luck-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Nobody had booked, so it was pure ___ that a table was free.",
+      "options": [
+        "habit",
+        "luck",
+        "skill",
+        "effort"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b05-preserve-v-1",
+      "version": 1,
+      "familyId": "preserve-v-f1",
+      "senseIds": [
+        "preserve-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The village works hard to ___ its old wooden houses. (verb, 8 letters, starts with p: keep in good condition and protect from harm)",
+      "acceptedAnswers": [
+        "preserve",
+        "preserves",
+        "preserved",
+        "preserving"
+      ]
+    },
+    {
+      "id": "jp-b05-preserve-v-2",
+      "version": 1,
+      "familyId": "preserve-v-f2",
+      "senseIds": [
+        "preserve-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "In the old capital, many wooden shops stand along a narrow street. The city pays workers to preserve them, repairing the roofs and painting the walls every year. Because of this care, the street looks much as it did long ago.",
+      "prompt": "Why does the city pay workers to look after the old shops?",
+      "options": [
+        "To turn the shops into modern buildings",
+        "To sell the shops to visitors",
+        "To keep the shops in good condition",
+        "To pull the shops down and widen the street"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 0,
+        "end": 161
+      }
+    },
+    {
+      "id": "jp-b05-preserve-v-3",
+      "version": 1,
+      "familyId": "preserve-v-f3",
+      "senseIds": [
+        "preserve-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The villagers use special paper to ___ the old maps, so that damp air does not spoil them.",
+      "options": [
+        "fold",
+        "display",
+        "mark",
+        "preserve"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b05-split-v-1",
+      "version": 1,
+      "familyId": "split-v-f1",
+      "senseIds": [
+        "split-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The path will ___ into two near the temple gate. (verb, 5 letters, starts with s: divide into two or more parts)",
+      "acceptedAnswers": [
+        "split",
+        "splits",
+        "splitting"
+      ]
+    },
+    {
+      "id": "jp-b05-split-v-2",
+      "version": 1,
+      "familyId": "split-v-f2",
+      "senseIds": [
+        "split-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "At the crossing near the hot springs, the path split in two. One way climbed to the rice terraces, and the other went down to the river. The traveller chose the terraces because the journal praised the view.",
+      "prompt": "What happened to the path at the crossing?",
+      "options": [
+        "It divided into two ways",
+        "It joined a wider road",
+        "It disappeared under snow",
+        "It crossed a bridge"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 60
+      }
+    },
+    {
+      "id": "jp-b05-split-v-3",
+      "version": 1,
+      "familyId": "split-v-f3",
+      "senseIds": [
+        "split-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "After dinner at the harbour inn, the two travellers decided to ___ the bill, so each of them paid exactly half.",
+      "options": [
+        "check",
+        "split",
+        "sign",
+        "print"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b05-swing-v-1",
+      "version": 1,
+      "familyId": "swing-v-f1",
+      "senseIds": [
+        "swing-v"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The lantern began to ___ in the wind. (verb, 5 letters, starts with s: move back and forth while hanging from one point)",
+      "acceptedAnswers": [
+        "swing",
+        "swings",
+        "swung",
+        "swinging"
+      ]
+    },
+    {
+      "id": "jp-b05-swing-v-2",
+      "version": 1,
+      "familyId": "swing-v-f2",
+      "senseIds": [
+        "swing-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "A paper lantern hung at the door of the harbour inn. When the wind came in from the sea, it began to swing from side to side, and its light moved across the wet stones. The traveller watched it for a while.",
+      "prompt": "How did the lantern move in the wind?",
+      "options": [
+        "It fell onto the stones",
+        "It went out",
+        "It moved from side to side",
+        "It flew away"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 0,
+        "end": 168
+      }
+    },
+    {
+      "id": "jp-b05-swing-v-3",
+      "version": 1,
+      "familyId": "swing-v-f3",
+      "senseIds": [
+        "swing-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Children sat on a rope seat hanging from a tree and began to ___ back and forth over the quiet river, laughing as they went.",
+      "options": [
+        "slide",
+        "roll",
+        "bounce",
+        "swing"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b05-illness-n-1",
+      "version": 1,
+      "familyId": "illness-n-f1",
+      "senseIds": [
+        "illness-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The old fisherman stayed in bed for a week with a serious ___. (noun, 7 letters, starts with i: the state of being sick)",
+      "acceptedAnswers": [
+        "illness",
+        "illnesses"
+      ]
+    },
+    {
+      "id": "jp-b05-illness-n-2",
+      "version": 1,
+      "familyId": "illness-n-f2",
+      "senseIds": [
+        "illness-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The old ferry captain did not sail that week. An illness kept the captain in bed, so the young crew waited in the harbour. The traveller took a train inland instead.",
+      "prompt": "Why did the crew wait in the harbour?",
+      "options": [
+        "The captain was sick in bed",
+        "A storm had closed the port",
+        "The boat was being painted",
+        "The crew had no food"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 46,
+        "end": 122
+      }
+    },
+    {
+      "id": "jp-b05-illness-n-3",
+      "version": 1,
+      "familyId": "illness-n-f3",
+      "senseIds": [
+        "illness-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The doctor said the traveller's high fever and cough were signs of a mild ___.",
+      "options": [
+        "injury",
+        "illness",
+        "headache",
+        "accident"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b05-journalist-n-1",
+      "version": 1,
+      "familyId": "journalist-n-f1",
+      "senseIds": [
+        "journalist-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "A ___ from the local newspaper asked the old fisherman about his boat. (noun, starts with j: a person whose job is writing news reports)",
+      "acceptedAnswers": [
+        "journalist",
+        "journalists"
+      ]
+    },
+    {
+      "id": "jp-b05-journalist-n-2",
+      "version": 1,
+      "familyId": "journalist-n-f2",
+      "senseIds": [
+        "journalist-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "At the fishing harbour, a journalist stopped the traveller and asked many questions about the old journal. The journalist wrote down every answer in a small notebook. Then the traveller walked on to the fish market.",
+      "prompt": "What is the job of the person who stopped the traveller?",
+      "options": [
+        "Writing news reports",
+        "Catching and selling fish",
+        "Showing visitors around the harbour",
+        "Buying and selling old books"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 106
+      }
+    },
+    {
+      "id": "jp-b05-journalist-n-3",
+      "version": 1,
+      "familyId": "journalist-n-f3",
+      "senseIds": [
+        "journalist-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The ___ asked three fishermen questions and wrote a report for the morning paper.",
+      "options": [
+        "photographer",
+        "printer",
+        "reader",
+        "journalist"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b05-sudden-adj-1",
+      "version": 1,
+      "familyId": "sudden-adj-f1",
+      "senseIds": [
+        "sudden-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "A ___ gust of wind blew the map from the traveller's hand. (adjective, starts with s: happening quickly and without warning)",
+      "acceptedAnswers": [
+        "sudden"
+      ]
+    },
+    {
+      "id": "jp-b05-sudden-adj-2",
+      "version": 1,
+      "familyId": "sudden-adj-f2",
+      "senseIds": [
+        "sudden-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The morning in the mountains was calm and bright. Then a sudden wind pulled the map from the traveller's hand and carried it over a fence. A farmer laughed and brought it back.",
+      "prompt": "What was the wind like?",
+      "options": [
+        "It came quickly, without warning",
+        "It blew gently all morning",
+        "It was too weak to move the map",
+        "It had been expected all day"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 138
+      }
+    },
+    {
+      "id": "jp-b05-sudden-adj-3",
+      "version": 1,
+      "familyId": "sudden-adj-f3",
+      "senseIds": [
+        "sudden-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The sky was clear, so the ___ snow surprised everyone in the village.",
+      "options": [
+        "gradual",
+        "sudden",
+        "expected",
+        "usual"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b05-advertisement-n-1",
+      "version": 1,
+      "familyId": "advertisement-n-f1",
+      "senseIds": [
+        "advertisement-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The tea shop put an ___ in the newspaper to sell its new tea. (noun, 13 letters, starts with a: a notice that tries to make people buy something)",
+      "acceptedAnswers": [
+        "advertisement",
+        "advertisements"
+      ]
+    },
+    {
+      "id": "jp-b05-advertisement-n-2",
+      "version": 1,
+      "familyId": "advertisement-n-f2",
+      "senseIds": [
+        "advertisement-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "On the wall of the station, the traveller saw an advertisement for a hot spring inn. It showed a steaming pool among the trees and offered a cheaper room for winter guests. The traveller wrote the name in the journal.",
+      "prompt": "What was the advertisement trying to do?",
+      "options": [
+        "Warn visitors about the snow",
+        "Tell the time of the next train",
+        "Attract guests to an inn",
+        "Explain the history of the hot spring"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 0,
+        "end": 172
+      }
+    },
+    {
+      "id": "jp-b05-advertisement-n-3",
+      "version": 1,
+      "familyId": "advertisement-n-f3",
+      "senseIds": [
+        "advertisement-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The bakery put a large ___ in the newspaper to tell people about its new rice cakes.",
+      "options": [
+        "apology",
+        "complaint",
+        "receipt",
+        "advertisement"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b05-consistent-adj-1",
+      "version": 1,
+      "familyId": "consistent-adj-f1",
+      "senseIds": [
+        "consistent-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The cook's soup is always ___: it tastes the same every day. (adjective, 10 letters, starts with c: not changing, always the same in quality)",
+      "acceptedAnswers": [
+        "consistent"
+      ]
+    },
+    {
+      "id": "jp-b05-consistent-adj-2",
+      "version": 1,
+      "familyId": "consistent-adj-f2",
+      "senseIds": [
+        "consistent-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The ferry to the port had a strict timetable. For a week, it left at eight and arrived at noon, and it was never late. The traveller trusted such a consistent service and stopped checking the clock.",
+      "prompt": "What was the ferry service like?",
+      "options": [
+        "It followed the same pattern every day",
+        "It changed times every week",
+        "It was often late but cheap",
+        "It was faster than the train"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 198
+      }
+    },
+    {
+      "id": "jp-b05-consistent-adj-3",
+      "version": 1,
+      "familyId": "consistent-adj-f3",
+      "senseIds": [
+        "consistent-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The inn's tea tastes exactly the same every day because the cook is very ___.",
+      "options": [
+        "generous",
+        "consistent",
+        "creative",
+        "famous"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b05-originally-adv-1",
+      "version": 1,
+      "familyId": "originally-adv-f1",
+      "senseIds": [
+        "originally-adv"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The temple was ___ built of wood, but it was rebuilt in stone later. (adverb, starts with o: at the beginning, before any changes)",
+      "acceptedAnswers": [
+        "originally"
+      ]
+    },
+    {
+      "id": "jp-b05-originally-adv-2",
+      "version": 1,
+      "familyId": "originally-adv-f2",
+      "senseIds": [
+        "originally-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The temple in the old capital looks very old. Originally, it was a small wooden hall built by farmers, but monks later added the tall tower. Visitors today can still see a few of the first beams.",
+      "prompt": "What was the temple at the start?",
+      "options": [
+        "A tall tower",
+        "A stone bridge",
+        "A small wooden hall",
+        "A school for monks"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 0,
+        "end": 140
+      }
+    },
+    {
+      "id": "jp-b05-originally-adv-3",
+      "version": 1,
+      "familyId": "originally-adv-f3",
+      "senseIds": [
+        "originally-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The inn was ___ a private house, but the family opened it to guests last year.",
+      "options": [
+        "finally",
+        "hardly",
+        "nearly",
+        "originally"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b05-aside-adv-1",
+      "version": 1,
+      "familyId": "aside-adv-f1",
+      "senseIds": [
+        "aside-adv"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The traveller stepped ___ to let the porter pass. (adverb, 5 letters, starts with a: to one side)",
+      "acceptedAnswers": [
+        "aside"
+      ]
+    },
+    {
+      "id": "jp-b05-aside-adv-2",
+      "version": 1,
+      "familyId": "aside-adv-f2",
+      "senseIds": [
+        "aside-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The path to the hot spring was narrow, and a farmer was pushing a cart up the hill. The traveller stepped aside to let the cart pass. Then the farmer smiled and walked on.",
+      "prompt": "What did the traveller do when the cart came?",
+      "options": [
+        "Moved to one side of the path",
+        "Went back to the village",
+        "Helped push the cart",
+        "Stopped to take a photo"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 84,
+        "end": 133
+      }
+    },
+    {
+      "id": "jp-b05-aside-adv-3",
+      "version": 1,
+      "familyId": "aside-adv-f3",
+      "senseIds": [
+        "aside-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "A heavy cart came down the narrow lane toward the walkers, so they stepped ___ to let it pass.",
+      "options": [
+        "forward",
+        "aside",
+        "nearer",
+        "onward"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b05-comfort-n-1",
+      "version": 1,
+      "familyId": "comfort-n-f1",
+      "senseIds": [
+        "comfort-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The inn offered warm baths and soft beds for the guests' ___. (noun, starts with c: a pleasant feeling of being relaxed and free from pain)",
+      "acceptedAnswers": [
+        "comfort"
+      ]
+    },
+    {
+      "id": "jp-b05-comfort-n-2",
+      "version": 1,
+      "familyId": "comfort-n-f2",
+      "senseIds": [
+        "comfort-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "After a day of walking in the cold, the traveller reached the hot spring inn. The warm bath and the soft futon brought great comfort. The traveller slept until the sun was high.",
+      "prompt": "What did the bath and futon bring?",
+      "options": [
+        "A new map of the village",
+        "A reason to leave early",
+        "A feeling of rest and ease",
+        "A long argument with the innkeeper"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 78,
+        "end": 133
+      }
+    },
+    {
+      "id": "jp-b05-comfort-n-3",
+      "version": 1,
+      "familyId": "comfort-n-f3",
+      "senseIds": [
+        "comfort-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "After a cold day on the mountain, the soft chairs and warm room were a great ___ to the tired travellers.",
+      "options": [
+        "worry",
+        "burden",
+        "danger",
+        "comfort"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b05-secondly-adv-1",
+      "version": 1,
+      "familyId": "secondly-adv-f1",
+      "senseIds": [
+        "secondly-adv"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Firstly, the ticket is cheap; ___, the train is fast. (adverb, 8 letters, starts with s: used to introduce the second point)",
+      "acceptedAnswers": [
+        "secondly"
+      ]
+    },
+    {
+      "id": "jp-b05-secondly-adv-2",
+      "version": 1,
+      "familyId": "secondly-adv-f2",
+      "senseIds": [
+        "secondly-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The journal gave two reasons to visit the fishing harbour. Firstly, the fish market opens before sunrise. Secondly, the old lighthouse offers the best view of the bay. The traveller woke early and went.",
+      "prompt": "What is the second reason in the journal to visit the harbour?",
+      "options": [
+        "The lighthouse offers a fine view",
+        "The market opens early",
+        "The harbour is near the station",
+        "The boats are cheap"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 106,
+        "end": 167
+      }
+    },
+    {
+      "id": "jp-b05-secondly-adv-3",
+      "version": 1,
+      "familyId": "secondly-adv-f3",
+      "senseIds": [
+        "secondly-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Firstly, the room is cheap. ___, it is only five minutes from the station.",
+      "options": [
+        "However",
+        "Secondly",
+        "Instead",
+        "Otherwise"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b05-severe-adj-1",
+      "version": 1,
+      "familyId": "severe-adj-f1",
+      "senseIds": [
+        "severe-adj"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "A ___ storm closed the port for three days. (adjective, 6 letters, starts with s: very bad or harsh)",
+      "acceptedAnswers": [
+        "severe"
+      ]
+    },
+    {
+      "id": "jp-b05-severe-adj-2",
+      "version": 1,
+      "familyId": "severe-adj-f2",
+      "senseIds": [
+        "severe-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "In the mountain village, the winter was severe. Heavy snow closed the road for three days, and the wind was strong enough to break old branches. The villagers stayed by the fire and shared their rice.",
+      "prompt": "What was the winter like?",
+      "options": [
+        "Mild and warm",
+        "Short and dry",
+        "Very harsh and difficult",
+        "Rainy but calm"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 0,
+        "end": 144
+      }
+    },
+    {
+      "id": "jp-b05-severe-adj-3",
+      "version": 1,
+      "familyId": "severe-adj-f3",
+      "senseIds": [
+        "severe-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The ___ storm broke windows, closed the port and sent boats back to harbour.",
+      "options": [
+        "gentle",
+        "weak",
+        "mild",
+        "severe"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b05-gene-n-1",
+      "version": 1,
+      "familyId": "gene-n-f1",
+      "senseIds": [
+        "gene-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Scientists found a ___ that helps rice grow in cold water. (noun, 4 letters, starts with g: a part of a cell that controls a living thing's features)",
+      "acceptedAnswers": [
+        "gene",
+        "genes"
+      ]
+    },
+    {
+      "id": "jp-b05-gene-n-2",
+      "version": 1,
+      "familyId": "gene-n-f2",
+      "senseIds": [
+        "gene-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "At a small science museum near the station, the traveller read about rice. Scientists had found a gene that lets one kind of rice grow in cold water, which helps the farmers in the mountains. The traveller copied the idea into the journal.",
+      "prompt": "What does the gene do?",
+      "options": [
+        "It lets a kind of rice grow in cold water",
+        "It makes rice taste sweeter",
+        "It lets rice grow without any water",
+        "It makes rice grow faster in summer"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 75,
+        "end": 191
+      }
+    },
+    {
+      "id": "jp-b05-gene-n-3",
+      "version": 1,
+      "familyId": "gene-n-f3",
+      "senseIds": [
+        "gene-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The scientist explained that a single ___ in a cell can decide the colour of a flower and pass it on to the next generation of plants.",
+      "options": [
+        "seed",
+        "gene",
+        "petal",
+        "root"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b05-prospect-n-1",
+      "version": 1,
+      "familyId": "prospect-n-f1",
+      "senseIds": [
+        "prospect-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The ___ of seeing snow for the first time excited the traveller. (noun, 8 letters, starts with p: the thought of something that may happen)",
+      "acceptedAnswers": [
+        "prospect",
+        "prospects"
+      ]
+    },
+    {
+      "id": "jp-b05-prospect-n-2",
+      "version": 1,
+      "familyId": "prospect-n-f2",
+      "senseIds": [
+        "prospect-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The ferry left at midnight, and the traveller could not sleep. The prospect of seeing the busy port at dawn made the long night feel short. When the first lights appeared, the traveller was already on deck.",
+      "prompt": "Why did the long night feel short?",
+      "options": [
+        "The ferry was very fast",
+        "The traveller slept deeply",
+        "The traveller looked forward to reaching the port",
+        "The weather was warm"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 63,
+        "end": 139
+      }
+    },
+    {
+      "id": "jp-b05-prospect-n-3",
+      "version": 1,
+      "familyId": "prospect-n-f3",
+      "senseIds": [
+        "prospect-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Still on the cold mountain path, the traveller already smiled at the ___ of a hot bath at the inn that night.",
+      "options": [
+        "memory",
+        "sight",
+        "smell",
+        "prospect"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-b05-snow-n-1",
+      "version": 1,
+      "familyId": "snow-n-f1",
+      "senseIds": [
+        "snow-n"
+      ],
+      "evidenceType": "recall",
+      "skill": "vocabulary",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Heavy ___ covered the roofs of the mountain village. (noun, 4 letters, starts with s: white frozen flakes that fall in winter)",
+      "acceptedAnswers": [
+        "snow"
+      ]
+    },
+    {
+      "id": "jp-b05-snow-n-2",
+      "version": 1,
+      "familyId": "snow-n-f2",
+      "senseIds": [
+        "snow-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "reading",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "By afternoon, thick snow was falling on the mountain village. It covered the roofs of the houses and the steps of the hot spring inn. The traveller took out the old map and wrapped it in a dry cloth.",
+      "prompt": "What covered the roofs and the steps?",
+      "options": [
+        "A layer of snow",
+        "Dry leaves",
+        "Fallen rice",
+        "Morning mist"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 0,
+        "end": 133
+      }
+    },
+    {
+      "id": "jp-b05-snow-n-3",
+      "version": 1,
+      "familyId": "snow-n-f3",
+      "senseIds": [
+        "snow-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "sentence_completion",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Overnight, white flakes fell from the freezing sky, and by morning heavy ___ had covered the tracks, so the trains stopped.",
+      "options": [
+        "rain",
+        "snow",
+        "fog",
+        "dust"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-b05-creation-n-4",
+      "version": 1,
+      "familyId": "creation-n-f4",
+      "senseIds": [
+        "creation-n",
+        "occupy-v",
+        "outline-n",
+        "outline-n-2",
+        "sufficient-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "something new that a person has made",
+          "senseId": "creation-n"
+        },
+        {
+          "english": "to fill or take up a space",
+          "senseId": "occupy-v"
+        },
+        {
+          "english": "a brief description of the main points",
+          "senseId": "outline-n"
+        },
+        {
+          "english": "the line that shows the outer shape of something",
+          "senseId": "outline-n-2"
+        },
+        {
+          "english": "as much as is needed",
+          "senseId": "sufficient-adj"
+        }
+      ]
+    },
+    {
+      "id": "jp-b05-update-v-4",
+      "version": 1,
+      "familyId": "update-v-f4",
+      "senseIds": [
+        "update-v",
+        "luck-n",
+        "preserve-v",
+        "split-v",
+        "swing-v"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "to add the newest information to something",
+          "senseId": "update-v"
+        },
+        {
+          "english": "good things that happen by chance",
+          "senseId": "luck-n"
+        },
+        {
+          "english": "to keep in good condition and protect from harm",
+          "senseId": "preserve-v"
+        },
+        {
+          "english": "to divide into two or more parts",
+          "senseId": "split-v"
+        },
+        {
+          "english": "to move back and forth from a fixed point",
+          "senseId": "swing-v"
+        }
+      ]
+    },
+    {
+      "id": "jp-b05-illness-n-4",
+      "version": 1,
+      "familyId": "illness-n-f4",
+      "senseIds": [
+        "illness-n",
+        "journalist-n",
+        "sudden-adj",
+        "advertisement-n",
+        "consistent-adj"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "the state of being sick",
+          "senseId": "illness-n"
+        },
+        {
+          "english": "a person whose job is writing news reports",
+          "senseId": "journalist-n"
+        },
+        {
+          "english": "happening quickly and without warning",
+          "senseId": "sudden-adj"
+        },
+        {
+          "english": "a notice that tries to make people buy something",
+          "senseId": "advertisement-n"
+        },
+        {
+          "english": "staying the same, not changing",
+          "senseId": "consistent-adj"
+        }
+      ]
+    },
+    {
+      "id": "jp-b05-originally-adv-4",
+      "version": 1,
+      "familyId": "originally-adv-f4",
+      "senseIds": [
+        "originally-adv",
+        "aside-adv",
+        "comfort-n",
+        "secondly-adv"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "at the beginning, before any changes",
+          "senseId": "originally-adv"
+        },
+        {
+          "english": "to one side",
+          "senseId": "aside-adv"
+        },
+        {
+          "english": "a pleasant feeling of rest and ease",
+          "senseId": "comfort-n"
+        },
+        {
+          "english": "used to introduce the second point",
+          "senseId": "secondly-adv"
+        }
+      ]
+    },
+    {
+      "id": "jp-b05-severe-adj-4",
+      "version": 1,
+      "familyId": "severe-adj-f4",
+      "senseIds": [
+        "severe-adj",
+        "gene-n",
+        "prospect-n",
+        "snow-n"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "vocabulary",
+      "template": "suitcase",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "match",
+      "pairs": [
+        {
+          "english": "very harsh or serious",
+          "senseId": "severe-adj"
+        },
+        {
+          "english": "a part of a cell that controls a living thing's features",
+          "senseId": "gene-n"
+        },
+        {
+          "english": "the thought of something that may happen",
+          "senseId": "prospect-n"
+        },
+        {
+          "english": "white frozen flakes that fall in winter",
+          "senseId": "snow-n"
+        }
+      ]
+    }
+  ]
+}
