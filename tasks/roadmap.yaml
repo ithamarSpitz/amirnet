@@ -692,3 +692,14 @@ sprints:
         file: tasks/sprint-17-grammar-italy/03-unit-it-g03.md
         stage: 1
         depends_on: []
+  sprint-18g-grammar-japan:
+    name: Grammar rules for Japan, spec stage 7 (word formation and academic sentence structures, DEC-35)
+    tasks:
+      S18g-T1:
+        file: tasks/sprint-18g-grammar-japan/01-unit-jp-g01.md
+        stage: 1
+        depends_on: []
+      S18g-T2:
+        file: tasks/sprint-18g-grammar-japan/02-unit-jp-g02.md
+        stage: 1
+        depends_on: []
