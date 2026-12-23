@@ -6,6 +6,7 @@ import { finishTask, recordAnswer } from "./attempt";
 import { focusStatusesFor, planSkillPractice, planToday, startNextLearningDay, studiedSenseIds, wordStatuses } from "./planToday";
 import { evaluateSense } from "../core/mastery";
 import { exercisesForTask, type TaskExercise } from "./taskExercises";
+import { completedPracticeTaskIds, plannedPracticeQuestions } from "./practiceSet";
 import type { GrammarRule } from "../content/grammar";
 import type { GrammarSource } from "./grammarTasks";
 
@@ -158,6 +159,43 @@ describe("exercisesForTask", () => {
   it("returns [] for unknown ids", () => {
     expect(exercisesForTask("nope", bank, [])).toEqual([]);
     expect(exercisesForTask("learn:zz", bank, [])).toEqual([]);
+  });
+});
+
+describe("shared exercises in one plan", () => {
+  it("asks each exercise once, completes both learn tasks, and records both senses", async () => {
+    const { store } = setup();
+    const sharedSenses = ["shared-a", "shared-b"];
+    const sharedBank = [
+      { ...typed("shared-c", "shared-fc", sharedSenses[0]!, "comprehension"), senseIds: sharedSenses },
+      { ...typed("shared-r", "shared-fr", sharedSenses[0]!, "recall"), senseIds: sharedSenses },
+    ];
+    const plan = await planToday(store, sharedSenses);
+    const taskItems = sharedSenses.map((senseId) => ({
+      taskId: `learn:${senseId}`,
+      items: exercisesForTask(`learn:${senseId}`, sharedBank, []),
+    }));
+
+    const questions = plannedPracticeQuestions(taskItems);
+    expect(questions.map((q) => q.exercise.id)).toEqual(["shared-c", "shared-r"]);
+    expect(questions.every((q) => q.taskIds?.length === 2)).toBe(true);
+
+    for (const q of questions) {
+      await answerAll(store, `${plan.id}:${q.taskId}`, [{ exercise: q.exercise, phase: q.phase }]);
+    }
+    const completed = completedPracticeTaskIds(
+      taskItems.map((task) => task.taskId),
+      questions,
+      new Set(questions),
+    );
+    for (const taskId of completed) await finishTask(store, plan.id, taskId);
+
+    const after = await store.getCurrentPlan();
+    expect(after?.tasks.filter((task) => task.taskId.startsWith("learn:")).map((task) => task.status)).toEqual([
+      "done",
+      "done",
+    ]);
+    expect([...new Set((await store.listEvidenceEvents()).map((event) => event.senseId))].sort()).toEqual(sharedSenses);
   });
 });
 
