@@ -210,7 +210,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Complete the sentence: While we ___ (wait) for the ferry, it began to rain.",
+      "prompt": "Complete the sentence to show that our wait was already in progress: We ___ (wait) for the ferry when it suddenly began to rain.",
       "acceptedAnswers": [
         "were waiting"
       ]
@@ -618,7 +618,7 @@
       "passage": null,
       "prompt": "The guide bought the boat tickets last week. Which sentence is correct?",
       "options": [
-        "We will take the boat on Sunday.",
+        "We will to take the boat on Sunday.",
         "We are going to take the boat on Sunday.",
         "We going to take the boat on Sunday.",
         "We are going to taking the boat on Sunday."
