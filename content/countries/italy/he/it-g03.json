@@ -1,0 +1,75 @@
+{
+  "title": "שאלות עקיפות וסעיפי זמן",
+  "rules": {
+    "it-g03-indirect-questions": {
+      "title": "שאלה עקיפה: סדר של משפט רגיל",
+      "body": "אחרי ביטויים כמו Can you tell me, I wonder ו-Do you know השאלה נכתבת בסדר של משפט רגיל: נושא ואז פועל, בלי do, does או did שמסדרים את השאלה. בשאלת כן/לא מוסיפים if או whether. הטעות הנפוצה היא לשמור על סדר השאלה הישירה, כמו I wonder where does the train leave."
+    },
+    "it-g03-time-clauses": {
+      "title": "סעיף זמן על העתיד: בלי will",
+      "body": "אחרי when, before, as soon as ו-until, כשמדברים על העתיד, הפועל בסעיף הזמן הוא בהווה פשוט או בהווה שלם, ו-will נשאר במשפט הראשי: I will call you when the train arrives. הכלל \"בלי will\" נכון לסעיפי זמן על העתיד, ולא לשאלות (I wonder when the train will leave) ולא לסעיף שבא אחרי שם עצם של זמן (the day when the ferry will arrive). הטעות הנפוצה היא לתרגם מעברית ולכתוב when the train will arrive."
+    }
+  },
+  "explanations": {
+    "it-g03-indirect-questions-3": [
+      "יש כאן do בתחילת השאלה העקיפה. אחרי Do you know הסדר הוא של משפט רגיל, בלי does.",
+      "נכון: אחרי Do you know הסדר הוא נושא ואז פועל (the old bridge ends), בלי does.",
+      "הפועל לפני הנושא הוא סדר של שאלה ישירה. בשאלה עקיפה הנושא בא לפני הפועל.",
+      "did מוסיף כאן עזר מיותר והופך את המשפט לשאלה ישירה. בשאלה עקיפה לא משתמשים ב-did."
+    ],
+    "it-g03-indirect-questions-4": [
+      "הביטוי הזה תקין: זה רק מקום הפעולה ואין בו טעות.",
+      "asked the clerk תקין. הפועל asked והמקבל מופיעים כאן נכון.",
+      "נכון: אחרי where הסדר הוא של משפט רגיל (where the ferry arrived), בלי did.",
+      "from תקין. מילת היחס שייכת לפועל arrive ומקומה בסוף המשפט."
+    ],
+    "it-g03-indirect-questions-5": [
+      "אחרי if הנושא צריך לבוא לפני הפועל (if we had), לא להפך.",
+      "בשאלת כן/לא עקיפה חסרה המילה if או whether אחרי asked.",
+      "נכון: שאלת כן/לא עקיפה מתחילה ב-if או whether, ואחריהן סדר של משפט רגיל: if we had.",
+      "did we have הוא סדר של שאלה ישירה, ובשאלה עקיפה חסרה המילה if."
+    ],
+    "it-g03-indirect-questions-6": [
+      "נכון: בשאלת כן/לא עקיפה אחרי I wonder משתמשים ב-if (או whether) ולא בפועל עזר.",
+      "does הוא פועל עזר של שאלה ישירה, ובשאלה עקיפה הוא מיותר. כאן צריך if או whether.",
+      "do הוא פועל עזר של שאלה ישירה, ולא מתאים אחרי I wonder.",
+      "did הוא פועל עזר של שאלה ישירה בעבר, ולא מתאים אחרי I wonder."
+    ],
+    "it-g03-indirect-questions-7": [
+      "did the evening boat leave הוא סדר של שאלה ישירה. אחרי when בשאלה עקיפה אין did.",
+      "הפועל לפני הנושא הוא סדר של שאלה. בשאלה עקיפה הנושא בא קודם.",
+      "נכון: אחרי when בשאלה עקיפה הסדר הוא נושא ופועל (the evening boat left), בלי did.",
+      "did leave לפני הנושא הוא סדר לא תקין ומוסיף עזר מיותר."
+    ],
+    "it-g03-time-clauses-3": [
+      "אחרי until עם משמעות של עתיד לא משתמשים ב-will. will נשאר במשפט הראשי.",
+      "נכון: בסעיף זמן אחרי until על העתיד משתמשים בהווה פשוט (we reach).",
+      "would reach לא מתאים: בסעיף זמן על העתיד הפועל בהווה, לא בצורת would.",
+      "reached הוא עבר, והמשפט מדבר על העתיד."
+    ],
+    "it-g03-time-clauses-4": [
+      "When תקין: זו מילת הזמן שפותחת את הסעיף.",
+      "נכון: אחרי when על העתיד הפועל בסעיף הזמן הוא בהווה (the market opens), לא will.",
+      "we will buy תקין: will נשאר במשפט הראשי.",
+      "some olives תקין: זה מושא הפועל buy."
+    ],
+    "it-g03-time-clauses-5": [
+      "אחרי as soon as על העתיד לא משתמשים ב-will בסעיף הזמן. will נשאר רק ב-I will send.",
+      "would reach לא מתאים לעתיד רגיל. בסעיף הזמן צריך הווה.",
+      "נכון: ב-I will send יש will במשפט הראשי, ובסעיף הזמן as soon as I reach בהווה פשוט.",
+      "will לפני הנושא הוא סדר של שאלה, ולא מתאים בסעיף זמן."
+    ],
+    "it-g03-time-clauses-6": [
+      "אחרי before על העתיד לא משתמשים ב-will בסעיף הזמן.",
+      "would leave לא מתאים כאן: בסעיף זמן על העתיד משתמשים בהווה.",
+      "left הוא עבר, והמשפט מדבר על העתיד.",
+      "נכון: אחרי before על העתיד משתמשים בהווה פשוט (leaves), ו-will נשאר במשפט הראשי."
+    ],
+    "it-g03-time-clauses-7": [
+      "אחרי when על העתיד לא משתמשים ב-will בסעיף הזמן. will נשאר ב-I will ring.",
+      "would reach לא מתאים: בסעיף זמן על העתיד הפועל בהווה, לא בצורת would.",
+      "reached הוא עבר, והמשפט מדבר על העתיד.",
+      "נכון: ב-When the boat reaches הפועל בהווה פשוט, ו-will נשאר במשפט הראשי (I will ring)."
+    ]
+  }
+}

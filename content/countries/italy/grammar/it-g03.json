@@ -1,0 +1,410 @@
+{
+  "unitId": "it-g03",
+  "countryId": "italy",
+  "version": 1,
+  "stage": 6,
+  "review_status": "pending_cross_provider",
+  "rules": [
+    {
+      "id": "it-g03-indirect-questions",
+      "examples": [
+        "Where is the old market?",
+        "Can you tell me where the old market is?"
+      ]
+    },
+    {
+      "id": "it-g03-time-clauses",
+      "examples": [
+        "When the train reaches the old town, I will buy a map.",
+        "The train will reach the old town at noon."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "it-g03-indirect-questions-1",
+      "version": 1,
+      "familyId": "it-g03-indirect-questions-f1",
+      "senseIds": [
+        "rule:it-g03-indirect-questions"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "At the harbour I need to ask a porter: can you tell me which platform the coastal train ___ (leave) from tomorrow?",
+      "acceptedAnswers": [
+        "leaves",
+        "will leave",
+        "is leaving",
+        "'ll leave",
+        "'s leaving",
+        "will be leaving",
+        "'ll be leaving",
+        "is going to leave",
+        "'s going to leave",
+        "is due to leave",
+        "'s due to leave"
+      ]
+    },
+    {
+      "id": "it-g03-indirect-questions-2",
+      "version": 1,
+      "familyId": "it-g03-indirect-questions-f2",
+      "senseIds": [
+        "rule:it-g03-indirect-questions"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "We visit the market tomorrow. Do you know what time it ___ (open)?",
+      "acceptedAnswers": [
+        "opens",
+        "will open",
+        "is opening",
+        "'ll open",
+        "'s opening",
+        "will be opening",
+        "'ll be opening",
+        "is going to open",
+        "'s going to open",
+        "is due to open",
+        "'s due to open"
+      ]
+    },
+    {
+      "id": "it-g03-indirect-questions-3",
+      "version": 1,
+      "familyId": "it-g03-indirect-questions-f3",
+      "senseIds": [
+        "rule:it-g03-indirect-questions"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "At the lake I asked a farmer: Do you know where ___?",
+      "options": [
+        "does the old bridge end",
+        "the old bridge ends",
+        "ends the old bridge",
+        "did the old bridge end"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "it-g03-indirect-questions-4",
+      "version": 1,
+      "familyId": "it-g03-indirect-questions-f4",
+      "senseIds": [
+        "rule:it-g03-indirect-questions"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which part of this sentence is wrong? At the harbour, I asked the clerk where did the ferry arrive from.",
+      "options": [
+        "At the harbour",
+        "asked the clerk",
+        "did the ferry arrive",
+        "from"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "it-g03-indirect-questions-5",
+      "version": 1,
+      "familyId": "it-g03-indirect-questions-f5",
+      "senseIds": [
+        "rule:it-g03-indirect-questions"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "The porter asked if had we a ticket for the coastal train.",
+        "The porter asked we had a ticket for the coastal train.",
+        "The porter asked if we had a ticket for the coastal train.",
+        "The porter asked did we have a ticket for the coastal train."
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "it-g03-indirect-questions-6",
+      "version": 1,
+      "familyId": "it-g03-indirect-questions-f6",
+      "senseIds": [
+        "rule:it-g03-indirect-questions"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "I wonder ___ the market opens on Sundays.",
+      "options": [
+        "if",
+        "does",
+        "do",
+        "did"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-g03-indirect-questions-7",
+      "version": 1,
+      "familyId": "it-g03-indirect-questions-f7",
+      "senseIds": [
+        "rule:it-g03-indirect-questions"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The lake ferry was late again. A tired clerk sat beside the timetable. I asked her when ___.",
+      "prompt": "Which option completes the passage?",
+      "options": [
+        "did the evening boat leave",
+        "left the evening boat",
+        "the evening boat left",
+        "did leave the evening boat"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 31,
+        "end": 92
+      }
+    },
+    {
+      "id": "it-g03-time-clauses-1",
+      "version": 1,
+      "familyId": "it-g03-time-clauses-f1",
+      "senseIds": [
+        "rule:it-g03-time-clauses"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "As soon as the coastal train ___ (reach) the next town, I will buy bread at the market.",
+      "acceptedAnswers": [
+        "reaches",
+        "has reached",
+        "'s reached"
+      ]
+    },
+    {
+      "id": "it-g03-time-clauses-2",
+      "version": 1,
+      "familyId": "it-g03-time-clauses-f2",
+      "senseIds": [
+        "rule:it-g03-time-clauses"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "I will keep the journal closed until I ___ (finish) my supper.",
+      "acceptedAnswers": [
+        "finish",
+        "have finished",
+        "'ve finished"
+      ]
+    },
+    {
+      "id": "it-g03-time-clauses-3",
+      "version": 1,
+      "familyId": "it-g03-time-clauses-f3",
+      "senseIds": [
+        "rule:it-g03-time-clauses"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The old guide will wait until we ___ the last tower.",
+      "options": [
+        "will reach",
+        "reach",
+        "would reach",
+        "reached"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "it-g03-time-clauses-4",
+      "version": 1,
+      "familyId": "it-g03-time-clauses-f4",
+      "senseIds": [
+        "rule:it-g03-time-clauses"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which part of this sentence is wrong? When the market will open, we will buy some olives.",
+      "options": [
+        "When",
+        "the market will open",
+        "we will buy",
+        "some olives"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "it-g03-time-clauses-5",
+      "version": 1,
+      "familyId": "it-g03-time-clauses-f5",
+      "senseIds": [
+        "rule:it-g03-time-clauses"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "I will send you a postcard as soon as I will reach the lake.",
+        "I will send you a postcard as soon as I would reach the lake.",
+        "I will send you a postcard as soon as I reach the lake.",
+        "I will send you a postcard as soon as will I reach the lake."
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "it-g03-time-clauses-6",
+      "version": 1,
+      "familyId": "it-g03-time-clauses-f6",
+      "senseIds": [
+        "rule:it-g03-time-clauses"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "We will eat supper before the night train ___ the station.",
+      "options": [
+        "will leave",
+        "would leave",
+        "left",
+        "leaves"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "it-g03-time-clauses-7",
+      "version": 1,
+      "familyId": "it-g03-time-clauses-f7",
+      "senseIds": [
+        "rule:it-g03-time-clauses"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The lake ferry was late again. The old boatman sat on the pier and waited. \"When the boat ___ the pier,\" he said, \"I will ring the bell.\"",
+      "prompt": "Which option completes the passage?",
+      "options": [
+        "will reach",
+        "would reach",
+        "reached",
+        "reaches"
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 75,
+        "end": 137
+      }
+    }
+  ],
+  "excluded_by_review": []
+}
