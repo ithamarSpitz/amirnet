@@ -22,7 +22,7 @@
     "ch-g01-word-order-3": [
       "שגוי: 'in the market' נכנס בין הפועל sold למושא bread. בין הפועל למושא שלו לא באה שום מילה אחרת.",
       "נכון: המושא bread צמוד לפועל, ובסוף המשפט המקום (in the market) בא לפני הזמן (on Saturday).",
-      "שגוי: בסוף המשפט הזמן on Saturday בא לפני המקום in the market. הסדר הרגיל הוא מקום ואז זמן.",
+      "שגוי: הזמן on Saturday והמקום in the market מפרידים בין הפועל sold למושא bread.",
       "שגוי: ביטוי הזמן on Saturday מפריד בין הפועל sold למושא bread."
     ],
     "ch-g01-word-order-4": [
@@ -35,12 +35,12 @@
       "שגוי: 'at eight' מפריד בין הפועל opened למושא his shop.",
       "שגוי: 'in Geneva' מפריד בין הפועל opened למושא his shop.",
       "נכון: המושא his shop צמוד לפועל, ואחריו המקום in Geneva ואז הזמן at eight.",
-      "שגוי: המושא צמוד לפועל, אבל בסוף המשפט הזמן at eight בא לפני המקום in Geneva."
+      "שגוי: המקום in Geneva והזמן at eight מפרידים בין הפועל opened למושא his shop."
     ],
     "ch-g01-word-order-6": [
       "שגוי: 'at nine' מפריד בין הפועל bought למושא a map.",
       "שגוי: 'in the shop' מפריד בין הפועל bought למושא a map.",
-      "שגוי: המושא a map צמוד לפועל, אבל הזמן at nine בא לפני המקום in the shop.",
+      "שגוי: הזמן at nine והמקום in the shop מפרידים בין הפועל bought למושא a map.",
       "נכון: המושא a map צמוד לפועל, ובסוף המשפט המקום in the shop בא לפני הזמן at nine."
     ],
     "ch-g01-adverb-position-3": [
