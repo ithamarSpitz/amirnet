@@ -95,6 +95,18 @@ describe("buildDayAssessment", () => {
     expect(match.template).toBe("suitcase");
   });
 
+  it("has no match when the day's senses share one English word, and no repeated word in a match", () => {
+    type Sense = (typeof pack.senses)[number];
+    const [a, b, c] = pack.senses.slice(0, 3) as [Sense, Sense, Sense];
+    const twin = { ...b, id: "twin", lemma: a.lemma };
+    const same = buildDayAssessment(input([`learn:${a.id}`, "learn:twin"], { senses: [a, twin] }));
+    expect(same.some((e) => e.kind === "match")).toBe(false);
+    const three = buildDayAssessment(input([`learn:${a.id}`, "learn:twin", `learn:${c.id}`], { senses: [a, twin, c] }));
+    const match = three.find((e) => e.kind === "match");
+    if (match?.kind !== "match") throw new Error("match expected");
+    expect(match.pairs.map((p) => p.senseId)).toEqual([a.id, c.id]);
+  });
+
   it("orders new words before checked words", () => {
     const items = buildDayAssessment(input(["check:remote", "learn:despite"]));
     expect(items.slice(0, 2).map((e) => e.id)).toEqual(["gen:cloze:despite", "gen:cloze:remote"]);
