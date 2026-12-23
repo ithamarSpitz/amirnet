@@ -1205,9 +1205,9 @@
       "template": "cafe",
       "kind": "choice",
       "passage": null,
-      "prompt": "More visitors came, and the old inn grew busy. This immediate change showed the tunnel's ___.",
+      "prompt": "The new tunnel to the village opened last spring. Since then, more visitors have come and the old inn has grown busy. These changes show the tunnel's ___.",
       "options": [
-        "planned purpose",
+        "total length",
         "estimated cost",
         "impact on village life",
         "opening date"
@@ -2691,7 +2691,7 @@
       "template": "cafe",
       "kind": "choice",
       "passage": null,
-      "prompt": "Historians use the noun ___ for a government or system of rule that enforces strict border controls.",
+      "prompt": "Historians use the noun ___ for a government or system of rule, especially one that is harsh or undemocratic.",
       "options": [
         "regime",
         "region",
@@ -3504,7 +3504,7 @@
       "prompt": "What does the panel say about the stages?",
       "options": [
         "All children reach them at the same age.",
-        "They skip the crawling stage entirely.",
+        "They only begin once a child starts school.",
         "They end before babies learn to sit.",
         "Children go through them at different speeds."
       ],
