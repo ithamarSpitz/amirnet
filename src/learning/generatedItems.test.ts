@@ -17,6 +17,7 @@ import { t } from "../i18n/index.ts";
 import { exercisesForTask } from "./taskExercises.ts";
 
 const pack = loadSamplePack();
+type Sense = (typeof pack.senses)[number];
 const sense = pack.senses[0]!;
 const own = pack.exercises.filter((e) => e.senseIds.includes(sense.id));
 
@@ -141,6 +142,16 @@ describe("assessment items", () => {
     expect(ex.template).toBe("suitcase");
     expect(ex.pairs).toHaveLength(4);
     expect(ex.senseIds).toEqual(ex.pairs.map((p) => p.senseId));
+  });
+
+  it("never puts two senses of one English word in a match (answers are keyed by the word)", () => {
+    const [a, b, c, d, e] = pack.senses.slice(0, 5) as [Sense, Sense, Sense, Sense, Sense];
+    const twin = { ...b, id: "twin", lemma: a.lemma.toUpperCase() };
+    const ex = genGlossMatch([a, twin, b, c, d, e], "plan-10");
+    const words = ex.pairs.map((p) => p.english.toLowerCase());
+    expect(new Set(words).size).toBe(words.length);
+    expect(ex.pairs.map((p) => p.senseId)).not.toContain("twin");
+    expect(ex.pairs).toHaveLength(4);
   });
 });
 

@@ -7,6 +7,7 @@ import {
   blankSentence,
   genCloze,
   genGlossChoice,
+  distinctLemmas,
   genGlossMatch,
   isGeneratedFamily,
   type ClozeSense,
@@ -107,7 +108,8 @@ export function buildDayAssessment(input: DayAssessmentInput): Exercise[] {
     if (chosen) add(genCloze(sense, { sentence: chosen.sentence, senseExercises: chosen.exercises }));
   }
 
-  const withMatch = day.length >= 2 && day.length <= ASSESSMENT_CAP;
+  const withMatch =
+    day.length >= 2 && day.length <= ASSESSMENT_CAP && distinctLemmas(studied.map((id) => byId.get(id) as ClozeSense)).length >= 2;
   const glossRoom = ASSESSMENT_CAP - items.length - (withMatch ? 1 : 0);
   const pool = [...day.map((id) => byId.get(id) as ClozeSense), ...input.senses.filter((s) => !day.includes(s.id))];
   if (day.length <= ASSESSMENT_CAP) {

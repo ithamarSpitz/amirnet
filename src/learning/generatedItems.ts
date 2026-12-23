@@ -234,9 +234,23 @@ export function genCheck(
   };
 }
 
+/**
+ * The senses with their first lemma each, in order (case-insensitive). A match answer is keyed
+ * by the English word, so two senses of one word (bright: shiny, clever) cannot be in one match.
+ */
+export function distinctLemmas<T extends { lemma: string }>(senses: T[]): T[] {
+  const seen = new Set<string>();
+  return senses.filter((s) => {
+    const key = s.lemma.trim().toLowerCase();
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+}
+
 /** A match of up to four of the senses' lemmas with their Hebrew glosses (shown by the shell). */
 export function genGlossMatch(senses: GenSense[], planId: string): MatchExercise {
-  const picked = senses.slice(0, 4);
+  const picked = distinctLemmas(senses).slice(0, 4);
   return {
     id: `gen:match:${planId}`,
     version: 1,
