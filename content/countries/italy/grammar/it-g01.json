@@ -1,0 +1,609 @@
+{
+  "unitId": "it-g01",
+  "countryId": "italy",
+  "version": 1,
+  "review_status": "pending_cross_provider",
+  "stage": 6,
+  "rules": [
+    {
+      "id": "it-g01-relative-pronouns",
+      "examples": [
+        "The traveller who wrote this journal loved the coast.",
+        "The train which crossed the hills was very slow."
+      ]
+    },
+    {
+      "id": "it-g01-relative-commas",
+      "examples": [
+        "The ferry that stopped at noon was old.",
+        "Verona, which has an old arena, was full of visitors."
+      ]
+    },
+    {
+      "id": "it-g01-whose-where-when",
+      "examples": [
+        "The old woman whose house stood by the harbour sold us fish.",
+        "We slept in the town where the lake meets the hills."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "it-g01-relative-pronouns-1",
+      "version": 1,
+      "familyId": "it-g01-relative-pronouns-f1",
+      "senseIds": [
+        "rule:it-g01-relative-pronouns"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The woman ___ sold us bread at the market spoke very slowly.",
+      "acceptedAnswers": [
+        "who",
+        "that"
+      ]
+    },
+    {
+      "id": "it-g01-relative-pronouns-2",
+      "version": 1,
+      "familyId": "it-g01-relative-pronouns-f2",
+      "senseIds": [
+        "rule:it-g01-relative-pronouns"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The train ___ runs along the coast leaves at dawn.",
+      "acceptedAnswers": [
+        "which",
+        "that"
+      ]
+    },
+    {
+      "id": "it-g01-relative-pronouns-3",
+      "version": 1,
+      "familyId": "it-g01-relative-pronouns-f3",
+      "senseIds": [
+        "rule:it-g01-relative-pronouns"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "I thank the boy ___ carried my bag up the hill.",
+      "acceptedAnswers": [
+        "who",
+        "that"
+      ]
+    },
+    {
+      "id": "it-g01-relative-pronouns-4",
+      "version": 1,
+      "familyId": "it-g01-relative-pronouns-f4",
+      "senseIds": [
+        "rule:it-g01-relative-pronouns"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which word completes the sentence?  The fisherman ___ mended our boat refused any money.",
+      "options": [
+        "which",
+        "who",
+        "what",
+        "whose"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "it-g01-relative-pronouns-5",
+      "version": 1,
+      "familyId": "it-g01-relative-pronouns-f5",
+      "senseIds": [
+        "rule:it-g01-relative-pronouns"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which part of the sentence is wrong?  The boat that it took us across the lake was very old.",
+      "options": [
+        "The boat that",
+        "that it took",
+        "across the lake",
+        "was very old"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "it-g01-relative-pronouns-6",
+      "version": 1,
+      "familyId": "it-g01-relative-pronouns-f6",
+      "senseIds": [
+        "rule:it-g01-relative-pronouns"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "The man who he helped us at the station was a doctor.",
+        "The man which helped us at the station was a doctor.",
+        "The man who helped us at the station was a doctor.",
+        "The man that he helped us at the station was a doctor."
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "it-g01-relative-pronouns-7",
+      "version": 1,
+      "familyId": "it-g01-relative-pronouns-f7",
+      "senseIds": [
+        "rule:it-g01-relative-pronouns"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "We reached the harbour at dawn. A porter ___ spoke a little English led us to the station. He carried our bags without a word.",
+      "prompt": "Which option best completes the gap?",
+      "options": [
+        "whose",
+        "which",
+        "what",
+        "who"
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 32,
+        "end": 90
+      }
+    },
+    {
+      "id": "it-g01-relative-commas-1",
+      "version": 1,
+      "familyId": "it-g01-relative-commas-f1",
+      "senseIds": [
+        "rule:it-g01-relative-commas"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Lucia, ___ runs the harbour café, gave us coffee.",
+      "acceptedAnswers": [
+        "who"
+      ]
+    },
+    {
+      "id": "it-g01-relative-commas-2",
+      "version": 1,
+      "familyId": "it-g01-relative-commas-f2",
+      "senseIds": [
+        "rule:it-g01-relative-commas"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Lake Como, ___ lies in the north, was calm at dawn.",
+      "acceptedAnswers": [
+        "which"
+      ]
+    },
+    {
+      "id": "it-g01-relative-commas-3",
+      "version": 1,
+      "familyId": "it-g01-relative-commas-f3",
+      "senseIds": [
+        "rule:it-g01-relative-commas"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "My mother, ___ had crossed Italy as a girl, wrote the first page.",
+      "acceptedAnswers": [
+        "who"
+      ]
+    },
+    {
+      "id": "it-g01-relative-commas-4",
+      "version": 1,
+      "familyId": "it-g01-relative-commas-f4",
+      "senseIds": [
+        "rule:it-g01-relative-commas"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "Rome which is very old was loud at night.",
+        "Rome, that is very old, was loud at night.",
+        "Rome that is very old, was loud at night.",
+        "Rome, which is very old, was loud at night."
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "it-g01-relative-commas-5",
+      "version": 1,
+      "familyId": "it-g01-relative-commas-f5",
+      "senseIds": [
+        "rule:it-g01-relative-commas"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "My mother that was born in Genoa still sings the old songs.",
+        "My mother, who was born in Genoa, still sings the old songs.",
+        "My mother, that was born in Genoa, still sings the old songs.",
+        "My mother who was born in Genoa still sings the old songs."
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "it-g01-relative-commas-6",
+      "version": 1,
+      "familyId": "it-g01-relative-commas-f6",
+      "senseIds": [
+        "rule:it-g01-relative-commas"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "Giulia who owns the shop by the harbour, waved to us.",
+        "Giulia, who owns the shop by the harbour waved to us.",
+        "Giulia, who owns the shop by the harbour, waved to us.",
+        "Giulia, that owns the shop by the harbour, waved to us."
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "it-g01-relative-commas-7",
+      "version": 1,
+      "familyId": "it-g01-relative-commas-f7",
+      "senseIds": [
+        "rule:it-g01-relative-commas"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "We left Venice which has no cars on the morning ferry.",
+        "We left Venice, that has no cars, on the morning ferry.",
+        "We left Venice, which has no cars, on the morning ferry.",
+        "We left Venice that has no cars on the morning ferry."
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "it-g01-whose-where-when-1",
+      "version": 1,
+      "familyId": "it-g01-whose-where-when-f1",
+      "senseIds": [
+        "rule:it-g01-whose-where-when"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "We never forgot the town ___ we slept under the stars. (starts with w)",
+      "acceptedAnswers": [
+        "where"
+      ]
+    },
+    {
+      "id": "it-g01-whose-where-when-2",
+      "version": 1,
+      "familyId": "it-g01-whose-where-when-f2",
+      "senseIds": [
+        "rule:it-g01-whose-where-when"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "I still remember the morning ___ the ferry stopped in the fog. (starts with w)",
+      "acceptedAnswers": [
+        "when"
+      ]
+    },
+    {
+      "id": "it-g01-whose-where-when-3",
+      "version": 1,
+      "familyId": "it-g01-whose-where-when-f3",
+      "senseIds": [
+        "rule:it-g01-whose-where-when"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The old woman ___ house stood by the harbour sold us fish. (starts with w)",
+      "acceptedAnswers": [
+        "whose"
+      ]
+    },
+    {
+      "id": "it-g01-whose-where-when-4",
+      "version": 1,
+      "familyId": "it-g01-whose-where-when-f4",
+      "senseIds": [
+        "rule:it-g01-whose-where-when"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which word completes the sentence?  The traveller ___ journal we found had crossed Italy long ago.",
+      "options": [
+        "who",
+        "whose",
+        "which",
+        "where"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "it-g01-whose-where-when-5",
+      "version": 1,
+      "familyId": "it-g01-whose-where-when-f5",
+      "senseIds": [
+        "rule:it-g01-whose-where-when"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which word completes the sentence?  We reached the village ___ the market is held every Friday.",
+      "options": [
+        "whose",
+        "when",
+        "where",
+        "which"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "it-g01-whose-where-when-6",
+      "version": 1,
+      "familyId": "it-g01-whose-where-when-f6",
+      "senseIds": [
+        "rule:it-g01-whose-where-when"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which word completes the sentence?  I remember the year ___ we first saw the northern lakes.",
+      "options": [
+        "where",
+        "who",
+        "whose",
+        "when"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "it-g01-whose-where-when-7",
+      "version": 1,
+      "familyId": "it-g01-whose-where-when-f7",
+      "senseIds": [
+        "rule:it-g01-whose-where-when"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "The room which we slept had a view of the harbour.",
+        "The room where we slept had a view of the harbour.",
+        "The room whose we slept had a view of the harbour.",
+        "The room when we slept had a view of the harbour."
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "it-g01-whose-where-when-8",
+      "version": 1,
+      "familyId": "it-g01-whose-where-when-f8",
+      "senseIds": [
+        "rule:it-g01-whose-where-when"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Which part of the sentence is wrong?  The woman who son plays the violin sat on the quay.",
+      "options": [
+        "The woman",
+        "who son",
+        "plays the violin",
+        "sat on the quay"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "it-g01-whose-where-when-9",
+      "version": 1,
+      "familyId": "it-g01-whose-where-when-f9",
+      "senseIds": [
+        "rule:it-g01-whose-where-when"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Our last night in the north was calm. We went back to the little village ___ we had left our bags. The owner was waiting at the door.",
+      "prompt": "Which option best completes the gap?",
+      "options": [
+        "whose",
+        "which",
+        "when",
+        "where"
+      ],
+      "correctIndex": 3,
+      "evidence": {
+        "start": 38,
+        "end": 98
+      }
+    }
+  ],
+  "excluded_by_review": []
+}
