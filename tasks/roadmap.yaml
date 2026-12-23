@@ -729,3 +729,10 @@ sprints:
         file: tasks/sprint-20-e2e-qa/02-journey-screens.md
         stage: 2
         depends_on: [S20-T1]
+  sprint-20b-shared-exercise:
+    name: QA follow-up - a set asks an exercise shared by two senses only once
+    tasks:
+      S20b-T1:
+        file: tasks/sprint-20b-shared-exercise/01-shared-exercise-once.md
+        stage: 1
+        depends_on: []
