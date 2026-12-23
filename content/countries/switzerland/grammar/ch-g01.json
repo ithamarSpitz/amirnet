@@ -72,9 +72,9 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "My brother bought a ticket ___. (today / in Bern)",
+      "prompt": "My brother bought ___. (today / a ticket)",
       "acceptedAnswers": [
-        "in Bern today"
+        "a ticket today"
       ]
     },
     {
@@ -98,7 +98,7 @@
       "options": [
         "The old man sold in the market bread on Saturday.",
         "The old man sold bread in the market on Saturday.",
-        "The old man sold bread on Saturday in the market.",
+        "The old man sold on Saturday in the market bread.",
         "The old man sold on Saturday bread in the market."
       ],
       "correctIndex": 1,
@@ -153,7 +153,7 @@
         "at eight his shop in Geneva",
         "in Geneva his shop at eight",
         "his shop in Geneva at eight",
-        "his shop at eight in Geneva"
+        "in Geneva at eight his shop"
       ],
       "correctIndex": 2,
       "evidence": null
@@ -179,7 +179,7 @@
       "options": [
         "bought at nine a map in the shop",
         "bought in the shop a map at nine",
-        "bought a map at nine in the shop",
+        "bought at nine in the shop a map",
         "bought a map in the shop at nine"
       ],
       "correctIndex": 3,
@@ -378,7 +378,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The weather became ___ by the evening. (calm)",
+      "prompt": "The weather stayed ___ all evening. (calm)",
       "acceptedAnswers": [
         "calm"
       ]
