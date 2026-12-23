@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
+import { act, cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import type { ChoiceExercise, MatchExercise, TypedExercise } from "../content/exercise";
 import { t } from "../i18n/index.ts";
@@ -195,6 +195,50 @@ describe("GameShell shuffled options", () => {
     cleanup();
     setup(four, { shuffleSeed: seed });
     expect(shown()).toEqual(first);
+  });
+
+  it("keeps its mounted order when the parent rerenders with a different seed", async () => {
+    const firstSeed = findSeed();
+    const firstOrder = shuffledOrder(4, firstSeed);
+    let nextSeed = "";
+    for (let i = 50; i < 100; i++) {
+      const candidate = `s${i}`;
+      if (shuffledOrder(4, candidate).join() !== firstOrder.join()) {
+        nextSeed = candidate;
+        break;
+      }
+    }
+    expect(nextSeed).not.toBe("");
+    const { props, rerender } = setup(four, { shuffleSeed: firstSeed, explanations });
+    const before = shown();
+    rerender(<GameShell {...props} shuffleSeed={nextSeed} />);
+    expect(shown()).toEqual(before);
+
+    fireEvent.click(screen.getByText("w3"));
+    await waitFor(() => expect(props.onResult).toHaveBeenCalledTimes(1));
+    expect(props.onResult).toHaveBeenCalledWith(expect.objectContaining({
+      response: { kind: "choice", index: 3 },
+    }));
+    await screen.findByText("e3");
+  });
+
+  it("accepts only the first of two rapid option clicks", async () => {
+    const { props } = setup(four, { askConfidence: true, explanations });
+    const first = screen.getByText("w1");
+    const second = screen.getByText("w3");
+    // Both clicks land in one batch, before React re-renders and removes the options.
+    act(() => {
+      fireEvent.click(first);
+      fireEvent.click(second);
+    });
+    fireEvent.click(screen.getByText(t("games.confidence.knew")));
+
+    await waitFor(() => expect(props.onResult).toHaveBeenCalledTimes(1));
+    expect(props.onResult).toHaveBeenCalledWith(expect.objectContaining({
+      response: { kind: "choice", index: 1 },
+    }));
+    await screen.findByText("e1");
+    expect(screen.queryByText("e3")).toBeNull();
   });
 
   it("keeps the original order without a seed", () => {

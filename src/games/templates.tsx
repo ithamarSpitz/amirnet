@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useState } from "react";
 import type {
   ChoiceExercise,
   Exercise,
@@ -99,12 +99,13 @@ export function Suitcase({ exercise, disabled, onAnswer, glossFor }: TemplatePro
 }
 
 function ChoiceBody({ exercise, disabled, onAnswer, shuffleSeed }: TemplateProps<ChoiceExercise>) {
-  const order = useMemo(
-    () =>
-      shuffleSeed === undefined
-        ? exercise.options.map((_, i) => i)
-        : shuffledOrder(exercise.options.length, shuffleSeed),
-    [exercise.options, shuffleSeed],
+  // The seed identifies the attempt at mount. Parent state may advance its mutable
+  // ordinal while this question is still mounted; that must not move an option that
+  // is already under the learner's pointer.
+  const [order] = useState(() =>
+    shuffleSeed === undefined
+      ? exercise.options.map((_, i) => i)
+      : shuffledOrder(exercise.options.length, shuffleSeed),
   );
   return (
     <div>
@@ -113,18 +114,18 @@ function ChoiceBody({ exercise, disabled, onAnswer, shuffleSeed }: TemplateProps
         {order.map((index) => {
           const option = exercise.options[index] as string;
           return (
-          <li key={index}>
-            <button
-              type="button"
-              className="option"
-              lang="en"
-              dir="ltr"
-              disabled={disabled}
-              onClick={() => onAnswer({ kind: "choice", index })}
-            >
-              {option}
-            </button>
-          </li>
+            <li key={index}>
+              <button
+                type="button"
+                className="option"
+                lang="en"
+                dir="ltr"
+                disabled={disabled}
+                onClick={() => onAnswer({ kind: "choice", index })}
+              >
+                {option}
+              </button>
+            </li>
           );
         })}
       </ul>
