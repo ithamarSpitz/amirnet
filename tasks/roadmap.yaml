@@ -736,3 +736,14 @@ sprints:
         file: tasks/sprint-20b-shared-exercise/01-shared-exercise-once.md
         stage: 1
         depends_on: []
+  sprint-21-feedback-journey:
+    name: Choice feedback always matches the clicked option; journey test under 60 s
+    tasks:
+      S21-T1:
+        file: tasks/sprint-21-feedback-journey/01-choice-feedback-match.md
+        stage: 1
+        depends_on: []
+      S21-T2:
+        file: tasks/sprint-21-feedback-journey/02-journey-fast.md
+        stage: 1
+        depends_on: []
