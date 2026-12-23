@@ -1,0 +1,492 @@
+{
+  "unitId": "jp-g01",
+  "countryId": "japan",
+  "version": 1,
+  "review_status": "pending_cross_provider",
+  "stage": 7,
+  "rules": [
+    {
+      "id": "jp-g01-word-class",
+      "examples": [
+        "The travellers made a careful plan for the journey.",
+        "The ferry crew checked the ropes carefully before the storm."
+      ]
+    },
+    {
+      "id": "jp-g01-negative-prefixes",
+      "examples": [
+        "The wet path was unsafe for walkers.",
+        "It was impossible to see the mountain through the mist."
+      ]
+    },
+    {
+      "id": "jp-g01-ed-ing-adjectives",
+      "examples": [
+        "The garden guide was very interesting, and we listened for an hour.",
+        "We were interested in the old maps."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "jp-g01-word-class-1",
+      "version": 1,
+      "familyId": "jp-g01-word-class-f1",
+      "senseIds": [
+        "rule:jp-g01-word-class"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Last winter the villagers ___ the old wooden bridge to make it safe. (strong)",
+      "acceptedAnswers": [
+        "strengthened"
+      ]
+    },
+    {
+      "id": "jp-g01-word-class-2",
+      "version": 1,
+      "familyId": "jp-g01-word-class-f2",
+      "senseIds": [
+        "rule:jp-g01-word-class"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The monks walked ___ through the garden so that they would not wake the villagers. (quiet)",
+      "acceptedAnswers": [
+        "quietly"
+      ]
+    },
+    {
+      "id": "jp-g01-word-class-3",
+      "version": 1,
+      "familyId": "jp-g01-word-class-f3",
+      "senseIds": [
+        "rule:jp-g01-word-class"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The village had a ___ harvest this year, so every family had enough rice.",
+      "options": [
+        "success",
+        "successful",
+        "succeed",
+        "successfully"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-g01-word-class-4",
+      "version": 1,
+      "familyId": "jp-g01-word-class-f4",
+      "senseIds": [
+        "rule:jp-g01-word-class"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The monk read the old poem ___, and everyone in the room listened.",
+      "options": [
+        "beautiful",
+        "beauty",
+        "beautifully",
+        "beautify"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "jp-g01-word-class-5",
+      "version": 1,
+      "familyId": "jp-g01-word-class-f5",
+      "senseIds": [
+        "rule:jp-g01-word-class"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The ___ to stay another night in the mountain village was easy to make.",
+      "options": [
+        "decide",
+        "decisive",
+        "decision",
+        "decisively"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "jp-g01-word-class-6",
+      "version": 1,
+      "familyId": "jp-g01-word-class-f6",
+      "senseIds": [
+        "rule:jp-g01-word-class"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "A student at the university museum explained how the old silk robe was made. His ___ was so clear that nobody needed to ask a question.",
+      "prompt": "Which option completes the passage?",
+      "options": [
+        "explain",
+        "explanation",
+        "explanatory",
+        "explanatorily"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 0,
+        "end": 135
+      }
+    },
+    {
+      "id": "jp-g01-negative-prefixes-1",
+      "version": 1,
+      "familyId": "jp-g01-negative-prefixes-f1",
+      "senseIds": [
+        "rule:jp-g01-negative-prefixes"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Heavy snow closed the road to the mountain village, so it was ___ to drive there. (possible) Add a prefix to the word in brackets; write one word.",
+      "acceptedAnswers": [
+        "impossible"
+      ]
+    },
+    {
+      "id": "jp-g01-negative-prefixes-2",
+      "version": 1,
+      "familyId": "jp-g01-negative-prefixes-f2",
+      "senseIds": [
+        "rule:jp-g01-negative-prefixes"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The stall owner told us a lie about the price of the rice, so we decided that he was ___. (honest) Add a prefix to the word in brackets; write one word.",
+      "acceptedAnswers": [
+        "dishonest"
+      ]
+    },
+    {
+      "id": "jp-g01-negative-prefixes-3",
+      "version": 1,
+      "familyId": "jp-g01-negative-prefixes-f3",
+      "senseIds": [
+        "rule:jp-g01-negative-prefixes"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The sign says that fishing in the temple pond is against the law, so it is ___.",
+      "options": [
+        "unlegal",
+        "illegal",
+        "inlegal",
+        "imlegal"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-g01-negative-prefixes-4",
+      "version": 1,
+      "familyId": "jp-g01-negative-prefixes-f4",
+      "senseIds": [
+        "rule:jp-g01-negative-prefixes"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The ferry does not leave at the same time every day, so its times are ___.",
+      "options": [
+        "unregular",
+        "inregular",
+        "irregular",
+        "disregular"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "jp-g01-negative-prefixes-5",
+      "version": 1,
+      "familyId": "jp-g01-negative-prefixes-f5",
+      "senseIds": [
+        "rule:jp-g01-negative-prefixes"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The girl lost her train ticket at the station and was ___ for the rest of the day.",
+      "options": [
+        "dishappy",
+        "inhappy",
+        "irhappy",
+        "unhappy"
+      ],
+      "correctIndex": 3,
+      "evidence": null
+    },
+    {
+      "id": "jp-g01-negative-prefixes-6",
+      "version": 1,
+      "familyId": "jp-g01-negative-prefixes-f6",
+      "senseIds": [
+        "rule:jp-g01-negative-prefixes"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "At the museum we checked the price of each ticket twice. The clerk's total was ___ because he had added one number twice.",
+      "prompt": "Which option completes the passage?",
+      "options": [
+        "uncorrect",
+        "incorrect",
+        "imcorrect",
+        "discorrect"
+      ],
+      "correctIndex": 1,
+      "evidence": {
+        "start": 0,
+        "end": 121
+      }
+    },
+    {
+      "id": "jp-g01-ed-ing-adjectives-1",
+      "version": 1,
+      "familyId": "jp-g01-ed-ing-adjectives-f1",
+      "senseIds": [
+        "rule:jp-g01-ed-ing-adjectives"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "After the long walk up to the temple, the travellers felt very ___. (tire)",
+      "acceptedAnswers": [
+        "tired"
+      ]
+    },
+    {
+      "id": "jp-g01-ed-ing-adjectives-2",
+      "version": 1,
+      "familyId": "jp-g01-ed-ing-adjectives-f2",
+      "senseIds": [
+        "rule:jp-g01-ed-ing-adjectives"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "The guide told us a story that made everyone laugh. It was a very ___ story. (amuse)",
+      "acceptedAnswers": [
+        "amusing"
+      ]
+    },
+    {
+      "id": "jp-g01-ed-ing-adjectives-3",
+      "version": 1,
+      "familyId": "jp-g01-ed-ing-adjectives-f3",
+      "senseIds": [
+        "rule:jp-g01-ed-ing-adjectives"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The climb up the rice terraces was so ___ that we had to rest twice.",
+      "options": [
+        "exhausted",
+        "exhausting",
+        "exhaust",
+        "exhausts"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-g01-ed-ing-adjectives-4",
+      "version": 1,
+      "familyId": "jp-g01-ed-ing-adjectives-f4",
+      "senseIds": [
+        "rule:jp-g01-ed-ing-adjectives"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "We were ___ in the old maps, so we stayed in the museum all morning.",
+      "options": [
+        "interesting",
+        "interest",
+        "interested",
+        "interests"
+      ],
+      "correctIndex": 2,
+      "evidence": null
+    },
+    {
+      "id": "jp-g01-ed-ing-adjectives-5",
+      "version": 1,
+      "familyId": "jp-g01-ed-ing-adjectives-f5",
+      "senseIds": [
+        "rule:jp-g01-ed-ing-adjectives"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "After a long day of walking, the hot spring was very ___.",
+      "options": [
+        "relaxed",
+        "relaxing",
+        "relax",
+        "relaxes"
+      ],
+      "correctIndex": 1,
+      "evidence": null
+    },
+    {
+      "id": "jp-g01-ed-ing-adjectives-6",
+      "version": 1,
+      "familyId": "jp-g01-ed-ing-adjectives-f6",
+      "senseIds": [
+        "rule:jp-g01-ed-ing-adjectives"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The guide talked for two hours about one small painting. By the end, the students were ___ because nothing in the talk was new to them.",
+      "prompt": "Which option completes the passage?",
+      "options": [
+        "boring",
+        "bore",
+        "bored",
+        "bores"
+      ],
+      "correctIndex": 2,
+      "evidence": {
+        "start": 0,
+        "end": 135
+      }
+    }
+  ],
+  "excluded_by_review": []
+}
