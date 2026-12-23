@@ -1,17 +1,17 @@
-// S20-T1: one scripted learner goes through the whole route (Switzerland, England, Italy, Japan)
-// on the real content packs, the real learning logic and the real gate, with a fake clock.
-// Every invariant of the task brief is its own test; a failure message names the day, the
-// country and the task. The journey runs once for all of them.
+// One scripted learner samples the route by default and keeps the original complete route
+// behind JOURNEY_FULL=1. Both use the real packs, learning logic and gate with a fake clock.
+// Every invariant is its own test; a failure message names the day, country and task.
 import { beforeAll, describe, expect, it } from "vitest";
 import { ROUTE } from "./content/route.ts";
-import { runJourney, startOfCountry, type InvariantId, type JourneyReport } from "./journey/learner.ts";
+import { runJourney, runSampledJourney, startOfCountry, type InvariantId, type JourneyReport } from "./journey/learner.ts";
 
-const JOURNEY_TIMEOUT_MS = 3_600_000;
+const full = process.env.JOURNEY_FULL === "1";
+const JOURNEY_TIMEOUT_MS = full ? 3_600_000 : 60_000;
 
 let report: JourneyReport;
 
 beforeAll(async () => {
-  report = await runJourney({ seed: 20, japanDays: 3 });
+  report = full ? await runJourney({ seed: 20, japanDays: 3 }) : await runSampledJourney({ seed: 20 });
   const lines = ROUTE.map((c) => `${c}: ${report.perCountry[c].days} learning days, ${(report.perCountry[c].ms / 1000).toFixed(1)} s`);
   console.info(`journey: ${report.learner.log.length} learning days in ${(report.totalMs / 1000).toFixed(1)} s\n${lines.join("\n")}`);
 }, JOURNEY_TIMEOUT_MS);
@@ -20,7 +20,7 @@ function problems(id: InvariantId): string[] {
   return report.learner.violations.filter((v) => v.invariant === id).map((v) => v.message);
 }
 
-describe("scripted learner, Switzerland to Japan", () => {
+describe(`scripted learner, Switzerland to Japan (${full ? "full" : "sampled"})`, () => {
   it("every plan has a task and no task points at missing content", () => {
     expect(problems("plan-content")).toEqual([]);
   });
@@ -48,6 +48,7 @@ describe("scripted learner, Switzerland to Japan", () => {
   it("the route moves forward only through the gate, and the new country is planned next", () => {
     expect(problems("route")).toEqual([]);
     const { transitions } = report.learner;
+    expect(transitions).toHaveLength(ROUTE.length - 1);
     expect(transitions.map((t) => t.from)).toEqual(ROUTE.slice(0, transitions.length));
   });
 
@@ -55,6 +56,7 @@ describe("scripted learner, Switzerland to Japan", () => {
     expect(problems("reach-japan")).toEqual([]);
     expect(report.learner.daysIn.japan).toBeGreaterThanOrEqual(3);
     for (const c of ROUTE) expect(report.learner.daysIn[c], c).toBeGreaterThanOrEqual(3);
+    if (!full) expect(report.learner.daysIn).toEqual({ switzerland: 7, england: 3, italy: 3, japan: 3 });
   });
 });
 
