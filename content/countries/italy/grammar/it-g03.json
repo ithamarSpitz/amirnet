@@ -3,7 +3,7 @@
   "countryId": "italy",
   "version": 1,
   "stage": 6,
-  "review_status": "pending_cross_provider",
+  "review_status": "passed",
   "rules": [
     {
       "id": "it-g03-indirect-questions",
@@ -68,7 +68,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "We visit the market tomorrow. Do you know what time it ___ (open)?",
+      "prompt": "We are visiting the market tomorrow. Do you know what time it ___ (open)?",
       "acceptedAnswers": [
         "opens",
         "will open",
