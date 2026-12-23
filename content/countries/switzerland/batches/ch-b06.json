@@ -5,16 +5,12 @@
   "review_status": "passed",
   "excluded_by_review": [
     {
-      "id": "ch-b06-impact-n-2",
-      "finding": "sweep-claude-2026-12-21-fixcheck-ch-b06-ch-b06-impact-n-2: The stem never mentions a tunnel or a village, so \"the tunnel's\" has no referent and the Hebrew claim that the sentence describes changes the tunnel caused is unsupported. \"planned purpose\" (bringing visitors) is also arguably defensible."
+      "id": "ch-b06-fluid-n-2",
+      "finding": "sweep-claude-2026-12-23-ch-b06-ch-b06-fluid-n-2: The stem defines \"fluid\" as neither a solid nor a gas, but in physics gases are fluids too, so it teaches a wrong idea of the word."
     },
     {
-      "id": "ch-b06-regime-n-2",
-      "finding": "sweep-claude-2026-12-21-fixcheck-ch-b06-ch-b06-regime-n-2: The definition is misleading because its restrictive clause (\"that enforces strict border controls\") suggests \"regime\" only means a government that controls borders."
-    },
-    {
-      "id": "ch-b06-developmental-adj-3",
-      "finding": "sweep-claude-2026-12-21-fixcheck-ch-b06-ch-b06-developmental-adj-3: The distractor \"They skip the crawling stage entirely\" makes no sense, because \"they\" refers to the stages, and stages cannot skip a stage."
+      "id": "ch-b06-transformation-n-3",
+      "finding": "sweep-claude-2026-12-23-ch-b06-ch-b06-transformation-n-3: In the passage the mill was torn down and only the chimney is left, which is destruction, not a complete change into something else, so the evidence does not show the sense."
     }
   ],
   "source": {
