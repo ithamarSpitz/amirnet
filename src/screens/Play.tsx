@@ -33,6 +33,7 @@ import {
 import type { Exercise } from "../content/exercise.ts";
 import type { GenSense } from "../learning/generatedItems.ts";
 import { parseSpellingTask } from "../learning/spellingPractice.ts";
+import { resumedItemKind } from "../learning/wordSkills.ts";
 import { MixedText } from "../i18n/MixedText.tsx";
 
 type Props = {
@@ -543,12 +544,6 @@ type SetView =
   | { mode: "question"; question: PracticeQuestion; n: number }
   | { mode: "ended"; correct: number; total: number; empty: boolean };
 
-function kindOfItem(itemId: string, known: Map<string, Exercise["kind"]>): Exercise["kind"] {
-  const k = known.get(itemId);
-  if (k) return k;
-  return /^gen:(recall|cloze|rewrite|spell)/.test(itemId) ? "typed" : "choice";
-}
-
 function buildResult(s: SetSession, continueAfterSetEnd: boolean): PracticeSetResult {
   return buildPracticeSet({
     questions: s.questions,
@@ -710,7 +705,7 @@ function SetPlay({ store, pack, fallbackPacks, onDone, onAssessment }: SetProps)
           taskId,
           itemId: a.itemId,
           senseIds: a.senseIds,
-          exerciseKind: kindOfItem(a.itemId, kinds),
+          exerciseKind: resumedItemKind(a.itemId, kinds),
           evidenceType: a.evidenceType,
           phase: a.phase,
           outcome: a.outcome,

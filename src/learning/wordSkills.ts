@@ -42,10 +42,21 @@ export function skillForKind(kind: Exercise["kind"] | null): WordSkill | null {
 
 /** Resolve runtime-generated exercises without treating an arbitrary `gen:` id as valid. */
 export function generatedItemKind(itemId: string): Exercise["kind"] | null {
-  if (/^gen:(recall|cloze|spell-practice|spell-transfer):/.test(itemId)) return "typed";
+  if (/^gen:(recall|cloze|check:\d+|spell-practice|spell-transfer):/.test(itemId)) return "typed";
   if (itemId.startsWith("gen:gloss:")) return "choice";
   if (itemId.startsWith("gen:match:")) return "match";
   return null;
+}
+
+/**
+ * Kind of an answered item when a practice set is restored from the store: the exercise
+ * kind if the pack knows the id, else the kind implied by a generated id. Every generated
+ * id that is typed live must be typed here too (otherwise a reloaded set counts it as choice).
+ */
+export function resumedItemKind(itemId: string, known: Map<string, Exercise["kind"]>): Exercise["kind"] {
+  const k = known.get(itemId);
+  if (k) return k;
+  return /^gen:(recall|cloze|rewrite|spell|check:\d+)/.test(itemId) ? "typed" : "choice";
 }
 
 /**

@@ -257,11 +257,21 @@ export function buildPracticeSet(input: PracticeSetInput): PracticeSetResult {
   }
 
   const fillerHistory = input.currentHistory.filter((answer) => answer.source === "filler");
+  // A set avoids asking the same question twice: a word whose gloss question the set already
+  // holds comes last, and only a pool with no other word repeats one.
+  const inSet = new Set(input.currentHistory.slice(input.currentHistory.length - answeredInSet).map((a) => a.itemId));
   const eligibleTier = (list: GenSense[]): GenSense[] => list.filter(
     (sense) => !blocked.has(sense.id) && !word(sense.id).complete,
   );
+  const notInSet = (list: GenSense[]): GenSense[] => list.filter((sense) => !inSet.has(`gen:gloss:${sense.id}`));
   const eligible = eligibleTier(candidates.today);
-  const pool = eligible.length > 0 ? eligible : eligibleTier(candidates.studied);
+  const eligibleStudied = eligibleTier(candidates.studied);
+  const pool = [
+    notInSet(eligible),
+    notInSet(eligibleStudied),
+    eligible,
+    eligibleStudied,
+  ].find((tier) => tier.length > 0) ?? [];
   if (pool.length > 0) {
     const count = (id: string): number => fillerHistory.filter((answer) => answer.senseIds.includes(id)).length;
     const sense = pool.reduce((best, item) => count(item.id) < count(best.id) ? item : best);
