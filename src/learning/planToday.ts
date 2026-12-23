@@ -299,7 +299,13 @@ async function buildNextTasks(
         dueAt: evaluation.nextCheckEarliest,
         order: index,
       });
-    } else if (evaluation.state === "unseen") {
+    } else if (
+      // A word whose initial evidence failed (`learning`) or that failed a check after
+      // verification (`relearning`) is taught again; no other task would ever move it on.
+      evaluation.state === "unseen" ||
+      evaluation.state === "learning" ||
+      evaluation.state === "relearning"
+    ) {
       const id = `learn:${senseId}`;
       if (taken.has(id)) return;
       tasks.push({

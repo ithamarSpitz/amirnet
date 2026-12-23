@@ -1,6 +1,6 @@
 import type { GrammarSource } from "./learning/grammarTasks.ts";
 import type { SeenFamily } from "./data/learningStore.ts";
-import { exercisesForTask } from "./learning/taskExercises.ts";
+import { packsPlayable } from "./learning/taskExercises.ts";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Shell } from "./app/Shell.tsx";
 import { applyCountryTheme } from "./app/theme.ts";
@@ -334,10 +334,7 @@ function SignedIn({
   }, [hasLoadedCountry, loadedPacks, currentCountry, pack]);
   // Same rule as Play: a task is playable when some shown pack still has exercises for it.
   const playable = useCallback(
-    (taskId: string, seen: SeenFamily[]) =>
-      [pack, ...fallbackPacks].some(
-        (p) => exercisesForTask(taskId, p.exercises, seen).length > 0,
-      ),
+    (taskId: string, seen: SeenFamily[]) => packsPlayable([pack, ...fallbackPacks], taskId, seen),
     [pack, fallbackPacks],
   );
   const [state, setState] = useState<SettingsState>({ status: "loading" });

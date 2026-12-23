@@ -10,7 +10,7 @@ export type GenSense = { id: string; lemma: string; pos: string; gloss: string }
 export type ClozeSense = GenSense & { example: string };
 
 const GEN_RECALL_SUFFIX = "-gen-recall";
-const GEN_FAMILY = /-gen-(recall|cloze|gloss|match|spell|game|helper|rewrite)$/;
+const GEN_FAMILY = /-gen-(recall|cloze|gloss|match|spell|game|helper|rewrite|check\d+)$/;
 
 /** Generated families are runtime-only; they never count as "seen" for the delayed-check rule. */
 export function isGeneratedFamily(familyId: string): boolean {
@@ -188,6 +188,48 @@ export function genRewrite(sense: GenSense, senseExercises: Exercise[] = []): Ty
     prompt: t("games.recall.prompt"),
     promptLang: "he",
     cue: sense.gloss,
+    acceptedAnswers: acceptedAnswers(sense, senseExercises),
+  };
+}
+
+/**
+ * A delayed check built at run time for a word whose batch families are all used up (a word
+ * has at least three, but two delayed checks need two more after the two of the lesson, and
+ * every failed cycle needs two more). Odd variants are a gloss-cued rewrite; even variants
+ * blank the word in its example sentence (a rewrite when the example cannot be blanked).
+ * Each variant has its own family, so checks stay in separate families, never one the lesson
+ * exposed.
+ */
+export function genCheck(
+  sense: GenSense & { example?: string },
+  variant: number,
+  senseExercises: Exercise[] = [],
+): TypedExercise & Cued {
+  const blanked = variant % 2 === 0 && sense.example ? blankSentence(sense.example, sense.lemma) : null;
+  const first = [...sense.lemma][0] ?? "";
+  const prompt =
+    blanked === null
+      ? t("games.recall.prompt")
+      : [
+          t("assessment.cloze.prompt"),
+          `\u2066${blanked}\u2069`,
+          `${t("games.recall.pos")} ${sense.pos}.`,
+          `${t("games.recall.first")} "${first}".`,
+          `${t("games.recall.count")} ${[...sense.lemma].length}.`,
+        ].join(" ");
+  return {
+    id: `gen:check:${variant}:${sense.id}`,
+    version: 1,
+    familyId: `${sense.id}-gen-check${variant}`,
+    senseIds: [sense.id],
+    evidenceType: "recall",
+    skill: "vocabulary",
+    template: "word_factory",
+    licence: LICENCE,
+    kind: "typed",
+    prompt,
+    promptLang: "he",
+    ...(blanked === null ? { cue: sense.gloss } : {}),
     acceptedAnswers: acceptedAnswers(sense, senseExercises),
   };
 }

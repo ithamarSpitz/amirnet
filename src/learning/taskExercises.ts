@@ -1,6 +1,7 @@
 import type { Exercise } from "../content/exercise";
 import type { SeenFamily } from "../data/learningStore";
 import {
+  genCheck,
   genGlossChoice,
   genRecall,
   genRewrite,
@@ -41,12 +42,25 @@ export function focusItemKinds(status: WordStatus): { meaning: boolean; writing:
   };
 }
 
+/**
+ * A task is playable when some shown pack still has exercises for it. The one rule for
+ * planning (`App.tsx`) and the scripted learner (`src/journey/learner.ts`); packs pass
+ * their senses, so a generated delayed check is playable too.
+ */
+export function packsPlayable(
+  packs: { exercises: Exercise[]; senses: (GenSense & { example?: string })[] }[],
+  taskId: string,
+  seenFamilies: SeenFamily[],
+): boolean {
+  return packs.some((p) => exercisesForTask(taskId, p.exercises, seenFamilies, p.senses).length > 0);
+}
+
 /** Choose the exercises for a plan task; unknown tasks or missing material give []. */
 export function exercisesForTask(
   taskId: string,
   exercises: Exercise[],
   seenFamilies: SeenFamily[],
-  senses: GenSense[] = [],
+  senses: (GenSense & { example?: string })[] = [],
   focusOf?: FocusOf,
 ): TaskExercise[] {
   if (isGrammarTask(taskId)) return grammarExercisesForTask(taskId, exercises, seenFamilies);
@@ -94,7 +108,11 @@ export function exercisesForTask(
   }
   if (taskId.startsWith("learn:")) {
     const senseId = taskId.slice("learn:".length);
-    const forSense = exercises.filter((e) => e.senseIds.includes(senseId));
+    // An exercise shared by two words (two senses of one lemma) would be asked once per
+    // word in one set, so exercises of this word alone go first.
+    const forSense = exercises
+      .filter((e) => e.senseIds.includes(senseId))
+      .sort((a, b) => Number(a.senseIds.length > 1) - Number(b.senseIds.length > 1));
     const comprehension = forSense.find((e) => e.evidenceType === "comprehension");
     if (!comprehension) return [];
     const recall = forSense.find(
@@ -116,8 +134,25 @@ export function exercisesForTask(
         .filter((f) => f.senseId === senseId && !isGeneratedFamily(f.familyId)).map((f) => f.familyId),
     );
     const fresh = exercises.filter((e) => e.senseIds.includes(senseId) && !seen.has(e.familyId));
-    const pick = fresh.find((e) => e.evidenceType === "recall") ?? fresh[0];
-    return pick ? [{ exercise: pick, phase: "delayed" }] : [];
+    // A family shared by several words (a match) would be asked once per word in one set, so
+    // a single-word family goes first and a shared one is the last resort.
+    const single = fresh.filter((e) => e.senseIds.length === 1);
+    const pick = single.find((e) => e.evidenceType === "recall") ?? single[0];
+    if (pick) return [{ exercise: pick, phase: "delayed" }];
+    // Two delayed checks need two families the lesson did not use; a word with only three
+    // would never verify. Without a batch family left, the check is a generated item whose
+    // family only checks use (variant 1 for the first such check, the next unused one after that).
+    const sense = senses.find((s) => s.id === senseId);
+    if (sense) {
+      const own = exercises.filter((e) => e.senseIds.includes(senseId));
+      const used = new Set(seenFamilies.filter((f) => f.senseId === senseId).map((f) => f.familyId));
+      for (let variant = 1; ; variant++) {
+        const exercise = genCheck(sense, variant, own);
+        if (!used.has(exercise.familyId)) return [{ exercise, phase: "delayed" }];
+      }
+    }
+    const shared = fresh.find((e) => e.evidenceType === "recall") ?? fresh[0];
+    return shared ? [{ exercise: shared, phase: "delayed" }] : [];
   }
   return [];
 }

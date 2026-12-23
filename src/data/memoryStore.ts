@@ -163,8 +163,15 @@ export function createMemoryStore(options: { now: () => Date }): MemoryStore {
   };
   let settings: Settings | null = null;
   const plans: PlanRecord[] = [];
-  const opportunities: Opportunity[] = [];
   const attempts: Attempt[] = [];
+  // Indexes of the two lists above, so a long history is not scanned once per attempt.
+  const opportunityById = new Map<string, Opportunity>();
+  const opportunityBySlot = new Map<string, Opportunity>();
+  const attemptByOpportunity = new Map<string, Attempt>();
+  const attemptByOperation = new Map<string, Attempt>();
+  // Attempts by the plan id that starts their task slot (`<planId>:<task>|<item>`), in answer order.
+  const attemptsByPlan = new Map<string, Attempt[]>();
+  const slotKey = (day: string, slot: string, ordinal: number): string => `${day}\u0000${slot}\u0000${ordinal}`;
   const unlocks: UnlockEntry[] = [];
   const spelling: SpellingRecord[] = [];
   const folded = new Map<string, SpellingErrorCount>();
@@ -317,11 +324,10 @@ export function createMemoryStore(options: { now: () => Date }): MemoryStore {
       const id = parseUuid(planId);
       if (id === null) throw bad("planId must be a uuid");
       if (!plans.some((p) => p.id === id)) throw new StoreError("not_found");
-      const prefix = `${id}:`;
       const out: PlanAttempt[] = [];
-      for (const a of attempts) {
-        const o = opportunities.find((x) => x.id === a.opportunityId);
-        if (!o || !o.taskSlotId.startsWith(prefix)) continue;
+      for (const a of attemptsByPlan.get(id) ?? []) {
+        const o = opportunityById.get(a.opportunityId);
+        if (!o) continue;
         out.push({
           opportunityId: o.id,
           taskSlotId: o.taskSlotId,
@@ -356,9 +362,9 @@ export function createMemoryStore(options: { now: () => Date }): MemoryStore {
           "categories must be a non-empty list of known ids and typo a boolean",
         );
       }
-      const o = opportunities.find((x) => x.id === opportunityId);
+      const o = opportunityById.get(opportunityId);
       if (!o) throw new StoreError("not_found");
-      const a = attempts.find((x) => x.opportunityId === o.id);
+      const a = attemptByOpportunity.get(o.id);
       if (!a) throw new StoreError("not_found");
       if (a.outcome !== "incorrect" || o.evidenceType !== "recall") {
         throw bad("only a wrong recall answer has spelling errors");
@@ -435,7 +441,7 @@ export function createMemoryStore(options: { now: () => Date }): MemoryStore {
     async listSeenFamilies(): Promise<SeenFamily[]> {
       const seen = new Map<string, SeenFamily>();
       for (const a of attempts) {
-        const o = opportunities.find((x) => x.id === a.opportunityId);
+        const o = opportunityById.get(a.opportunityId);
         if (!o) continue;
         for (const senseId of o.senseIds) {
           seen.set(`${senseId}\u0000${o.familyId}`, { senseId, familyId: o.familyId });
@@ -488,12 +494,7 @@ export function createMemoryStore(options: { now: () => Date }): MemoryStore {
         throw bad("senseIds must be a non-empty array of strings");
       }
       const day = today();
-      const existing = opportunities.find(
-        (x) =>
-          x.localDay === day &&
-          x.taskSlotId === o.taskSlotId &&
-          x.attemptOrdinal === o.attemptOrdinal,
-      );
+      const existing = opportunityBySlot.get(slotKey(day, o.taskSlotId, o.attemptOrdinal));
       if (existing) return existing.id;
       const created: Opportunity = {
         ...o,
@@ -501,7 +502,8 @@ export function createMemoryStore(options: { now: () => Date }): MemoryStore {
         id: crypto.randomUUID(),
         localDay: day,
       };
-      opportunities.push(created);
+      opportunityById.set(created.id, created);
+      opportunityBySlot.set(slotKey(day, o.taskSlotId, o.attemptOrdinal), created);
       return created.id;
     },
 
@@ -514,17 +516,17 @@ export function createMemoryStore(options: { now: () => Date }): MemoryStore {
       if (opportunityId === null || operationId === null) {
         throw bad("opportunityId and operationId must be uuids");
       }
-      if (!opportunities.some((o) => o.id === opportunityId)) {
+      if (!opportunityById.has(opportunityId)) {
         throw new StoreError("not_found");
       }
-      const sameOp = attempts.find((x) => x.operationId === operationId);
+      const sameOp = attemptByOperation.get(operationId);
       if (sameOp) {
         if (sameOp.opportunityId === opportunityId) {
           return { id: sameOp.id, submittedAt: new Date(sameOp.submittedAt) };
         }
         throw new StoreError("operation_conflict");
       }
-      if (attempts.some((x) => x.opportunityId === opportunityId)) {
+      if (attemptByOpportunity.has(opportunityId)) {
         throw new StoreError("already_answered");
       }
       if (!OUTCOMES.includes(a.outcome)) throw bad("unknown outcome");
@@ -542,13 +544,18 @@ export function createMemoryStore(options: { now: () => Date }): MemoryStore {
         submittedAt: now(),
       };
       attempts.push(attempt);
+      attemptByOpportunity.set(opportunityId, attempt);
+      attemptByOperation.set(operationId, attempt);
+      const slot = opportunityById.get(opportunityId)?.taskSlotId ?? "";
+      const planKey = slot.slice(0, Math.max(0, slot.indexOf(":")));
+      if (planKey !== "") (attemptsByPlan.get(planKey) ?? attemptsByPlan.set(planKey, []).get(planKey)!).push(attempt);
       return { id: attempt.id, submittedAt: new Date(attempt.submittedAt) };
     },
 
     async listEvidenceEvents() {
       const events: EvidenceEvent[] = [];
       for (const a of attempts) {
-        const o = opportunities.find((x) => x.id === a.opportunityId);
+        const o = opportunityById.get(a.opportunityId);
         if (!o || (o.phase !== "initial" && o.phase !== "delayed")) continue;
         for (const senseId of o.senseIds) {
           events.push({
