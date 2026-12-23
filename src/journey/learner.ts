@@ -23,7 +23,7 @@ import { attemptSeed } from "../games/shuffle.ts";
 import { finishTask, recordAnswer, recordGameAnswer } from "../learning/attempt.ts";
 import { ASSESSMENT_CAP, ASSESSMENT_TASK_ID, buildDayAssessment, needsAssessment } from "../learning/dayAssessment.ts";
 import { diagnosisItems, DIAGNOSIS_MIN_ITEMS, DIAGNOSIS_SKILLS } from "../learning/diagnosis.ts";
-import type { ClozeSense, GenSense } from "../learning/generatedItems.ts";
+import { genCheck, type ClozeSense, type GenSense } from "../learning/generatedItems.ts";
 import {
   familiesSeenBefore,
   grammarExercisesForTask,
@@ -990,6 +990,112 @@ export async function currentCountry(L: Learner): Promise<CountryId> {
   return (await wire(L.store)).current;
 }
 
+function correctResponse(exercise: Exercise): Response {
+  if (exercise.kind === "choice") return { kind: "choice", index: exercise.correctIndex };
+  if (exercise.kind === "match") {
+    return { kind: "match", pairs: Object.fromEntries(exercise.pairs.map((pair) => [pair.english, pair.senseId])) };
+  }
+  return { kind: "typed", text: exercise.acceptedAnswers[0] ?? "" };
+}
+
+function incorrectResponse(exercise: Exercise): Response {
+  if (exercise.kind === "choice") {
+    return { kind: "choice", index: exercise.options.findIndex((_, index) => index !== exercise.correctIndex) };
+  }
+  if (exercise.kind === "match") return { kind: "match", pairs: {} };
+  return { kind: "typed", text: "__journey_incorrect__" };
+}
+
+async function gateEvidence(
+  L: Learner,
+  country: CountryId,
+  senseId: string,
+  exercise: Exercise,
+  phase: "initial" | "delayed",
+  step: string,
+  correct: boolean,
+): Promise<void> {
+  const targeted = { ...exercise, senseIds: [senseId] };
+  await recordAnswer(L.store, {
+    taskId: "journeyGate",
+    itemSlot: `${country}:${senseId}:${step}`,
+    attemptOrdinal: 1,
+    exercise: targeted,
+    phase,
+    response: correct ? correctResponse(targeted) : incorrectResponse(targeted),
+    confidence: "knew",
+    aided: false,
+    operationId: crypto.randomUUID(),
+  });
+}
+
+/**
+ * Position a sampled journey at the next country without replaying every allocation day.
+ * Evidence still goes through the real answer recorder and mastery evaluator, uses independent
+ * families, observes the 24/72-hour waits, and unlocks only through checkGate.
+ */
+export async function passCurrentCountryForSample(L: Learner): Promise<void> {
+  const country = await currentCountry(L);
+  const pack = loadedPacks()[country];
+  if (!pack) throw new Error(`no loaded pack for ${country}`);
+  const transitionCount = L.transitions.length;
+
+  await checkGate(L, L.log.at(-1)?.seq ?? 0);
+  if (L.transitions.length !== transitionCount) {
+    throw new Error(`${country} unexpectedly passed its gate before sampled gate evidence`);
+  }
+
+  const selected = pack.senses.map((sense) => {
+    const exercises = pack.exercises.filter((exercise) => exercise.senseIds.includes(sense.id));
+    const recall = exercises.find((exercise) => exercise.evidenceType === "recall");
+    const comprehension = exercises.find(
+      (exercise) => exercise.evidenceType === "comprehension" && exercise.familyId !== recall?.familyId,
+    );
+    const delayed = exercises.find(
+      (exercise) => exercise.familyId !== recall?.familyId && exercise.familyId !== comprehension?.familyId,
+    );
+    const verified = exercises.find(
+      (exercise) =>
+        exercise.familyId !== recall?.familyId &&
+        exercise.familyId !== comprehension?.familyId &&
+        exercise.familyId !== delayed?.familyId,
+    ) ?? genCheck(sense, 1, exercises);
+    if (!recall || !comprehension || !delayed) {
+      throw new Error(`${country}:${sense.id} does not have three independent evidence families`);
+    }
+    return { senseId: sense.id, recall, comprehension, delayed, verified };
+  });
+
+  for (const item of selected) {
+    await gateEvidence(L, country, item.senseId, item.recall, "initial", "reset", false);
+  }
+  // Stable ordering matters when evidence ids are random: the fresh cycle starts later.
+  L.clock.tick(1000);
+  for (const item of selected) {
+    await gateEvidence(L, country, item.senseId, item.recall, "initial", "recall", true);
+    await gateEvidence(L, country, item.senseId, item.comprehension, "initial", "comprehension", true);
+  }
+  L.clock.tick(24 * HOUR + 60_000);
+  for (const item of selected) {
+    await gateEvidence(L, country, item.senseId, item.delayed, "delayed", "delayed-24h", true);
+  }
+  L.clock.tick(72 * HOUR + 60_000);
+  for (const item of selected) {
+    await gateEvidence(L, country, item.senseId, item.verified, "delayed", "delayed-72h", true);
+  }
+
+  await checkGate(L, L.log.at(-1)?.seq ?? 0);
+  if (L.transitions.length !== transitionCount + 1 || L.transitions.at(-1)?.from !== country) {
+    const events = await L.store.listEvidenceEvents();
+    const now = await L.store.serverNow();
+    const missing = pack.senses
+      .map((sense) => ({ sense: sense.id, result: evaluateSense(events.filter((event) => event.senseId === sense.id), now) }))
+      .filter(({ result }) => !result.everVerifiedValid)
+      .map(({ sense, result }) => `${sense}:${result.state}`);
+    throw new Error(`${country} did not pass through the real gate after valid sampled evidence; missing ${missing.join(", ")}`);
+  }
+}
+
 /**
  * A learner at the first learning day of a country (the plan is not made yet; the clock is on
  * that morning), reached by running the scripted learner through every earlier country.
@@ -1014,6 +1120,30 @@ export type JourneyReport = {
   perCountry: Record<CountryId, { days: number; ms: number }>;
   totalMs: number;
 };
+
+/** Run representative real days and real gates without replaying every allocation day. */
+export async function runSampledJourney(options: { seed?: number; start?: Date } = {}): Promise<JourneyReport> {
+  const started = Date.now();
+  const L = await createLearner(options);
+  for (const country of ROUTE) {
+    const days = country === "switzerland" ? 7 : 3;
+    for (let day = 0; day < days; day++) {
+      await runLearningDay(L);
+      nextStudyDay(L);
+    }
+    if (country !== "japan") await passCurrentCountryForSample(L);
+  }
+  const perCountry = Object.fromEntries(
+    ROUTE.map((country) => [
+      country,
+      {
+        days: L.daysIn[country],
+        ms: L.log.filter((day) => day.country === country).reduce((sum, day) => sum + day.ms, 0),
+      },
+    ]),
+  ) as JourneyReport["perCountry"];
+  return { learner: L, perCountry, totalMs: Date.now() - started };
+}
 
 /** Run the route to Japan and `japanDays` full learning days there. */
 export async function runJourney(options: { seed?: number; start?: Date; japanDays?: number; maxDays?: number } = {}): Promise<JourneyReport> {

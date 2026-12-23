@@ -11,6 +11,7 @@
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
+    "test:journey-full": "JOURNEY_FULL=1 vitest run src/journey.test.ts",
     "check:dist": "node scripts/check-dist.ts",
     "check:migrations": "node scripts/check-migrations.ts",
     "check:hebrew": "node scripts/check-hebrew.ts"
