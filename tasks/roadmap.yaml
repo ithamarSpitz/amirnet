@@ -703,3 +703,29 @@ sprints:
         file: tasks/sprint-18g-grammar-japan/02-unit-jp-g02.md
         stage: 1
         depends_on: []
+  sprint-19-swiss-fixes:
+    name: Switzerland - fix the last hidden vocabulary items and the hidden grammar items
+    tasks:
+      S19-T1:
+        file: tasks/sprint-19-swiss-fixes/01-fix-ch-batches.md
+        stage: 1
+        depends_on: []
+      S19-T2:
+        file: tasks/sprint-19-swiss-fixes/02-fix-ch-g01.md
+        stage: 1
+        depends_on: []
+      S19-T3:
+        file: tasks/sprint-19-swiss-fixes/03-fix-ch-g02.md
+        stage: 1
+        depends_on: []
+  sprint-20-e2e-qa:
+    name: End-to-end QA - a scripted learner through all four countries, fixing what it finds
+    tasks:
+      S20-T1:
+        file: tasks/sprint-20-e2e-qa/01-journey-logic.md
+        stage: 1
+        depends_on: []
+      S20-T2:
+        file: tasks/sprint-20-e2e-qa/02-journey-screens.md
+        stage: 2
+        depends_on: [S20-T1]
