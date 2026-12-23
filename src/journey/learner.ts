@@ -34,6 +34,8 @@ import {
 import { currentFocusStatuses, planCurrent, type Playable } from "../learning/planToday.ts";
 import {
   buildPracticeSet,
+  completedPracticeTaskIds,
+  plannedPracticeQuestions,
   PRACTICE_SET_SIZE,
   type PlannedPracticeQuestion,
   type PracticeAnswer,
@@ -427,9 +429,7 @@ function buildResult(s: SetSession, continueAfterSetEnd: boolean): PracticeSetRe
 async function finishCompleted(L: Learner, seq: number, s: SetSession, result: PracticeSetResult): Promise<void> {
   const finished = new Set([...result.done, ...result.dropped]);
   let any = false;
-  for (const taskId of [...s.open]) {
-    const own = s.questions.filter((q) => q.taskId === taskId);
-    if (own.length === 0 || !own.every((q) => finished.has(q))) continue;
+  for (const taskId of completedPracticeTaskIds(s.open, s.questions, finished)) {
     await finishTask(L.store, s.planId, taskId);
     s.open.delete(taskId);
     any = true;
@@ -467,7 +467,7 @@ async function loadSet(L: Learner, w: Wiring, seq: number): Promise<{ session: S
   const focusOf = planned.some((x) => x.taskId.startsWith("focus:"))
     ? await currentFocusStatuses(store, contentItemKinds())
     : undefined;
-  const questions: PlannedPracticeQuestion[] = [];
+  const taskItems: { taskId: string; items: ReturnType<typeof exercisesForTask> }[] = [];
   const open = new Set<string>();
   const finishNow: string[] = [];
   for (const task of tasks) {
@@ -497,10 +497,11 @@ async function loadSet(L: Learner, w: Wiring, seq: number): Promise<{ session: S
     for (const source of sources) {
       const items = exercisesForTask(task.taskId, source.exercises, seen, source.senses, focusOf);
       if (items.length === 0) continue;
-      for (const it of items) questions.push({ taskId: task.taskId, exercise: it.exercise, phase: it.phase });
+      taskItems.push({ taskId: task.taskId, items });
       break;
     }
   }
+  const questions = plannedPracticeQuestions(taskItems);
   for (const id of finishNow) {
     await finishTask(store, plan.id, id);
     open.delete(id);

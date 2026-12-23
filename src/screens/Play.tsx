@@ -23,6 +23,8 @@ import { exerciseTexts, recordShown } from "../learning/shownSentences.ts";
 import { exercisesForTask, isSetTask, sensesShownBy, type TaskExercise } from "../learning/taskExercises.ts";
 import {
   buildPracticeSet,
+  completedPracticeTaskIds,
+  plannedPracticeQuestions,
   PRACTICE_SET_SIZE,
   type PlannedPracticeQuestion,
   type PracticeAnswer,
@@ -567,9 +569,7 @@ function SetPlay({ store, pack, fallbackPacks, onDone, onAssessment }: SetProps)
   async function finishCompleted(s: SetSession, result: PracticeSetResult) {
     const finished = new Set([...result.done, ...result.dropped]);
     let any = false;
-    for (const taskId of [...s.open]) {
-      const own = s.questions.filter((q) => q.taskId === taskId);
-      if (own.length === 0 || !own.every((q) => finished.has(q))) continue;
+    for (const taskId of completedPracticeTaskIds(s.open, s.questions, finished)) {
       await finishTask(store, s.planId, taskId);
       s.open.delete(taskId);
       any = true;
@@ -626,7 +626,7 @@ function SetPlay({ store, pack, fallbackPacks, onDone, onAssessment }: SetProps)
       const focusOf = planned.some((x) => x.taskId.startsWith("focus:"))
         ? await currentFocusStatuses(store, contentItemKinds())
         : undefined;
-      const questions: PlannedPracticeQuestion[] = [];
+      const taskItems: { taskId: string; items: TaskExercise[] }[] = [];
       const packOf = new Map<string, SamplePack>();
       const open = new Set<string>();
       const finishNow: string[] = [];
@@ -658,8 +658,8 @@ function SetPlay({ store, pack, fallbackPacks, onDone, onAssessment }: SetProps)
         for (const source of sources) {
           const items = exercisesForTask(task.taskId, source.exercises, seen, source.senses, focusOf);
           if (items.length === 0) continue;
+          taskItems.push({ taskId: task.taskId, items });
           for (const it of items) {
-            questions.push({ taskId: task.taskId, exercise: it.exercise, phase: it.phase });
             if (source === merged) {
               const owner = packs.find((p) => p.exercises.some((e) => e.id === it.exercise.id));
               if (owner) packOf.set(it.exercise.id, owner);
@@ -668,6 +668,7 @@ function SetPlay({ store, pack, fallbackPacks, onDone, onAssessment }: SetProps)
           break;
         }
       }
+      const questions = plannedPracticeQuestions(taskItems);
       for (const id of finishNow) {
         await finishTask(store, plan.id, id);
         open.delete(id);

@@ -9,9 +9,51 @@ export type PracticeSource = "planned" | "helper" | "rewrite" | "filler" | "repl
 
 export type PlannedPracticeQuestion = {
   taskId: string;
+  /** Every plan task satisfied by this question; shared exercises have several owners. */
+  taskIds?: string[];
   exercise: Exercise;
   phase: PracticePhase;
 };
+
+type TaskQuestionItems = {
+  taskId: string;
+  items: { exercise: Exercise; phase: PracticePhase }[];
+};
+
+/**
+ * Build one plan's question list. An exercise shared by several tasks is listed once,
+ * in plan order, while retaining every task that the answer completes.
+ */
+export function plannedPracticeQuestions(tasks: TaskQuestionItems[]): PlannedPracticeQuestion[] {
+  const questions: PlannedPracticeQuestion[] = [];
+  const byExerciseId = new Map<string, PlannedPracticeQuestion>();
+  for (const task of tasks) {
+    for (const item of task.items) {
+      const shared = byExerciseId.get(item.exercise.id);
+      if (shared) {
+        const owners = shared.taskIds ?? [shared.taskId];
+        if (!owners.includes(task.taskId)) shared.taskIds = [...owners, task.taskId];
+        continue;
+      }
+      const question = { taskId: task.taskId, taskIds: [task.taskId], ...item };
+      questions.push(question);
+      byExerciseId.set(item.exercise.id, question);
+    }
+  }
+  return questions;
+}
+
+/** Tasks whose (possibly shared) questions have all been answered or dropped. */
+export function completedPracticeTaskIds(
+  openTaskIds: Iterable<string>,
+  questions: PlannedPracticeQuestion[],
+  finished: ReadonlySet<PlannedPracticeQuestion>,
+): string[] {
+  return [...openTaskIds].filter((taskId) => {
+    const own = questions.filter((q) => (q.taskIds ?? [q.taskId]).includes(taskId));
+    return own.length > 0 && own.every((q) => finished.has(q));
+  });
+}
 
 /** One answered set question, in canonical answer order. */
 export type PracticeAnswer = {
