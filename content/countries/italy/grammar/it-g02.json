@@ -1,0 +1,613 @@
+{
+  "unitId": "it-g02",
+  "countryId": "italy",
+  "version": 1,
+  "review_status": "passed",
+  "stage": 6,
+  "rules": [
+    {
+      "id": "it-g02-first-conditional",
+      "examples": [
+        "If the sea is calm tomorrow, the boat will leave at noon.",
+        "If the sea were calm now, the boat would leave at noon."
+      ]
+    },
+    {
+      "id": "it-g02-second-conditional",
+      "examples": [
+        "I have no boat, but if I had one, I would sail across the lake.",
+        "The market opens early tomorrow, so if I go there, I will buy some figs."
+      ]
+    },
+    {
+      "id": "it-g02-third-conditional",
+      "examples": [
+        "If I had missed the coastal train, I would have slept at the harbour.",
+        "If the old guide knew the road, he would show us the market."
+      ]
+    }
+  ],
+  "excluded_by_review": [],
+  "exercises": [
+    {
+      "id": "it-g02-first-conditional-1",
+      "version": 1,
+      "familyId": "it-g02-first-conditional-f1",
+      "senseIds": [
+        "rule:it-g02-first-conditional"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the missing word: If the harbour ___ (be) open on Sunday, we will buy fish there.",
+      "acceptedAnswers": [
+        "is"
+      ]
+    },
+    {
+      "id": "it-g02-first-conditional-2",
+      "version": 1,
+      "familyId": "it-g02-first-conditional-f2",
+      "senseIds": [
+        "rule:it-g02-first-conditional"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the missing words: Unless it ___ (stop) raining by evening, we will not cross the old bridge.",
+      "acceptedAnswers": [
+        "stops",
+        "has stopped"
+      ]
+    },
+    {
+      "id": "it-g02-first-conditional-3",
+      "version": 1,
+      "familyId": "it-g02-first-conditional-f3",
+      "senseIds": [
+        "rule:it-g02-first-conditional"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the missing word: If the guide ___ (have) time tomorrow, he will take us to the ancient tower.",
+      "acceptedAnswers": [
+        "has",
+        "has got"
+      ]
+    },
+    {
+      "id": "it-g02-first-conditional-4",
+      "version": 1,
+      "familyId": "it-g02-first-conditional-f4",
+      "senseIds": [
+        "rule:it-g02-first-conditional"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Choose the word that completes the sentence: If the market ___ early tomorrow, I will buy some fresh figs.",
+      "options": [
+        "opens",
+        "will open",
+        "opened",
+        "would open"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-g02-first-conditional-5",
+      "version": 1,
+      "familyId": "it-g02-first-conditional-f5",
+      "senseIds": [
+        "rule:it-g02-first-conditional"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Choose the part of the sentence that is wrong: If the rain will stop tonight, we will walk to the old castle tomorrow.",
+      "options": [
+        "will stop",
+        "we will walk",
+        "to the old castle",
+        "tonight"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-g02-first-conditional-6",
+      "version": 1,
+      "familyId": "it-g02-first-conditional-f6",
+      "senseIds": [
+        "rule:it-g02-first-conditional"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "Unless you hurry, you will miss the coastal train.",
+        "Unless you will hurry, you will miss the coastal train.",
+        "Unless you don't hurry, you will miss the coastal train.",
+        "Unless you hurried, you will miss the coastal train."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-g02-first-conditional-7",
+      "version": 1,
+      "familyId": "it-g02-first-conditional-f7",
+      "senseIds": [
+        "rule:it-g02-first-conditional"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "The traveller asked about the road to the lakes. The guide answered, \"If the snow ___ by noon, we will start at once.\"",
+      "prompt": "Which option completes the passage?",
+      "options": [
+        "melts",
+        "will melt",
+        "melted",
+        "would melt"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 49,
+        "end": 118
+      }
+    },
+    {
+      "id": "it-g02-second-conditional-1",
+      "version": 1,
+      "familyId": "it-g02-second-conditional-f1",
+      "senseIds": [
+        "rule:it-g02-second-conditional"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the missing word: I am not a sailor, so I do not cross the lake. If I ___ (be) a sailor, I would cross it every day.",
+      "acceptedAnswers": [
+        "were",
+        "was"
+      ]
+    },
+    {
+      "id": "it-g02-second-conditional-2",
+      "version": 1,
+      "familyId": "it-g02-second-conditional-f2",
+      "senseIds": [
+        "rule:it-g02-second-conditional"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the missing words: Mira has only a little money, so she is not staying at the grand hotel. Staying there for a week is her one fixed plan, and money is the only thing stopping it. If she had more money, she ___ (stay) there for a week.",
+      "acceptedAnswers": [
+        "would stay"
+      ]
+    },
+    {
+      "id": "it-g02-second-conditional-3",
+      "version": 1,
+      "familyId": "it-g02-second-conditional-f3",
+      "senseIds": [
+        "rule:it-g02-second-conditional"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the missing word: The guide does not know the short road to the lake, so we walk the long way. If he ___ (know) it, we would arrive before dark.",
+      "acceptedAnswers": [
+        "knew"
+      ]
+    },
+    {
+      "id": "it-g02-second-conditional-4",
+      "version": 1,
+      "familyId": "it-g02-second-conditional-f4",
+      "senseIds": [
+        "rule:it-g02-second-conditional"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Choose the words that complete the sentence: I have no ticket for the night train, so I cannot go to the lakes. If I had a ticket, I ___ to the lakes tonight.",
+      "options": [
+        "would go",
+        "will go",
+        "went",
+        "go"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-g02-second-conditional-5",
+      "version": 1,
+      "familyId": "it-g02-second-conditional-f5",
+      "senseIds": [
+        "rule:it-g02-second-conditional"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Choose the word that completes the sentence: The old tower is far from the harbour, so nobody visits it. If it ___ closer, we would visit it every day.",
+      "options": [
+        "were",
+        "is",
+        "would be",
+        "will be"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-g02-second-conditional-6",
+      "version": 1,
+      "familyId": "it-g02-second-conditional-f6",
+      "senseIds": [
+        "rule:it-g02-second-conditional"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Choose the part of the sentence that is wrong: The traveller lives far from the lake. If she would live nearer, she would swim there every day.",
+      "options": [
+        "would live",
+        "she would swim",
+        "far from",
+        "every day"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-g02-second-conditional-7",
+      "version": 1,
+      "familyId": "it-g02-second-conditional-f7",
+      "senseIds": [
+        "rule:it-g02-second-conditional"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Mira cannot afford the boat trip to the island. Choose the correct sentence.",
+      "options": [
+        "If Mira had enough money, she would take the boat to the island.",
+        "If Mira has enough money, she would take the boat to the island.",
+        "If Mira would have enough money, she would take the boat to the island.",
+        "If Mira had enough money, she will take the boat to the island."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-g02-second-conditional-8",
+      "version": 1,
+      "familyId": "it-g02-second-conditional-f8",
+      "senseIds": [
+        "rule:it-g02-second-conditional"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "Mira stands at the window of the small inn and watches the rain. She has no coat, so she cannot walk to the market. If she ___ a coat, she would go at once.",
+      "prompt": "Which option completes the passage?",
+      "options": [
+        "had",
+        "has",
+        "would have",
+        "was having"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 65,
+        "end": 156
+      }
+    },
+    {
+      "id": "it-g02-third-conditional-1",
+      "version": 1,
+      "familyId": "it-g02-third-conditional-f1",
+      "senseIds": [
+        "rule:it-g02-third-conditional"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the missing words: The traveller did not take the early train, so she reached the lake after dark. If she ___ (take) the early train, she would have reached the lake before dark.",
+      "acceptedAnswers": [
+        "had taken"
+      ]
+    },
+    {
+      "id": "it-g02-third-conditional-2",
+      "version": 1,
+      "familyId": "it-g02-third-conditional-f2",
+      "senseIds": [
+        "rule:it-g02-third-conditional"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the missing words: Mira arrived at the harbour after the ferry had left, so she did not reach the island that day. The ferry is never full and always leaves exactly on time, so ten minutes more was all she needed. If she had arrived ten minutes earlier, she ___ (catch) it.",
+      "acceptedAnswers": [
+        "would have caught",
+        "would've caught"
+      ]
+    },
+    {
+      "id": "it-g02-third-conditional-3",
+      "version": 1,
+      "familyId": "it-g02-third-conditional-f3",
+      "senseIds": [
+        "rule:it-g02-third-conditional"
+      ],
+      "evidenceType": "recall",
+      "skill": "grammar",
+      "template": "word_factory",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "typed",
+      "prompt": "Type the missing words: The guide did not bring the key, so the ancient tower stayed closed. If he ___ (bring) the key, we would have entered the tower.",
+      "acceptedAnswers": [
+        "had brought"
+      ]
+    },
+    {
+      "id": "it-g02-third-conditional-4",
+      "version": 1,
+      "familyId": "it-g02-third-conditional-f4",
+      "senseIds": [
+        "rule:it-g02-third-conditional"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Choose the words that complete the sentence: The rain started before noon, so we did not climb to the old tower. If the rain ___ before noon, we would have climbed to the tower.",
+      "options": [
+        "had not started",
+        "did not start",
+        "would not have started",
+        "has not started"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-g02-third-conditional-5",
+      "version": 1,
+      "familyId": "it-g02-third-conditional-f5",
+      "senseIds": [
+        "rule:it-g02-third-conditional"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Choose the words that complete the sentence: The shop closed at five, and I arrived at six, so I bought no bread. If I had arrived at four, I ___ some bread.",
+      "options": [
+        "would have bought",
+        "would buy",
+        "had bought",
+        "will have bought"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-g02-third-conditional-6",
+      "version": 1,
+      "familyId": "it-g02-third-conditional-f6",
+      "senseIds": [
+        "rule:it-g02-third-conditional"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "The traveller did not know about the storm, so she sailed to the island. Choose the part of the sentence that is wrong: If the traveller would have known about the storm, she would not have sailed to the island.",
+      "options": [
+        "would have known",
+        "would not have sailed",
+        "about the storm",
+        "to the island"
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-g02-third-conditional-7",
+      "version": 1,
+      "familyId": "it-g02-third-conditional-f7",
+      "senseIds": [
+        "rule:it-g02-third-conditional"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "cafe",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": null,
+      "prompt": "Last week Mira did not wear a coat, and she felt cold all day. Choose the correct sentence.",
+      "options": [
+        "If Mira had worn a coat, she would not have felt cold.",
+        "If Mira wore a coat, she would not have felt cold.",
+        "If Mira would have worn a coat, she would not have felt cold.",
+        "If Mira had worn a coat, she would not had felt cold."
+      ],
+      "correctIndex": 0,
+      "evidence": null
+    },
+    {
+      "id": "it-g02-third-conditional-8",
+      "version": 1,
+      "familyId": "it-g02-third-conditional-f8",
+      "senseIds": [
+        "rule:it-g02-third-conditional"
+      ],
+      "evidenceType": "comprehension",
+      "skill": "grammar",
+      "template": "archive",
+      "licence": {
+        "source": "amirnet-original",
+        "licence": "original",
+        "attribution": "AmirNet"
+      },
+      "kind": "choice",
+      "passage": "On the second day the traveller reached the market town. The baker said that the last warm loaves were gone, because she had come too late. \"If you ___ earlier, you would have had a warm loaf,\" he said.",
+      "prompt": "Which option completes the passage?",
+      "options": [
+        "had come",
+        "came",
+        "would come",
+        "have come"
+      ],
+      "correctIndex": 0,
+      "evidence": {
+        "start": 57,
+        "end": 202
+      }
+    }
+  ]
+}
