@@ -633,6 +633,33 @@ describe("Play game tasks", () => {
 describe("Play practice sets", () => {
   const remote = pack.senses.find((x) => x.id === "remote")!;
 
+  it("keeps each clicked choice paired with its explanation across consecutive questions", async () => {
+    const store = await makeStore(["learn:remote", "learn:despite", "learn:although"]);
+    render(<Play store={store} pack={pack} taskId="set" onDone={() => {}} />);
+
+    for (const exerciseId of ["ex-remote-choice", "ex-despite-choice", "ex-although-choice"]) {
+      const exercise = pack.exercises.find((x) => x.id === exerciseId);
+      expect(exercise?.kind).toBe("choice");
+      if (!exercise || exercise.kind !== "choice") throw new Error(`missing ${exerciseId}`);
+      const clickedIndex = exercise.options.length - 1;
+      const explanation = pack.explanations[exerciseId]?.[clickedIndex];
+      expect(explanation).toBeTruthy();
+
+      fireEvent.click(await screen.findByText(t("games.start")));
+      fireEvent.click(await screen.findByText(exercise.options[clickedIndex]!));
+      fireEvent.click(await screen.findByText(t("games.confidence.knew")));
+      await screen.findByText(explanation!);
+      fireEvent.click(screen.getByText(t("games.continue")));
+
+      // A learn task's typed practice follows its choice before the next word.
+      fireEvent.click(await screen.findByText(t("games.start")));
+      fireEvent.change(await screen.findByLabelText(t("games.typed.label")), { target: { value: "x" } });
+      fireEvent.click(screen.getByText(t("games.typed.submit")));
+      fireEvent.click(await screen.findByText(t("games.confidence.knew")));
+      fireEvent.click(await screen.findByText(t("games.continue")));
+    }
+  });
+
   it("resumes at question 5 after exit, saves every answer, and ends after the 10th feedback", async () => {
     const store = await makeStore();
     const onDone = vi.fn();

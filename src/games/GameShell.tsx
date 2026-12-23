@@ -62,6 +62,7 @@ export function GameShell(props: GameShellProps) {
   const [result, setResult] = useState<GameResult | null>(resume ?? null);
   const aided = useRef(false);
   const pending = useRef<{ response: Response; outcome: "correct" | "incorrect" } | null>(null);
+  const answerAccepted = useRef(resume !== undefined);
 
   const inFlight = useRef(false);
   const resumed = useRef(false);
@@ -89,6 +90,11 @@ export function GameShell(props: GameShellProps) {
   }, []);
 
   function onAnswer(response: Response) {
+    // State updates do not disable the old DOM synchronously. A second click on a
+    // detached option can therefore reach this handler before React paints the next
+    // step; latch before doing any grading or saving so the first response wins.
+    if (answerAccepted.current) return;
+    answerAccepted.current = true;
     const graded = { response, outcome: grade(exercise, response) };
     if (askConfidence) {
       pending.current = graded;

@@ -484,7 +484,7 @@ function TaskPlay({ store, pack, fallbackPacks = NO_FALLBACK, taskId, senseOf, o
 
   return (
     <GameShell
-      key={current.exercise.id}
+      key={`${index}:${current.exercise.id}`}
       exercise={current.exercise}
       askConfidence
       glossFor={(id) => glosses.get(id) ?? ""}
