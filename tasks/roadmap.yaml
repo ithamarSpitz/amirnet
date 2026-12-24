@@ -747,3 +747,10 @@ sprints:
         file: tasks/sprint-21-feedback-journey/02-journey-fast.md
         stage: 1
         depends_on: []
+  sprint-22-code-split:
+    name: Code-split the bundle - lazy country packs and screens, no behaviour change
+    tasks:
+      S22-T1:
+        file: tasks/sprint-22-code-split/01-lazy-packs-and-screens.md
+        stage: 1
+        depends_on: []
