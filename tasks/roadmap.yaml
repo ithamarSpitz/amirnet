@@ -857,3 +857,19 @@ sprints:
         file: tasks/sprint-24-second-opinion-fixes/25-jp-b05.md
         stage: 1
         depends_on: []
+      S24-T26:
+        file: tasks/sprint-24-second-opinion-fixes/26-jp-b06.md
+        stage: 1
+        depends_on: []
+      S24-T27:
+        file: tasks/sprint-24-second-opinion-fixes/27-jp-g01.md
+        stage: 1
+        depends_on: []
+      S24-T28:
+        file: tasks/sprint-24-second-opinion-fixes/28-jp-g02.md
+        stage: 1
+        depends_on: []
+      S24-T29:
+        file: tasks/sprint-24-second-opinion-fixes/29-jp-story.md
+        stage: 1
+        depends_on: []
