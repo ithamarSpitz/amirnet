@@ -4,14 +4,11 @@ import {
   type LearningStore,
   type StoredPlan,
 } from "../data/learningStore.ts";
-import { planCurrent, type Playable, type SenseOf, type ShowsWord } from "../learning/planToday.ts";
+import { planCurrent, type Playable, type ShowsWord } from "../learning/planToday.ts";
 import type { GrammarSource } from "../learning/grammarTasks.ts";
-import type { LemmaOf } from "../learning/spellingPractice.ts";
-import { isSetTask, sensesShownBy } from "../learning/taskExercises.ts";
+import { isSetTask } from "../learning/taskExercises.ts";
 import { PRACTICE_SET_SIZE } from "../learning/practiceSet.ts";
-import { loadCountryPack } from "../content/countryPack.ts";
-import { ROUTE } from "../content/route.ts";
-import { loadSamplePack, type SamplePack } from "../content/samplePack.ts";
+import { contentItemKinds, contentLemmas, contentSenses, contentShows } from "../content/lookups.ts";
 import { routeToHash } from "../app/router.ts";
 import { t } from "../i18n/index.ts";
 import { GuidePortrait, HeroIllustration, ProgressRing } from "../app/illustrations.tsx";
@@ -35,90 +32,14 @@ type Props = {
   onFatigue(id: string): void;
 };
 
+export { contentItemKinds, contentLemmas, contentSenses, contentShows };
+
 const FATIGUE = [
   { id: "alert", key: "today.fatigue.alert" },
   { id: "normal", key: "today.fatigue.normal" },
   { id: "tired", key: "today.fatigue.tired" },
   { id: "veryTired", key: "today.fatigue.veryTired" },
 ] as const;
-
-let contentShowsCache: ShowsWord | null = null;
-let contentLemmasCache: LemmaOf | null = null;
-let contentSensesCache: SenseOf | null = null;
-let contentItemKindsCache: ((id: string) => "choice" | "match" | "typed" | null) | undefined;
-
-/** Lemma by sense id over every pack the app can show (spelling tasks need the words). */
-export function contentLemmas(): LemmaOf {
-  if (contentLemmasCache) return contentLemmasCache;
-  const includePending = import.meta.env.VITE_SHOW_PENDING_CONTENT === "true";
-  const packs: SamplePack[] = [loadSamplePack()];
-  for (const id of ROUTE) {
-    const loaded = loadCountryPack(id, { includePending });
-    if (loaded) packs.push(loaded);
-  }
-  const lemmas = new Map(packs.flatMap((p) => p.senses).map((s) => [s.id, s.lemma]));
-  contentLemmasCache = (id) => lemmas.get(id);
-  return contentLemmasCache;
-}
-
-/** Exercise kind by item id over every pack the app can show (word-skill statuses). */
-export function contentItemKinds(): (id: string) => "choice" | "match" | "typed" | null {
-  if (contentItemKindsCache) return contentItemKindsCache;
-  const includePending = import.meta.env.VITE_SHOW_PENDING_CONTENT === "true";
-  const packs: SamplePack[] = [loadSamplePack()];
-  for (const id of ROUTE) {
-    const loaded = loadCountryPack(id, { includePending });
-    if (loaded) packs.push(loaded);
-  }
-  const kinds = new Map(packs.flatMap((p) => p.exercises).map((e) => [e.id, e.kind]));
-  contentItemKindsCache = (id) => kinds.get(id) ?? null;
-  return contentItemKindsCache;
-}
-
-/** Sense data (with example and gloss) by id over every pack the app can show (games). */
-export function contentSenses(): SenseOf {
-  if (contentSensesCache) return contentSensesCache;
-  const includePending = import.meta.env.VITE_SHOW_PENDING_CONTENT === "true";
-  const packs: SamplePack[] = [loadSamplePack()];
-  for (const id of ROUTE) {
-    const loaded = loadCountryPack(id, { includePending });
-    if (loaded) packs.push(loaded);
-  }
-  const senses = new Map(packs.flatMap((p) => p.senses).map((s) => [s.id, s]));
-  contentSensesCache = (id) => senses.get(id);
-  return contentSensesCache;
-}
-
-/**
- * The default exposure lookup for the plan (DEC-35 item 04): every pack the app can show,
- * read the same way as the shell (the sample pack and each country pack). A sense's
- * exercises live in its own pack, so each pack is read on its own and the results joined;
- * lemmas are matched across all packs. Reading more packs than are open only makes the
- * recall placement more cautious.
- */
-export function contentShows(): ShowsWord {
-  if (contentShowsCache) return contentShowsCache;
-  const includePending = import.meta.env.VITE_SHOW_PENDING_CONTENT === "true";
-  const packs: SamplePack[] = [loadSamplePack()];
-  for (const id of ROUTE) {
-    const loaded = loadCountryPack(id, { includePending });
-    if (loaded) packs.push(loaded);
-  }
-  const senses = packs.flatMap((p) => p.senses);
-  const memo = new Map<string, string[]>();
-  const shows: ShowsWord = (taskId) => {
-    let result = memo.get(taskId);
-    if (!result) {
-      const all = new Set<string>();
-      for (const p of packs) for (const id of sensesShownBy(taskId, p.exercises, senses)) all.add(id);
-      result = [...all];
-      memo.set(taskId, result);
-    }
-    return result;
-  };
-  contentShowsCache = shows;
-  return shows;
-}
 
 type Load =
   | { status: "loading" }

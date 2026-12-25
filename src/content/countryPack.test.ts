@@ -2,11 +2,11 @@ import { readdirSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import {
   applyReviewExclusions,
-  countryPackProblems,
   countryPackProblemsFromFiles,
   loadCountryPackFromFiles,
   type CountryPackFiles,
 } from "./countryPack";
+import { countryPackProblems } from "./countryPackSync";
 import { loadSamplePack } from "./samplePack";
 import type { Exercise } from "./exercise";
 

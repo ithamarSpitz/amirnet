@@ -6,6 +6,8 @@ import {
   type SimBankFile,
   type SimBankHebrew,
 } from "./bank";
+import bankFiles from "./bankFiles";
+import { loadSimBankAsync } from "./bankLoader";
 
 const bank = Object.values(
   import.meta.glob<SimBankFile>("../../content/simulations/bank-v1.json", {
@@ -70,8 +72,12 @@ function practiceTexts(): string[] {
 
 describe("bank-v1 content", () => {
   it("loads with its current review exclusions", () => {
-    expect(() => loadSimBank()).not.toThrow();
-    expect(loadSimBank()?.bankId).toBe("bank-v1");
+    expect(() => loadSimBank({ files: bankFiles })).not.toThrow();
+    expect(loadSimBank({ files: bankFiles })?.bankId).toBe("bank-v1");
+  });
+
+  it("loads on demand and gives the same bank", async () => {
+    expect(await loadSimBankAsync()).toEqual(loadSimBank({ files: bankFiles }));
   });
 
   it("has no bank or inventory problems", () => {

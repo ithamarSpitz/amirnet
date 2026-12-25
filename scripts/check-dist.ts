@@ -5,6 +5,13 @@ import { fileURLToPath } from "node:url";
 const TEXT_EXT = new Set([".html", ".js", ".css", ".json", ".map", ".webmanifest"]);
 const JWT = /eyJ[A-Za-z0-9_-]+\.eyJ[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+/g;
 
+/**
+ * The entry chunk (the module script index.html loads) must stay small: country content,
+ * screens and the simulation bank are separate chunks. Measured 391,379 bytes when the
+ * bundle was split (S22-T1); the limit is that plus about 20 %.
+ */
+export const ENTRY_LIMIT_BYTES = 470_000;
+
 function walk(dir: string): string[] {
   const out: string[] = [];
   for (const name of readdirSync(dir)) {
@@ -30,7 +37,11 @@ function isServiceRoleJwt(token: string): boolean {
   }
 }
 
-export function checkDist(distDir: string, base: string): string[] {
+export function checkDist(
+  distDir: string,
+  base: string,
+  entryLimit: number = ENTRY_LIMIT_BYTES,
+): string[] {
   const problems: string[] = [];
   if (!existsSync(distDir)) return [`${distDir} missing`];
 
@@ -69,6 +80,13 @@ export function checkDist(distDir: string, base: string): string[] {
         problems.push(`index.html: "${url}" points outside dist`);
       } else if (!statSync(target).isFile()) {
         problems.push(`index.html: referenced file "${local}" does not exist`);
+      } else if (extname(target).toLowerCase() === ".js") {
+        const size = statSync(target).size;
+        if (size > entryLimit) {
+          problems.push(
+            `index.html: entry chunk "${local}" is ${size} bytes, over the limit of ${entryLimit}`,
+          );
+        }
       }
     }
   }

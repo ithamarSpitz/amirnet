@@ -6,8 +6,6 @@ import {
   type HebrewGrammarFile,
 } from "./grammar";
 import { packProblems, type SamplePack } from "./samplePack";
-import ngslRaw from "../../content/sources/ngsl-1.2-stats.csv?raw";
-import nawlRaw from "../../content/sources/nawl-1.2-stats.csv?raw";
 
 const REVIEW_STATUSES = new Set(["pending_cross_provider", "passed", "rejected"]);
 
@@ -89,32 +87,17 @@ type HebrewStoryFile = {
   stations: Record<string, string>;
 };
 
-export type CountryPackFiles = {
+/** The JSON files of a country, keyed by path (what is needed to show its pack). */
+export type CountryContentFiles = {
   batches: Record<string, unknown>;
   hebrew: Record<string, unknown>;
   stories: Record<string, unknown>;
   grammar?: Record<string, unknown>;
-  sources: Record<"NGSL 1.2" | "NAWL 1.2", string>;
 };
 
-const repositoryFiles: CountryPackFiles = {
-  batches: import.meta.glob("../../content/countries/*/batches/*.json", {
-    eager: true,
-    import: "default",
-  }),
-  hebrew: import.meta.glob("../../content/countries/*/he/*.json", {
-    eager: true,
-    import: "default",
-  }),
-  stories: import.meta.glob("../../content/countries/*/story.json", {
-    eager: true,
-    import: "default",
-  }),
-  grammar: import.meta.glob("../../content/countries/*/grammar/*.json", {
-    eager: true,
-    import: "default",
-  }),
-  sources: { "NGSL 1.2": ngslRaw, "NAWL 1.2": nawlRaw },
+/** Content files plus the NGSL/NAWL sources, which only the validators read. */
+export type CountryPackFiles = CountryContentFiles & {
+  sources: Record<"NGSL 1.2" | "NAWL 1.2", string>;
 };
 
 function pathParts(path: string): { countryId: string; fileId: string } | null {
@@ -128,28 +111,28 @@ function entriesForCountry<T>(files: Record<string, unknown>, countryId: string)
     .map(([path, value]) => [path, value as T]);
 }
 
-function hebrewFile<T>(files: CountryPackFiles, countryId: string, fileId: string): T | undefined {
+function hebrewFile<T>(files: CountryContentFiles, countryId: string, fileId: string): T | undefined {
   return entriesForCountry<T>(files.hebrew, countryId).find(
     ([path]) => pathParts(path)?.fileId === fileId,
   )?.[1];
 }
 
-function storyFile(files: CountryPackFiles, countryId: string): StoryFile | undefined {
+function storyFile(files: CountryContentFiles, countryId: string): StoryFile | undefined {
   return entriesForCountry<StoryFile>(files.stories, countryId)[0]?.[1];
 }
 
-function batchesForCountry(files: CountryPackFiles, countryId: string): [string, BatchFile][] {
+function batchesForCountry(files: CountryContentFiles, countryId: string): [string, BatchFile][] {
   return entriesForCountry<BatchFile>(files.batches, countryId);
 }
 
-function grammarForCountry(files: CountryPackFiles, countryId: string): [string, GrammarUnitFile][] {
+function grammarForCountry(files: CountryContentFiles, countryId: string): [string, GrammarUnitFile][] {
   return entriesForCountry<GrammarUnitFile>(files.grammar ?? {}, countryId).sort(
     ([, a], [, b]) => a.stage - b.stage || a.unitId.localeCompare(b.unitId),
   );
 }
 
 /** Batches as the app shows them: review exclusions applied (DEC-32). */
-function shownBatches(files: CountryPackFiles, countryId: string): [string, BatchFile][] {
+function shownBatches(files: CountryContentFiles, countryId: string): [string, BatchFile][] {
   return batchesForCountry(files, countryId).map(([path, batch]) => [
     path,
     applyReviewExclusions(batch),
@@ -157,7 +140,7 @@ function shownBatches(files: CountryPackFiles, countryId: string): [string, Batc
 }
 
 export function loadCountryPackFromFiles(
-  files: CountryPackFiles,
+  files: CountryContentFiles,
   countryId: string,
   { includePending }: { includePending: boolean },
 ): SamplePack | null {
@@ -254,13 +237,6 @@ export function loadCountryPackFromFiles(
     grammarRules,
     grammarExercises,
   };
-}
-
-export function loadCountryPack(
-  countryId: string,
-  options: { includePending: boolean },
-): SamplePack | null {
-  return loadCountryPackFromFiles(repositoryFiles, countryId, options);
 }
 
 function csvLemmas(raw: string): Map<number, string> {
@@ -427,8 +403,4 @@ export function countryPackProblemsFromFiles(files: CountryPackFiles, countryId:
   const shown = loadCountryPackFromFiles(files, countryId, { includePending: false });
   if (shown) problems.push(...packProblems(shown).map((p) => `Reviewed-only pack: ${p}`));
   return problems;
-}
-
-export function countryPackProblems(countryId: string): string[] {
-  return countryPackProblemsFromFiles(repositoryFiles, countryId);
 }

@@ -1,13 +1,12 @@
 import type { GrammarSource } from "./learning/grammarTasks.ts";
 import type { SeenFamily } from "./data/learningStore.ts";
 import { packsPlayable } from "./learning/taskExercises.ts";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { Suspense, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Shell } from "./app/Shell.tsx";
 import { applyCountryTheme } from "./app/theme.ts";
 import { parseHash, routeToHash, type Route } from "./app/router.ts";
 import { signOut, type AuthPort } from "./auth/auth.ts";
 import type { SignUpPort } from "./auth/signUp.ts";
-import { loadCountryPack } from "./content/countryPack.ts";
 import { openCountries, ROUTE, type CountryId } from "./content/route.ts";
 import { loadSamplePack, type SamplePack } from "./content/samplePack.ts";
 import type { UnlockEntry } from "./core/gate.ts";
@@ -21,29 +20,33 @@ import { localDay } from "./core/time.ts";
 import type { DraftStore } from "./drafts/draftStore.ts";
 import { openLocalDrafts, type LocalDrafts } from "./drafts/localDrafts.ts";
 import { createMemoryDraftStore } from "./drafts/memoryDraftStore.ts";
-import { loadSimBank, type SimBank } from "./sim/bank.ts";
+import type { SimBank } from "./sim/bank.ts";
 import { createMemorySimStore } from "./sim/memorySimStore.ts";
 import type { SimStore } from "./sim/simStore.ts";
 import { t } from "./i18n/index.ts";
-import { Dictionary } from "./screens/Dictionary.tsx";
+import { lazyScreen } from "./app/lazyScreen.tsx";
+import { useCountryPacks } from "./app/useCountryPacks.ts";
 import { clearAssessmentSessions } from "./learning/assessmentSession.ts";
 import { startNextLearningDay } from "./learning/planToday.ts";
 import { clearGameSaves } from "./games/gameSave.ts";
 import { clearShown } from "./learning/shownSentences.ts";
-import { DailyReport } from "./screens/DailyReport.tsx";
-import { DayAssessment } from "./screens/DayAssessment.tsx";
-import { Diagnosis } from "./screens/Diagnosis.tsx";
-import { Journal } from "./screens/Journal.tsx";
-import { Notebook } from "./screens/Notebook.tsx";
-import { Progress } from "./screens/Progress.tsx";
-import { Play } from "./screens/Play.tsx";
-import { Readiness } from "./screens/Readiness.tsx";
-import { Simulation } from "./screens/Simulation.tsx";
 import { Setup } from "./screens/Setup.tsx";
 import { SignIn } from "./screens/SignIn.tsx";
 import { SignUp } from "./screens/SignUp.tsx";
 import { Today, contentItemKinds, contentLemmas, contentSenses, contentShows } from "./screens/Today.tsx";
-import { Writing } from "./screens/Writing.tsx";
+
+// Screens off the first path load on first use, each as its own chunk.
+const Dictionary = lazyScreen(() => import("./screens/Dictionary.tsx").then((m) => m.Dictionary));
+const DailyReport = lazyScreen(() => import("./screens/DailyReport.tsx").then((m) => m.DailyReport));
+const DayAssessment = lazyScreen(() => import("./screens/DayAssessment.tsx").then((m) => m.DayAssessment));
+const Diagnosis = lazyScreen(() => import("./screens/Diagnosis.tsx").then((m) => m.Diagnosis));
+const Journal = lazyScreen(() => import("./screens/Journal.tsx").then((m) => m.Journal));
+const Notebook = lazyScreen(() => import("./screens/Notebook.tsx").then((m) => m.Notebook));
+const Play = lazyScreen(() => import("./screens/Play.tsx").then((m) => m.Play));
+const Progress = lazyScreen(() => import("./screens/Progress.tsx").then((m) => m.Progress));
+const Readiness = lazyScreen(() => import("./screens/SimBankGate.tsx").then((m) => m.ReadinessScreen));
+const Simulation = lazyScreen(() => import("./screens/SimBankGate.tsx").then((m) => m.SimulationScreen));
+const Writing = lazyScreen(() => import("./screens/Writing.tsx").then((m) => m.Writing));
 
 export type AuthProps = {
   port: AuthPort;
@@ -79,6 +82,27 @@ const NAV_FOR_ROUTE: Record<string, string> = {
 // 2026-12-14); VITE_SHOW_WRITING=false hides it again.
 const SHOW_WRITING = import.meta.env.VITE_SHOW_WRITING !== "false";
 const VISIBLE_NAV = NAV.filter((n) => n.name !== "writing" || SHOW_WRITING);
+
+// Routes whose screens show country content; the others do not wait for the packs.
+const NEEDS_PACKS = new Set<Route["name"]>([
+  "today",
+  "journal",
+  "progress",
+  "dictionary",
+  "notebook",
+  "diagnosis",
+  "play",
+  "set",
+  "assessment",
+  "practice",
+  "report",
+]);
+// Screens that plan from the open countries or read them from the store themselves (Today
+// plans the day, the Journal lists the countries, the report starts the next day). Once a
+// screen has been shown, these also wait whenever a newly opened country's pack is still
+// loading; the other screens keep the countries they show until it arrives, then update in
+// place, as they did when an unlock landed.
+const WAITS_FOR_NEW_COUNTRY = new Set<Route["name"]>(["today", "journal", "report"]);
 
 function navHash(name: (typeof NAV)[number]["name"]): string {
   return name === "today"
@@ -220,7 +244,7 @@ function SignedIn({
   store: LearningStore;
   drafts: DraftStore;
   sims: SimStore;
-  simBank: SimBank | null;
+  simBank: SimBank | null | undefined;
   getLocal(): Promise<LocalDrafts | null>;
   demo: boolean;
   auth?: AuthProps;
@@ -228,16 +252,10 @@ function SignedIn({
   fatigue: string | null;
   onFatigue(id: string): void;
 }) {
-  const loadedPacks = useMemo(() => {
-    const includePending = import.meta.env.VITE_SHOW_PENDING_CONTENT === "true";
-    const result: Partial<Record<CountryId, SamplePack>> = {};
-    for (const id of ROUTE) {
-      const loaded = loadCountryPack(id, { includePending });
-      if (loaded) result[id] = loaded;
-    }
-    return result;
-  }, []);
   const [unlocks, setUnlocks] = useState<UnlockEntry[]>([]);
+  // The open countries are known once the first unlock read has landed (or failed, which
+  // leaves the first country open, as before).
+  const [unlocksRead, setUnlocksRead] = useState(false);
   // Only the latest unlock read may land, so a slow read started before an unlock was
   // recorded cannot replace the newer list.
   const unlockRead = useRef(0);
@@ -246,9 +264,14 @@ function SignedIn({
     const read = ++unlockRead.current;
     store.listUnlocks().then(
       (list) => {
-        if (mounted.current && read === unlockRead.current) setUnlocks(list);
+        if (mounted.current && read === unlockRead.current) {
+          setUnlocks(list);
+          setUnlocksRead(true);
+        }
       },
-      () => {},
+      () => {
+        if (mounted.current && read === unlockRead.current) setUnlocksRead(true);
+      },
     );
   }, [store]);
   useEffect(() => {
@@ -284,7 +307,17 @@ function SignedIn({
   const route: Route =
     rawRoute.name === "writing" && !SHOW_WRITING ? { name: "today" } : rawRoute;
 
-  const open = useMemo(() => openCountries(unlocks), [unlocks]);
+  const unlockedOpen = useMemo(() => openCountries(unlocks), [unlocks]);
+  // Country content loads per country, as its own chunk, for the open countries.
+  const countryPacks = useCountryPacks(unlockedOpen, true);
+  // Every screen with country content waits until the open countries are known and each one
+  // has its pack.
+  const packsReady = unlocksRead && countryPacks.status === "ready" && countryPacks.current;
+  // The open countries the screens use: the latest set whose packs have all loaded, so no
+  // screen is ever given an open country without its content.
+  const shownOpen = useRef<CountryId[] | null>(null);
+  if (packsReady) shownOpen.current = unlockedOpen;
+  const open = shownOpen.current ?? unlockedOpen;
   // The current country is the last open one, the same the Journal shows as active.
   const currentCountry = open[open.length - 1] ?? ROUTE[0];
   useEffect(() => {
@@ -293,6 +326,14 @@ function SignedIn({
       applyCountryTheme(undefined);
     };
   }, [currentCountry]);
+  const loadedPacks = useMemo(
+    () => (countryPacks.status === "loading" ? {} : countryPacks.loadedPacks),
+    [countryPacks],
+  );
+  const waitForPacks =
+    NEEDS_PACKS.has(route.name) &&
+    !packsReady &&
+    (shownOpen.current === null || WAITS_FOR_NEW_COUNTRY.has(route.name));
   const hasLoadedCountry = useMemo(
     () => ROUTE.some((id) => loadedPacks[id] !== undefined),
     [loadedPacks],
@@ -396,6 +437,19 @@ function SignedIn({
         }}
       />
     );
+  } else if (waitForPacks) {
+    // No screen shows content before its packs have loaded.
+    body =
+      countryPacks.status === "error" ? (
+        <div role="alert">
+          <p>{t("app.error")}</p>
+          <button type="button" onClick={countryPacks.retry}>
+            {t("app.retry")}
+          </button>
+        </div>
+      ) : (
+        <p role="status">{t("app.loading")}</p>
+      );
   } else {
     switch (route.name) {
       case "journal":
@@ -541,7 +595,7 @@ function SignedIn({
       }
     >
       {demo && <p role="note">{t("app.demo")}</p>}
-      {body}
+      <Suspense fallback={<p role="status">{t("app.loading")}</p>}>{body}</Suspense>
     </Shell>
   );
 }
@@ -557,6 +611,7 @@ export function App({
   store?: LearningStore;
   drafts?: DraftStore;
   sims?: SimStore;
+  /** Omitted: the shipped bank loads when Simulation or Readiness opens. null: no bank. */
   simBank?: SimBank | null;
 } = {}) {
   const [signedIn, setSignedIn] = useState(auth?.initialSignedIn ?? true);
@@ -570,10 +625,6 @@ export function App({
   const demoSims = useMemo(
     () => (sims ? null : createMemorySimStore({ now: () => new Date() })),
     [sims],
-  );
-  const loadedBank = useMemo(
-    () => (simBank === undefined ? loadSimBank() : simBank),
-    [simBank],
   );
   const demoDrafts = useMemo(
     () => (drafts ? null : createMemoryDraftStore()),
@@ -622,7 +673,7 @@ export function App({
       store={active}
       drafts={activeDrafts}
       sims={activeSims}
-      simBank={loadedBank}
+      simBank={simBank}
       getLocal={getLocal}
       demo={!store}
       auth={auth}

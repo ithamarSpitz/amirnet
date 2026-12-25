@@ -45,17 +45,6 @@ const TYPES: SimSectionType[] = [
   "restatement",
 ];
 
-const repositoryFiles: SimBankFiles = {
-  banks: import.meta.glob("../../content/simulations/*.json", {
-    eager: true,
-    import: "default",
-  }),
-  hebrew: import.meta.glob("../../content/simulations/he/*.json", {
-    eager: true,
-    import: "default",
-  }),
-};
-
 function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === "object" && value !== null && !Array.isArray(value);
 }
@@ -276,12 +265,12 @@ function basename(path: string): string {
 }
 
 export function loadSimBank(
-  options: { includePending?: boolean; files?: SimBankFiles } = {},
+  options: { includePending?: boolean; files: SimBankFiles },
 ): SimBank | null {
   const includePending =
     options.includePending ??
     import.meta.env.VITE_SHOW_PENDING_CONTENT === "true";
-  const files = options.files ?? repositoryFiles;
+  const files = options.files;
   const partners = Object.entries(files.hebrew);
 
   let best: SimBank | null = null;
