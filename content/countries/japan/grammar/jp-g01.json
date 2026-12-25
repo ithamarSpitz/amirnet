@@ -267,7 +267,7 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "The ferry does not leave at the same time every day, so its times are ___.",
+      "prompt": "The ferry has no fixed timetable and leaves at a different time each day, so its times are ___.",
       "options": [
         "unregular",
         "inregular",
@@ -479,7 +479,7 @@
         "boring",
         "bore",
         "bored",
-        "bores"
+        "boredom"
       ],
       "correctIndex": 2,
       "evidence": {
