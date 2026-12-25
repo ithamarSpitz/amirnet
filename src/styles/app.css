@@ -616,3 +616,25 @@ mark {
     scroll-behavior: auto !important;
   }
 }
+
+.nav-badge {
+  margin-inline-start: auto;
+  min-width: 20px;
+  padding: 1px 6px;
+  border-radius: 20px;
+  background: var(--sun, #e8a200);
+  color: #000;
+  font-size: 12px;
+  text-align: center;
+}
+.small-item {
+  position: relative;
+}
+.small-item .nav-badge {
+  position: absolute;
+  top: 2px;
+  inset-inline-end: 6px;
+  margin: 0;
+  min-width: 16px;
+  font-size: 10px;
+}

@@ -1,0 +1,116 @@
+.fixes,
+.fix-thread,
+.fix-form {
+  display: grid;
+  gap: 14px;
+}
+.fix-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 10px;
+}
+.fix-item {
+  width: 100%;
+  display: grid;
+  gap: 8px;
+  text-align: start;
+  color: inherit;
+  background: var(--white);
+}
+.fix-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.fix-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--sun, #e8a200);
+  margin-inline-start: auto;
+}
+.fix-empty {
+  display: grid;
+  gap: 8px;
+  justify-items: center;
+  text-align: center;
+  color: var(--green);
+}
+.fix-text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  margin: 0;
+}
+.fix-steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.fix-steps li {
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  border: 1px solid var(--line);
+  color: var(--muted);
+}
+.fix-steps li.on {
+  background: var(--green2);
+  color: var(--green);
+}
+.fix-steps li[aria-current="step"] {
+  font-weight: 700;
+  border-color: var(--green);
+}
+.fix-messages {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 10px;
+}
+.fix-msg {
+  max-width: 85%;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+}
+.fix-learner {
+  justify-self: start;
+  background: var(--white);
+}
+.fix-team {
+  justify-self: end;
+  background: var(--green2);
+}
+.fix-image,
+.fix-preview img {
+  display: block;
+  max-width: 100%;
+  max-height: 260px;
+  border-radius: 10px;
+  margin-top: 8px;
+}
+.fix-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.fix-picker,
+.fix-composer,
+.fix-proposal {
+  display: grid;
+  gap: 10px;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
