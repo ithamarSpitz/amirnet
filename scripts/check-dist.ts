@@ -7,10 +7,12 @@ const JWT = /eyJ[A-Za-z0-9_-]+\.eyJ[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+/g;
 
 /**
  * The entry chunk (the module script index.html loads) must stay small: country content,
- * screens and the simulation bank are separate chunks. Measured 391,379 bytes when the
- * bundle was split (S22-T1); the limit is that plus about 20 %.
+ * screens and the simulation bank are separate chunks. Measured when the bundle was split
+ * (S22-T1): 391,379 bytes in a build without Supabase settings, and 611,151 bytes in the
+ * production build, where VITE_SUPABASE_* is set and the Supabase client (needed for
+ * sign-in on the first screen) is bundled. The limit is the production size plus about 20 %.
  */
-export const ENTRY_LIMIT_BYTES = 470_000;
+export const ENTRY_LIMIT_BYTES = 735_000;
 
 function walk(dir: string): string[] {
   const out: string[] = [];
