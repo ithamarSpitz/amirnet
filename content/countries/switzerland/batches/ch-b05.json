@@ -825,7 +825,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "On the cold platform she ordered black ___ with milk. (noun, starts with t: a drink made by pouring hot water over leaves of the tea plant)",
+      "prompt": "On the cold platform she ordered black ___ with milk. (noun, starts with t and has three letters: a hot drink that is very popular in Britain)",
       "acceptedAnswers": [
         "tea"
       ]
@@ -1119,7 +1119,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The locksmith picked the ___ so we could open the old wooden door. (noun, a device that secures a door against being opened; starts with l and has four letters)",
+      "prompt": "The old wooden door would not open because the ___ was jammed. (noun, a device that secures a door against being opened; starts with l and has four letters)",
       "acceptedAnswers": [
         "lock"
       ]
