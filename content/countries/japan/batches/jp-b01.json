@@ -2604,5 +2604,15 @@
         }
       ]
     }
+  ],
+  "excluded_by_review": [
+    {
+      "id": "jp-b01-elsewhere-adv-4",
+      "finding": "sweep-claude-2026-12-25-jp-b01-jp-b01-elsewhere-adv-4: The match contains two senses with the same headword (\"sharp\" for sharp-adj and sharp-adj-2), so the learner cannot tell the two \"sharp\" items apart, and per-sense grading can mark a reasonable pairing wrong."
+    },
+    {
+      "id": "jp-b01-extreme-adj-4",
+      "finding": "sweep-claude-2026-12-25-jp-b01-jp-b01-extreme-adj-4: The match contains two senses with the same headword (\"passage\" for passage-n and passage-n-2), so the learner cannot tell the two \"passage\" items apart, and per-sense grading can mark a reasonable pairing wrong."
+    }
   ]
 }

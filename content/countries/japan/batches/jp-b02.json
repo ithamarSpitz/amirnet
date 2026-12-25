@@ -2955,6 +2955,10 @@
   ],
   "excluded_by_review": [
     {
+      "id": "jp-b02-unusual-adj-3",
+      "finding": "sweep-claude-2026-12-25-jp-b02-jp-b02-unusual-adj-3: The Hebrew feedback for \"One that only a guide can show\" says \"the passage ([Hebrew text]) does not say\", but this item has no passage, only a one-sentence prompt."
+    },
+    {
       "id": "jp-b02-king-n-2",
       "finding": "sweep-claude-2026-12-22-jp-b02-jp-b02-king-n-2: The key is the only option that does not answer \"Whose seat...?\" with a possessive, so its form gives it away."
     }

@@ -2146,5 +2146,14 @@
       ]
     }
   ],
-  "excluded_by_review": []
+  "excluded_by_review": [
+    {
+      "id": "it-b02-widely-adv-2",
+      "finding": "sweep-claude-2026-12-25-it-b02-it-b02-widely-adv-2: In this item \"journal\" means a periodical that \"prints articles\", but the Hebrew explanations call it [Hebrew text](diary). The correct Hebrew word is [Hebrew text]"
+    },
+    {
+      "id": "it-b02-estate-n-2-2",
+      "finding": "sweep-claude-2026-12-25-it-b02-it-b02-estate-n-2-2: The passage says the library got only \"part of his estate\", and the bicycle left to the neighbour was also part of it. The Hebrew feedback for options 1 and 4 wrongly suggests the bicycle was outside the estate, and the key gives the estate as only money, apartment and maps."
+    }
+  ]
 }

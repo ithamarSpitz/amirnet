@@ -5,6 +5,10 @@
   "review_status": "passed",
   "excluded_by_review": [
     {
+      "id": "en-b05-index-n-1",
+      "finding": "sweep-claude-2026-12-25-en-b05-en-b05-index-n-1: The answer key accepts \"indexes\" and \"indices\", which don't fit \"looked in the ___ at the back of the book\" (one book has one index)."
+    },
+    {
       "id": "en-b05-plate-n-1",
       "finding": "sweep-claude-2026-12-17-en-b05-en-b05-plate-n-1: The answer key accepts \"plates\", which is ungrammatical after \"on a ___\"."
     },

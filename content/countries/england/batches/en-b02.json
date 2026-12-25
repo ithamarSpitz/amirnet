@@ -1818,6 +1818,14 @@
   ],
   "excluded_by_review": [
     {
+      "id": "en-b02-mail-n-2",
+      "finding": "sweep-claude-2026-12-25-en-b02-en-b02-mail-n-2: The evidence span end (201) is past the end of the passage, which has 200 characters, so the offset is off by one; the span also covers the whole passage instead of the supporting sentence."
+    },
+    {
+      "id": "en-b02-specifically-adv-2",
+      "finding": "sweep-claude-2026-12-25-en-b02-en-b02-specifically-adv-2: The Hebrew feedback for option A says \"[Hebrew text]which is ungrammatical (\"[Hebrew text]means \"turned over\"); it should say \"[Hebrew text]"
+    },
+    {
       "id": "en-b02-selection-n-2",
       "finding": "sweep-claude-2026-12-17-en-b02-en-b02-selection-n-2: The Hebrew explanation for the correct option has a grammar error: \"[Hebrew word]\" should be \"[Hebrew word]\", because [Hebrew word] is masculine."
     }

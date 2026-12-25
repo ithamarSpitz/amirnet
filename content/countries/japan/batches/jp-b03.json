@@ -2696,5 +2696,10 @@
       ]
     }
   ],
-  "excluded_by_review": []
+  "excluded_by_review": [
+    {
+      "id": "jp-b03-slide-v-2",
+      "finding": "sweep-claude-2026-12-25-jp-b03-jp-b03-slide-v-2: The key \"Smoothly over the snow\" is a bare phrase, while all three distractors are full \"It …\" sentences, so the format gives the answer away."
+    }
+  ]
 }

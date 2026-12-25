@@ -1664,6 +1664,14 @@
   ],
   "excluded_by_review": [
     {
+      "id": "it-b05-liberal-adj-3",
+      "finding": "sweep-claude-2026-12-25-it-b05-it-b05-liberal-adj-3: The match pairs include two senses with the same headword (\"qualify\" for qualify-v and qualify-v-2), so the two definitions can be swapped and more than one matching is defensible."
+    },
+    {
+      "id": "it-b05-existence-n-3",
+      "finding": "sweep-claude-2026-12-25-it-b05-it-b05-existence-n-3: The match pairs include two senses with the same headword (\"panel\" for panel-n and panel-n-2), so the two definitions can be swapped and more than one matching is defensible."
+    },
+    {
       "id": "it-b05-self-n-1",
       "finding": "sweep-claude-2026-12-22-it-b05-it-b05-self-n-1: The blank gives \"understand her self\", which is unnatural English (it should be \"herself\" or \"her sense of self\"), and learners would likely type \"herself\"."
     }

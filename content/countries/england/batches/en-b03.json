@@ -2448,6 +2448,10 @@
   ],
   "excluded_by_review": [
     {
+      "id": "en-b03-folk-adj-3",
+      "finding": "sweep-claude-2026-12-25-en-b03-en-b03-folk-adj-3: The passage is inconsistent: the pub is \"in the village\", but the song is one that \"every child in the town\" learns, and the Hebrew explanation repeats \"town\" ([Hebrew text])."
+    },
+    {
       "id": "en-b03-proportion-n-1",
       "finding": "sweep-claude-2026-12-17-en-b03-en-b03-proportion-n-1: The verb doesn't agree with the plural noun: \"a small proportion of the villagers ... owns\" should be \"own\" (the batch itself uses \"come\" in proportion-n-2)."
     },

@@ -342,6 +342,14 @@
     }
   ],
   "excluded_by_review": [
+    {
+      "id": "it-b01-closely-adv-3",
+      "finding": "sweep-claude-2026-12-25-it-b01-it-b01-closely-adv-3: The match set contains two senses with the same lemma \"yield\" (yield-v and yield-v-2), so the two \"yield\" cards look identical and a correct match can be marked wrong unless the cards are told apart."
+    },
+    {
+      "id": "it-b01-implement-v-3",
+      "finding": "sweep-claude-2026-12-25-it-b01-it-b01-implement-v-3: The match set contains two senses with the same lemma \"implement\" (implement-v and implement-n-2), so the two \"implement\" cards look identical and a correct match can be marked wrong unless the cards are told apart."
+    },
     {"id": "it-b01-implement-n-2-1", "finding": "sweep-claude-2026-12-22-it-b01-it-b01-implement-n-2-1: The clue \"noun, starts with i: a tool used for a task\" also fits \"instrument\" (\"a wooden instrument to gather olives\"), but only \"implement\" is accepted."},
     {"id": "it-b01-attach-v-1", "finding": "sweep-claude-2026-12-22-it-b01-it-b01-attach-v-1: The clue \"verb, starts with a: fasten one thing to another\" also fits \"affix\" (\"Use this pin to affix the note to the map\"), but only \"attach\" is accepted."},
     {"id": "it-b01-reward-n-2", "finding": "sweep-claude-2026-12-22-it-b01-it-b01-reward-n-2: The Hebrew feedback for option 4 says \"a description of the pages\" ([Hebrew word]), but the option says \"A written description of the journal\"."}

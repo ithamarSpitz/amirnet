@@ -2333,6 +2333,10 @@
   ],
   "excluded_by_review": [
     {
+      "id": "jp-b05-gene-n-3",
+      "finding": "sweep-claude-2026-12-25-jp-b05-jp-b05-gene-n-3: Hebrew explanation for \"membrane\" calls it the cell's outer envelope ([Hebrew text]), but in the plant cells this item is about, the cell wall is the outer layer, so the explanation is misleading."
+    },
+    {
       "id": "jp-b05-sufficient-adj-1",
       "finding": "sweep-claude-2026-12-22-jp-b05-jp-b05-sufficient-adj-1: The Hebrew gloss is misleading: \"[Hebrew phrase]\" means \"properly\"; it should mean \"as much as is needed\"."
     }

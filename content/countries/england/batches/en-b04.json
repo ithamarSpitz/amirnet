@@ -2449,6 +2449,14 @@
   ],
   "excluded_by_review": [
     {
+      "id": "en-b04-tone-n-3",
+      "finding": "sweep-claude-2026-12-25-en-b04-en-b04-tone-n-3: \"However\" in the passage signals a contrast that isn't there, since normal volume and ordinary words don't oppose a calm tone, so the connector is misused."
+    },
+    {
+      "id": "en-b04-phase-n-2",
+      "finding": "sweep-claude-2026-12-25-en-b04-en-b04-phase-n-2: The Hebrew feedback for \"payments\" mentions \"parts of the bridge\" ([Hebrew text]), but the prompt is about a rebuilding plan with east, middle and west sides and no bridge."
+    },
+    {
       "id": "en-b04-passenger-n-1",
       "finding": "sweep-claude-2026-12-17-en-b04-en-b04-passenger-n-1: The Hebrew gloss says \"[Hebrew word]\" (\"does not lead it\"); it should say \"[Hebrew word]\" (\"does not drive it\")."
     },
