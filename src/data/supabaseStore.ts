@@ -5,6 +5,12 @@ import type { EvidenceEvent } from "../core/mastery";
 import type { UnlockEntry } from "../core/gate";
 import {
   StoreError,
+  fixImageExtension,
+  FIX_PREVIEW_MAX,
+  type FixKind,
+  type FixMessageKind,
+  type FixStatus,
+  type FixAuthor,
   type LearningStore,
   type SpellingSource,
   type StoredPlan,
@@ -17,7 +23,23 @@ type DbResult = { data: unknown; error: DbError | null };
 export type DbClient = {
   rpc(fn: string, args?: Record<string, unknown>): PromiseLike<DbResult>;
   from(table: string): { select(columns: string): PromiseLike<DbResult> };
+  /** Needed by the fix page only (images and the signed-in user). */
+  auth?: {
+    getSession(): PromiseLike<{
+      data: { session: { user: { id: string } } | null };
+      error: DbError | null;
+    }>;
+  };
+  storage?: {
+    from(bucket: string): {
+      upload(path: string, file: Blob, options?: { contentType?: string }): PromiseLike<DbResult>;
+      createSignedUrl(path: string, expiresIn: number): PromiseLike<DbResult>;
+    };
+  };
 };
+
+const FIX_BUCKET = "fix-reports";
+const FIX_URL_SECONDS = 300;
 
 const STORE_CODES: readonly string[] = [
   "not_authenticated",
@@ -35,6 +57,7 @@ const STORE_CODES: readonly string[] = [
   "section_closed",
   "not_active",
   "offline",
+  "not_proposed",
   "unknown",
 ] satisfies StoreErrorCode[];
 
@@ -110,6 +133,27 @@ function toUnlock(r: Row): UnlockEntry {
   return { countryId: String(r.country_id), unlockedAt: toDate(r.unlocked_at) };
 }
 
+function toFixReport(r: Row) {
+  return {
+    id: String(r.id),
+    kind: r.kind as FixKind,
+    status: r.status as FixStatus,
+    createdAt: toDate(r.created_at),
+    updatedAt: toDate(r.updated_at),
+  };
+}
+
+function toFixMessage(r: Row) {
+  return {
+    id: String(r.id),
+    author: r.author as FixAuthor,
+    kind: r.kind as FixMessageKind,
+    body: String(r.body ?? ""),
+    imagePath: r.image_path === null || r.image_path === undefined ? null : String(r.image_path),
+    createdAt: toDate(r.created_at),
+  };
+}
+
 export function createSupabaseStore(client: DbClient): LearningStore {
   async function guard<T>(run: () => PromiseLike<DbResult>, map: (data: unknown) => T): Promise<T> {
     let res: DbResult;
@@ -131,7 +175,115 @@ export function createSupabaseStore(client: DbClient): LearningStore {
   const select = <T>(table: string, map: (d: unknown) => T) =>
     guard(() => client.from(table).select("*"), map);
 
+  async function uploadFixImage(folder: string | null, image: Blob): Promise<string> {
+    const ext = fixImageExtension(image);
+    const bucket = client.storage?.from(FIX_BUCKET);
+    if (!client.auth || !bucket) throw new StoreError("unknown", "storage unavailable");
+    const session = await guard(
+      () => client.auth!.getSession(),
+      (d) => (d as { session: { user: { id: string } } | null }).session,
+    );
+    if (!session) throw new StoreError("not_authenticated");
+    const dir = folder ?? crypto.randomUUID();
+    const name = folder === null ? `screenshot.${ext}` : `${crypto.randomUUID()}.${ext}`;
+    const path = `${session.user.id}/${dir}/${name}`;
+    await guard(() => bucket.upload(path, image, { contentType: image.type }), () => undefined);
+    return path;
+  }
+
   return {
+    submitFixReport: async (r) => {
+      const path = r.screenshot ? await uploadFixImage(null, r.screenshot) : null;
+      return rpc(
+        "submit_fix_report",
+        { p_kind: r.kind, p_body: r.body, p_screenshot_path: path },
+        String,
+      );
+    },
+
+    listFixReports: async () => {
+      const reports = await select("fix_reports", asRows);
+      const teamTimes = await select("fix_messages", (d) => {
+        const byReport = new Map<string, number[]>();
+        for (const m of asRows(d)) {
+          if (m.author !== "team") continue;
+          const key = String(m.report_id);
+          byReport.set(key, [...(byReport.get(key) ?? []), toDate(m.created_at).getTime()]);
+        }
+        return byReport;
+      });
+      return reports
+        .map((r) => {
+          const base = toFixReport(r);
+          const since = (r.owner_seen_at ? toDate(r.owner_seen_at) : base.createdAt).getTime();
+          return {
+            ...base,
+            preview: String(r.body ?? "").slice(0, FIX_PREVIEW_MAX),
+            unread: (teamTimes.get(base.id) ?? []).some((t) => t > since),
+          };
+        })
+        .sort((a, b) => b.createdAt.getTime() - a.createdAt.getTime());
+    },
+
+    getFixThread: async (id) => {
+      const reports = await guard(
+        () => client.from("fix_reports").select("*"),
+        (d) => asRows(d).filter((r) => String(r.id) === id),
+      );
+      const r = reports[0];
+      if (!r) throw new StoreError("not_found");
+      const messages = await select("fix_messages", (d) =>
+        asRows(d)
+          .filter((m) => String(m.report_id) === id)
+          .sort(
+            (a, b) =>
+              toDate(a.created_at).getTime() - toDate(b.created_at).getTime() ||
+              Number(a.seq) - Number(b.seq),
+          )
+          .map(toFixMessage),
+      );
+      return {
+        report: {
+          ...toFixReport(r),
+          body: String(r.body),
+          screenshotPath:
+            r.screenshot_path === null || r.screenshot_path === undefined
+              ? null
+              : String(r.screenshot_path),
+        },
+        messages,
+      };
+    },
+
+    addFixComment: async (id, body, image) => {
+      const path = image ? await uploadFixImage(id, image) : null;
+      await rpc(
+        "add_fix_comment",
+        { p_report_id: id, p_body: body, p_image_path: path },
+        () => undefined,
+      );
+    },
+
+    approveFixProposal: (id) =>
+      rpc("approve_fix_proposal", { p_report_id: id }, () => undefined),
+
+    markFixSeen: (id) => rpc("mark_fix_seen", { p_report_id: id }, () => undefined),
+
+    fixUnreadCount: () => rpc("fix_unread_count", undefined, Number),
+
+    fixImageUrl: async (path) => {
+      const bucket = client.storage?.from(FIX_BUCKET);
+      if (!bucket) throw new StoreError("unknown", "storage unavailable");
+      return guard(
+        () => bucket.createSignedUrl(path, FIX_URL_SECONDS),
+        (d) => {
+          const url = asRow(d).signedUrl;
+          if (typeof url !== "string") throw new StoreError("unknown", "no signed url");
+          return url;
+        },
+      );
+    },
+
     serverNow: () => rpc("server_now", undefined, toDate),
 
     getSettings: () =>

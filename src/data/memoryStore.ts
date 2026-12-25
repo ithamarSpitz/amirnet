@@ -7,7 +7,17 @@ import type { TaskKind } from "../core/planner";
 import { localDay } from "../core/time";
 import {
   StoreError,
+  FIX_BODY_MAX,
+  FIX_PREVIEW_MAX,
+  fixImageExtension,
   type AttemptInput,
+  type FixAuthor,
+  type FixKind,
+  type FixMessage,
+  type FixMessageKind,
+  type FixReportSummary,
+  type FixStatus,
+  type FixThread,
   type LearningStore,
   type LearningDaySummary,
   type OpportunityInput,
@@ -146,8 +156,32 @@ function copySettings(s: Settings): Settings {
   return { ...s, setupCompletedAt: new Date(s.setupCompletedAt) };
 }
 
+const FIX_STATUSES: readonly string[] = [
+  "new", "explained", "proposed", "approved", "in_progress", "done",
+] satisfies FixStatus[];
+
+type FixReportRecord = {
+  id: string;
+  kind: FixKind;
+  body: string;
+  screenshotPath: string | null;
+  status: FixStatus;
+  createdAt: Date;
+  updatedAt: Date;
+  ownerSeenAt: Date | null;
+  messages: FixMessage[];
+};
+
 export type MemoryStore = LearningStore & {
   purgeSpellingDetails(): Promise<number>;
+  /** Test only: what the team does with the service key (S23-T3 scripts, in SQL). */
+  teamPostFixMessage(m: {
+    reportId: string;
+    kind: Extract<FixMessageKind, "reply" | "proposal" | "status">;
+    body: string;
+    image?: Blob;
+    newStatus?: FixStatus | null;
+  }): Promise<string>;
 };
 
 export function createMemoryStore(options: { now: () => Date }): MemoryStore {
@@ -162,6 +196,42 @@ export function createMemoryStore(options: { now: () => Date }): MemoryStore {
     return d;
   };
   let settings: Settings | null = null;
+  const fixReports: FixReportRecord[] = [];
+  const fixImages = new Map<string, Blob>();
+  const fixUrls = new Map<string, string>();
+
+  function fixReport(id: string): FixReportRecord {
+    const r = fixReports.find((x) => x.id === parseUuid(id));
+    if (!r) throw new StoreError("not_found");
+    return r;
+  }
+  function checkFixBody(body: unknown, allowEmpty: boolean): asserts body is string {
+    if (typeof body !== "string" || body.length > FIX_BODY_MAX || (!allowEmpty && body.trim() === "")) {
+      throw bad("invalid text");
+    }
+  }
+  function storeFixImage(prefix: string, image: Blob | undefined): string | null {
+    if (image === undefined) return null;
+    const path = `memory/${prefix}/${crypto.randomUUID()}.${fixImageExtension(image)}`;
+    fixImages.set(path, image);
+    return path;
+  }
+  function pushFixMessage(
+    r: FixReportRecord,
+    author: FixAuthor,
+    kind: FixMessageKind,
+    body: string,
+    imagePath: string | null,
+  ): string {
+    const m: FixMessage = { id: crypto.randomUUID(), author, kind, body, imagePath, createdAt: now() };
+    r.messages.push(m);
+    r.updatedAt = new Date(m.createdAt);
+    return m.id;
+  }
+  const fixUnread = (r: FixReportRecord): boolean => {
+    const since = (r.ownerSeenAt ?? r.createdAt).getTime();
+    return r.messages.some((m) => m.author === "team" && m.createdAt.getTime() > since);
+  };
   const plans: PlanRecord[] = [];
   const attempts: Attempt[] = [];
   // Indexes of the two lists above, so a long history is not scanned once per attempt.
@@ -232,6 +302,107 @@ export function createMemoryStore(options: { now: () => Date }): MemoryStore {
   }
 
   return {
+    async teamPostFixMessage(m) {
+      const r = fixReport(m.reportId);
+      if (!["reply", "proposal", "status"].includes(m.kind)) throw bad("unknown kind");
+      checkFixBody(m.body, true);
+      if (m.newStatus != null && !FIX_STATUSES.includes(m.newStatus)) throw bad("unknown status");
+      const path = storeFixImage(r.id, m.image);
+      const id = pushFixMessage(r, "team", m.kind, m.body, path);
+      if (m.newStatus != null) r.status = m.newStatus;
+      return id;
+    },
+
+    async submitFixReport(input) {
+      if (typeof input !== "object" || input === null) throw bad("report must be an object");
+      if (input.kind !== "bug" && input.kind !== "suggestion") throw bad("unknown kind");
+      checkFixBody(input.body, false);
+      const id = crypto.randomUUID();
+      const created = now();
+      fixReports.push({
+        id,
+        kind: input.kind,
+        body: input.body,
+        screenshotPath: storeFixImage(id, input.screenshot),
+        status: "new",
+        createdAt: created,
+        updatedAt: new Date(created),
+        ownerSeenAt: null,
+        messages: [],
+      });
+      return id;
+    },
+
+    async listFixReports() {
+      return fixReports
+        .map((r, i) => ({ r, i }))
+        .sort((a, b) => b.r.createdAt.getTime() - a.r.createdAt.getTime() || b.i - a.i)
+        .map(({ r }): FixReportSummary => ({
+          id: r.id,
+          kind: r.kind,
+          status: r.status,
+          preview: r.body.slice(0, FIX_PREVIEW_MAX),
+          createdAt: new Date(r.createdAt),
+          updatedAt: new Date(r.updatedAt),
+          unread: fixUnread(r),
+        }));
+    },
+
+    async getFixThread(id): Promise<FixThread> {
+      const r = fixReport(id);
+      return {
+        report: {
+          id: r.id,
+          kind: r.kind,
+          body: r.body,
+          screenshotPath: r.screenshotPath,
+          status: r.status,
+          createdAt: new Date(r.createdAt),
+          updatedAt: new Date(r.updatedAt),
+        },
+        messages: r.messages.map((m) => ({ ...m, createdAt: new Date(m.createdAt) })),
+      };
+    },
+
+    async addFixComment(id, body, image) {
+      const r = fixReport(id);
+      checkFixBody(body, image !== undefined);
+      pushFixMessage(r, "learner", "comment", body, storeFixImage(r.id, image));
+    },
+
+    async approveFixProposal(id) {
+      const r = fixReport(id);
+      if (r.status !== "proposed") throw new StoreError("not_proposed");
+      pushFixMessage(r, "learner", "approval", "", null);
+      r.status = "approved";
+    },
+
+    async markFixSeen(id) {
+      fixReport(id).ownerSeenAt = now();
+    },
+
+    async fixUnreadCount() {
+      return fixReports.filter(fixUnread).length;
+    },
+
+    async fixImageUrl(path) {
+      const blob = fixImages.get(path);
+      if (!blob) throw new StoreError("not_found");
+      const cached = fixUrls.get(path);
+      if (cached) return cached;
+      let url: string;
+      if (typeof URL.createObjectURL === "function") {
+        url = URL.createObjectURL(blob);
+      } else {
+        const bytes = new Uint8Array(await new Response(blob).arrayBuffer());
+        let bin = "";
+        for (const b of bytes) bin += String.fromCharCode(b);
+        url = `data:${blob.type};base64,${btoa(bin)}`;
+      }
+      fixUrls.set(path, url);
+      return url;
+    },
+
     async serverNow() {
       return now();
     },

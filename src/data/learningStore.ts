@@ -119,6 +119,7 @@ export type StoreErrorCode =
   | "section_closed"
   | "not_active"
   | "offline"
+  | "not_proposed"
   | "unknown";
 
 export class StoreError extends Error {
@@ -129,6 +130,64 @@ export class StoreError extends Error {
     this.name = "StoreError";
     this.code = code;
   }
+}
+
+export type FixKind = "bug" | "suggestion";
+export type FixStatus = "new" | "explained" | "proposed" | "approved" | "in_progress" | "done";
+export type FixAuthor = "learner" | "team";
+export type FixMessageKind = "comment" | "reply" | "proposal" | "approval" | "status";
+
+export type FixReportSummary = {
+  id: string;
+  kind: FixKind;
+  status: FixStatus;
+  /** First 80 characters of the report text. */
+  preview: string;
+  createdAt: Date;
+  updatedAt: Date;
+  /** A team message newer than the last time the learner opened the thread. */
+  unread: boolean;
+};
+
+export type FixMessage = {
+  id: string;
+  author: FixAuthor;
+  kind: FixMessageKind;
+  body: string;
+  imagePath: string | null;
+  createdAt: Date;
+};
+
+export type FixThread = {
+  report: {
+    id: string;
+    kind: FixKind;
+    body: string;
+    screenshotPath: string | null;
+    status: FixStatus;
+    createdAt: Date;
+    updatedAt: Date;
+  };
+  /** Oldest first. */
+  messages: FixMessage[];
+};
+
+export const FIX_BODY_MAX = 4000;
+export const FIX_PREVIEW_MAX = 80;
+export const FIX_IMAGE_MAX_BYTES = 5 * 1024 * 1024;
+const FIX_IMAGE_EXT: Record<string, string> = {
+  "image/png": "png",
+  "image/jpeg": "jpg",
+  "image/webp": "webp",
+};
+
+/** File extension for an allowed image type; `invalid_input` for a wrong type or size. */
+export function fixImageExtension(image: Blob): string {
+  const ext = FIX_IMAGE_EXT[image.type];
+  if (ext === undefined || image.size > FIX_IMAGE_MAX_BYTES) {
+    throw new StoreError("invalid_input", "image must be png, jpeg or webp, up to 5 MB");
+  }
+  return ext;
 }
 
 export interface LearningStore {
@@ -170,4 +229,17 @@ export interface LearningStore {
   listEvidenceEvents(): Promise<EvidenceEvent[]>;
   listUnlocks(): Promise<UnlockEntry[]>;
   recordUnlock(countryId: string): Promise<UnlockEntry>;
+  /** Send a bug report or suggestion; returns the report id. */
+  submitFixReport(r: { kind: FixKind; body: string; screenshot?: Blob }): Promise<string>;
+  /** Newest first. */
+  listFixReports(): Promise<FixReportSummary[]>;
+  getFixThread(id: string): Promise<FixThread>;
+  /** A comment never changes the status. Needs text or an image. */
+  addFixComment(id: string, body: string, image?: Blob): Promise<void>;
+  /** Only from `proposed`; otherwise `not_proposed`. */
+  approveFixProposal(id: string): Promise<void>;
+  markFixSeen(id: string): Promise<void>;
+  fixUnreadCount(): Promise<number>;
+  /** A URL the browser can show for a stored image path. */
+  fixImageUrl(path: string): Promise<string>;
 }

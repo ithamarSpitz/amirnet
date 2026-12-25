@@ -75,6 +75,11 @@ async function seed(user: string, slot: string) {
     [sid],
   );
   await t.asUser(user, "select public.pause_simulation($1)", [sid]);
+  const fix = await t.asUser<{ id: string }>(
+    user,
+    "select public.submit_fix_report('bug', 'broken', null) as id",
+  );
+  await t.asUser(user, "select public.add_fix_comment($1, 'more', null)", [fix[0]!.id]);
 }
 
 beforeAll(async () => {
