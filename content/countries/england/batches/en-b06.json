@@ -696,7 +696,7 @@
       "skill": "vocabulary",
       "template": "word_factory",
       "kind": "typed",
-      "prompt": "Parish records show that child ___ was high in the 1800s. (the number of deaths in a group of people) Starts with \"mor\" and has 9 letters.",
+      "prompt": "Parish records show that child ___ was high in the 1800s. (the rate of deaths in a group of people) Starts with \"mor\" and has 9 letters.",
       "acceptedAnswers": [
         "mortality"
       ]
@@ -827,7 +827,7 @@
       "options": [
         "It was shorter than the sea crossing.",
         "It ended when the boat reached Harwich.",
-        "It was cancelled when a porter arrived.",
+        "It lasted only a few minutes.",
         "It took longer than the sea crossing."
       ],
       "correctIndex": 3,
@@ -874,7 +874,7 @@
       "template": "cafe",
       "kind": "choice",
       "passage": null,
-      "prompt": "The old steamer's heavy coal ___ meant it had to stop at every port to refuel.",
+      "prompt": "The old steamer's coal ___ was so high that it had to stop at every port to refuel.",
       "options": [
         "smoke",
         "cargo",
@@ -930,7 +930,7 @@
       "skill": "vocabulary",
       "template": "word_factory",
       "kind": "typed",
-      "prompt": "His ___ to cold meant he wore a scarf even in June. (the quality of reacting strongly or easily to something) Starts with \"sen\" and has 11 letters.",
+      "prompt": "The doctor tested her ___ to penicillin after a rash appeared. (the quality of reacting strongly or easily to something) Starts with \"sen\" and has 11 letters.",
       "acceptedAnswers": [
         "sensitivity"
       ]
@@ -952,11 +952,11 @@
       "template": "cafe",
       "kind": "choice",
       "passage": null,
-      "prompt": "The photographer's film had great ___ to light, so she kept it in a dark bag.",
+      "prompt": "The photographer's film had a high ___ to light, so she kept it in a dark bag.",
       "options": [
         "resistance",
         "tolerance",
-        "immunity",
+        "indifference",
         "sensitivity"
       ],
       "correctIndex": 3,
@@ -984,7 +984,7 @@
         "He is afraid of every storm.",
         "He notices very small changes in the wind.",
         "He writes the newspaper forecast.",
-        "He sells boats before storms arrive."
+        "He learns about storms from the radio."
       ],
       "correctIndex": 1,
       "evidence": {
@@ -1008,7 +1008,7 @@
       "skill": "vocabulary",
       "template": "word_factory",
       "kind": "typed",
-      "prompt": "There is a strong ___ between the two villages' church towers. (the quality of being alike) Starts with \"sim\" and has 10 letters.",
+      "prompt": "There is a strong ___ between the two villages' church towers. (the quality of being alike) Starts with \"sim\", ends with \"ity\" and has 10 letters.",
       "acceptedAnswers": [
         "similarity"
       ]
@@ -1086,7 +1086,7 @@
       "skill": "vocabulary",
       "template": "word_factory",
       "kind": "typed",
-      "prompt": "For the best view of the cliffs, the ___ hour is just after sunrise. (best possible; most suitable) Starts with \"opt\" and has 7 letters.",
+      "prompt": "For the best view of the cliffs, the ___ hour is just after sunrise. (best possible; most suitable) Starts with \"opt\", ends with \"al\" and has 7 letters.",
       "acceptedAnswers": [
         "optimal"
       ]
@@ -1108,7 +1108,7 @@
       "template": "cafe",
       "kind": "choice",
       "passage": null,
-      "prompt": "The guide chose the ___ route, the one that gave the best views for the least walking.",
+      "prompt": "The guide chose the ___ route, the one that gave the best views for the least walking of all the possible routes.",
       "options": [
         "ordinary",
         "optimal",
@@ -1342,12 +1342,12 @@
       "template": "cafe",
       "kind": "choice",
       "passage": null,
-      "prompt": "Opinions in the village about the new railway line covered the whole ___, from delight to fury.",
+      "prompt": "Reactions to the new railway line ranged across a wide ___, from delight to fury.",
       "options": [
         "spectrum",
         "agreement",
         "consensus",
-        "middle"
+        "majority"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -1420,7 +1420,7 @@
       "template": "cafe",
       "kind": "choice",
       "passage": null,
-      "prompt": "The plan called for the ___ of bus and rail services into a single network, so passengers could change easily.",
+      "prompt": "The plan was for a single network, with the ___ of bus and rail services so that passengers could change easily.",
       "options": [
         "cancellation",
         "integration",
@@ -1576,7 +1576,7 @@
       "template": "cafe",
       "kind": "choice",
       "passage": null,
-      "prompt": "Walkers followed a narrow ___ across the field to the old mill, worn into the grass by many feet.",
+      "prompt": "Walkers followed a narrow ___, worn into the grass by many feet, across the field to the old mill.",
       "options": [
         "canal",
         "railway",
@@ -1659,7 +1659,7 @@
         "calculation",
         "weighing",
         "packing",
-        "delivery"
+        "payment"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -1710,7 +1710,7 @@
       "skill": "vocabulary",
       "template": "word_factory",
       "kind": "typed",
-      "prompt": "A short speech ___ the launch of the ship, and then the band began to play. (came before something in time (past tense)) Starts with \"pre\" and has 8 letters.",
+      "prompt": "A short speech ___ the launch of the ship, and then the band began to play. (came before something in time (past tense)) Starts with \"prec\" and has 8 letters.",
       "acceptedAnswers": [
         "preceded"
       ]
@@ -1868,8 +1868,7 @@
       "kind": "typed",
       "prompt": "The report described the growing ___ between rich and poor in the town. (an unfair difference in wealth or opportunities) Starts with \"ine\" and has 10 letters.",
       "acceptedAnswers": [
-        "inequality",
-        "inequalities"
+        "inequality"
       ]
     },
     {
@@ -1889,7 +1888,7 @@
       "template": "cafe",
       "kind": "choice",
       "passage": null,
-      "prompt": "In the old mill town, the ___ between the owner's mansion and the workers' cramped cottages was shocking.",
+      "prompt": "In the old mill town, the ___ between the owner's mansion and the workers' cramped cottages was shocking: his family had everything, while theirs had almost nothing.",
       "options": [
         "resemblance",
         "equality",
@@ -1915,7 +1914,7 @@
       "skill": "reading",
       "template": "archive",
       "kind": "choice",
-      "passage": "The traveller walked through two parts of Manchester in one afternoon. In one, children played in wide parks and ate at fine restaurants. In the other, families shared small rooms with no garden. The inequality between the two districts struck her deeply.",
+      "passage": "The traveller walked through two parts of Manchester in one afternoon. In one, children played in wide parks and ate at fine restaurants. In the other, families shared small rooms, and the only open space was a bare yard. The inequality between the two districts struck her deeply.",
       "prompt": "What did the traveller notice about the two districts?",
       "options": [
         "They were almost the same.",
@@ -1926,7 +1925,7 @@
       "correctIndex": 1,
       "evidence": {
         "start": 71,
-        "end": 255
+        "end": 281
       }
     },
     {
@@ -2023,7 +2022,7 @@
       "skill": "vocabulary",
       "template": "word_factory",
       "kind": "typed",
-      "prompt": "The ___ of rain in the north makes umbrellas a common sight. (the fact of being common or widespread) Starts with \"pre\" and has 10 letters.",
+      "prompt": "The ___ of rain in the north makes umbrellas a common sight. (the fact of being common or widespread) Starts with \"pre\", ends with \"ence\" and has 10 letters.",
       "acceptedAnswers": [
         "prevalence"
       ]
@@ -2076,7 +2075,7 @@
       "options": [
         "Umbrellas are cheap in the shops.",
         "The weather is usually sunny.",
-        "Walkers must carry one by law.",
+        "Walkers must pay to enter the hills.",
         "Rain is very common there."
       ],
       "correctIndex": 3,
@@ -2202,11 +2201,11 @@
       "template": "cafe",
       "kind": "choice",
       "passage": null,
-      "prompt": "In English tea rooms, speaking quietly is the ___, and loud talk draws stares.",
+      "prompt": "In English tea rooms, quiet talk is simply the ___, and loud talk draws stares.",
       "options": [
         "exception",
-        "mistake",
-        "novelty",
+        "problem",
+        "surprise",
         "norm"
       ],
       "correctIndex": 3,
@@ -2436,7 +2435,7 @@
       "template": "cafe",
       "kind": "choice",
       "passage": null,
-      "prompt": "The shop's two rival maps are ___ the same, except for a few street names.",
+      "prompt": "The shop's two rival maps are ___ the same, although a few street names differ.",
       "options": [
         "hardly",
         "completely",
@@ -2514,7 +2513,7 @@
       "template": "cafe",
       "kind": "choice",
       "passage": null,
-      "prompt": "The task was simple: put the volumes in ___ order, starting from number one.",
+      "prompt": "The task was simple: put the volumes in ___ order, by the number on each spine, starting from number one.",
       "options": [
         "alphabetical",
         "chronological",
@@ -2828,9 +2827,9 @@
       "passage": null,
       "prompt": "A snowfall in April is a rare ___ in the south of England, and people talk about it for weeks.",
       "options": [
-        "custom",
-        "tradition",
-        "habit",
+        "climate",
+        "season",
+        "temperature",
         "occurrence"
       ],
       "correctIndex": 3,
@@ -2934,7 +2933,7 @@
       "prompt": "What did the traveller do about the delay?",
       "options": [
         "She shouted at the staff.",
-        "She took a different train at once.",
+        "She walked home along the coast at once.",
         "She made a sensible plan and waited.",
         "She cancelled her whole journey."
       ],
@@ -3062,7 +3061,7 @@
       "passage": null,
       "prompt": "The signpost rounds 11.6 miles up to 'twelve miles', which is a convenient ___, not the true distance.",
       "options": [
-        "measurement",
+        "discovery",
         "correction",
         "approximation",
         "invention"
@@ -3138,7 +3137,7 @@
       "template": "cafe",
       "kind": "choice",
       "passage": null,
-      "prompt": "The librarian explained the ___ of the shelves: history on the left, science in the middle and novels on the right.",
+      "prompt": "The librarian explained the ___ of the library's books: history on the left, science in the middle and novels on the right.",
       "options": [
         "renovation",
         "construction",
@@ -3216,7 +3215,7 @@
       "template": "cafe",
       "kind": "choice",
       "passage": null,
-      "prompt": "To earn her doctorate, she had to submit a long ___ based on three years of research.",
+      "prompt": "To earn her doctorate, she had to submit a long ___ setting out the argument and results of three years of research.",
       "options": [
         "diary",
         "novel",
@@ -3297,7 +3296,7 @@
       "prompt": "At the ___ of the storm, the fishermen pulled their boats ashore before the waves grew high.",
       "options": [
         "peak",
-        "aftermath",
+        "centre",
         "onset",
         "end"
       ],
@@ -3324,7 +3323,7 @@
       "prompt": "What was sudden about the fog?",
       "options": [
         "The way it ended.",
-        "The sound it made.",
+        "How thick it was.",
         "How long it lasted.",
         "The way it began."
       ],
@@ -3350,10 +3349,10 @@
       "skill": "vocabulary",
       "template": "word_factory",
       "kind": "typed",
-      "prompt": "The school ran a ___ study to see how children act on a long train journey. (relating to the way people or animals behave) Starts with \"beh\" and has 10 letters.",
+      "prompt": "The school ran a ___ study to see how children act on a long train journey. (relating to the way people or animals behave) Starts with \"beh\" and has 11 letters in British spelling (10 in American spelling).",
       "acceptedAnswers": [
-        "behavioral",
-        "behavioural"
+        "behavioural",
+        "behavioral"
       ]
     },
     {
@@ -3454,7 +3453,7 @@
       "prompt": "Honesty was the shopkeeper's most admired ___: customers trusted him with their money.",
       "options": [
         "skill",
-        "reputation",
+        "ambition",
         "trait",
         "possession"
       ],
@@ -3507,7 +3506,7 @@
       "skill": "vocabulary",
       "template": "word_factory",
       "kind": "typed",
-      "prompt": "The preacher spoke about greed, which he called a great ___. (an act that is wrong by moral or religious law) Starts with \"sin\" and has 3 letters.",
+      "prompt": "The preacher spoke about greed, which he called a great ___. (an act that is wrong by moral or religious law) Starts with \"s\" and has 3 letters.",
       "acceptedAnswers": [
         "sin"
       ]
@@ -3533,8 +3532,8 @@
       "options": [
         "sins",
         "virtues",
-        "miracles",
-        "prayers"
+        "crimes",
+        "punishments"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -3609,10 +3608,10 @@
       "passage": null,
       "prompt": "The label said the correct ___ was one teaspoon after each meal.",
       "options": [
-        "symptom",
+        "flavour",
         "dose",
         "ingredient",
-        "diagnosis"
+        "warning"
       ],
       "correctIndex": 1,
       "evidence": null
@@ -3633,7 +3632,7 @@
       "skill": "reading",
       "template": "archive",
       "kind": "choice",
-      "passage": "The traveller caught a cold on the ferry. At the village chemist, an old pharmacist counted tablets into a paper bag. 'One dose each night,' he said, 'and two if the cough is bad.' By the third night she felt much better.",
+      "passage": "The traveller caught a cold on the ferry. At the village chemist, an old pharmacist counted tablets into a paper bag. 'One dose each night,' he said, 'and a second dose later that night if the cough is bad.' By the third night she felt much better.",
       "prompt": "How often should she take the medicine?",
       "options": [
         "Only in the morning.",
@@ -3644,7 +3643,7 @@
       "correctIndex": 3,
       "evidence": {
         "start": 118,
-        "end": 180
+        "end": 207
       }
     },
     {
@@ -3668,7 +3667,7 @@
       "kind": "match",
       "pairs": [
         {
-          "english": "the number of deaths in a group of people",
+          "english": "the rate of deaths in a group of people",
           "senseId": "mortality-n"
         },
         {
