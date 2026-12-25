@@ -383,7 +383,7 @@
       "template": "cafe",
       "kind": "choice",
       "passage": null,
-      "prompt": "The museum and the university shared the work and the cost, so it was a ___ exhibition.",
+      "prompt": "The museum and the university combined works by several artists from both collections and organised the show together, so it was a ___ exhibition.",
       "options": [
         "solo",
         "rival",
@@ -414,7 +414,7 @@
       "options": [
         "Money that belonged to both of them",
         "Money that Mira had saved alone",
-        "Money borrowed from the ticket office",
+        "Money that the harbour office had given them",
         "Money that the cousin refused to spend"
       ],
       "correctIndex": 0,
@@ -461,10 +461,10 @@
       "template": "cafe",
       "kind": "choice",
       "passage": null,
-      "prompt": "The old man's elbow was the stiffest ___ in his body, and it clicked whenever he bent his arm.",
+      "prompt": "The doctor pointed to the old man's elbow, where two bones meet and move, and said it was a stiff ___ that clicked whenever he bent his arm.",
       "options": [
         "muscle",
-        "vein",
+        "bone",
         "skin",
         "joint"
       ],
@@ -617,7 +617,7 @@
       "template": "cafe",
       "kind": "choice",
       "passage": null,
-      "prompt": "The newspaper published the results of a ___ in which readers were asked whether the museum should stay free.",
+      "prompt": "The newspaper published the results of its ___ in which readers were asked whether the museum should stay free.",
       "options": [
         "speech",
         "poll",
@@ -649,7 +649,7 @@
         "More shoppers were against the car park than for it.",
         "Most shoppers were in favour of the car park.",
         "Only twenty shoppers answered her question.",
-        "The clock tower should be moved."
+        "The car park should be built near the clock tower."
       ],
       "correctIndex": 0,
       "evidence": {
@@ -773,11 +773,11 @@
       "template": "cafe",
       "kind": "choice",
       "passage": null,
-      "prompt": "In the storm, the crew followed every order without question, because they had great ___ in their captain's judgement.",
+      "prompt": "In the storm, the crew followed every order without question, because they had complete ___ in their captain's judgement.",
       "options": [
-        "interest",
-        "pride",
-        "delight",
+        "doubt",
+        "disappointment",
+        "disbelief",
         "faith"
       ],
       "correctIndex": 3,
@@ -854,8 +854,8 @@
       "prompt": "Because fewer people travelled in winter, there was a sharp ___ in the number of trains.",
       "options": [
         "increase",
-        "addition",
-        "extension",
+        "rise",
+        "growth",
         "reduction"
       ],
       "correctIndex": 3,
@@ -877,7 +877,7 @@
       "skill": "reading",
       "template": "archive",
       "kind": "choice",
-      "passage": "The café by the canal used to sell twenty kinds of cake. After the flood, the owner announced a reduction in the number of cakes. Now she offers only five kinds, all baked that morning. Regular customers say the cakes are still excellent.",
+      "passage": "The café by the canal used to sell twenty kinds of cake. After the flood, the owner announced a reduction in the number of kinds of cake. Now she offers only five kinds, all baked that morning. Regular customers say the cakes are still excellent.",
       "prompt": "What changed at the café after the flood?",
       "options": [
         "It began to sell fewer kinds of cake.",
@@ -887,8 +887,8 @@
       ],
       "correctIndex": 0,
       "evidence": {
-        "start": 57,
-        "end": 185
+        "start": 0,
+        "end": 169
       }
     },
     {
@@ -933,8 +933,8 @@
       "options": [
         "cancel",
         "reserve",
-        "inspect",
-        "clean"
+        "refuse",
+        "change"
       ],
       "correctIndex": 1,
       "evidence": null
@@ -961,7 +961,7 @@
         "He kept a table for her.",
         "He gave her a different table by the door.",
         "He asked her to come back on Sunday.",
-        "He moved the card to another customer."
+        "He gave her table to another customer."
       ],
       "correctIndex": 0,
       "evidence": {
@@ -1009,7 +1009,7 @@
       "passage": null,
       "prompt": "Because the soup arrived cold, Mira made a polite ___ to the waiter.",
       "options": [
-        "compliment",
+        "speech",
         "apology",
         "complaint",
         "promise"
@@ -1165,9 +1165,9 @@
       "passage": null,
       "prompt": "The two students were given an important ___: they had to find the last copy of the old map in the library before it closed for good.",
       "options": [
-        "visit",
-        "outing",
-        "tour",
+        "lesson",
+        "holiday",
+        "present",
         "mission"
       ],
       "correctIndex": 3,
@@ -1219,7 +1219,7 @@
       "skill": "vocabulary",
       "template": "word_factory",
       "kind": "typed",
-      "prompt": "The bag was heavy, but ___ she carried it up all the stairs. (in a way that is not clear or not known) Starts with \"som\" and has seven letters.",
+      "prompt": "The bag was heavy, but ___ she carried it up all the stairs. (in a way that is not clear or not known) Starts with \"som\", ends with \"how\" and has seven letters.",
       "acceptedAnswers": [
         "somehow"
       ]
@@ -1243,7 +1243,7 @@
       "passage": null,
       "prompt": "The letter had been lost for a year, but ___ it reached the right house in the end, and nobody knew how.",
       "options": [
-        "obviously",
+        "regularly",
         "somehow",
         "unfortunately",
         "normally"
@@ -1319,12 +1319,12 @@
       "template": "cafe",
       "kind": "choice",
       "passage": null,
-      "prompt": "The words in the letter were polite, but the ___ of it was cold and unfriendly.",
+      "prompt": "Mira said the letter's ___ was cold and unfriendly, although its length, purpose, and handwriting were all ordinary.",
       "options": [
         "length",
         "tone",
-        "date",
-        "address"
+        "purpose",
+        "handwriting"
       ],
       "correctIndex": 1,
       "evidence": null
@@ -1345,18 +1345,18 @@
       "skill": "reading",
       "template": "archive",
       "kind": "choice",
-      "passage": "The waiter at the old inn was always polite. When a guest complained about the soup, he answered in a calm tone. Mira noticed that the guest soon stopped shouting. \"A quiet voice can end an argument,\" she wrote.",
-      "prompt": "Which part of the waiter's answer was calm?",
+      "passage": "The waiter at the old inn was always polite. When a guest complained about the soup, he answered at a normal volume, using his local accent and ordinary words. However, the tone of his answer—the sound of his voice—was calm. Mira noticed that the guest soon stopped shouting.",
+      "prompt": "Which feature of the waiter's answer did the passage describe as calm?",
       "options": [
         "The sound of his voice",
-        "The length of his answer",
-        "The place where he stood",
-        "The speed of his walking"
+        "Its volume",
+        "His accent",
+        "His choice of words"
       ],
       "correctIndex": 0,
       "evidence": {
         "start": 45,
-        "end": 112
+        "end": 224
       }
     },
     {
@@ -1398,7 +1398,7 @@
       "template": "cafe",
       "kind": "choice",
       "passage": null,
-      "prompt": "Everyone in the ___ knew the baker, because the families on the street had lived there for years.",
+      "prompt": "Everyone in the ___ knew the baker, because it was a small area of the town where the same families had lived for years.",
       "options": [
         "neighborhood",
         "bakery",
@@ -1532,7 +1532,7 @@
       "skill": "vocabulary",
       "template": "word_factory",
       "kind": "typed",
-      "prompt": "The villagers wanted ___ for the man who had stolen the church bell. (fair treatment, especially by the law) Starts with \"ju\" and has seven letters.",
+      "prompt": "After the church bell was stolen, the villagers wanted ___ to be done by a fair trial. (fair treatment, especially by the law) Starts with \"ju\" and has seven letters.",
       "acceptedAnswers": [
         "justice"
       ]
@@ -1556,8 +1556,8 @@
       "passage": null,
       "prompt": "The court's duty is to deliver ___ by treating the rich and the poor in the same fair way.",
       "options": [
-        "silence",
-        "profit",
+        "revenge",
+        "safety",
         "justice",
         "comfort"
       ],
@@ -1586,7 +1586,7 @@
         "Treating every person fairly and equally",
         "Punishing guilty people as harshly as possible",
         "Giving rich people more rights than others",
-        "Showing how old the town hall is"
+        "Remembering famous people from the town"
       ],
       "correctIndex": 0,
       "evidence": {
@@ -1632,11 +1632,11 @@
       "template": "cafe",
       "kind": "choice",
       "passage": null,
-      "prompt": "The rebuilding of the bridge is planned in three ___: first the east side, then the middle, then the west side.",
+      "prompt": "Which word best describes the three successive parts of the rebuilding plan—first the east side, then the middle, then the west side?",
       "options": [
         "surveys",
         "phases",
-        "permits",
+        "teams",
         "payments"
       ],
       "correctIndex": 1,
@@ -1792,7 +1792,7 @@
       "options": [
         "rush",
         "wander",
-        "rest",
+        "drift",
         "stroll"
       ],
       "correctIndex": 0,
