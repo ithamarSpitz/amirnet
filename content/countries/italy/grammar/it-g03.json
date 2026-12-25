@@ -49,7 +49,9 @@
         "is going to leave",
         "'s going to leave",
         "is due to leave",
-        "'s due to leave"
+        "'s due to leave",
+        "is scheduled to leave",
+        "'s scheduled to leave"
       ]
     },
     {
@@ -80,7 +82,9 @@
         "is going to open",
         "'s going to open",
         "is due to open",
-        "'s due to open"
+        "'s due to open",
+        "is scheduled to open",
+        "'s scheduled to open"
       ]
     },
     {

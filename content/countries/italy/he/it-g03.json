@@ -7,14 +7,14 @@
     },
     "it-g03-time-clauses": {
       "title": "סעיף זמן על העתיד: בלי will",
-      "body": "אחרי when, before, as soon as ו-until, כשמדברים על העתיד, הפועל בסעיף הזמן הוא בהווה פשוט או בהווה שלם, ו-will נשאר במשפט הראשי: I will call you when the train arrives. הכלל \"בלי will\" נכון לסעיפי זמן על העתיד, ולא לשאלות (I wonder when the train will leave) ולא לסעיף שבא אחרי שם עצם של זמן (the day when the ferry will arrive). הטעות הנפוצה היא לתרגם מעברית ולכתוב when the train will arrive."
+      "body": "אחרי when, before, as soon as ו-until, כשמדברים על העתיד, הפועל בסעיף הזמן הוא בדרך כלל בהווה פשוט או בהווה שלם, ולפעמים בהווה ממשיך (I will call you when I am leaving the office), ו-will נשאר במשפט הראשי: I will call you when the train arrives. הכלל \"בלי will\" נכון לסעיפי זמן על העתיד, ולא לשאלות (I wonder when the train will leave) ולא לסעיף שבא אחרי שם עצם של זמן (the day when the ferry will arrive). הטעות הנפוצה היא לתרגם מעברית ולכתוב when the train will arrive."
     }
   },
   "explanations": {
     "it-g03-indirect-questions-3": [
       "יש כאן does בתחילת השאלה העקיפה. אחרי Do you know הסדר הוא של משפט רגיל, בלי does.",
       "נכון: אחרי Do you know הסדר הוא נושא ואז פועל (the old bridge ends), בלי does.",
-      "הפועל לפני הנושא הוא סדר של שאלה ישירה. בשאלה עקיפה הנושא בא לפני הפועל.",
+      "ends לפני הנושא (ends the old bridge) הוא סדר לא תקין: גם בשאלה ישירה צריך does the old bridge end. בשאלה עקיפה הנושא בא לפני הפועל.",
       "did מוסיף כאן עזר מיותר והופך את המשפט לשאלה ישירה. בשאלה עקיפה לא משתמשים ב-did."
     ],
     "it-g03-indirect-questions-4": [
@@ -37,7 +37,7 @@
     ],
     "it-g03-indirect-questions-7": [
       "did the evening boat leave הוא סדר של שאלה ישירה. אחרי when בשאלה עקיפה אין did.",
-      "הפועל לפני הנושא הוא סדר של שאלה. בשאלה עקיפה הנושא בא קודם.",
+      "left לפני הנושא (left the evening boat) הוא סדר לא תקין: גם בשאלה ישירה צריך did the evening boat leave. בשאלה עקיפה הנושא בא קודם.",
       "נכון: אחרי when בשאלה עקיפה הסדר הוא נושא ופועל (the evening boat left), בלי did.",
       "did leave לפני הנושא הוא סדר לא תקין ומוסיף עזר מיותר."
     ],
