@@ -15,6 +15,7 @@ import "../styles/fixes.css";
 
 const STEPS: FixStatus[] = ["new", "explained", "proposed", "approved", "in_progress", "done"];
 const ACCEPT = "image/png,image/jpeg,image/webp";
+const THREAD_REFRESH_MS = 30_000;
 
 type Props = {
   store: LearningStore;
@@ -243,6 +244,10 @@ function Thread({
   const [error, setError] = useState(false);
   const [composerKey, setComposerKey] = useState(0);
   const live = useRef(true);
+  const currentThread = useRef<FixThread | null>(null);
+  const reloadInFlight = useRef<Promise<void> | null>(null);
+  /** A team message is on screen that markFixSeen has not yet confirmed. */
+  const unseenShown = useRef(false);
   useEffect(() => {
     live.current = true;
     return () => {
@@ -250,21 +255,64 @@ function Thread({
     };
   }, []);
 
-  const load = useCallback(async () => {
-    try {
-      const th = await store.getFixThread(id);
+  const load = useCallback(async (background = false, waitForCurrent = false): Promise<void> => {
+    const active = reloadInFlight.current;
+    if (active) {
+      if (!waitForCurrent) return active;
+      await active;
       if (!live.current) return;
-      setThread(th);
-      setFailed(false);
-      await store.markFixSeen(id);
-    } catch {
-      if (live.current) setFailed(true);
+    }
+
+    const reload = (async () => {
+      try {
+        const th = await store.getFixThread(id);
+        if (!live.current) return;
+        const previous = currentThread.current;
+        const previousTeamMessages = new Set(
+          previous?.messages.filter((message) => message.author === "team").map((message) => message.id) ?? [],
+        );
+        const hasNewTeamMessage =
+          previous !== null &&
+          th.messages.some((message) => message.author === "team" && !previousTeamMessages.has(message.id));
+        currentThread.current = th;
+        setThread(th);
+        setFailed(false);
+
+        if (!background || previous === null || hasNewTeamMessage) unseenShown.current = true;
+        if (unseenShown.current) {
+          try {
+            await store.markFixSeen(id);
+            unseenShown.current = false;
+          } finally {
+            onChanged();
+          }
+        }
+      } catch {
+        if (live.current && !background && currentThread.current === null) setFailed(true);
+      }
+    })();
+    reloadInFlight.current = reload;
+    try {
+      await reload;
     } finally {
-      onChanged();
+      if (reloadInFlight.current === reload) reloadInFlight.current = null;
     }
   }, [store, id, onChanged]);
   useEffect(() => {
     void load();
+  }, [load]);
+  useEffect(() => {
+    const refresh = () => {
+      if (document.visibilityState === "visible") void load(true);
+    };
+    const timer = window.setInterval(refresh, THREAD_REFRESH_MS);
+    document.addEventListener("visibilitychange", refresh);
+    window.addEventListener("focus", refresh);
+    return () => {
+      window.clearInterval(timer);
+      document.removeEventListener("visibilitychange", refresh);
+      window.removeEventListener("focus", refresh);
+    };
   }, [load]);
 
   const act = async (fn: () => Promise<void>) => {
@@ -278,7 +326,7 @@ function Thread({
       setImage(null);
       setCommenting(false);
       setComposerKey((k) => k + 1);
-      await load();
+      await load(false, true);
     } catch {
       if (live.current) setError(true);
     } finally {
@@ -300,6 +348,7 @@ function Thread({
   const { report, messages } = thread;
   const proposal = report.status === "proposed" ? [...messages].reverse().find((m) => m.kind === "proposal") : undefined;
   const step = STEPS.indexOf(report.status);
+  const proposalForm = commenting && proposal !== undefined;
   const canSend = (text.trim() !== "" || image !== null) && !sending;
 
   return (
@@ -338,7 +387,7 @@ function Thread({
               {t("fixes.comment")}
             </button>
           </div>
-          {commenting && (
+          {proposalForm && (
             <form
               onSubmit={(e) => {
                 e.preventDefault();
@@ -357,7 +406,7 @@ function Thread({
         </div>
       )}
       {error && <p role="alert">{t("fixes.composer.error")}</p>}
-      {!commenting && (
+      {!proposalForm && (
         <form
           key={composerKey}
           className="card fix-composer"
