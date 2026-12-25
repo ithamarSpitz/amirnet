@@ -9,7 +9,7 @@
 import { act, cleanup, fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { afterAll, beforeAll, beforeEach, describe, expect, it, vi, type MockInstance } from "vitest";
 import App from "./App.tsx";
-import { loadCountryPack } from "./content/countryPack.ts";
+import { loadCountryPack } from "./content/countryPackSync.ts";
 import { ROUTE, type CountryId } from "./content/route.ts";
 import type { SamplePack } from "./content/samplePack.ts";
 import type { LearningStore, StoredPlan } from "./data/learningStore.ts";

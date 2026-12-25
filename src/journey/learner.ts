@@ -8,7 +8,7 @@
 
 import { combinePacks } from "../App.tsx";
 import type { Exercise, Response } from "../content/exercise.ts";
-import { loadCountryPack } from "../content/countryPack.ts";
+import { loadCountryPack } from "../content/countryPackSync.ts";
 import { openCountries, ROUTE, type CountryId } from "../content/route.ts";
 import type { SamplePack } from "../content/samplePack.ts";
 import type { Confidence } from "../core/fsrs.ts";

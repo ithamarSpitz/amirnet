@@ -2,7 +2,7 @@ import { mkdirSync, mkdtempSync, rmSync, symlinkSync, writeFileSync } from "node
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
-import { checkDist } from "./check-dist.ts";
+import { ENTRY_LIMIT_BYTES, checkDist } from "./check-dist.ts";
 
 const BASE = "/amirnet/";
 const dirs: string[] = [];
@@ -113,5 +113,20 @@ describe("checkDist", () => {
   it("fails an env file", () => {
     const dir = makeDist(undefined, { "assets/x.js": "1", ".env.local": "A=1" });
     expect(checkDist(dir, BASE)).not.toEqual([]);
+  });
+
+  it("fails an entry chunk over the size limit and passes one at the limit", () => {
+    const at = makeDist(undefined, { "assets/x.js": "a".repeat(ENTRY_LIMIT_BYTES) });
+    expect(checkDist(at, BASE)).toEqual([]);
+    const over = makeDist(undefined, { "assets/x.js": "a".repeat(ENTRY_LIMIT_BYTES + 1) });
+    expect(checkDist(over, BASE).some((p) => p.includes("entry chunk"))).toBe(true);
+  });
+
+  it("does not count chunks index.html does not load", () => {
+    const dir = makeDist(undefined, {
+      "assets/x.js": "console.log(1)",
+      "assets/country.js": "a".repeat(ENTRY_LIMIT_BYTES * 2),
+    });
+    expect(checkDist(dir, BASE)).toEqual([]);
   });
 });

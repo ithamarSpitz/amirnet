@@ -45,16 +45,23 @@ vi.mock("./screens/Diagnosis.tsx", async (importOriginal) => {
   };
 });
 
-vi.mock("./content/countryPack.ts", async (importOriginal) => {
-  const actual = await importOriginal<typeof import("./content/countryPack.ts")>();
+vi.mock("./content/countryPackLoader.ts", async (importOriginal) => {
+  const actual = await importOriginal<typeof import("./content/countryPackLoader.ts")>();
+  const { loadCountryPackFromFiles } = await import("./content/countryPack.ts");
+  const { registerCountryPack } = await import("./content/packRegistry.ts");
   return {
     ...actual,
-    loadCountryPack: (countryId: string, options: { includePending: boolean }) => {
-      if (countryId === "switzerland" && switzerlandHidden.current) return null;
-      if (countryId === "england" && englandOverride.current) {
-        return actual.loadCountryPackFromFiles(englandOverride.current, "england", options);
+    loadCountryPackAsync: async (countryId: Parameters<typeof actual.loadCountryPackAsync>[0], options: { includePending: boolean }) => {
+      if (countryId === "switzerland" && switzerlandHidden.current) {
+        registerCountryPack(countryId, null);
+        return null;
       }
-      return actual.loadCountryPack(countryId, options);
+      if (countryId === "england" && englandOverride.current) {
+        const pack = loadCountryPackFromFiles(englandOverride.current, "england", options);
+        registerCountryPack(countryId, pack);
+        return pack;
+      }
+      return actual.loadCountryPackAsync(countryId, options);
     },
   };
 });
@@ -382,8 +389,9 @@ describe("App", () => {
     };
     window.location.hash = "#diagnosis";
     render(<App store={store} />);
-    const items = await screen.findByTestId("diagnosis-items");
-    expect(items.textContent).not.toContain("en-b01-thameswalk-1");
+    // Diagnosis waits for the unlocks (and England's pack) instead of starting on Switzerland.
+    expect((await screen.findByRole("status")).textContent).toBe(t("app.loading"));
+    expect(screen.queryByTestId("diagnosis-items")).toBeNull();
     await act(async () => {
       release();
       await gate;
