@@ -776,3 +776,10 @@ sprints:
         file: tasks/sprint-23b-fix-page-polish/01-fix-page-polish.md
         stage: 1
         depends_on: []
+  sprint-23c-thread-poll:
+    name: Fix page - the open thread polls for new team messages
+    tasks:
+      S23c-T1:
+        file: tasks/sprint-23c-thread-poll/01-thread-poll.md
+        stage: 1
+        depends_on: []
