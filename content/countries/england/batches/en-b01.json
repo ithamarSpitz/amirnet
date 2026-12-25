@@ -383,7 +383,7 @@
         "imports",
         "exports",
         "produces",
-        "grows"
+        "stores"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -457,7 +457,7 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "Before the long walk, he put a ___ of water in his bag, with the lid screwed on tight.",
+      "prompt": "Before the long walk, he filled a ___ with water, screwed the cap onto its narrow neck and put it in his bag.",
       "options": [
         "bowl",
         "bottle",
@@ -566,7 +566,7 @@
       "options": [
         "They cooked it without help.",
         "The pub owner served it.",
-        "They ate it in a hotel.",
+        "They had it sent from a restaurant.",
         "They bought it at a market."
       ],
       "correctIndex": 0,
@@ -693,7 +693,7 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "The bed had a thin white ___ between the mattress and the heavy wool blanket.",
+      "prompt": "The bed had a thin white ___ tucked tightly under the corners of the mattress, beneath the heavy wool blanket.",
       "options": [
         "sheet",
         "pillow",
@@ -772,7 +772,7 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "The train stopped because a problem in the ___ made it lose power.",
+      "prompt": "The train stopped because its ___, the machine that drives the wheels, broke down.",
       "options": [
         "brakes",
         "engine",
@@ -798,18 +798,18 @@
         "attribution": "AmirNet"
       },
       "kind": "choice",
-      "passage": "The steam train to Bath left the station slowly. After an hour, the driver stopped it in a field and opened the engine. A small pipe was broken, so everyone waited while he repaired it.",
+      "passage": "The steam train to Bath left the station slowly. After an hour, the driver stopped it in a field and looked inside the engine. A small pipe was broken, so everyone waited while he repaired it.",
       "prompt": "What was wrong with the train?",
       "options": [
-        "A bridge ahead was closed.",
-        "The driver was ill.",
-        "The station clock was wrong.",
+        "A wheel had come off.",
+        "The train had run out of coal.",
+        "The brakes were stuck.",
         "A pipe in the engine was broken."
       ],
       "correctIndex": 3,
       "evidence": {
         "start": 49,
-        "end": 185
+        "end": 192
       }
     },
     {
@@ -910,8 +910,7 @@
       "kind": "typed",
       "prompt": "Type the word: an idea or belief that someone has, often a vague or unusual one, as in “the ___ that the moon is made of cheese”. (starts with “no”)",
       "acceptedAnswers": [
-        "notion",
-        "notions"
+        "notion"
       ]
     },
     {
@@ -958,7 +957,7 @@
       },
       "kind": "choice",
       "passage": "The old journal says the writer had no notion of how large London was until the train arrived. The station was full of people, and the noise was far greater than in his village. He wrote that he felt very small.",
-      "prompt": "What does the writer say about London before the train arrived?",
+      "prompt": "What did the writer know about London before he arrived?",
       "options": [
         "He had already seen its station.",
         "He had no clear idea of its size.",
@@ -1065,10 +1064,9 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word: travelling from one place to another, especially over a long distance. (starts with “jo”)",
+      "prompt": "Type the word: a long trip from one place to another, as in “a long train ___ across England”. (starts with “jo”)",
       "acceptedAnswers": [
-        "journey",
-        "journeys"
+        "journey"
       ]
     },
     {
@@ -1247,8 +1245,8 @@
       "prompt": "When the missing train ticket was found in his coat, Sam felt great ___.",
       "options": [
         "anger",
-        "jealousy",
-        "hunger",
+        "worry",
+        "boredom",
         "relief"
       ],
       "correctIndex": 3,
@@ -1381,10 +1379,8 @@
       "kind": "typed",
       "prompt": "Type the word: something that makes you proud because it shows respect, as in “It is a great ___ to be chosen.” (starts with “ho”)",
       "acceptedAnswers": [
-        "honor",
         "honour",
-        "honors",
-        "honours"
+        "honor"
       ]
     },
     {
@@ -1620,7 +1616,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word: the details or reasons you give so that someone understands how or why something happens. (starts with “expl”)",
+      "prompt": "Type the word: the details or reasons you give so that someone understands how or why something happens. (starts with “expla”)",
       "acceptedAnswers": [
         "explanation",
         "explanations"
@@ -1643,7 +1639,7 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "I did not understand the map, so the guide gave me a clear ___ of the symbols.",
+      "prompt": "I did not understand the map, so the guide gave me a clear ___ of what the symbols mean.",
       "options": [
         "explanation",
         "copy",
@@ -1699,7 +1695,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word: to begin to exist or to appear, as when a problem or a difficulty happens. (starts with “ar”)",
+      "prompt": "Type the word: to begin to exist or to appear, as when a problem or a chance comes up. (starts with “ar”)",
       "acceptedAnswers": [
         "arise",
         "arises",
@@ -1859,7 +1855,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word: to become well or strong again after an illness or a difficult time. (starts with “rec”)",
+      "prompt": "Type the word: to become well or strong again after an illness or a difficult time. (starts with “reco”)",
       "acceptedAnswers": [
         "recover",
         "recovers",
@@ -1940,7 +1936,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word: to push out your arms or legs to their full length, for example after sitting for a long time. (starts with “st”)",
+      "prompt": "Type the word: to push out your arms or legs to their full length, for example after sitting for a long time. (starts with “stre”)",
       "acceptedAnswers": [
         "stretch",
         "stretches",
