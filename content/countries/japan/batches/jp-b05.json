@@ -349,8 +349,7 @@
       "kind": "typed",
       "prompt": "Visitors admired the artist's newest ___, a paper lantern shaped like a crane. (noun, starts with c: something new that a person has made)",
       "acceptedAnswers": [
-        "creation",
-        "creations"
+        "creation"
       ]
     },
     {
@@ -375,7 +374,7 @@
         "A local student made them by hand",
         "The traveller folded them on the ferry",
         "A factory produced them in large numbers",
-        "They were an old gift from the journal's writer"
+        "They were an old gift from the innkeeper's family"
       ],
       "correctIndex": 0,
       "evidence": {
@@ -426,12 +425,9 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Ten large tables ___ most of the café's floor. (verb, starts with o: take up a space or an area)",
+      "prompt": "Ten large tables will ___ most of the café's floor. (verb, starts with o: take up a space or an area)",
       "acceptedAnswers": [
-        "occupy",
-        "occupies",
-        "occupied",
-        "occupying"
+        "occupy"
       ]
     },
     {
@@ -509,8 +505,7 @@
       "kind": "typed",
       "prompt": "Before the trip, the traveller wrote a short ___ of the route: ferry, train, temple, village. (noun, 7 letters, starts with o: a brief description of the main points)",
       "acceptedAnswers": [
-        "outline",
-        "outlines"
+        "outline"
       ]
     },
     {
@@ -560,11 +555,11 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "The teacher gave the class a short ___ of the story before they read it, mentioning only the main events.",
+      "prompt": "The teacher gave the class a short ___ of the story before they read it, mentioning only the main events and not the details.",
       "options": [
-        "ending",
+        "drawing",
         "outline",
-        "title",
+        "reading",
         "translation"
       ],
       "correctIndex": 1,
@@ -588,8 +583,7 @@
       "kind": "typed",
       "prompt": "In the mist, only the dark ___ of the mountain could be seen. (noun, 7 letters, starts with o: the line showing the outer shape of something)",
       "acceptedAnswers": [
-        "outline",
-        "outlines"
+        "outline"
       ]
     },
     {
@@ -745,10 +739,7 @@
       "kind": "typed",
       "prompt": "The traveller will ___ the travel notes every night. (verb, starts with u: add the newest information to)",
       "acceptedAnswers": [
-        "update",
-        "updates",
-        "updated",
-        "updating"
+        "update"
       ]
     },
     {
@@ -798,7 +789,7 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "The museum will ___ its map of the old capital to show the new bus lines.",
+      "prompt": "The museum's old map of the capital is out of date, so the museum will ___ it to show the new bus lines.",
       "options": [
         "copy",
         "frame",
@@ -849,7 +840,7 @@
       "prompt": "How did the traveller find shelter from the rain?",
       "options": [
         "A tea house happened to be beside the gate",
-        "The journal marked a tea house on the map",
+        "The traveller's map showed a tea house there",
         "A guide led the traveller there",
         "A room had been booked earlier"
       ],
@@ -876,7 +867,7 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "Nobody had booked, so it was pure ___ that a table was free.",
+      "prompt": "The café was almost full, and it was pure ___ that one table was free just when the traveller arrived.",
       "options": [
         "habit",
         "luck",
@@ -904,10 +895,7 @@
       "kind": "typed",
       "prompt": "The village works hard to ___ its old wooden houses. (verb, 8 letters, starts with p: keep in good condition and protect from harm)",
       "acceptedAnswers": [
-        "preserve",
-        "preserves",
-        "preserved",
-        "preserving"
+        "preserve"
       ]
     },
     {
@@ -959,7 +947,7 @@
       "passage": null,
       "prompt": "The villagers use special paper to ___ the old maps, so that damp air does not spoil them.",
       "options": [
-        "fold",
+        "decorate",
         "display",
         "mark",
         "preserve"
@@ -985,9 +973,7 @@
       "kind": "typed",
       "prompt": "The path will ___ into two near the temple gate. (verb, 5 letters, starts with s: divide into two or more parts)",
       "acceptedAnswers": [
-        "split",
-        "splits",
-        "splitting"
+        "split"
       ]
     },
     {
@@ -1009,7 +995,7 @@
       "passage": "At the crossing near the hot springs, the path split in two. One way climbed to the rice terraces, and the other went down to the river. The traveller chose the terraces because the journal praised the view.",
       "prompt": "What happened to the path at the crossing?",
       "options": [
-        "It divided into two ways",
+        "It divided into two paths",
         "It joined a wider road",
         "It disappeared under snow",
         "It crossed a bridge"
@@ -1065,10 +1051,7 @@
       "kind": "typed",
       "prompt": "The lantern began to ___ in the wind. (verb, 5 letters, starts with s: move back and forth while hanging from one point)",
       "acceptedAnswers": [
-        "swing",
-        "swings",
-        "swung",
-        "swinging"
+        "swing"
       ]
     },
     {
@@ -1091,7 +1074,7 @@
       "prompt": "How did the lantern move in the wind?",
       "options": [
         "It fell onto the stones",
-        "It went out",
+        "It stayed perfectly still",
         "It moved from side to side",
         "It flew away"
       ],
@@ -1146,8 +1129,7 @@
       "kind": "typed",
       "prompt": "The old fisherman stayed in bed for a week with a serious ___. (noun, 7 letters, starts with i: the state of being sick)",
       "acceptedAnswers": [
-        "illness",
-        "illnesses"
+        "illness"
       ]
     },
     {
@@ -1202,7 +1184,7 @@
         "injury",
         "illness",
         "headache",
-        "accident"
+        "bruise"
       ],
       "correctIndex": 1,
       "evidence": null
@@ -1223,10 +1205,9 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "A ___ from the local newspaper asked the old fisherman about his boat. (noun, starts with j: a person whose job is writing news reports)",
+      "prompt": "A ___ from the local newspaper asked the old fisherman about his boat. (noun, 10 letters, starts with j: a person whose job is writing news reports)",
       "acceptedAnswers": [
-        "journalist",
-        "journalists"
+        "journalist"
       ]
     },
     {
@@ -1354,7 +1335,7 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "The sky was clear, so the ___ snow surprised everyone in the village.",
+      "prompt": "One minute the sky was clear; the next, snow was falling. The ___ change in the weather surprised everyone in the village.",
       "options": [
         "gradual",
         "sudden",
@@ -1382,8 +1363,7 @@
       "kind": "typed",
       "prompt": "The tea shop put an ___ in the newspaper to sell its new tea. (noun, 13 letters, starts with a: a notice that tries to make people buy something)",
       "acceptedAnswers": [
-        "advertisement",
-        "advertisements"
+        "advertisement"
       ]
     },
     {
@@ -1437,7 +1417,7 @@
       "options": [
         "apology",
         "complaint",
-        "receipt",
+        "recipe",
         "advertisement"
       ],
       "correctIndex": 3,
@@ -1717,7 +1697,7 @@
       "passage": "After a day of walking in the cold, the traveller reached the hot spring inn. The warm bath and the soft futon brought great comfort. The traveller slept until the sun was high.",
       "prompt": "What did the bath and futon bring?",
       "options": [
-        "A new map of the village",
+        "A gift from the innkeeper",
         "A reason to leave early",
         "A feeling of rest and ease",
         "A long argument with the innkeeper"
@@ -1849,7 +1829,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "A ___ storm closed the port for three days. (adjective, 6 letters, starts with s: very bad or harsh)",
+      "prompt": "A ___ storm closed the port for three days. (adjective, 6 letters, starts with se: very bad or harsh)",
       "acceptedAnswers": [
         "severe"
       ]
@@ -1929,8 +1909,7 @@
       "kind": "typed",
       "prompt": "Scientists found a ___ that helps rice grow in cold water. (noun, 4 letters, starts with g: a part of a cell that controls a living thing's features)",
       "acceptedAnswers": [
-        "gene",
-        "genes"
+        "gene"
       ]
     },
     {
@@ -1982,10 +1961,10 @@
       "passage": null,
       "prompt": "The scientist explained that a single ___ in a cell can decide the colour of a flower and pass it on to the next generation of plants.",
       "options": [
-        "seed",
+        "membrane",
         "gene",
-        "petal",
-        "root"
+        "droplet",
+        "wall"
       ],
       "correctIndex": 1,
       "evidence": null
@@ -2008,8 +1987,7 @@
       "kind": "typed",
       "prompt": "The ___ of seeing snow for the first time excited the traveller. (noun, 8 letters, starts with p: the thought of something that may happen)",
       "acceptedAnswers": [
-        "prospect",
-        "prospects"
+        "prospect"
       ]
     },
     {
@@ -2111,7 +2089,7 @@
       "options": [
         "A layer of snow",
         "Dry leaves",
-        "Fallen rice",
+        "Piles of straw",
         "Morning mist"
       ],
       "correctIndex": 0,
