@@ -13,6 +13,8 @@ beforeEach(() => {
 
 afterEach(() => {
   cleanup();
+  vi.useRealTimers();
+  vi.restoreAllMocks();
   vi.unstubAllEnvs();
   window.location.hash = "";
 });
@@ -128,6 +130,174 @@ describe("Fixes", () => {
     });
     await waitFor(() => expect(screen.getAllByRole("link", { name: t("fixes.image.open") })).toHaveLength(2));
     expect(document.body.textContent).not.toContain("[[");
+  });
+});
+
+describe("open fix thread refresh", () => {
+  async function openThread() {
+    const store = mk();
+    const id = await store.submitFixReport({ kind: "bug", body: "open report" });
+    const onChanged = vi.fn();
+    const result = render(<Fixes store={store} onChanged={onChanged} view={{ kind: "thread", id }} />);
+    await act(async () => {});
+    expect(screen.getByText("open report")).toBeTruthy();
+    return { store, id, onChanged, ...result };
+  }
+
+  it("shows a new team message after 30 seconds and clears its badge", async () => {
+    vi.useFakeTimers();
+    const { store, id, onChanged } = await openThread();
+    onChanged.mockClear();
+    await store.teamPostFixMessage({ reportId: id, kind: "reply", body: "poll reply" });
+    expect(await store.fixUnreadCount()).toBe(1);
+
+    await act(async () => vi.advanceTimersByTimeAsync(30_000));
+
+    expect(screen.getByText("poll reply")).toBeTruthy();
+    expect(await store.fixUnreadCount()).toBe(0);
+    expect(onChanged).toHaveBeenCalled();
+  });
+
+  it("refreshes immediately when the tab becomes visible and shows proposal actions", async () => {
+    vi.useFakeTimers();
+    let visibility: DocumentVisibilityState = "hidden";
+    vi.spyOn(document, "visibilityState", "get").mockImplementation(() => visibility);
+    const { store, id } = await openThread();
+    await store.teamPostFixMessage({
+      reportId: id,
+      kind: "proposal",
+      body: "visible proposal",
+      newStatus: "proposed",
+    });
+
+    visibility = "visible";
+    await act(async () => document.dispatchEvent(new Event("visibilitychange")));
+
+    expect(screen.getByText("visible proposal")).toBeTruthy();
+    expect(screen.getByRole("button", { name: t("fixes.approve") })).toBeTruthy();
+    expect(screen.getByRole("button", { name: t("fixes.comment") })).toBeTruthy();
+  });
+
+  it("does not reload while hidden", async () => {
+    vi.useFakeTimers();
+    vi.spyOn(document, "visibilityState", "get").mockReturnValue("hidden");
+    const store = mk();
+    const id = await store.submitFixReport({ kind: "bug", body: "hidden report" });
+    const getThread = vi.spyOn(store, "getFixThread");
+    render(<Fixes store={store} onChanged={() => {}} view={{ kind: "thread", id }} />);
+    await act(async () => {});
+    expect(getThread).toHaveBeenCalledTimes(1);
+
+    await act(async () => vi.advanceTimersByTimeAsync(90_000));
+
+    expect(getThread).toHaveBeenCalledTimes(1);
+  });
+
+  it("keeps a draft comment and its chosen image through a reload", async () => {
+    vi.useFakeTimers();
+    const { store, id } = await openThread();
+    const draft = screen.getByLabelText(t("fixes.composer.label")) as HTMLTextAreaElement;
+    fireEvent.change(draft, { target: { value: "unfinished thought" } });
+    fireEvent.change(screen.getByLabelText(t("fixes.image.attach")), { target: { files: [png("draft.png")] } });
+    await store.teamPostFixMessage({ reportId: id, kind: "reply", body: "new while drafting" });
+
+    await act(async () => vi.advanceTimersByTimeAsync(30_000));
+
+    expect(draft.value).toBe("unfinished thought");
+    expect(screen.getByText("draft.png")).toBeTruthy();
+    expect(screen.getByText("new while drafting")).toBeTruthy();
+  });
+
+  it("cleans up its timer when unmounted", async () => {
+    vi.useFakeTimers();
+    const { store, unmount } = await openThread();
+    const getThread = vi.spyOn(store, "getFixThread");
+    unmount();
+
+    await act(async () => vi.advanceTimersByTimeAsync(60_000));
+
+    expect(getThread).not.toHaveBeenCalled();
+  });
+
+  it("keeps the current thread, shows no error and retries on the next tick after a failed reload", async () => {
+    vi.useFakeTimers();
+    const { store, id } = await openThread();
+    await store.teamPostFixMessage({ reportId: id, kind: "reply", body: "after failure" });
+    vi.spyOn(store, "getFixThread").mockRejectedValueOnce(new Error("offline"));
+
+    await act(async () => vi.advanceTimersByTimeAsync(30_000));
+    expect(screen.getByText("open report")).toBeTruthy();
+    expect(screen.queryByRole("alert")).toBeNull();
+    expect(screen.queryByText("after failure")).toBeNull();
+
+    await act(async () => vi.advanceTimersByTimeAsync(30_000));
+    expect(screen.getByText("after failure")).toBeTruthy();
+    expect(await store.fixUnreadCount()).toBe(0);
+  });
+
+  it("reloads when the window regains focus", async () => {
+    vi.useFakeTimers();
+    const { store, id } = await openThread();
+    await store.teamPostFixMessage({ reportId: id, kind: "reply", body: "focus reply" });
+
+    await act(async () => window.dispatchEvent(new Event("focus")));
+
+    expect(screen.getByText("focus reply")).toBeTruthy();
+  });
+
+  it("never runs two reloads at the same time", async () => {
+    vi.useFakeTimers();
+    const { store } = await openThread();
+    const real = store.getFixThread.bind(store);
+    let release!: () => void;
+    const gate = new Promise<void>((r) => (release = r));
+    const getThread = vi.spyOn(store, "getFixThread").mockImplementation(async (rid) => {
+      await gate;
+      return real(rid);
+    });
+
+    await act(async () => {
+      window.dispatchEvent(new Event("focus"));
+      window.dispatchEvent(new Event("focus"));
+      document.dispatchEvent(new Event("visibilitychange"));
+    });
+    expect(getThread).toHaveBeenCalledTimes(1);
+    release();
+    await act(async () => {});
+  });
+
+  it("marks the thread seen when a background reload recovers from a failed first load", async () => {
+    vi.useFakeTimers();
+    const store = mk();
+    const id = await store.submitFixReport({ kind: "bug", body: "late report" });
+    await store.teamPostFixMessage({ reportId: id, kind: "reply", body: "waiting reply" });
+    vi.spyOn(store, "getFixThread").mockRejectedValueOnce(new Error("offline"));
+    const onChanged = vi.fn();
+    render(<Fixes store={store} onChanged={onChanged} view={{ kind: "thread", id }} />);
+    await act(async () => {});
+    expect(screen.getByRole("alert")).toBeTruthy();
+
+    await act(async () => vi.advanceTimersByTimeAsync(30_000));
+
+    expect(screen.getByText("waiting reply")).toBeTruthy();
+    expect(await store.fixUnreadCount()).toBe(0);
+  });
+
+  it("keeps a proposal comment draft visible when the proposal is superseded during a reload", async () => {
+    vi.useFakeTimers();
+    const store = mk();
+    const id = await store.submitFixReport({ kind: "bug", body: "open report" });
+    await store.teamPostFixMessage({ reportId: id, kind: "proposal", body: "the plan", newStatus: "proposed" });
+    render(<Fixes store={store} onChanged={() => {}} view={{ kind: "thread", id }} />);
+    await act(async () => {});
+    fireEvent.click(screen.getByRole("button", { name: t("fixes.comment") }));
+    fireEvent.change(screen.getByLabelText(t("fixes.comment.label")), { target: { value: "my objection" } });
+    await store.teamPostFixMessage({ reportId: id, kind: "status", body: "working on it", newStatus: "in_progress" });
+
+    await act(async () => vi.advanceTimersByTimeAsync(30_000));
+
+    expect(screen.getByText("working on it")).toBeTruthy();
+    expect((screen.getByLabelText(t("fixes.composer.label")) as HTMLTextAreaElement).value).toBe("my objection");
   });
 });
 
