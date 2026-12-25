@@ -108,6 +108,10 @@ export function checkDist(
     if (/sb_secret_[A-Za-z0-9_-]{8,}/.test(content)) {
       problems.push(`${rel}: contains a Supabase secret key (sb_secret_)`);
     }
+    // The local end-to-end hook (build mode e2e) must never ship.
+    if (content.includes("__amirnetE2E")) {
+      problems.push(`${rel}: contains the e2e test hook (__amirnetE2E)`);
+    }
     for (const token of content.match(JWT) ?? []) {
       if (isServiceRoleJwt(token)) {
         problems.push(`${rel}: contains a service_role JWT`);

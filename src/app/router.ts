@@ -1,5 +1,8 @@
 import { isSetTask } from "../learning/taskExercises.ts";
 
+/** The fix page: the list, the new-report form, or one thread (`#fixes/<id>`). */
+export type FixView = { kind: "list" } | { kind: "new" } | { kind: "thread"; id: string };
+
 export type Route =
   | { name: "today" }
   | { name: "journal" }
@@ -7,7 +10,7 @@ export type Route =
   | { name: "dictionary"; query: string }
   | { name: "notebook" }
   | { name: "settings" }
-  | { name: "fixes" }
+  | { name: "fixes"; view: FixView }
   | { name: "diagnosis" }
   | { name: "writing" }
   | { name: "play"; taskId: string }
@@ -31,7 +34,6 @@ function parse(hash: string): Route {
     case "progress":
     case "notebook":
     case "settings":
-    case "fixes":
     case "diagnosis":
     case "writing":
     case "simulation":
@@ -41,6 +43,8 @@ function parse(hash: string): Route {
     case "practice":
     case "set":
       return { name: path };
+    case "fixes":
+      return { name: "fixes", view: { kind: "list" } };
     case "report":
       return { name: "report", seq: null };
     case "dictionary": {
@@ -49,6 +53,13 @@ function parse(hash: string): Route {
     }
     default:
       break;
+  }
+  if (path.startsWith("fixes/")) {
+    const id = decodeURIComponent(path.slice("fixes/".length));
+    if (id === "new") return { name: "fixes", view: { kind: "new" } };
+    return /^[A-Za-z0-9-]{1,64}$/.test(id)
+      ? { name: "fixes", view: { kind: "thread", id } }
+      : { name: "fixes", view: { kind: "list" } };
   }
   if (path.startsWith("report/")) {
     const raw = path.slice("report/".length);
@@ -82,6 +93,12 @@ export function routeToHash(r: Route): string {
       return r.query === "" ? "#dictionary" : `#dictionary?q=${encodeURIComponent(r.query)}`;
     case "play":
       return `#play/${encodeURIComponent(r.taskId)}`;
+    case "fixes":
+      return r.view.kind === "list"
+        ? "#fixes"
+        : r.view.kind === "new"
+          ? "#fixes/new"
+          : `#fixes/${encodeURIComponent(r.view.id)}`;
     case "report":
       return r.seq === null ? "#report" : `#report/${r.seq}`;
     default:

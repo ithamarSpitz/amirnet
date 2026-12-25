@@ -36,6 +36,11 @@ describe("checkDist", () => {
     expect(checkDist(makeDist(), BASE)).toEqual([]);
   });
 
+  it("fails when the e2e hook is in dist", () => {
+    const dir = makeDist(undefined, { "assets/x.js": "window.__amirnetE2E={}" });
+    expect(checkDist(dir, BASE).join("\n")).toContain("__amirnetE2E");
+  });
+
   it("fails when index.html is missing", () => {
     const dir = makeDist();
     rmSync(join(dir, "index.html"));
