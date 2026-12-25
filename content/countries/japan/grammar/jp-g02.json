@@ -317,10 +317,10 @@
       "passage": null,
       "prompt": "Which sentence is correct?",
       "options": [
-        "We could neither see the mountain nor hear the river through the mist.",
-        "We could neither see the mountain and hear the river through the mist.",
-        "We could neither see the mountain but hear the river through the mist.",
-        "We could neither see the mountain or hear the river through the mist."
+        "We could neither see the mountain nor find the path through the mist.",
+        "We could neither see the mountain and find the path through the mist.",
+        "We could neither see the mountain but find the path through the mist.",
+        "We could neither see the mountain or find the path through the mist."
       ],
       "correctIndex": 0,
       "evidence": null

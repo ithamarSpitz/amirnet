@@ -710,7 +710,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Only a ___ of the passengers stayed in the port city. (noun, starts with \"f\": a part of a whole number or amount)",
+      "prompt": "Only a ___ of the passengers stayed in the port city. (noun, starts with \"f\", ends in -tion: a part of a whole number or amount)",
       "acceptedAnswers": [
         "fraction"
       ]
@@ -812,7 +812,7 @@
       "passage": "The old map showed a path from the station to the temple gate. The guide made a quick estimation of the walk from the map and said it would take about two hours. In fact it took three, because the path climbed steeply through the trees.",
       "prompt": "What did the guide do in making an “estimation” of the walk?",
       "options": [
-        "measured the whole path exactly with a clock",
+        "counted every step of the path exactly and wrote down the total",
         "judged roughly how long the walk would take",
         "promised the visitors that the path was perfectly safe",
         "complained that the old map was out of date"
@@ -1048,7 +1048,7 @@
       "options": [
         "to show how the beams fitted together",
         "to show the way to the station from the temple gate",
-        "to count the visitors",
+        "to record how old the temple was",
         "to advertise the temple"
       ],
       "correctIndex": 0,
@@ -1077,7 +1077,7 @@
       "prompt": "In the sentence “The diagram in the guidebook showed how water flows through the garden.”, what is a “diagram”?",
       "options": [
         "a long story about the garden",
-        "a list of all the visitors who came to the garden",
+        "a list of all the plants that grow in the garden",
         "a photograph taken at sunset",
         "a simple drawing that explains something"
       ],
@@ -1125,7 +1125,7 @@
       "prompt": "What does “thereby” show in the second sentence?",
       "options": [
         "The drivers were already in danger before the snow began to fall.",
-        "The drivers disagreed with the company.",
+        "The drivers asked the company to stop the trips.",
         "Stopping the trips was the way the drivers were kept safe.",
         "The trips began again in the afternoon."
       ],
@@ -1232,7 +1232,7 @@
       "passage": null,
       "prompt": "In the sentence “The inspector found a defect in the rope bridge, so it was closed.”, what does “defect” mean?",
       "options": [
-        "a name given to a bridge",
+        "the style in which the bridge was built",
         "a rule about crossing",
         "a kind of repair work done on the old rope bridge",
         "a fault that makes something unsafe or imperfect"
@@ -1334,7 +1334,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The old coat was ___ warm for the snowy walk. (adverb, starts with \"s\": to the degree that is enough)",
+      "prompt": "The old coat was ___ warm for the snowy walk. (adverb, starts with \"s\", 12 letters: to the degree that is enough)",
       "acceptedAnswers": [
         "sufficiently"
       ]
@@ -1361,7 +1361,7 @@
         "warm enough for the walk",
         "too hot to wear on a snowy walk",
         "not warm at all",
-        "warmer than the inn"
+        "warmer than any other coat in the village"
       ],
       "correctIndex": 0,
       "evidence": {
@@ -1439,7 +1439,7 @@
         "It had been lost.",
         "It cost too much.",
         "It could still be used.",
-        "It was written in a foreign language."
+        "It had been bought at the wrong station."
       ],
       "correctIndex": 2,
       "evidence": {
@@ -1594,8 +1594,8 @@
       "options": [
         "the screen and buttons used to operate the machine",
         "the metal box that protects the machine from the rain",
-        "the price of a ticket",
-        "the queue in front of the machine"
+        "the paper ticket that the machine prints",
+        "the list of train times printed on the wall nearby"
       ],
       "correctIndex": 0,
       "evidence": {
@@ -1623,8 +1623,8 @@
       "prompt": "In the sentence “The interface of the museum's touch-screen guide was easy to use, even for children.”, what does “interface” mean?",
       "options": [
         "the room where it is kept",
-        "the cost of using it for one whole day",
-        "the people who made it",
+        "the printed leaflet that comes with it",
+        "the pictures stored inside it",
         "the way a person controls and uses it"
       ],
       "correctIndex": 3,
@@ -1802,7 +1802,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Builders ___ each post deep in the ground so it stays firm. (verb, starts with \"e\": fix something firmly inside a surrounding material)",
+      "prompt": "Builders must ___ each post deep in the ground so it stays firm. (verb, starts with \"e\": fix something firmly inside a surrounding material)",
       "acceptedAnswers": [
         "embed"
       ]
@@ -1857,7 +1857,7 @@
       "prompt": "In the sentence “The guide showed us a shell that was embedded in the old stone wall.”, what does “embedded” mean?",
       "options": [
         "resting loosely on top",
-        "hidden under a thick woollen cloth until the spring",
+        "covered by a layer of fresh snow",
         "washed clean by rain",
         "fixed firmly inside the surrounding material"
       ],
@@ -1936,7 +1936,7 @@
       "options": [
         "how old it is",
         "how useful it is for a practical purpose",
-        "how much it costs to buy and to repair it every year",
+        "how much it costs to buy",
         "where it was made"
       ],
       "correctIndex": 1,
@@ -1985,7 +1985,7 @@
         "one large stone",
         "a layer of fresh paint",
         "a mass made of many small pieces",
-        "a long wooden board used for the floor"
+        "a covering of fallen leaves"
       ],
       "correctIndex": 2,
       "evidence": {
@@ -2014,7 +2014,7 @@
       "options": [
         "a single piece of rock",
         "a whole made of many separate pieces",
-        "a thin coat of paint that covers the surface",
+        "a layer of moss that grows on the surface",
         "a gap where rocks have fallen out"
       ],
       "correctIndex": 1,
@@ -2141,7 +2141,7 @@
         "a tool used by doctors in the old hospital",
         "a kind of medicine",
         "a part of the body with its own job",
-        "a room in a hospital"
+        "a kind of illness that affects the heart"
       ],
       "correctIndex": 2,
       "evidence": {
@@ -2248,7 +2248,7 @@
       "options": [
         "the colour of the path",
         "the length of the journey",
-        "the weight of the bags",
+        "the narrowness of the path",
         "the steepness of a slope"
       ],
       "correctIndex": 3,
@@ -2294,7 +2294,7 @@
       "passage": "The old map-maker of the harbour town had a careful way of working. His methodology was always the same: he walked the coast, measured each bay, and drew the lines in ink only on the third day. Because of this system, his maps were famous for their accuracy.",
       "prompt": "What is the map-maker's “methodology”?",
       "options": [
-        "the name of his shop",
+        "the size of his workshop",
         "a tool for drawing straight lines on a map",
         "his planned system of working",
         "a kind of ink"
@@ -2326,7 +2326,7 @@
       "options": [
         "the subject being taught",
         "a planned set of steps for doing something",
-        "a book about travel and the history of the region",
+        "a book of rules about reading",
         "a test at the end of term"
       ],
       "correctIndex": 1,
@@ -2369,18 +2369,18 @@
         "attribution": "AmirNet"
       },
       "kind": "choice",
-      "passage": "The traveller wished to know who owned the old garden. The keeper replied that a foundation owned it. The foundation was a separate legal entity, with its own bank account and its own council. It was neither part of the town nor of the temple next door.",
+      "passage": "The traveller wished to know who owned the old garden. The keeper replied that a foundation owned it. The foundation was a separate legal entity, with its own bank account and its own council. It was part of neither the town nor the temple next door.",
       "prompt": "What does “entity” mean in the passage?",
       "options": [
         "something that exists as a separate unit",
-        "a kind of gate",
+        "a rule that protects the old garden",
         "a person who works as a guide in the old town",
         "a tax paid each year"
       ],
       "correctIndex": 0,
       "evidence": {
         "start": 102,
-        "end": 253
+        "end": 250
       }
     },
     {
@@ -2402,7 +2402,7 @@
       "passage": null,
       "prompt": "In the sentence “The harbour authority is a separate entity from the city council.”, what does “entity” mean?",
       "options": [
-        "a small boat",
+        "a ship that belongs to the harbour authority",
         "a kind of building",
         "a rule made by the town council each year",
         "an organisation that exists on its own"
@@ -2426,7 +2426,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The rope was twisted from strong plant ___. (noun, starts with \"f\": a thin thread of natural material used to make rope or cloth)",
+      "prompt": "The rope was twisted from strong plant ___. (noun, starts with \"f\", 5 letters in the singular: a thin thread of natural material used to make rope or cloth)",
       "acceptedAnswers": [
         "fibre",
         "fibres",
@@ -2454,7 +2454,7 @@
       "prompt": "What is the “fibre” in the passage?",
       "options": [
         "a kind of paint",
-        "a heavy stone",
+        "the wooden frame she weaves on",
         "a thin thread of plant material",
         "a sharp tool for cutting thick wood and rope"
       ],
@@ -2486,7 +2486,7 @@
         "a hard metal",
         "a thin thread-like material",
         "a liquid used for dyeing cloth",
-        "a kind of tree"
+        "a machine used for spinning thread"
       ],
       "correctIndex": 1,
       "evidence": null
@@ -2532,7 +2532,7 @@
       "prompt": "What does “paradigm” mean in the passage?",
       "options": [
         "a typical pattern or model that others follow",
-        "a garden that nobody in the old capital wants to visit",
+        "a garden that people in the old capital have chosen not to copy",
         "a private house",
         "a famous visitor"
       ],
@@ -2684,7 +2684,7 @@
         "attribution": "AmirNet"
       },
       "kind": "choice",
-      "passage": "The fishing harbour had a busy morning market. The stalls offered diverse fish, from tiny silver ones to huge red ones. Buyers walked slowly past each table before they chose.",
+      "passage": "The fishing harbour had a busy morning market. The stalls sold a diverse range of fish, from tiny silver ones to huge red ones. Buyers walked slowly past each table before they chose.",
       "prompt": "What does “diverse” tell us about the fish?",
       "options": [
         "They were of many different kinds.",
@@ -2695,7 +2695,7 @@
       "correctIndex": 0,
       "evidence": {
         "start": 47,
-        "end": 119
+        "end": 127
       }
     },
     {
@@ -2768,7 +2768,7 @@
         "a sudden change of plans",
         "a new fashion",
         "going on without a break from the past",
-        "the cost of repairs to the old temple roof"
+        "a decision to close the temple for repairs"
       ],
       "correctIndex": 2,
       "evidence": {
@@ -2845,8 +2845,8 @@
       "options": [
         "how much the weather changed",
         "how cold the weather was",
-        "how far the road was",
-        "how many guests were at the inn"
+        "how long the journey took",
+        "how many travellers were on the road"
       ],
       "correctIndex": 0,
       "evidence": {
@@ -2875,7 +2875,7 @@
       "options": [
         "how big the boats were",
         "the price of fish at the harbour market each week",
-        "the age of the fishermen",
+        "how many fishermen worked at the harbour",
         "how much the size of the catch changed"
       ],
       "correctIndex": 3,
@@ -2996,8 +2996,8 @@
         "attribution": "AmirNet"
       },
       "kind": "choice",
-      "passage": "The journal kept an old map of the mountain region. In the corner was a notation: a triangle meant a temple, a wavy line meant a river, and a small circle meant a hot spring. The traveller learned it in a few minutes.",
-      "prompt": "What is the “notation” on the map?",
+      "passage": "The journal contained several old maps of the mountain region. The map-maker used a consistent notation throughout them: a triangle meant a temple, a wavy line meant a river, and a small circle meant a hot spring. The traveller learned the system in a few minutes.",
+      "prompt": "What was the map-maker’s “notation”?",
       "options": [
         "a set of signs with fixed meanings",
         "a long story about the river and the old bridge",
@@ -3006,8 +3006,8 @@
       ],
       "correctIndex": 0,
       "evidence": {
-        "start": 52,
-        "end": 174
+        "start": 63,
+        "end": 213
       }
     },
     {
@@ -3031,7 +3031,7 @@
       "options": [
         "a loud sound",
         "a kind of instrument",
-        "a large hall where concerts are held",
+        "a song that people sing together",
         "a system of written symbols"
       ],
       "correctIndex": 3,
@@ -3080,7 +3080,7 @@
         "to push the snow aside to clear a path for the other travellers",
         "to leave a mark for later visitors",
         "to test it carefully to find out what was under the snow",
-        "to warm the ground"
+        "to frighten away animals hidden in the snow"
       ],
       "correctIndex": 2,
       "evidence": {
@@ -3107,8 +3107,8 @@
       "passage": null,
       "prompt": "In the sentence “The doctor decided to probe the cause of the fever.”, what does “probe” mean?",
       "options": [
-        "to ignore it completely and walk straight on",
-        "to examine carefully to find out",
+        "to cure it quickly with strong medicine",
+        "to examine closely to find out more about something",
         "to explain to the patient",
         "to guess without checking"
       ],
@@ -3187,7 +3187,7 @@
       "options": [
         "a strike by workers in the city over their low pay and long hours",
         "a holiday when workers visit their families",
-        "the building of a road",
+        "a festival held in the mountains each year",
         "the movement of people from one area to another"
       ],
       "correctIndex": 3,
@@ -3209,7 +3209,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "After the snow, the ___ of a late train was high. (noun, starts with \"l\": how probable it is that something will happen)",
+      "prompt": "After the snow, the ___ of a late train was high. (noun, starts with \"l\", ends in -hood: how probable it is that something will happen)",
       "acceptedAnswers": [
         "likelihood"
       ]
@@ -3233,10 +3233,10 @@
       "passage": "Dark clouds gathered over the fishing harbour. The harbour master said the likelihood of rain by evening was very high, so the boats came home early. The traveller watched the nets being pulled up the beach.",
       "prompt": "What does “likelihood” mean in the passage?",
       "options": [
-        "how heavy something is when it is carried",
-        "how old something is",
+        "how much rain had already fallen",
+        "how long the rain would last",
         "how probable something is",
-        "how loud something is"
+        "how cold the evening would be"
       ],
       "correctIndex": 2,
       "evidence": {
@@ -3265,8 +3265,8 @@
       "options": [
         "a promise made by a driver to the passengers",
         "the chance that something will happen",
-        "a map of the road",
-        "the length of the road"
+        "the number of cars using the road",
+        "the name of the road"
       ],
       "correctIndex": 1,
       "evidence": null
@@ -3287,7 +3287,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The two temples are ___ in size, so visitors confuse them. (adjective, starts with \"c\", ends in -able: similar enough to be fairly set side by side)",
+      "prompt": "The two temples are ___ in size, so visitors confuse them. (adjective, starts with \"c\", ends in -able: similar enough that they can be compared fairly)",
       "acceptedAnswers": [
         "comparable"
       ]
@@ -3308,7 +3308,7 @@
         "attribution": "AmirNet"
       },
       "kind": "choice",
-      "passage": "The traveller visited two inns in the mountain village. The two rooms were comparable in size and price, but only one had a view of the rice terraces. So the traveller chose the one by the window.",
+      "passage": "The traveller looked at a room in each of two inns in the mountain village. The two rooms were comparable in size and price, but only one had a view of the rice terraces. So the traveller chose the room with the view.",
       "prompt": "What does “comparable” mean for the two rooms?",
       "options": [
         "They were similar enough to compare.",
@@ -3318,8 +3318,8 @@
       ],
       "correctIndex": 0,
       "evidence": {
-        "start": 56,
-        "end": 150
+        "start": 76,
+        "end": 170
       }
     },
     {
@@ -3365,7 +3365,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The ___ of the great bell amazed us: it was taller than three people. (noun, starts with \"m\", ends in -tude: the great size or importance of something)",
+      "prompt": "The ___ of the great bell amazed us: it was taller than three people standing on each other's shoulders. (noun, starts with \"m\", ends in -tude: the great size or importance of something)",
       "acceptedAnswers": [
         "magnitude"
       ]
@@ -3386,7 +3386,7 @@
         "attribution": "AmirNet"
       },
       "kind": "choice",
-      "passage": "At the edge of the old capital stood a huge temple bell. The magnitude of the bell was clear only when the traveller stood beside it, for it was taller than three people. Its deep sound could be heard across the whole valley.",
+      "passage": "At the edge of the old capital stood a huge temple bell. The magnitude of the bell was clear only when the traveller stood beside it, for it was taller than three people standing on each other's shoulders. Its deep sound could be heard across the whole valley.",
       "prompt": "What does “magnitude” mean in the passage?",
       "options": [
         "the colour of something",
@@ -3397,7 +3397,7 @@
       "correctIndex": 2,
       "evidence": {
         "start": 57,
-        "end": 170
+        "end": 205
       }
     },
     {
@@ -3419,7 +3419,7 @@
       "passage": null,
       "prompt": "In the sentence “Nobody understood the magnitude of the storm until the harbour was flooded.”, what does “magnitude” mean?",
       "options": [
-        "how long it had lasted yesterday",
+        "how many days it had lasted",
         "how large and serious it was",
         "what name it was given",
         "where it began"
@@ -3468,9 +3468,9 @@
       "prompt": "What is an “array” of lanterns?",
       "options": [
         "many lanterns shown in an ordered way",
-        "one broken lantern lying on the stall floor",
+        "one lantern hanging by itself over a door",
         "a plan to build lanterns",
-        "a lantern that gives no light"
+        "a festival at which lanterns are lit"
       ],
       "correctIndex": 0,
       "evidence": {
@@ -3497,7 +3497,7 @@
       "passage": null,
       "prompt": "In the sentence “The fish market offered an impressive array of seafood on ice.”, what does “array” mean?",
       "options": [
-        "a long queue of customers",
+        "a long table where customers pay",
         "a small number of items on one table",
         "a special price for buyers",
         "a large and well-ordered display"
@@ -3599,7 +3599,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Two bells rang ___ at dawn, one from each side of the valley. (adverb, starts with \"s\": at exactly the same time)",
+      "prompt": "Two bells rang ___ at dawn, one from each side of the valley. (adverb, starts with \"s\", 14 letters: at exactly the same time)",
       "acceptedAnswers": [
         "simultaneously"
       ]
@@ -3702,8 +3702,8 @@
       "prompt": "What was the “disturbance”?",
       "options": [
         "something that broke the quiet of the night",
-        "a small gift from the innkeeper to the guests",
-        "a new train timetable",
+        "a late meal served to the guests",
+        "a change in the weather",
         "a festival in the village hall"
       ],
       "correctIndex": 0,
@@ -3732,8 +3732,8 @@
       "prompt": "In the sentence “Please avoid any disturbance in the garden, where visitors come for peace.”, what does “disturbance” mean?",
       "options": [
         "a short rest on a bench",
-        "a guided walk through the old town at noon",
-        "an entrance fee",
+        "a gift shop near the gate",
+        "a rule about opening times",
         "noise or action that spoils the calm"
       ],
       "correctIndex": 3,
@@ -3782,7 +3782,7 @@
         "a list of temple rules written for visitors",
         "a group of friends who share equal duties",
         "an order of ranks with different jobs",
-        "a plan to repair the stairs"
+        "a rule about who may enter the temple"
       ],
       "correctIndex": 2,
       "evidence": {
@@ -3811,7 +3811,7 @@
       "options": [
         "a group of friends who are all equal in rank",
         "a system of ranks from lowest to highest",
-        "a very old building",
+        "a large office where managers work",
         "a daily timetable"
       ],
       "correctIndex": 1,
@@ -4121,7 +4121,7 @@
           "senseId": "likelihood-n"
         },
         {
-          "english": "similar enough to be fairly set side by side",
+          "english": "similar enough that they can be compared fairly",
           "senseId": "comparable-adj"
         }
       ]

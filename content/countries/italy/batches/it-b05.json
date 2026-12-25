@@ -346,7 +346,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The library pays her a monthly ___. (noun, starts with s: regular pay for work)",
+      "prompt": "The library pays her a monthly ___. (noun, 6 letters, starts with s: regular pay for work)",
       "acceptedAnswers": [
         "salary"
       ]
@@ -424,7 +424,7 @@
         "illustrate",
         "measure",
         "predict",
-        "plan"
+        "hide"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -496,7 +496,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "We ate ___ before leaving early in the morning. (noun, starts with b: the first meal of the day)",
+      "prompt": "We ate ___ before leaving early in the morning. (noun, 9 letters, starts with b: the first meal of the day)",
       "acceptedAnswers": [
         "breakfast"
       ]
@@ -595,7 +595,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The professor was ___ and welcomed opposing views. (adjective, starts with l: open to different ideas and ways of living)",
+      "prompt": "The professor was ___ and welcomed opposing views. (adjective, 7 letters, starts with l: open to different ideas and ways of living)",
       "acceptedAnswers": [
         "liberal"
       ]
@@ -643,7 +643,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "A wide ___ lay between the village and the mountains. (noun, starts with l: a large area of water surrounded by land)",
+      "prompt": "A wide ___ lay between the village and the mountains. (noun, starts with la: a large area of water surrounded by land)",
       "acceptedAnswers": [
         "lake"
       ]
@@ -790,7 +790,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Several shops compete for travellers, making the market ___. (adjective, starts with c: involving strong competition)",
+      "prompt": "Several shops compete for travellers, making the market ___. (adjective, 11 letters, starts with c: involving strong competition)",
       "acceptedAnswers": [
         "competitive"
       ]
@@ -860,7 +860,7 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "Lucia's thanks were completely sincere: she was ___ grateful to the bookseller who found her lost journal.",
+      "prompt": "Lucia cried with relief and told the bookseller who found her lost journal that she was ___ grateful.",
       "options": [
         "truly",
         "slightly",
@@ -960,7 +960,7 @@
       "options": [
         "habit",
         "rarity",
-        "accident",
+        "mistake",
         "surprise"
       ],
       "correctIndex": 0,
@@ -982,7 +982,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "She copied the scanned maps onto a flat, round ___ and posted it to the archive. (noun, starts with d: a flat, round object that stores computer data)",
+      "prompt": "She copied the scanned maps onto a flat, round ___ and posted it to the archive. (noun, 4 letters, starts with d: a flat, round object that stores computer data)",
       "acceptedAnswers": [
         "disc",
         "disk"
@@ -1009,8 +1009,8 @@
       "options": [
         "disk",
         "scanner",
-        "cable",
-        "keyboard"
+        "printer",
+        "monitor"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -1031,7 +1031,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Scientists say the Earth has a hot metal ___ at its middle. (noun, starts with c, four letters: the innermost part)",
+      "prompt": "Scientists say the Earth has a hot metal ___ at its centre. (noun, starts with c, four letters: the innermost part)",
       "acceptedAnswers": [
         "core"
       ]
@@ -1082,7 +1082,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Their goodbye was ___; both were close to tears. (adjective, starts with e: showing strong feelings)",
+      "prompt": "Their goodbye was ___; both were close to tears. (adjective, 9 letters, starts with e: showing strong feelings)",
       "acceptedAnswers": [
         "emotional"
       ]
@@ -1155,8 +1155,8 @@
       "prompt": "What did Lucia see above the olive grove?",
       "options": [
         "A flying vehicle with a pilot",
-        "A train entering a tunnel",
-        "A boat crossing the lake",
+        "A tractor driving between the trees",
+        "A ship sailing toward the coast",
         "A large bird flying toward the coast"
       ],
       "correctIndex": 0,
@@ -1181,7 +1181,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The quiet journey helped her understand her ___. (noun, starts with s: her own identity and character)",
+      "prompt": "The quiet journey helped her discover her true ___, not the person others expected. (noun, 4 letters, starts with s: her own identity and character)",
       "acceptedAnswers": [
         "self"
       ]
@@ -1424,7 +1424,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "One square ___ of the old library door was cracked, so the carpenter cut a new one to fit inside the carved frame. (noun, starts with p: a flat, framed section set into a door or wall)",
+      "prompt": "One square wooden ___ of the old library door was cracked, so the carpenter cut a new one to fit inside the carved frame. (noun, 5 letters, starts with p: a flat, framed section set into a door or wall)",
       "acceptedAnswers": [
         "panel"
       ]
@@ -1663,6 +1663,14 @@
     }
   ],
   "excluded_by_review": [
+    {
+      "id": "it-b05-liberal-adj-3",
+      "finding": "sweep-claude-2026-12-25-it-b05-it-b05-liberal-adj-3: The match pairs include two senses with the same headword (\"qualify\" for qualify-v and qualify-v-2), so the two definitions can be swapped and more than one matching is defensible."
+    },
+    {
+      "id": "it-b05-existence-n-3",
+      "finding": "sweep-claude-2026-12-25-it-b05-it-b05-existence-n-3: The match pairs include two senses with the same headword (\"panel\" for panel-n and panel-n-2), so the two definitions can be swapped and more than one matching is defensible."
+    },
     {
       "id": "it-b05-self-n-1",
       "finding": "sweep-claude-2026-12-22-it-b05-it-b05-self-n-1: The blank gives \"understand her self\", which is unnatural English (it should be \"herself\" or \"her sense of self\"), and learners would likely type \"herself\"."

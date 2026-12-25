@@ -434,7 +434,7 @@
       "prompt": "For what did the monk say a prayer?",
       "options": [
         "For the safety of the temple garden",
-        "For good weather on the steps",
+        "For the other visitors on the steps",
         "For the spirit of the traveller who wrote the journal",
         "For the lamp to stay lit"
       ],
@@ -512,7 +512,7 @@
       "prompt": "Why did the passengers not worry about the fog?",
       "options": [
         "The captain had promised to turn back.",
-        "The cranes would guide the ferry.",
+        "The port officials would guide the ferry by radio.",
         "The fog would clear before the ferry left.",
         "The captain had the skill to steer through it."
       ],
@@ -560,12 +560,12 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "The home team managed to defeat the visitors in the harbour game. Who won?",
+      "prompt": "The home team managed to defeat the visitors in yesterday's football match. Who won?",
       "options": [
         "The home team won.",
         "The visitors won.",
         "Neither team won.",
-        "The game was cancelled."
+        "The match was cancelled."
       ],
       "correctIndex": 0,
       "evidence": null
@@ -670,7 +670,7 @@
         "A president was going to visit the harbour.",
         "A sports team was arriving from abroad.",
         "A temple festival was about to begin.",
-        "A new ferry was about to open."
+        "A new bridge was about to open."
       ],
       "correctIndex": 0,
       "evidence": {
@@ -797,8 +797,8 @@
       "prompt": "The new lights enhance the old temple. What do the lights do?",
       "options": [
         "They improve how the temple looks.",
-        "They hide the temple at night.",
-        "They make the temple harder to find.",
+        "They warn visitors to stay away.",
+        "They protect the temple from the rain.",
         "They show the age of the temple."
       ],
       "correctIndex": 0,
@@ -825,7 +825,7 @@
       "options": [
         "Rain washed the moss off the stones.",
         "Rain kept other visitors away, so the garden was quiet.",
-        "Rain filled the pond for boat rides.",
+        "Rain made the garden cheaper to enter.",
         "Rain made the moss look even better."
       ],
       "correctIndex": 3,
@@ -979,7 +979,7 @@
       "passage": "The bus stopped on the snowy mountain road. A passenger suddenly fell ill, so the driver told everyone it was an emergency and called the village clinic. A small car arrived within minutes.",
       "prompt": "How did the driver treat the passenger's illness?",
       "options": [
-        "As a small delay to ignore",
+        "As a minor problem that could wait",
         "As a reason to cancel the whole journey",
         "As a situation that needed quick action",
         "As a normal part of the trip"
@@ -1138,7 +1138,7 @@
         "Tell that the two lanterns were different",
         "Move the lanterns to another gate",
         "Light both lanterns",
-        "Build a third lantern"
+        "Paint both lanterns"
       ],
       "correctIndex": 0,
       "evidence": {
@@ -1188,7 +1188,7 @@
       "options": [
         "Large and filling",
         "Small and light",
-        "Cold and old",
+        "Spicy and salty",
         "Late and quick"
       ],
       "correctIndex": 0,
@@ -1265,7 +1265,7 @@
       "prompt": "There is a hot spring nearby. Where is the hot spring?",
       "options": [
         "A short distance from here",
-        "On another island",
+        "On the other side of the country",
         "Far from the village",
         "Several hours away by train"
       ],
@@ -1288,7 +1288,7 @@
         "attribution": "AmirNet"
       },
       "kind": "choice",
-      "passage": "After the fast train, Mira stepped out into a cold valley village. The ticket office was closed, but an old man pointed to a bus stop nearby. Mira walked there and waited under the roof beside the road.",
+      "passage": "Mira stepped off the fast train into a cold valley village. The ticket office was closed, but an old man pointed to a bus stop nearby. Mira walked there and waited under the roof beside the road.",
       "prompt": "Where was the bus stop?",
       "options": [
         "A short walk away",
@@ -1298,8 +1298,8 @@
       ],
       "correctIndex": 0,
       "evidence": {
-        "start": 67,
-        "end": 141
+        "start": 60,
+        "end": 134
       }
     },
     {
@@ -1447,10 +1447,10 @@
       "passage": "Snow fell all afternoon over the mountain village. Children pulled small sledges to the top of the lane and let them slide down to the bridge. Mira watched from the doorway of the inn.",
       "prompt": "What did the sledges do on the lane?",
       "options": [
-        "They moved smoothly down the snow.",
+        "They slid down the lane.",
         "They stayed at the top of the lane.",
         "They fell into the river.",
-        "They climbed up to the inn."
+        "They stopped halfway at the inn."
       ],
       "correctIndex": 0,
       "evidence": {
@@ -1579,7 +1579,7 @@
         "It is worth a lot.",
         "It is easy to read.",
         "It is difficult to fold.",
-        "It is nearly new."
+        "It is cheap to replace."
       ],
       "correctIndex": 0,
       "evidence": null
@@ -1603,7 +1603,7 @@
       "passage": "In a shop beside the temple wall, an old man unrolled a faded map. The owner kept it in a locked box because it was valuable. Mira thanked the owner and looked at it for a long time.",
       "prompt": "Why did the owner keep the map in a locked box?",
       "options": [
-        "It was too new to show.",
+        "It was too large to hang on a wall.",
         "It was worth a lot of money.",
         "It was torn in half.",
         "It was a gift for Mira."
@@ -1734,7 +1734,7 @@
       "options": [
         "Face to face, one by one",
         "By a loud announcement to everyone",
-        "By a letter sent weeks later",
+        "By a notice on the ferry wall",
         "Through a crew member"
       ],
       "correctIndex": 0,
@@ -1967,7 +1967,7 @@
       "prompt": "The villagers coped well with the snow. What does this mean?",
       "options": [
         "They managed the difficulty successfully.",
-        "They left the village because of the snow.",
+        "They could not manage the snow.",
         "They were surprised by the snow.",
         "They ignored the snow completely."
       ],
@@ -2125,7 +2125,7 @@
         "A room at an inn for the night",
         "A ticket for the fast train",
         "A map of the old capital",
-        "A bowl of noodles"
+        "A guided tour of the garden"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -2176,7 +2176,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The ___ of the trip was the sunrise over the rice terraces. (one word, noun, 9 letters, starts with h: the best or most memorable part)",
+      "prompt": "The ___ of the trip was the sunrise over the rice terraces. (one word, noun, 9 letters, starts with highl: the best or most memorable part)",
       "acceptedAnswers": [
         "highlight"
       ]
@@ -2279,7 +2279,7 @@
       "prompt": "The guide highlighted the temple on the map. What did the guide do?",
       "options": [
         "Marked it so it was easy to see",
-        "Rubbed it out of the map",
+        "Erased it from the map",
         "Added a new road to it",
         "Copied it onto a second map"
       ],
@@ -2354,12 +2354,12 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "A reporter came to the harbour. Why did this person come?",
+      "prompt": "A reporter came to the harbour. What does a reporter do?",
       "options": [
-        "To gather news for a paper or programme",
-        "To repair the boats",
-        "To sell fish at the market",
-        "To check passenger tickets"
+        "Gathers news for a paper or programme",
+        "Repairs boats",
+        "Sells fish at the market",
+        "Checks passenger tickets"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -2696,5 +2696,10 @@
       ]
     }
   ],
-  "excluded_by_review": []
+  "excluded_by_review": [
+    {
+      "id": "jp-b03-slide-v-2",
+      "finding": "sweep-claude-2026-12-25-jp-b03-jp-b03-slide-v-2: The key \"Smoothly over the snow\" is a bare phrase, while all three distractors are full \"It …\" sentences, so the format gives the answer away."
+    }
+  ]
 }

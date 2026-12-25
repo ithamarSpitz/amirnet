@@ -314,10 +314,10 @@
       "passage": null,
       "prompt": "Which sentence is correct?",
       "options": [
-        "My mother that was born in Genoa still sings the old songs.",
-        "My mother, who was born in Genoa, still sings the old songs.",
-        "My mother, that was born in Genoa, still sings the old songs.",
-        "My mother who was born in Genoa still sings the old songs."
+        "My only brother that was born in Genoa still sings the old songs.",
+        "My only brother, who was born in Genoa, still sings the old songs.",
+        "My only brother, that was born in Genoa, still sings the old songs.",
+        "My only brother who was born in Genoa still sings the old songs."
       ],
       "correctIndex": 1,
       "evidence": null
@@ -392,7 +392,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "We never forgot the town ___ we slept under the stars. (starts with w)",
+      "prompt": "We never forgot the town ___ we slept under the stars. (starts with w, 5 letters)",
       "acceptedAnswers": [
         "where"
       ]
@@ -413,7 +413,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "I still remember the morning ___ the ferry stopped in the fog. (starts with w)",
+      "prompt": "I still remember the morning ___ the ferry stopped in the fog. (starts with w, 4 letters)",
       "acceptedAnswers": [
         "when"
       ]
@@ -541,7 +541,7 @@
       "options": [
         "The room which we slept had a view of the harbour.",
         "The room where we slept had a view of the harbour.",
-        "The room whose we slept had a view of the harbour.",
+        "The room that we slept had a view of the harbour.",
         "The room when we slept had a view of the harbour."
       ],
       "correctIndex": 1,
@@ -590,7 +590,7 @@
         "attribution": "AmirNet"
       },
       "kind": "choice",
-      "passage": "Our last night in the north was calm. We went back to the little village ___ we had left our bags. The owner was waiting at the door.",
+      "passage": "Our last night in the north was calm. We went back to the little inn ___ we had left our bags. The owner was waiting at the door.",
       "prompt": "Which option best completes the gap?",
       "options": [
         "whose",
@@ -601,7 +601,7 @@
       "correctIndex": 3,
       "evidence": {
         "start": 38,
-        "end": 98
+        "end": 94
       }
     }
   ],

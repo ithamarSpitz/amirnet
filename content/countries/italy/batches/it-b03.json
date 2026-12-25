@@ -340,7 +340,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Mira and Luca were ___ surprised by the enormous map. (adverb, starts with e: to the same degree)",
+      "prompt": "Mira and Luca were ___ surprised by the enormous map. (adverb, 7 letters, starts with e: to the same degree)",
       "acceptedAnswers": [
         "equally"
       ]
@@ -418,7 +418,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The curator lifted the cover to ___ the hidden map. (verb, starts with e: make visible)",
+      "prompt": "The curator lifted the cover to ___ the hidden map. (verb, 6 letters, starts with e: make visible)",
       "acceptedAnswers": [
         "expose"
       ]
@@ -472,7 +472,7 @@
         "A doorway became visible.",
         "The lamp stopped working.",
         "The librarian closed the archive.",
-        "A map fell through the floor."
+        "The archive wall was repainted."
       ],
       "correctIndex": 0,
       "evidence": {
@@ -574,7 +574,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Please ___ the window before the rain enters. (verb, starts with s: close)",
+      "prompt": "Please ___ the door quietly behind you. (verb, 4 letters, starts with s: close)",
       "acceptedAnswers": [
         "shut"
       ]
@@ -730,7 +730,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The station clerk helped us ___ the problem with our tickets. (verb, starts with r: solve or settle)",
+      "prompt": "The station clerk helped us ___ our argument with the ticket seller. (verb, 7 letters, starts with r: settle)",
       "acceptedAnswers": [
         "resolve"
       ]
@@ -808,7 +808,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "A newspaper ___ wrote a detailed judgment of the art exhibition. (noun, starts with c: person who reviews art or performances)",
+      "prompt": "A newspaper ___ wrote a detailed review of the art exhibition. (noun, starts with c: person who judges art or performances)",
       "acceptedAnswers": [
         "critic"
       ]
@@ -859,10 +859,10 @@
       "passage": "A local critic reviewed the map exhibition for the town newspaper and praised its clear labels. The curator pinned the review beside the entrance.",
       "prompt": "What did the critic do?",
       "options": [
-        "She reviewed the exhibition for a newspaper.",
-        "She drew the maps in the exhibition.",
-        "She printed new labels for the curator.",
-        "She sold newspapers at the entrance."
+        "Reviewed the exhibition for a newspaper.",
+        "Drew the maps in the exhibition.",
+        "Printed new labels for the curator.",
+        "Sold newspapers at the entrance."
       ],
       "correctIndex": 0,
       "evidence": {
@@ -886,7 +886,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Lake weather is ___; it can change several times in one day. (adjective, starts with v: likely to change)",
+      "prompt": "Ferry timetables on the lake are ___: the number of departures changes with the season. (adjective, 8 letters, starts with v: not fixed, able to change)",
       "acceptedAnswers": [
         "variable"
       ]
@@ -964,7 +964,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "An ___ oak, far larger than the other trees, shaded the square. (adjective, starts with e: extremely large)",
+      "prompt": "An ___ oak, far larger than the other trees, shaded the square. (adjective, 8 letters, starts with e: extremely large)",
       "acceptedAnswers": [
         "enormous"
       ]
@@ -1090,7 +1090,7 @@
         "attribution": "AmirNet"
       },
       "kind": "choice",
-      "passage": "The market seller offered Mira two melons; she chose the one with the sweeter, sugar-like taste. She carried it to the lake for lunch.",
+      "passage": "The market seller offered Mira two melons. Mira chose the one with the sweeter, sugar-like taste and carried it to the lake for lunch.",
       "prompt": "Why did Mira choose that melon?",
       "options": [
         "It tasted more sugary.",
@@ -1224,7 +1224,7 @@
       "options": [
         "A feeling of joy",
         "A pain in the knee",
-        "A fever after the rain",
+        "A cough in cold weather",
         "A cut on the hand"
       ],
       "correctIndex": 0,
@@ -1354,7 +1354,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The ___ tower rose high above every roof in the village. (adjective, starts with t: high in height)",
+      "prompt": "The ___ tower rose high above every roof in the village. (adjective, 4 letters, starts with t: of great height)",
       "acceptedAnswers": [
         "tall"
       ]
@@ -1407,8 +1407,8 @@
       "options": [
         "They grew below the farmhouse.",
         "They were high enough to be seen from far away.",
-        "They changed colour every hour.",
-        "They stood inside the library."
+        "They were cut down before winter.",
+        "They stood beside the market stalls."
       ],
       "correctIndex": 1,
       "evidence": {
@@ -1588,7 +1588,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The council will ___ a new director to lead the museum. (verb, starts with a: officially choose for a position)",
+      "prompt": "The council will ___ a new director to lead the museum. (verb, 7 letters, starts with a: officially choose for a position)",
       "acceptedAnswers": [
         "appoint"
       ]
@@ -1642,7 +1642,7 @@
         "Market manager",
         "Train conductor",
         "Archive director",
-        "Town critic"
+        "Town treasurer"
       ],
       "correctIndex": 2,
       "evidence": {
@@ -1717,10 +1717,10 @@
       "passage": "At dawn, the farmer brought milk from his cows to the village café in cold metal containers. The cook used some in the morning coffee.",
       "prompt": "Where did the milk come from?",
       "options": [
-        "From olive trees",
+        "From the café's own goats",
         "From the farmer's cows",
-        "From the lake",
-        "From ground wheat"
+        "From a village shop",
+        "From a stall at the market"
       ],
       "correctIndex": 1,
       "evidence": {
@@ -1792,18 +1792,18 @@
         "attribution": "AmirNet"
       },
       "kind": "choice",
-      "passage": "Without measuring, Sofia could draw the lake buildings in exact proportion after seeing them once. Her teacher recognised her unusual talent for drawing.",
+      "passage": "Without measuring, Sofia could draw the buildings by the lake in exact proportion after seeing them once. Her teacher recognised her unusual talent for drawing.",
       "prompt": "What was Sofia's talent?",
       "options": [
         "Remembering train times",
         "Drawing buildings accurately",
-        "Growing olives quickly",
+        "Singing in front of crowds",
         "Repairing old boats"
       ],
       "correctIndex": 1,
       "evidence": {
         "start": 0,
-        "end": 153
+        "end": 160
       }
     },
     {
@@ -1822,7 +1822,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "What is that funny ___ in the kitchen? (noun, starts with sm: something you notice with your nose)",
+      "prompt": "The kitchen has a lovely ___ of fresh bread. (noun, starts with sm: something you notice with your nose)",
       "acceptedAnswers": [
         "smell"
       ]
@@ -2004,7 +2004,7 @@
       "options": [
         "Finishing the tour quickly",
         "Keeping the group safe",
-        "Selling the oldest map",
+        "Reaching the summit before noon",
         "Choosing the cheapest café"
       ],
       "correctIndex": 1,
@@ -2032,7 +2032,7 @@
         "Buying new shelves",
         "Moving the oldest maps",
         "Reading the modern books",
-        "Closing the village market"
+        "Repainting the archive doors"
       ],
       "correctIndex": 1,
       "evidence": {
@@ -2179,7 +2179,7 @@
           "senseId": "pursue-v"
         },
         {
-          "english": "high in height",
+          "english": "of great height",
           "senseId": "tall-adj"
         },
         {

@@ -454,7 +454,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (noun, starts with h: something worn on the head): He put on a wide ___ to protect his face from the sun.",
+      "prompt": "Type the word (noun, 3 letters, starts with h: something with a brim worn on the head): He put on a straw ___ with a wide brim to protect his face from the sun.",
       "acceptedAnswers": [
         "hat"
       ]
@@ -553,7 +553,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (noun, starts with a: a teacher or researcher at a university): The visiting ___ studies the history of Mediterranean ports.",
+      "prompt": "Type the word (noun, 8 letters, starts with a: a teacher or researcher at a university): The visiting ___ studies the history of Mediterranean ports.",
       "acceptedAnswers": [
         "academic"
       ]
@@ -652,7 +652,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (adverb, starts with m: at the same time): The guide bought the tickets; ___, we waited beside the train.",
+      "prompt": "Type the word (adverb, 9 letters, starts with m: at the same time): The guide bought the tickets; ___, we waited beside the train.",
       "acceptedAnswers": [
         "meanwhile"
       ]
@@ -700,7 +700,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (adverb, starts with f: in addition to what was just said): The inn was clean; ___, it was close to the station.",
+      "prompt": "Type the word (adverb, 11 letters, starts with f: in addition to what was just said): The inn was clean; ___, it was close to the station.",
       "acceptedAnswers": [
         "furthermore"
       ]
@@ -769,7 +769,7 @@
         "attribution": "AmirNet"
       },
       "kind": "choice",
-      "passage": "A silver pin disappeared from a market stall. The seller accused a young visitor of taking it, although no one had seen him touch the table. Minutes later, she found the pin inside an empty box.",
+      "passage": "A silver pin disappeared from a market stall. The seller accused a young visitor of taking it, although no one had seen him touch the table. Minutes later, she found the pin inside a cardboard box under the counter.",
       "prompt": "What did the seller do when she accused the visitor?",
       "options": [
         "She asked him to help search for the pin",
@@ -799,7 +799,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (adjective, starts with s: based on systematic study and evidence): The students collected water samples for a ___ investigation.",
+      "prompt": "Type the word (adjective, 10 letters, starts with s: relating to science): Newton's ___ discoveries about light changed how people understand the world.",
       "acceptedAnswers": [
         "scientific"
       ]
@@ -994,7 +994,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (verb, starts with c: build something from parts or materials): The villagers will ___ a wooden shelter beside the lake.",
+      "prompt": "Type the word (verb, 9 letters, starts with c: build something from parts or materials): The villagers will ___ a wooden shelter beside the lake.",
       "acceptedAnswers": [
         "construct"
       ]
@@ -1090,7 +1090,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (noun, starts with r: a spoken or written comment): Her brief ___ about the broken clock made everyone look up.",
+      "prompt": "Type the word (noun, 6 letters, starts with r: a spoken or written comment): Her brief ___ about the broken clock made everyone look up.",
       "acceptedAnswers": [
         "remark"
       ]
@@ -1138,7 +1138,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (verb, starts with r: say or write a comment): The librarian paused to ___ that the map was unusually rare.",
+      "prompt": "Type the word (verb, 6 letters, starts with r: make a comment): The librarian paused to ___ that the map was unusually rare.",
       "acceptedAnswers": [
         "remark"
       ]
@@ -1477,7 +1477,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (noun, starts with s: an agreement that ends a dispute): The two sides finally reached a ___ and ended the argument.",
+      "prompt": "Type the word (noun, 10 letters, starts with s: an agreement that ends a dispute): The two sides finally reached a ___ and ended the argument.",
       "acceptedAnswers": [
         "settlement"
       ]
@@ -1650,7 +1650,7 @@
       "options": [
         "By many people across a large area",
         "With the approval of every local expert",
-        "In extensive detail within the journal itself",
+        "With great accuracy in every article it prints",
         "For many years without interruption"
       ],
       "correctIndex": 0,
@@ -1795,7 +1795,7 @@
         "A large property with land and buildings",
         "The villa building without its surrounding land",
         "Only the olive groves and the crop they produce",
-        "A public region containing several unrelated towns"
+        "A government district made up of several unrelated towns"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -1998,7 +1998,7 @@
           "senseId": "remark-n"
         },
         {
-          "english": "to say or write a comment about something",
+          "english": "to make a comment about something",
           "senseId": "remark-v"
         }
       ]
@@ -2146,5 +2146,14 @@
       ]
     }
   ],
-  "excluded_by_review": []
+  "excluded_by_review": [
+    {
+      "id": "it-b02-widely-adv-2",
+      "finding": "sweep-claude-2026-12-25-it-b02-it-b02-widely-adv-2: In this item \"journal\" means a periodical that \"prints articles\", but the Hebrew explanations call it [Hebrew text](diary). The correct Hebrew word is [Hebrew text]"
+    },
+    {
+      "id": "it-b02-estate-n-2-2",
+      "finding": "sweep-claude-2026-12-25-it-b02-it-b02-estate-n-2-2: The passage says the library got only \"part of his estate\", and the bicycle left to the neighbour was also part of it. The Hebrew feedback for options 1 and 4 wrongly suggests the bicycle was outside the estate, and the key gives the estate as only money, apartment and maps."
+    }
+  ]
 }

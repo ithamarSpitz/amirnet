@@ -69,7 +69,8 @@
       "prompt": "Type the missing words: Unless it ___ (stop) raining by evening, we will not cross the old bridge.",
       "acceptedAnswers": [
         "stops",
-        "has stopped"
+        "has stopped",
+        "does stop"
       ]
     },
     {
@@ -165,7 +166,7 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "Choose the correct sentence.",
+      "prompt": "You will catch the coastal train only if you hurry. Choose the correct sentence.",
       "options": [
         "Unless you hurry, you will miss the coastal train.",
         "Unless you will hurry, you will miss the coastal train.",
@@ -191,7 +192,7 @@
         "attribution": "AmirNet"
       },
       "kind": "choice",
-      "passage": "The traveller asked about the road to the lakes. The guide answered, \"If the snow ___ by noon, we will start at once.\"",
+      "passage": "It was early morning when the traveller asked about the road to the lakes. The guide answered, \"If the snow ___ by noon, we will start at once.\"",
       "prompt": "Which option completes the passage?",
       "options": [
         "melts",
@@ -201,8 +202,8 @@
       ],
       "correctIndex": 0,
       "evidence": {
-        "start": 49,
-        "end": 118
+        "start": 0,
+        "end": 144
       }
     },
     {
@@ -243,9 +244,10 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the missing words: Mira has only a little money, so she is not staying at the grand hotel. Staying there for a week is her one fixed plan, and money is the only thing stopping it. If she had more money, she ___ (stay) there for a week.",
+      "prompt": "Type the missing words: Mira has only a little money, so she is not staying at the grand hotel. Staying there for a week is her one fixed plan, and money is the only thing stopping it. If she had more money, she w____ (stay; starts with w) there for a week.",
       "acceptedAnswers": [
-        "would stay"
+        "would stay",
+        "would be staying"
       ]
     },
     {
@@ -444,7 +446,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the missing words: Mira arrived at the harbour after the ferry had left, so she did not reach the island that day. The ferry is never full and always leaves exactly on time, so ten minutes more was all she needed. If she had arrived ten minutes earlier, she ___ (catch) it.",
+      "prompt": "Type the missing words: Mira arrived at the harbour after the ferry had left, so she did not reach the island that day. The ferry is never full and always leaves exactly on time, so ten minutes more was all she needed. If she had arrived ten minutes earlier, she w____ (catch; starts with w) it.",
       "acceptedAnswers": [
         "would have caught",
         "would've caught"
@@ -574,7 +576,7 @@
         "If Mira had worn a coat, she would not have felt cold.",
         "If Mira wore a coat, she would not have felt cold.",
         "If Mira would have worn a coat, she would not have felt cold.",
-        "If Mira had worn a coat, she would not had felt cold."
+        "If Mira had worn a coat, she did not feel cold."
       ],
       "correctIndex": 0,
       "evidence": null
@@ -595,7 +597,7 @@
         "attribution": "AmirNet"
       },
       "kind": "choice",
-      "passage": "On the second day the traveller reached the market town. The baker said that the last warm loaves were gone, because she had come too late. \"If you ___ earlier, you would have had a warm loaf,\" he said.",
+      "passage": "On the second day the traveller reached the market town at noon. The baker said that the last warm loaves had been sold that morning. \"If you ___ earlier, you would have had a warm loaf,\" he said.",
       "prompt": "Which option completes the passage?",
       "options": [
         "had come",
@@ -605,8 +607,8 @@
       ],
       "correctIndex": 0,
       "evidence": {
-        "start": 57,
-        "end": 202
+        "start": 65,
+        "end": 196
       }
     }
   ]

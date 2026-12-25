@@ -431,7 +431,7 @@
         "The innkeeper refused and the man left",
         "They agreed on a lower price",
         "The innkeeper raised the price",
-        "They decided to share the room"
+        "The innkeeper gave the room to someone else"
       ],
       "correctIndex": 1,
       "evidence": {
@@ -507,9 +507,9 @@
       "prompt": "What did the owner show the traveller inside the clock?",
       "options": [
         "The name of the clockmaker",
-        "The history of the temple",
+        "A broken part that needed replacing",
         "The parts that make the clock work",
-        "The price of a new clock"
+        "The tools used to repair the clock"
       ],
       "correctIndex": 2,
       "evidence": {
@@ -638,7 +638,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (noun, starts with c: a warm outer garment with sleeves): It was cold, so the traveller put on a thick ___ before leaving the station.",
+      "prompt": "Type the word (noun, 4 letters, starts with c: a warm outer garment with sleeves): It was cold, so the traveller put on a thick ___ before leaving the station.",
       "acceptedAnswers": [
         "coat"
       ]
@@ -663,8 +663,8 @@
       "prompt": "Why did the traveller put on the coat?",
       "options": [
         "To look smart in the mountain town",
-        "Because it was raining on the train",
-        "Because the journal told the traveller to",
+        "Because the bag was too heavy to carry",
+        "Because the other passengers had done the same",
         "To keep warm as the air got colder"
       ],
       "correctIndex": 3,
@@ -896,7 +896,7 @@
       "passage": "The fishing harbour was almost empty when the traveller arrived. One boat was still in port, and its owner agreed to take the traveller across the bay. \"You are lucky,\" said the owner. \"This is the last boat before the storm.\"",
       "prompt": "Why did the owner say the traveller was lucky?",
       "options": [
-        "The owner gave the trip for free",
+        "The owner charged nothing for the trip",
         "The storm had already passed",
         "The traveller found the last boat before the storm",
         "The harbour was full of boats"
@@ -928,8 +928,8 @@
       "options": [
         "The ticket was earned by hard work",
         "Good fortune had come by chance",
-        "The traveller was sad to lose",
-        "The traveller had paid for the ticket"
+        "The traveller had planned the win carefully",
+        "The traveller was proud of being clever"
       ],
       "correctIndex": 1,
       "evidence": null
@@ -950,7 +950,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (verb, past tense, starts with c: hit the ground hard in an accident): In thick fog, the small plane ___ in the hills, but the pilot walked away unhurt.",
+      "prompt": "Type the word (verb, past tense, 7 letters, starts with c: hit the ground hard in an accident): In thick fog, the small plane ___ in the hills, but the pilot walked away unhurt.",
       "acceptedAnswers": [
         "crashed"
       ]
@@ -1028,10 +1028,9 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (noun, starts with o: the act of watching something closely): The monk's careful ___ of the birds in the garden filled three notebooks.",
+      "prompt": "Type the word (noun, starts with o: the act of watching something closely): The monk spent hours in careful ___ of the birds in the garden.",
       "acceptedAnswers": [
-        "observation",
-        "observations"
+        "observation"
       ]
     },
     {
@@ -1056,7 +1055,7 @@
         "By watching the pond closely each morning",
         "By reading an old book",
         "By asking the temple monks",
-        "By counting songs at night"
+        "By listening for the frogs at night"
       ],
       "correctIndex": 0,
       "evidence": {
@@ -1318,7 +1317,7 @@
       "prompt": "After a long day, the student lost concentration and made many mistakes. What happened?",
       "options": [
         "The student finished the work early",
-        "The student could no longer keep attention on the work",
+        "The student could no longer keep their attention on the work",
         "The student asked for more homework",
         "The student began to enjoy the work more"
       ],
@@ -1341,7 +1340,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (noun, starts with c: how much of a substance is in a liquid; the same word also means close attention): The sign said the spring water has a high ___ of minerals.",
+      "prompt": "Type the word (noun, starts with c: the amount of a substance mixed into a given amount of liquid; the same word also means close attention): The sign said the spring water has a high ___ of minerals.",
       "acceptedAnswers": [
         "concentration"
       ]
@@ -1365,7 +1364,7 @@
       "passage": "The village inn had a small stone bath filled with spring water. A sign on the wall said the water held a high concentration of minerals, so bathers should stay no longer than ten minutes. The traveller set a timer and got in.",
       "prompt": "What did the sign say about the water?",
       "options": [
-        "It had a lot of minerals in it",
+        "It was rich in minerals",
         "It had been brought from the sea",
         "It was changed every hour",
         "It was too deep for children"
@@ -1398,7 +1397,7 @@
         "The tea is very sweet",
         "There is very little sugar in the tea",
         "The sugar is added at the table",
-        "The tea comes from a sugar farm"
+        "The tea costs less than other teas"
       ],
       "correctIndex": 1,
       "evidence": null
@@ -1445,7 +1444,7 @@
       "options": [
         "The pass was closed",
         "The train was unsafe",
-        "Weak people were not allowed in the village",
+        "The train was cheaper than the walk",
         "The walk was probably too hard"
       ],
       "correctIndex": 3,
@@ -1551,8 +1550,8 @@
       "passage": null,
       "prompt": "The new ticket rule has serious implications for travellers with large bags. What does this mean?",
       "options": [
-        "Those travellers wrote the rule themselves",
-        "The rule is printed in very small letters",
+        "The rule will change nothing for those travellers",
+        "The rule is easy for those travellers to follow",
         "The rule will probably have serious effects on those travellers",
         "Those travellers have never seen the rule"
       ],
@@ -1575,7 +1574,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (verb, starts with d: to have earned something by your actions or qualities): After walking all day in the snow, you ___ a hot bath.",
+      "prompt": "Type the word (verb, present tense, starts with d: to have earned something by your actions or qualities): After walking all day in the snow, you ___ a hot bath tonight.",
       "acceptedAnswers": [
         "deserve"
       ]
@@ -1710,7 +1709,7 @@
         "One that people see every day",
         "One that only a guide can show",
         "One that is rarely seen",
-        "One that nobody believes"
+        "One that is seen in every town"
       ],
       "correctIndex": 2,
       "evidence": null
@@ -1758,7 +1757,7 @@
         "They opened the gates",
         "They left for the mountains",
         "They protected the town from attack",
-        "They sold food to the enemies"
+        "They sent the townspeople away"
       ],
       "correctIndex": 2,
       "evidence": {
@@ -1912,7 +1911,7 @@
       "prompt": "Why did the owner call the book a classic?",
       "options": [
         "It was new and cheap",
-        "It was written by the owner",
+        "It was signed by the writer",
         "It was hard to find in other shops",
         "It has been loved for a very long time"
       ],
@@ -2043,7 +2042,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (noun, starts with k: a man who rules a country): Long ago, a ___ from abroad stayed at the castle while visiting the port.",
+      "prompt": "Type the word (noun, starts with k: a man who rules a country): Long ago, a ___ and his queen from abroad stayed at the castle while visiting the port.",
       "acceptedAnswers": [
         "king"
       ]
@@ -2067,7 +2066,7 @@
       "passage": "The old journal told of a king who once visited the island. His ships were seen in the harbour for three days, and fishermen brought him fish and rice. The traveller found a stone seat by the water, said to be the king's.",
       "prompt": "Whose seat is the stone by the water said to be?",
       "options": [
-        "A ruler who once visited the island",
+        "A visiting ruler's",
         "A fisherman's",
         "A guard's",
         "The traveller's"
@@ -2097,9 +2096,9 @@
       "passage": null,
       "prompt": "The king gave an order, and the whole country obeyed. Who gave the order?",
       "options": [
-        "A servant in a small town",
-        "A farmer's child",
-        "A teacher in a school",
+        "A soldier at the castle gate",
+        "A merchant from another country",
+        "The leader of one small village",
         "A man who ruled the country"
       ],
       "correctIndex": 3,
@@ -2121,7 +2120,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (noun, starts with i: communication and activity between people): Visitors' ___ with the local people made the trip special.",
+      "prompt": "Type the word (noun, starts with intera-: communication and activity between people): Visitors' ___ with the local people made the trip special.",
       "acceptedAnswers": [
         "interaction",
         "interactions"
@@ -2227,7 +2226,7 @@
         "They painted it red",
         "They took it down",
         "They fixed it",
-        "They bought a new hut"
+        "They left it as it was"
       ],
       "correctIndex": 2,
       "evidence": {
@@ -2252,12 +2251,12 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "The traveller took the broken watch to a shop to have it repaired. What did the shop do?",
+      "prompt": "The shop repaired the traveller's broken watch. What did the shop do?",
       "options": [
         "Sold it for a higher price",
         "Made it work again",
         "Changed its colour",
-        "Kept it as a gift"
+        "Put it in the shop window"
       ],
       "correctIndex": 1,
       "evidence": null
@@ -2333,9 +2332,9 @@
       "prompt": "The bridge collapsed after the flood. What happened to the bridge?",
       "options": [
         "It fell down",
-        "It became wider",
+        "It was covered by water for a day",
         "It stayed standing but was closed",
-        "It was moved upriver"
+        "It was rebuilt in a new place"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -2512,7 +2511,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (adjective, starts with funda-: basic and important enough to affect everything else): There is a ___ difference between the two plans: one goes by sea and the other by land.",
+      "prompt": "Type the word (adjective, starts with funda-: basic and important enough to affect everything else): There is a ___ difference between the two plans: one plan is to go by sea, the other is to go by land.",
       "acceptedAnswers": [
         "fundamental"
       ]
@@ -2724,8 +2723,8 @@
       "options": [
         "To other countries",
         "To other shops on the same street",
-        "To the next town",
-        "To the company's own factory"
+        "To the next town in the same country",
+        "To the company's own factory in the same town"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -2763,7 +2762,7 @@
           "senseId": "coat-n"
         },
         {
-          "english": "a system of government chosen by votes",
+          "english": "a system of government in which citizens vote to choose their leaders",
           "senseId": "democracy-n"
         }
       ]
@@ -2955,6 +2954,10 @@
     }
   ],
   "excluded_by_review": [
+    {
+      "id": "jp-b02-unusual-adj-3",
+      "finding": "sweep-claude-2026-12-25-jp-b02-jp-b02-unusual-adj-3: The Hebrew feedback for \"One that only a guide can show\" says \"the passage ([Hebrew text]) does not say\", but this item has no passage, only a one-sentence prompt."
+    },
     {
       "id": "jp-b02-king-n-2",
       "finding": "sweep-claude-2026-12-22-jp-b02-jp-b02-king-n-2: The key is the only option that does not answer \"Whose seat...?\" with a possessive, so its form gives it away."

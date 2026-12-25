@@ -556,7 +556,7 @@
       "passage": null,
       "prompt": "The guide emphasized that the path was slippery after the rain. What did the guide do?",
       "options": [
-        "Gave special attention to a warning",
+        "Drew special attention to a danger",
         "Said the path was dry",
         "Made the path less slippery",
         "Asked visitors to hurry"
@@ -736,18 +736,18 @@
         "attribution": "AmirNet"
       },
       "kind": "choice",
-      "passage": "Mira tried several plans against the cold wind. A thin scarf let the wind straight through, walking faster only made Mira tired, and a woollen hat left the ears cold. A thick wool wrap from a village shop kept the wind out so effectively that Mira walked for an hour without feeling cold.",
+      "passage": "Mira tried several ways to keep out the cold wind. A thin scarf let the wind straight through, walking faster only made Mira tired, and a woollen hat left the ears cold. A thick wool coat from a village shop kept the wind out so effectively that Mira walked for an hour without feeling cold.",
       "prompt": "Which plan worked well against the wind?",
       "options": [
         "A thin scarf",
         "A woollen hat",
-        "A thick wool wrap",
+        "A thick wool coat",
         "Walking faster"
       ],
       "correctIndex": 2,
       "evidence": {
-        "start": 48,
-        "end": 288
+        "start": 51,
+        "end": 291
       }
     },
     {
@@ -819,7 +819,7 @@
       "options": [
         "Have tea in another place",
         "Sit in the kitchen",
-        "Ask the owner for a free meal",
+        "Pay extra for a private room",
         "Come back the next week"
       ],
       "correctIndex": 0,
@@ -871,7 +871,7 @@
         "It annoyed the guests",
         "It entertained the guests",
         "It calmed the guests",
-        "It was too quiet for the guests"
+        "It made the guests laugh"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -949,7 +949,7 @@
         "Fear of making mistakes",
         "Respect for older cooks",
         "Readiness to act without being told",
-        "Skill in making soup"
+        "Anger at the head cook"
       ],
       "correctIndex": 2,
       "evidence": null
@@ -974,7 +974,7 @@
       "prompt": "How did the traveller take the initiative?",
       "options": [
         "Asked for a second window to be opened",
-        "Bought tickets for the whole queue",
+        "Asked to be served before everyone else",
         "Left the station",
         "Waited quietly"
       ],
@@ -1000,7 +1000,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Be careful with this ___ knife. (adjective, starts with s: able to cut easily)",
+      "prompt": "Be careful with this ___ knife. (adjective, starts with s, five letters: able to cut easily)",
       "acceptedAnswers": [
         "sharp"
       ]
@@ -1026,7 +1026,7 @@
       "options": [
         "Its edge could cut easily",
         "Its handle was very long",
-        "Its blade was painted red",
+        "Its blade was very short",
         "It was kept in a locked box"
       ],
       "correctIndex": 0,
@@ -1054,7 +1054,7 @@
         "It is lighter than a blunt one",
         "It is cheaper than a blunt one",
         "It cuts cleanly and slips less",
-        "It is easier to hide"
+        "It can be used only for fish"
       ],
       "correctIndex": 2,
       "evidence": {
@@ -1132,7 +1132,7 @@
         "The road turned very suddenly around a rock",
         "The road was blocked by snow",
         "A passenger felt ill",
-        "The bus ran out of fuel"
+        "The passengers asked to get off"
       ],
       "correctIndex": 0,
       "evidence": {
@@ -1312,7 +1312,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "At the harbour meeting, Mr. Sato put forward a ___ to build a new pier, and another member seconded it. (noun, starts with m: a formal proposal that a meeting discusses and votes on)",
+      "prompt": "At the harbour meeting, Mr. Sato put forward a ___ to build a new pier, and another member seconded it. (noun, starts with m, six letters: a formal proposal that a meeting discusses and votes on)",
       "acceptedAnswers": [
         "motion"
       ]
@@ -1469,7 +1469,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The bottle is made of ___, not glass. (noun, starts with p: a light man-made material that is shaped when soft)",
+      "prompt": "The bottle is made of ___, not glass. (noun, starts with p, seven letters: a light man-made material that is shaped when soft)",
       "acceptedAnswers": [
         "plastic"
       ]
@@ -1494,7 +1494,7 @@
       "prompt": "The fish seller put the fish in a plastic box. What is the box made of?",
       "options": [
         "Wood from a local tree",
-        "Stone",
+        "Rice straw",
         "A light man-made material",
         "Bamboo"
       ],
@@ -1574,7 +1574,7 @@
         "Made the plan harder",
         "Made the plan simpler",
         "Made the plan cheaper",
-        "Gave us a better plan"
+        "Gave us more time to climb"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -1595,12 +1595,12 @@
         "attribution": "AmirNet"
       },
       "kind": "choice",
-      "passage": "Mira planned to meet a friend in the old capital at ten. A broken signal delayed the first train for an hour, which complicated the plan. Mira sent a message to say that the meeting must be later.",
+      "passage": "Mira planned to meet a friend in the old capital at ten. A broken signal delayed the first train for an hour, which complicated the plan. Mira sent a message to say that she would arrive late.",
       "prompt": "What was the effect of the broken signal?",
       "options": [
         "It cancelled all trains for the day",
         "It made the journey cheaper",
-        "It made the meeting plan harder to keep",
+        "It made the plan harder to carry out",
         "It moved the meeting to another city"
       ],
       "correctIndex": 2,
@@ -1652,7 +1652,7 @@
         "Freedom to choose each day's plan",
         "A feeling of being very tired",
         "Strict control of behaviour by rules",
-        "A wish to make new friends"
+        "A sense of pride in one's work"
       ],
       "correctIndex": 2,
       "evidence": null
@@ -1751,18 +1751,18 @@
         "attribution": "AmirNet"
       },
       "kind": "choice",
-      "passage": "Mira had travelled a long way to see the famous cherry flowers. A week earlier, a storm had blown them all away. The bare branches disappointed Mira, but a tea house nearby offered hot tea.",
+      "passage": "Mira had travelled a long way to see the famous cherry blossoms. A week earlier, a storm had blown them all away. The bare branches disappointed Mira, but a tea house nearby offered hot tea.",
       "prompt": "Why did the bare branches disappoint Mira?",
       "options": [
-        "Mira disliked tea",
+        "Mira had missed the last train",
         "The storm was still blowing",
-        "Mira had come to see the flowers",
+        "Mira had come to see the blossoms",
         "The tea house was closed"
       ],
       "correctIndex": 2,
       "evidence": {
         "start": 0,
-        "end": 112
+        "end": 113
       }
     },
     {
@@ -1781,7 +1781,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "My ___ gave us a day off after the festival. (noun, starts with b: the person in charge of the workers)",
+      "prompt": "My ___ gave us a day off after the festival. (noun, starts with b, four letters: the person in charge of the workers)",
       "acceptedAnswers": [
         "boss"
       ]
@@ -1883,10 +1883,10 @@
       "passage": null,
       "prompt": "Our assumption that the train ran every hour was wrong; it ran every two hours. What was the assumption?",
       "options": [
-        "A belief taken as true without checking",
-        "A written timetable",
-        "A ticket for the train",
-        "A question for the station worker"
+        "That the train ran every hour",
+        "That the train ran every two hours",
+        "That the station was closed",
+        "That the ticket was free"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -1911,7 +1911,7 @@
       "prompt": "What was Mira's assumption?",
       "options": [
         "That the inn was cheap",
-        "That the shop sold maps",
+        "That the inn was full",
         "That the inn took cards",
         "That the owner spoke English"
       ],
@@ -2171,7 +2171,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Mira read aloud a ___ from the old journal; it ran over two pages and several paragraphs. (noun, starts with p: a section of a text chosen to be read or quoted, like the texts in a reading test)",
+      "prompt": "In the reading test, Mira read a short ___ about a mountain village and then answered five questions. (noun, starts with p, seven letters: a section of a text chosen to be read or quoted)",
       "acceptedAnswers": [
         "passage"
       ]
@@ -2249,7 +2249,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The old inn has a good ___ for friendly service. (noun, starts with r: what people generally think of someone or something)",
+      "prompt": "The old inn has a good ___ for friendly service. (noun, starts with r, ten letters: what people generally think of someone or something)",
       "acceptedAnswers": [
         "reputation"
       ]
@@ -2276,7 +2276,7 @@
         "It opened only last week",
         "It is the cheapest in the town",
         "People generally believe its fish is fresh",
-        "It has the most tables"
+        "It has the largest kitchen"
       ],
       "correctIndex": 2,
       "evidence": null
@@ -2327,7 +2327,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The travellers set ___ at dawn on the road to the village. (adverb, starts with f: out and onward on a journey)",
+      "prompt": "The travellers set ___ at dawn on the road to the village. (adverb, starts with f, five letters: out and onward on a journey)",
       "acceptedAnswers": [
         "forth"
       ]
@@ -2423,11 +2423,11 @@
           "senseId": "emphasize-v"
         },
         {
-          "english": "the greatest amount allowed",
+          "english": "as great as is allowed or possible",
           "senseId": "maximum-adj"
         },
         {
-          "english": "in a way that achieves the wanted result",
+          "english": "in a way that produces the intended result",
           "senseId": "effectively-adv"
         }
       ]
@@ -2470,7 +2470,7 @@
           "senseId": "sharp-adj"
         },
         {
-          "english": "changing direction or level suddenly, as a bend or drop",
+          "english": "with a sudden change of direction or level, as in a bend or drop",
           "senseId": "sharp-adj-2"
         }
       ]
@@ -2505,7 +2505,7 @@
           "senseId": "motion-n"
         },
         {
-          "english": "the colour between black and white",
+          "english": "between black and white in colour",
           "senseId": "gray-adj"
         },
         {
@@ -2544,7 +2544,7 @@
           "senseId": "discipline-n"
         },
         {
-          "english": "to make someone sad by not meeting hopes",
+          "english": "to make someone feel sad because their hopes were not met",
           "senseId": "disappoint-v"
         },
         {
@@ -2603,6 +2603,16 @@
           "senseId": "forth-adv"
         }
       ]
+    }
+  ],
+  "excluded_by_review": [
+    {
+      "id": "jp-b01-elsewhere-adv-4",
+      "finding": "sweep-claude-2026-12-25-jp-b01-jp-b01-elsewhere-adv-4: The match contains two senses with the same headword (\"sharp\" for sharp-adj and sharp-adj-2), so the learner cannot tell the two \"sharp\" items apart, and per-sense grading can mark a reasonable pairing wrong."
+    },
+    {
+      "id": "jp-b01-extreme-adj-4",
+      "finding": "sweep-claude-2026-12-25-jp-b01-jp-b01-extreme-adj-4: The match contains two senses with the same headword (\"passage\" for passage-n and passage-n-2), so the learner cannot tell the two \"passage\" items apart, and per-sense grading can mark a reasonable pairing wrong."
     }
   ]
 }

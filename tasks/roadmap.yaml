@@ -783,3 +783,122 @@ sprints:
         file: tasks/sprint-23c-thread-poll/01-thread-poll.md
         stage: 1
         depends_on: []
+  sprint-24-second-opinion-fixes:
+    name: Second-opinion (Codex) sweep of England, Italy and Japan - fix or reject every finding
+    tasks:
+      S24-T1:
+        file: tasks/sprint-24-second-opinion-fixes/01-en-b01.md
+        stage: 1
+        depends_on: []
+      S24-T2:
+        file: tasks/sprint-24-second-opinion-fixes/02-en-b02.md
+        stage: 1
+        depends_on: []
+      S24-T3:
+        file: tasks/sprint-24-second-opinion-fixes/03-en-b03.md
+        stage: 1
+        depends_on: []
+      S24-T4:
+        file: tasks/sprint-24-second-opinion-fixes/04-en-b04.md
+        stage: 1
+        depends_on: []
+      S24-T5:
+        file: tasks/sprint-24-second-opinion-fixes/05-en-b05.md
+        stage: 1
+        depends_on: []
+      S24-T6:
+        file: tasks/sprint-24-second-opinion-fixes/06-en-b06.md
+        stage: 1
+        depends_on: []
+      S24-T7:
+        file: tasks/sprint-24-second-opinion-fixes/07-en-g01.md
+        stage: 1
+        depends_on: []
+      S24-T8:
+        file: tasks/sprint-24-second-opinion-fixes/08-en-g02.md
+        stage: 1
+        depends_on: []
+      S24-T9:
+        file: tasks/sprint-24-second-opinion-fixes/09-en-g03.md
+        stage: 1
+        depends_on: []
+      S24-T10:
+        file: tasks/sprint-24-second-opinion-fixes/10-en-story.md
+        stage: 1
+        depends_on: []
+      S24-T11:
+        file: tasks/sprint-24-second-opinion-fixes/11-it-b01.md
+        stage: 1
+        depends_on: []
+      S24-T12:
+        file: tasks/sprint-24-second-opinion-fixes/12-it-b02.md
+        stage: 1
+        depends_on: []
+      S24-T13:
+        file: tasks/sprint-24-second-opinion-fixes/13-it-b03.md
+        stage: 1
+        depends_on: []
+      S24-T14:
+        file: tasks/sprint-24-second-opinion-fixes/14-it-b04.md
+        stage: 1
+        depends_on: []
+      S24-T15:
+        file: tasks/sprint-24-second-opinion-fixes/15-it-b05.md
+        stage: 1
+        depends_on: []
+      S24-T16:
+        file: tasks/sprint-24-second-opinion-fixes/16-it-b06.md
+        stage: 1
+        depends_on: []
+      S24-T17:
+        file: tasks/sprint-24-second-opinion-fixes/17-it-g01.md
+        stage: 1
+        depends_on: []
+      S24-T18:
+        file: tasks/sprint-24-second-opinion-fixes/18-it-g02.md
+        stage: 1
+        depends_on: []
+      S24-T19:
+        file: tasks/sprint-24-second-opinion-fixes/19-it-g03.md
+        stage: 1
+        depends_on: []
+      S24-T20:
+        file: tasks/sprint-24-second-opinion-fixes/20-it-story.md
+        stage: 1
+        depends_on: []
+      S24-T21:
+        file: tasks/sprint-24-second-opinion-fixes/21-jp-b01.md
+        stage: 1
+        depends_on: []
+      S24-T22:
+        file: tasks/sprint-24-second-opinion-fixes/22-jp-b02.md
+        stage: 1
+        depends_on: []
+      S24-T23:
+        file: tasks/sprint-24-second-opinion-fixes/23-jp-b03.md
+        stage: 1
+        depends_on: []
+      S24-T24:
+        file: tasks/sprint-24-second-opinion-fixes/24-jp-b04.md
+        stage: 1
+        depends_on: []
+      S24-T25:
+        file: tasks/sprint-24-second-opinion-fixes/25-jp-b05.md
+        stage: 1
+        depends_on: []
+      S24-T26:
+        file: tasks/sprint-24-second-opinion-fixes/26-jp-b06.md
+        stage: 1
+        depends_on: []
+      S24-T27:
+        file: tasks/sprint-24-second-opinion-fixes/27-jp-g01.md
+        stage: 1
+        depends_on: []
+      S24-T28:
+        file: tasks/sprint-24-second-opinion-fixes/28-jp-g02.md
+        stage: 1
+        depends_on: []
+      S24-T29:
+        file: tasks/sprint-24-second-opinion-fixes/29-jp-story.md
+        stage: 1
+        depends_on: []

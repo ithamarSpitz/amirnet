@@ -44,7 +44,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the missing words: Last week a new map ___ (place) inside the old journal, and it is still there today.",
+      "prompt": "Type the missing words, using the verb be and the word in brackets: Last week a new map ___ (place) inside the old journal, and it is still there today.",
       "acceptedAnswers": [
         "was placed"
       ]
@@ -87,7 +87,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the missing words: The quay is always bright at night, because every evening the lamps along it ___ (light).",
+      "prompt": "Type the missing words, using the verb be and the word in brackets: The quay is always bright at night, because every evening the lamps along it ___ (light).",
       "acceptedAnswers": [
         "are lit",
         "are lighted",
@@ -225,7 +225,9 @@
       "prompt": "Type the missing words: The museum is free at the moment, so right now visitors ___ (have) to pay at the gate.",
       "acceptedAnswers": [
         "do not have",
-        "don't have"
+        "don't have",
+        "haven't got",
+        "have not got"
       ]
     },
     {
@@ -244,7 +246,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the missing words, using the word in brackets: Children ___ (must) go near the edge of the quay. It is forbidden, because it is very dangerous.",
+      "prompt": "Type the missing words, using the word in brackets: Children ___ (must + not) go near the edge of the quay. It is forbidden, because it is very dangerous.",
       "acceptedAnswers": [
         "must not",
         "mustn't"
@@ -343,12 +345,12 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "One part of this sentence is wrong. Which part? Last year Tom can swim across the harbour, but now the water is too cold.",
+      "prompt": "One part of this sentence is wrong. Which part? Last year Tom can swim across the harbour, and he won the race.",
       "options": [
         "Last year",
         "can swim",
         "across the harbour",
-        "too cold"
+        "he won the race"
       ],
       "correctIndex": 1,
       "evidence": null
@@ -499,7 +501,7 @@
         "must",
         "may",
         "can't",
-        "mustn't"
+        "could"
       ],
       "correctIndex": 2,
       "evidence": null
@@ -521,7 +523,7 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "One part of this sentence is wrong. Which part? The old clerk looks tired, so he must have work all night.",
+      "prompt": "One part of this sentence is wrong. Which part? The old clerk looks tired, so he must have work hard all night.",
       "options": [
         "The old clerk",
         "looks tired",
@@ -552,7 +554,7 @@
       "options": [
         "She has lived here for years, so she can't know the old town well.",
         "She has lived here for years, so she must know the old town well.",
-        "She has lived here for years, so she mustn't know the old town well.",
+        "She has lived here for years, so she must to know the old town well.",
         "She has lived here for years, so she must knows the old town well."
       ],
       "correctIndex": 1,
@@ -560,6 +562,14 @@
     }
   ],
   "excluded_by_review": [
+    {
+      "id": "en-g02-modals-obligation-6",
+      "finding": "sweep-claude-2026-12-25-en-g02-en-g02-modals-obligation-6: The Hebrew feedback for options 1, 3 and 4 says to change \"can\" to \"could\". That is misleading here, because the sentence describes one successful achievement (he won the race), so \"was able to\" is the right form and \"could\" is not."
+    },
+    {
+      "id": "en-g02-modals-possibility-4",
+      "finding": "sweep-claude-2026-12-25-en-g02-en-g02-modals-possibility-4: The Hebrew feedback for \"mustn't\" says it can express a certain negative deduction. That is wrong English, and it contradicts the unit's own rule, which says to use \"can't\" for that."
+    },
     {"id": "en-g02-modals-obligation-7", "finding": "sweep-claude-2026-12-22-en-g02-en-g02-modals-obligation-7: The Hebrew feedback for the correct option says \"you don't use can for the future\" ([Hebrew word]-can). That is misleading, because can does express future possibility or arrangement (\"Next week the ferry can carry cars again\" is fine English)."}
   ]
 }

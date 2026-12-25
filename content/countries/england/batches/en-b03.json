@@ -361,7 +361,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word: The taxi driver carried our bags, so we gave him a small extra payment for his service, a ___ of two pounds.",
+      "prompt": "Type the 3-letter word that starts with t: The taxi driver carried our bags, so we gave him a small extra payment for his service, a ___ of two pounds.",
       "acceptedAnswers": [
         "tip"
       ]
@@ -439,7 +439,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word that starts with t: My uncle gave me one useful ___, a small piece of practical advice, for travelling by train: buy your ticket early.",
+      "prompt": "Type the 3-letter word that starts with t: My uncle gave me one useful ___, a small piece of practical advice, for travelling by train: buy your ticket early.",
       "acceptedAnswers": [
         "tip"
       ]
@@ -491,7 +491,7 @@
       "prompt": "What was the student's tip about?",
       "options": [
         "How to get a library card",
-        "Which train goes to the town",
+        "Which café near the library is cheapest",
         "Which book to borrow first",
         "Where and when to look at old maps"
       ],
@@ -517,7 +517,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word: The railcard gives young travellers a ___ of a third on every ticket, so they pay less than the usual price.",
+      "prompt": "Type the 8-letter word that starts with d: The railcard gives young travellers a ___ of a third on every ticket, so they pay less than the usual price.",
       "acceptedAnswers": [
         "discount"
       ]
@@ -543,7 +543,7 @@
       "options": [
         "You pay less than the usual price.",
         "You pay more than the usual price.",
-        "You pay before you enter the shop.",
+        "You can pay only with cash.",
         "You receive the goods later."
       ],
       "correctIndex": 0,
@@ -595,7 +595,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word that starts with pe: We climbed all day and reached the highest ___ of the mountain before noon.",
+      "prompt": "Type the word that starts with pe: We climbed for hours and reached the highest ___ of the mountain just before noon.",
       "acceptedAnswers": [
         "peak"
       ]
@@ -673,7 +673,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the 8-letter word that starts with ch: The ___ of the committee asked everyone to be quiet and began the meeting.",
+      "prompt": "Type the 8-letter word that starts with ch: The ___ of the committee, a tall man called Mr Hill, asked everyone to be quiet and began the meeting.",
       "acceptedAnswers": [
         "chairman"
       ]
@@ -751,7 +751,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word that starts with pro: Only a small ___ of the villagers, about one in ten, owns a car.",
+      "prompt": "Type the word that starts with pro: Only a small ___ of the villagers, about one in ten, could afford a car.",
       "acceptedAnswers": [
         "proportion"
       ]
@@ -775,8 +775,8 @@
       "passage": null,
       "prompt": "A large ___ of the students at the university come from other countries.",
       "options": [
-        "direction",
-        "expression",
+        "amount",
+        "distance",
         "proportion",
         "collection"
       ],
@@ -829,9 +829,8 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word: We hear with our ___, and my left one hurt in the cold wind.",
+      "prompt": "Type the word that starts with e: We hear with our ___, and my left one hurt in the cold wind.",
       "acceptedAnswers": [
-        "ear",
         "ears"
       ]
     },
@@ -855,9 +854,9 @@
       "prompt": "The wind was so cold that Mira pulled her hat down to keep her ___ warm.",
       "options": [
         "ears",
-        "feet",
         "hands",
-        "knees"
+        "nose",
+        "neck"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -884,7 +883,7 @@
         "He was cold.",
         "The music was too loud for him.",
         "He wanted to sleep.",
-        "He did not like the band's clothes."
+        "He wanted to play with his friends."
       ],
       "correctIndex": 1,
       "evidence": {
@@ -986,7 +985,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word that starts with s: The wind was so loud that we had to ___, which means to speak very loudly, to hear each other.",
+      "prompt": "Type the 5-letter word that starts with s: The wind was so loud that we had to ___, which means to speak very loudly, to hear each other.",
       "acceptedAnswers": [
         "shout"
       ]
@@ -1039,7 +1038,7 @@
       "options": [
         "Very quietly, because he was tired",
         "Very loudly, so people could hear",
-        "In a whisper, to keep the price secret",
+        "In a whisper, because he was shy",
         "By singing a song"
       ],
       "correctIndex": 1,
@@ -1064,7 +1063,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word that starts with y: The hens walked out of the barn and across the muddy farm ___.",
+      "prompt": "Type the word that starts with y: The hens walked out of the barn and across the muddy ___ outside the farmhouse.",
       "acceptedAnswers": [
         "yard"
       ]
@@ -1086,7 +1085,7 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "During the break, the children played football outside in the school ___.",
+      "prompt": "During the break, the children played football in the school ___, behind the main building.",
       "options": [
         "classroom",
         "library",
@@ -1242,7 +1241,7 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "The number of visitors was two hundred last year. After the new bridge opened, it rose ___ to over two thousand.",
+      "prompt": "The number of visitors was two hundred last year. After the new bridge opened, the number ___ increased, to over two thousand.",
       "options": [
         "slightly",
         "hardly",
@@ -1298,7 +1297,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word: The village is built on a green ___ above the river; it is higher than the fields but lower than a mountain.",
+      "prompt": "Type the 4-letter word that starts with h: The village is built on a green ___ above the river; it is higher than the fields but lower than a mountain.",
       "acceptedAnswers": [
         "hill"
       ]
@@ -1352,7 +1351,7 @@
         "Because the bicycle was broken",
         "Because the road went steeply uphill",
         "Because the road was flooded",
-        "Because the cottage had no door"
+        "Because he wanted to meet someone at the gate"
       ],
       "correctIndex": 1,
       "evidence": {
@@ -1376,7 +1375,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word that starts with c: The storm caused ___ damage to the harbour, and repairs will cost a great deal.",
+      "prompt": "Type the word that starts with con: The storm caused ___ damage to the harbour, and repairs will cost a great deal.",
       "acceptedAnswers": [
         "considerable"
       ]
@@ -1456,8 +1455,7 @@
       "kind": "typed",
       "prompt": "Type the word that starts with ins: The ticket machine shows simple ___ on the screen that tell you what to do, step by step: first choose a station.",
       "acceptedAnswers": [
-        "instructions",
-        "instruction"
+        "instructions"
       ]
     },
     {
@@ -1477,12 +1475,12 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "The guide gave clear ___ for crossing the marsh: stay on the wooden path.",
+      "prompt": "The guide gave us ___ before we crossed the marsh: stay on the wooden path.",
       "options": [
         "instructions",
-        "invitations",
-        "descriptions",
-        "decisions"
+        "presents",
+        "excuses",
+        "tickets"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -1533,7 +1531,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word that starts with i: Mira's quick answers showed her high ___.",
+      "prompt": "Type the 12-letter word that starts with i: Mira's quick answers showed her high ___.",
       "acceptedAnswers": [
         "intelligence"
       ]
@@ -1659,8 +1657,8 @@
         "attribution": "AmirNet"
       },
       "kind": "choice",
-      "passage": "Mira wanted a quiet room with a view of the sea. The first hotel was noisy, and the second had no windows. The third was ideal: it was quiet, and its window looked straight out over the sea.",
-      "prompt": "What was good about the third hotel?",
+      "passage": "Mira wanted a quiet room with a view of the sea. The first room was noisy, and the second had no window. The third was ideal: it was quiet, and its window looked straight out over the sea.",
+      "prompt": "What was good about the third room?",
       "options": [
         "It was the cheapest.",
         "It was quiet and had a view of the sea.",
@@ -1670,7 +1668,7 @@
       "correctIndex": 1,
       "evidence": {
         "start": 0,
-        "end": 190
+        "end": 188
       }
     },
     {
@@ -1689,7 +1687,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word: Tonight a band will play traditional ___ music, old songs of the countryside.",
+      "prompt": "Type the 4-letter word that starts with f: Tonight a band will play traditional ___ music, old songs of the countryside.",
       "acceptedAnswers": [
         "folk"
       ]
@@ -1767,7 +1765,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word that starts with s: The sky is black, so it will ___ rain before we reach the coast.",
+      "prompt": "Type the 6-letter word that starts with s: The sky is black, so it will ___ rain before we reach the coast.",
       "acceptedAnswers": [
         "surely"
       ]
@@ -1789,7 +1787,7 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "Dark clouds are over the harbour. It will ___ rain soon.",
+      "prompt": "Dark clouds are over the harbour. It will ___ rain, so take an umbrella.",
       "options": [
         "surely",
         "hardly",
@@ -1845,7 +1843,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word that starts with g: A ___, whose job was to protect the castle, stood at the gate and checked everyone's tickets.",
+      "prompt": "Type the 5-letter word that starts with g: A ___, whose job was to protect the castle, stood at the gate and checked everyone's tickets.",
       "acceptedAnswers": [
         "guard"
       ]
@@ -1948,8 +1946,8 @@
       "prompt": "The old inn keeps a ___ to catch the mice in the kitchen.",
       "options": [
         "cat",
-        "horse",
-        "cow",
+        "rabbit",
+        "parrot",
         "duck"
       ],
       "correctIndex": 0,
@@ -2001,7 +1999,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word that starts with some: The room was ___ smaller than I expected, but still comfortable.",
+      "prompt": "Type the 8-letter word that starts with some: The room was ___ smaller than I expected, but still comfortable.",
       "acceptedAnswers": [
         "somewhat"
       ]
@@ -2127,12 +2125,12 @@
         "attribution": "AmirNet"
       },
       "kind": "choice",
-      "passage": "At the platform, Mira's cousin ran towards her with open arms. He kissed her on the cheek and picked up her suitcase. \"Welcome to Oxford,\" he said.",
+      "passage": "On the platform, Mira's cousin ran towards her with open arms. He kissed her on the cheek and picked up her suitcase. \"Welcome to Oxford,\" he said.",
       "prompt": "What did the cousin do when he reached Mira?",
       "options": [
         "He bought her a ticket.",
         "He kissed her cheek and took her suitcase.",
-        "He asked to see her passport.",
+        "He told her the train was late.",
         "He walked away without speaking."
       ],
       "correctIndex": 1,
@@ -2157,7 +2155,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word that starts with p: At the university, each student gave a short ___ about the history of the town, with pictures on a screen.",
+      "prompt": "Type the 12-letter word that starts with p: At the university, each student gave a short ___ about the history of the town, with pictures on a screen.",
       "acceptedAnswers": [
         "presentation"
       ]
@@ -2182,9 +2180,9 @@
       "prompt": "Tomorrow I have to give a ___ to the class, with slides about the harbour.",
       "options": [
         "reception",
-        "mixture",
+        "holiday",
         "presentation",
-        "direction"
+        "promise"
       ],
       "correctIndex": 2,
       "evidence": null
@@ -2449,6 +2447,10 @@
     }
   ],
   "excluded_by_review": [
+    {
+      "id": "en-b03-folk-adj-3",
+      "finding": "sweep-claude-2026-12-25-en-b03-en-b03-folk-adj-3: The passage is inconsistent: the pub is \"in the village\", but the song is one that \"every child in the town\" learns, and the Hebrew explanation repeats \"town\" ([Hebrew text])."
+    },
     {
       "id": "en-b03-proportion-n-1",
       "finding": "sweep-claude-2026-12-17-en-b03-en-b03-proportion-n-1: The verb doesn't agree with the plural noun: \"a small proportion of the villagers ... owns\" should be \"own\" (the batch itself uses \"come\" in proportion-n-2)."

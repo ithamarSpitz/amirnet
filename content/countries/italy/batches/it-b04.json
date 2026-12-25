@@ -349,7 +349,8 @@
       "kind": "typed",
       "prompt": "The library catalogue is ___, so Mira can read it on the internet. (adjective, starts with o: available through the internet)",
       "acceptedAnswers": [
-        "online"
+        "online",
+        "on-line"
       ]
     },
     {
@@ -373,7 +374,7 @@
       "options": [
         "She viewed its internet catalogue.",
         "She entered through a side door.",
-        "She asked the train driver for it.",
+        "She sent a letter to the archive's director.",
         "She waited inside until Monday."
       ],
       "correctIndex": 0,
@@ -398,7 +399,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Mira copied a short ___ from the journal into her notebook. (noun, starts with p: a small group of words)",
+      "prompt": "\"Once upon a time\" is not one word but a common ___ of four words. (noun, starts with p, six letters: a small group of words)",
       "acceptedAnswers": [
         "phrase"
       ]
@@ -420,7 +421,7 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "The waiter taught Mira a useful two-word ___ for thanking the cook.",
+      "prompt": "The waiter taught Mira a useful ___, \"Grazie mille\", for thanking the cook.",
       "options": [
         "phrase",
         "chapter",
@@ -542,7 +543,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Since the old journal was written, the region has stayed politically ___, with no sudden changes of government. (adjective, starts with s: firm and unlikely to change suddenly)",
+      "prompt": "Since the old journal was written, the region has stayed politically ___, with no sudden changes of government. (adjective, starts with s and ends in -ble: firm and unlikely to change suddenly)",
       "acceptedAnswers": [
         "stable"
       ]
@@ -638,7 +639,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Mira made a ___ to write in the journal every evening. (noun, starts with r: a firm decision to do something)",
+      "prompt": "Mira made a ___ to write in the journal every evening. (noun, starts with r and ends in -ion: a firm decision to do something)",
       "acceptedAnswers": [
         "resolution"
       ]
@@ -689,7 +690,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The workers use hand signals to ___ when the station is noisy. (verb, starts with c: exchange or convey information)",
+      "prompt": "The workers use hand signals to ___ when the station is noisy. (verb, starts with c and ends in -ate: exchange or convey information)",
       "acceptedAnswers": [
         "communicate"
       ]
@@ -716,7 +717,7 @@
         "communicate",
         "compete",
         "argue",
-        "celebrate"
+        "bargain"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -759,12 +760,12 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "After a crate fell on his foot, the market worker went to a clinic with a painful ___ in his foot.",
+      "prompt": "After a crate fell on his foot, the market worker went to a clinic with a serious ___ to his foot.",
       "options": [
         "injury",
-        "fever",
-        "cough",
-        "allergy"
+        "illness",
+        "habit",
+        "warning"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -833,7 +834,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The library's new ___ has forty exhibits, each an old map in its own glass case, and it will run for six weeks. (noun, starts with e and ends in -ion: a public show of objects for visitors)",
+      "prompt": "The library's new ___ has forty exhibits, each an old map in its own glass case, and it will run for six weeks. (noun, starts with exh and ends in -ion: a public show of objects for visitors)",
       "acceptedAnswers": [
         "exhibition"
       ]
@@ -980,7 +981,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The lightning created an ___ need to leave the open field. (adjective, starts with i: requiring action at once)",
+      "prompt": "The lightning created an ___ need to leave the open field. (adjective, starts with i and ends in -ate: requiring action at once)",
       "acceptedAnswers": [
         "immediate"
       ]
@@ -1002,12 +1003,12 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "Which response to the approaching storm is immediate?",
+      "prompt": "A storm is almost overhead at the lake. Which response is immediate?",
       "options": [
         "Leaving the lake at once",
-        "Discussing it the following week",
-        "Waiting until next summer",
-        "Planning to check tomorrow evening"
+        "Discussing it at a meeting next week",
+        "Returning to look at the shore tomorrow evening",
+        "Moving the boats next month"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -1105,7 +1106,7 @@
       "options": [
         "The years when she was a child",
         "Her first week as a bookseller",
-        "The trip she will take next year",
+        "The trip she took last year",
         "Her years after retirement"
       ],
       "correctIndex": 0,
@@ -1153,7 +1154,7 @@
       "options": [
         "It was an incomplete early version.",
         "It was the librarian's final version.",
-        "It was a map drawn by the farmer.",
+        "It was a printed book from the library.",
         "It was a letter already sent abroad."
       ],
       "correctIndex": 0,
@@ -1200,7 +1201,7 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "The rain made the market steps smooth, so Mira held the rail so she would not ___ and fall.",
+      "prompt": "The rain made the market steps slippery, and Mira held the rail so that she would not ___ and fall.",
       "options": [
         "slip",
         "hurry",
@@ -1226,7 +1227,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The librarian will ___ Mira to the map room so she does not go alone. (verb, starts with a: go somewhere with someone)",
+      "prompt": "The librarian will ___ Mira to the map room so she does not go alone. (verb, starts with acc: go somewhere with someone)",
       "acceptedAnswers": [
         "accompany"
       ]
@@ -1274,7 +1275,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "A local ___ who serves on the council opened the new market hall. (noun, starts with p: a person active in government)",
+      "prompt": "A local ___ who serves on the council opened the new market hall. (noun, starts with p and ends in -ian: a person active in government)",
       "acceptedAnswers": [
         "politician"
       ]
@@ -1322,7 +1323,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Red-faced and shouting, the farmer was ___ at the boys who had broken his young trees. (adjective, starts with a: filled with rage)",
+      "prompt": "Red-faced and shouting, the farmer was ___ at the boys who had broken his young trees. (adjective, starts with a, five letters: filled with rage)",
       "acceptedAnswers": [
         "angry"
       ]
@@ -1396,7 +1397,7 @@
       "options": [
         "knock",
         "push",
-        "paint",
+        "write",
         "lean"
       ],
       "correctIndex": 0,
@@ -1418,7 +1419,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The seller gave Mira one tomato ___ to plant at home. (noun, starts with s: the small part of a plant from which a new plant grows)",
+      "prompt": "The seller gave Mira one tomato ___ to plant at home. (noun, starts with s and ends in d: the small part of a plant from which a new plant grows)",
       "acceptedAnswers": [
         "seed"
       ]
@@ -1443,9 +1444,9 @@
       "prompt": "Why did the gardener save the seed?",
       "options": [
         "To grow another tomato plant",
-        "To repair a broken market stall",
+        "To sell it at the market that afternoon",
         "To flavour the olive oil immediately",
-        "To mark a route on the old map"
+        "To eat it in a salad that evening"
       ],
       "correctIndex": 0,
       "evidence": {
