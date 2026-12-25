@@ -254,7 +254,7 @@
       "batchIds": [
         "en-b03"
       ],
-      "passage": "The university town lay in a quiet valley below a green hill. At the library gate, an old guard gave me clear instruction: silence was the ideal, and even a whisper might disturb the readers. I walked past a sleeping cat in the yard and climbed the stairs. The chairman of the reading society was waiting with a presentation of rare maps. His intelligence was obvious, and his voice was constant and calm. By evening the mist made the towers disappear, and I surely felt that I had found the right place for study.",
+      "passage": "The university town lay in a quiet valley below a green hill. At the library gate, an old guard gave me a clear instruction: silence was the ideal, and even a whisper might disturb the readers. I walked past a sleeping cat in the yard and climbed the stairs. The chairman of the reading society was waiting with a presentation of rare maps. His intelligence was obvious, and his voice was calm and steady, his attention constant. By evening the mist made the towers disappear, and I felt that surely I had found the right place for study.",
       "stations": [
         {
           "id": "en-c2-s1",
@@ -407,7 +407,7 @@
         "en-b04",
         "en-b05"
       ],
-      "passage": "A canal led me out of town, and a narrow boat carried each passenger slowly past fields and locks. The boatman was helpful and made a joke about the weather, though the sky stayed grey. At the coast I reached a small fishing village. Gulls would frequently circle above the harbour, and a woman set a plate of hot bread on my table. I had no complaint. The neighborhood was poor, yet the people showed faith in their work and made a strong impression on me. When the tide turned, I did not rush, but wrote until dark.",
+      "passage": "A canal led me out of town, and a narrow boat carried each passenger slowly past fields and locks. The boatman was helpful and made a joke about the weather under the grey sky. At the coast I reached a small fishing village. Gulls would frequently circle above the harbour, and a woman set a plate of hot bread on my table. I had no complaint. The neighborhood was poor, yet the people showed faith in their work and made a strong impression on me. When the tide turned, I did not rush, but wrote until dark.",
       "stations": [
         {
           "id": "en-c3-s1",
@@ -647,7 +647,7 @@
       "batchIds": [
         "en-b06"
       ],
-      "passage": "In the city museum, a long gallery told the colonial story of the port. Glass cases held maps, coins, and letters, and a guide gave an explicit account of how trade made the city rich. I noticed a similarity between two old portraits: the faces were nearly identical, though a century apart. A curator showed me a classification of objects by age and origin, and a paper by a student whose thesis traced one pathway of goods across the sea. I copied the notes carefully, for they were the best summary of the whole journey.",
+      "passage": "In the city museum, a long gallery told the colonial story of the port. Glass cases held maps, coins, and letters, and a guide gave an explicit account of how trade made the city rich. I noticed a similarity between two old portraits: the faces were nearly identical, though a century apart. A curator showed me a classification of objects by age and origin, and a paper by a student whose thesis traced one pathway that goods took across the sea. I copied his paper carefully, for it was the best summary of the whole journey.",
       "stations": [
         {
           "id": "en-c4-s1",
