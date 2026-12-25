@@ -46,9 +46,7 @@
       "kind": "typed",
       "prompt": "___ the tea was cold, the old clerk drank it. (starts with a)",
       "acceptedAnswers": [
-        "although",
-        "even though",
-        "though"
+        "although"
       ]
     },
     {
@@ -69,8 +67,7 @@
       "kind": "typed",
       "prompt": "The children played on the beach ___ the cold wind. (starts with d)",
       "acceptedAnswers": [
-        "despite",
-        "in spite of"
+        "despite"
       ]
     },
     {
@@ -89,7 +86,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The train was slow. ___, we arrived before dark. (starts with h)",
+      "prompt": "The train was slow. ___, we arrived before dark. (starts with h, one word)",
       "acceptedAnswers": [
         "however"
       ]
@@ -242,10 +239,9 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The market closed early ___ the heavy rain. (starts with b)",
+      "prompt": "The market closed early ___ the heavy rain. (starts with b, two words)",
       "acceptedAnswers": [
-        "because of",
-        "due to"
+        "because of"
       ]
     },
     {
@@ -264,7 +260,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The road was flooded. ___, the train was late. (starts with a)",
+      "prompt": "Heavy rain flooded the track. ___, the train was late. (starts with a, 9 letters in all)",
       "acceptedAnswers": [
         "as a result"
       ]
@@ -396,7 +392,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The inn was cheap. ___, the beds were clean. (starts with m)",
+      "prompt": "The inn was cheap. ___, the beds were clean. (starts with m, 8 letters)",
       "acceptedAnswers": [
         "moreover"
       ]
@@ -417,10 +413,9 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "First, I bought a ticket. ___ I found a seat by the window. Finally, I opened my journal. (starts with t)",
+      "prompt": "First, I bought a ticket. ___ I found a seat by the window. Finally, I opened my journal. (starts with t, 4 letters)",
       "acceptedAnswers": [
-        "then",
-        "after that"
+        "then"
       ]
     },
     {
@@ -439,7 +434,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "First I washed, then I ate, and ___ I packed my bag. (starts with f)",
+      "prompt": "First I washed, then I ate, and ___ I packed my bag. (starts with f, 7 letters)",
       "acceptedAnswers": [
         "finally"
       ]

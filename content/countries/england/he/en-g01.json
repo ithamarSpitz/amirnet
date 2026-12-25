@@ -3,11 +3,11 @@
   "rules": {
     "en-g01-contrast": {
       "title": "ניגוד: although, despite ו-however",
-      "body": "although, even though ו-though באים לפני משפט שלם (נושא ופועל). despite ו-in spite of באים לפני שם עצם או פועל עם ing. however עומד בין שני משפטים, ואחריו בא פסיק. טעות נפוצה: לכתוב despite it was raining, או לחבר although ו-but באותו משפט."
+      "body": "although, even though ו-though באים לפני משפט שלם (נושא ופועל). despite ו-in spite of באים לפני שם עצם או פועל עם ing. however מחבר בין שני משפטים: בדרך כלל הוא פותח את המשפט השני ואחריו בא פסיק, ולפעמים הוא עומד באמצע המשפט בין פסיקים. although ו-though יכולים לבוא גם לפני צורה מקוצרת בלי פועל, כמו although tired. טעות נפוצה: לכתוב despite it was raining, או לחבר although ו-but באותו משפט."
     },
     "en-g01-cause-result": {
       "title": "סיבה ותוצאה: because, because of ו-so",
-      "body": "אחרי because בא משפט שלם, ואחרי because of או due to בא שם עצם. כדי להראות תוצאה משתמשים ב-so באמצע משפט, וב-therefore או as a result בין שני משפטים. טעות נפוצה: לחבר שני משפטים שלמים בפסיק בלבד; לפני therefore צריך נקודה או נקודה-פסיק (;)."
+      "body": "אחרי because בא משפט שלם, ואחרי because of או due to בא שם עצם. כדי להראות תוצאה משתמשים ב-so באמצע משפט, וב-therefore או as a result בין שני משפטים או באמצע משפט, כמו We therefore stayed home. טעות נפוצה: לחבר שני משפטים שלמים בפסיק בלבד; כשבאים בין שני משפטים שלמים, לפני therefore או as a result צריך נקודה או נקודה-פסיק (;)."
     },
     "en-g01-addition-sequence": {
       "title": "תוספת וסדר: moreover, first, then ו-finally",
@@ -30,7 +30,7 @@
     "en-g01-contrast-6": [
       "נכון: in spite of בא לפני שם עצם או ing, ופה בא אחריו משפט שלם. צריך although.",
       "the clerk הוא נושא המשפט והוא תקין; הטעות היא במילת הקישור שלפניו.",
-      "was kind הוא הפועל של המשפט והוא תקין; הבעיה היא במילה שפותחת אותו.",
+      "was kind הוא נשוא המשפט (הפועל was והתואר kind שמשלים אותו) והוא תקין; הבעיה היא במילה שפותחת אותו.",
       "refused הוא פועל תקין בזמן עבר; הוא לא קשור לטעות בניגוד."
     ],
     "en-g01-contrast-7": [
@@ -52,7 +52,7 @@
       "however מראה ניגוד, ופה צריך סיבה."
     ],
     "en-g01-cause-result-6": [
-      "טעות: שני משפטים שלמים מחוברים רק בפסיק (comma splice). צריך נקודה לפני as a result.",
+      "טעות: שני משפטים שלמים מחוברים רק בפסיק (comma splice). צריך נקודה (או נקודה-פסיק) לפני as a result.",
       "נכון: נקודה בין שני המשפטים, ואחרי as a result בא פסיק.",
       "טעות: שני משפטים שלמים מחוברים רק בפסיק, ואין נקודה או מילת חיבור כמו and.",
       "טעות: גם כאן שני משפטים שלמים מחוברים רק בפסיק, ובנוסף in addition לא מראה תוצאה."
