@@ -274,7 +274,7 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "Which part of this sentence is in the wrong place? \"The young traveller opened slowly the old journal.\"",
+      "prompt": "Which word or phrase should move to the end of this sentence to make it correct? \"The young traveller opened slowly the old journal.\"",
       "options": [
         "The young traveller",
         "opened",
