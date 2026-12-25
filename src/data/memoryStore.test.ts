@@ -490,3 +490,66 @@ describe("spelling errors", () => {
     expect(plan!.tasks.map((x) => x.kind)).toEqual(["grammar_lesson", "grammar_check"]);
   });
 });
+
+describe("fix reports", () => {
+  const png = () => new Blob([new Uint8Array([1, 2, 3])], { type: "image/png" });
+
+  it("runs the chat flow: order, images, unread, approval", async () => {
+    const { store, set } = setup();
+    expect(await store.fixUnreadCount()).toBe(0);
+    set("2027-01-10T10:00:00Z");
+    const id = await store.submitFixReport({ kind: "bug", body: "x".repeat(100), screenshot: png() });
+    set("2027-01-10T10:01:00Z");
+    await store.addFixComment(id, "c1");
+    await store.addFixComment(id, "", png());
+    set("2027-01-10T10:02:00Z");
+    await store.teamPostFixMessage({ reportId: id, kind: "reply", body: "why", newStatus: "explained" });
+    expect(await store.fixUnreadCount()).toBe(1);
+    expect((await store.listFixReports())[0]).toMatchObject({ status: "explained", unread: true });
+    expect((await store.listFixReports())[0]!.preview).toHaveLength(80);
+    set("2027-01-10T10:03:00Z");
+    await store.markFixSeen(id);
+    expect(await store.fixUnreadCount()).toBe(0);
+    set("2027-01-10T10:04:00Z");
+    await store.teamPostFixMessage({
+      reportId: id,
+      kind: "proposal",
+      body: "mock",
+      image: png(),
+      newStatus: "proposed",
+    });
+    await store.addFixComment(id, "c2");
+    expect(await store.fixUnreadCount()).toBe(1);
+    const thread = await store.getFixThread(id);
+    expect(thread.report.status).toBe("proposed");
+    expect(thread.messages.map((m) => m.body)).toEqual(["c1", "", "why", "mock", "c2"]);
+    expect(thread.messages.map((m) => m.imagePath !== null)).toEqual([false, true, false, true, false]);
+    expect(await store.fixImageUrl(thread.messages[3]!.imagePath!)).toMatch(/^(blob:|data:image\/png)/);
+    await store.approveFixProposal(id);
+    const after = await store.getFixThread(id);
+    expect(after.report.status).toBe("approved");
+    expect(after.messages.at(-1)).toMatchObject({ author: "learner", kind: "approval" });
+    expect(await code(store.approveFixProposal(id))).toBe("not_proposed");
+  });
+
+  it("a comment never changes the status; lists newest first; validates", async () => {
+    const { store, set } = setup();
+    const a = await store.submitFixReport({ kind: "bug", body: "a" });
+    set("2027-01-10T11:00:00Z");
+    const b = await store.submitFixReport({ kind: "suggestion", body: "b" });
+    expect((await store.listFixReports()).map((r) => r.id)).toEqual([b, a]);
+    await store.teamPostFixMessage({ reportId: a, kind: "proposal", body: "m", newStatus: "proposed" });
+    await store.addFixComment(a, "looks odd");
+    expect((await store.getFixThread(a)).report.status).toBe("proposed");
+    await store.teamPostFixMessage({ reportId: a, kind: "reply", body: "keep", newStatus: null });
+    expect((await store.getFixThread(a)).report.status).toBe("proposed");
+    expect(await code(store.submitFixReport({ kind: "bug", body: "  " }))).toBe("invalid_input");
+    expect(await code(store.submitFixReport({ kind: "bug", body: "x".repeat(4001) }))).toBe("invalid_input");
+    expect(await code(store.addFixComment(a, ""))).toBe("invalid_input");
+    expect(
+      await code(store.addFixComment(a, "x", new Blob(["x"], { type: "text/plain" }))),
+    ).toBe("invalid_input");
+    expect(await code(store.getFixThread(OP1))).toBe("not_found");
+    expect(await code(store.approveFixProposal(b))).toBe("not_proposed");
+  });
+});

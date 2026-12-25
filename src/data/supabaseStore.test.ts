@@ -402,3 +402,112 @@ describe("spelling errors", () => {
     ).rejects.toBeInstanceOf(StoreError);
   });
 });
+
+describe("fix reports", () => {
+  const png = new Blob([new Uint8Array([1])], { type: "image/png" });
+
+  function withStorage(base: DbClient) {
+    const uploads: { bucket: string; path: string; type?: string }[] = [];
+    const client: DbClient = {
+      ...base,
+      auth: { getSession: () => Promise.resolve({ data: { session: { user: { id: "u1" } } }, error: null }) },
+      storage: {
+        from: (bucket) => ({
+          upload: (path, _file, o) => {
+            uploads.push({ bucket, path, type: o?.contentType });
+            return Promise.resolve({ data: {}, error: null });
+          },
+          createSignedUrl: (path, secs) =>
+            Promise.resolve({ data: { signedUrl: `https://x/${path}?t=${secs}` }, error: null }),
+        }),
+      },
+    };
+    return { client, uploads };
+  }
+
+  it("submitFixReport uploads first, then calls the function with the path", async () => {
+    const f = fake({ data: "r1" });
+    const { client, uploads } = withStorage(f.client);
+    expect(await createSupabaseStore(client).submitFixReport({ kind: "bug", body: "b", screenshot: png })).toBe("r1");
+    expect(uploads).toHaveLength(1);
+    expect(uploads[0]!.bucket).toBe("fix-reports");
+    expect(uploads[0]!.path).toMatch(/^u1\/[0-9a-f-]{36}\/screenshot\.png$/);
+    expect(f.calls).toEqual([
+      {
+        kind: "rpc",
+        name: "submit_fix_report",
+        args: { p_kind: "bug", p_body: "b", p_screenshot_path: uploads[0]!.path },
+      },
+    ]);
+  });
+
+  it("addFixComment uploads under the report folder; plain comments upload nothing", async () => {
+    const f = fake({ data: "m1" });
+    const { client, uploads } = withStorage(f.client);
+    const s = createSupabaseStore(client);
+    await s.addFixComment("r1", "hi", png);
+    await s.addFixComment("r1", "text only");
+    expect(uploads).toHaveLength(1);
+    expect(uploads[0]!.path).toMatch(/^u1\/r1\/[0-9a-f-]{36}\.png$/);
+    expect(f.calls.map((c) => c.args)).toEqual([
+      { p_report_id: "r1", p_body: "hi", p_image_path: uploads[0]!.path },
+      { p_report_id: "r1", p_body: "text only", p_image_path: null },
+    ]);
+  });
+
+  it("rejects a wrong image type before uploading", async () => {
+    const { client, uploads } = withStorage(fake({}).client);
+    await expect(
+      createSupabaseStore(client).addFixComment("r1", "x", new Blob(["x"], { type: "image/gif" })),
+    ).rejects.toMatchObject({ code: "invalid_input" });
+    expect(uploads).toEqual([]);
+  });
+
+  it("approve, seen, unread count and signed url", async () => {
+    const f = fake({ data: 3 });
+    const { client } = withStorage(f.client);
+    const s = createSupabaseStore(client);
+    await s.approveFixProposal("r1");
+    await s.markFixSeen("r1");
+    expect(await s.fixUnreadCount()).toBe(3);
+    expect(await s.fixImageUrl("u1/r1/a.png")).toMatch(/^https:\/\/x\/u1\/r1\/a\.png/);
+    expect(f.calls.map((c) => c.name)).toEqual(["approve_fix_proposal", "mark_fix_seen", "fix_unread_count"]);
+  });
+
+  it("maps not_proposed", async () => {
+    const f = fake({ error: { message: "not_proposed", code: "P0001" } });
+    await expect(createSupabaseStore(f.client).approveFixProposal("r1")).rejects.toMatchObject({
+      code: "not_proposed",
+    });
+  });
+
+  it("maps rows to reports, newest first with unread, and threads oldest first", async () => {
+    const rows: Record<string, unknown[]> = {
+      fix_reports: [
+        { id: "r1", kind: "bug", body: "old one", status: "explained", screenshot_path: null,
+          created_at: "2026-12-20T10:00:00Z", updated_at: "2026-12-20T11:00:00Z", owner_seen_at: null },
+        { id: "r2", kind: "suggestion", body: "new one", status: "new", screenshot_path: "u1/x/s.png",
+          created_at: "2026-12-21T10:00:00Z", updated_at: "2026-12-21T10:00:00Z", owner_seen_at: "2026-12-21T12:00:00Z" },
+      ],
+      fix_messages: [
+        { id: "m2", seq: 2, report_id: "r1", author: "learner", kind: "comment", body: "c", image_path: null, created_at: "2026-12-20T12:00:00Z" },
+        { id: "m1", seq: 1, report_id: "r1", author: "team", kind: "reply", body: "t", image_path: "u1/r1/i.png", created_at: "2026-12-20T11:00:00Z" },
+        { id: "m3", seq: 3, report_id: "r2", author: "team", kind: "reply", body: "seen", image_path: null, created_at: "2026-12-21T11:00:00Z" },
+      ],
+    };
+    const client = {
+      rpc: () => Promise.resolve({ data: null, error: null }),
+      from: (t: string) => ({ select: () => Promise.resolve({ data: rows[t], error: null }) }),
+    } as DbClient;
+    const s = createSupabaseStore(client);
+    const list = await s.listFixReports();
+    expect(list.map((r) => [r.id, r.unread, r.preview])).toEqual([
+      ["r2", false, "new one"],
+      ["r1", true, "old one"],
+    ]);
+    const thread = await s.getFixThread("r1");
+    expect(thread.report).toMatchObject({ id: "r1", status: "explained", screenshotPath: null });
+    expect(thread.messages.map((m) => [m.id, m.imagePath])).toEqual([["m1", "u1/r1/i.png"], ["m2", null]]);
+    await expect(s.getFixThread("nope")).rejects.toMatchObject({ code: "not_found" });
+  });
+});
