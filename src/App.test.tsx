@@ -174,13 +174,14 @@ describe("App", () => {
   it("shows each screen by hash and links every route", async () => {
     render(<App />);
     await finishSetup();
-    expect(screen.getByRole("navigation", { name: t("app.nav") }).querySelectorAll("a")).toHaveLength(10);
+    expect(screen.getByRole("navigation", { name: t("app.nav") }).querySelectorAll("a")).toHaveLength(11);
     for (const [hash, key] of [
       ["#dictionary", "dictionary.title"],
       ["#notebook", "notebook.title"],
       ["#journal", "journal.title"],
       ["#diagnosis", "diagnosis.title"],
       ["#progress", "progress.title"],
+      ["#fixes", "fixes.title"],
     ] as const) {
       await setHash(hash);
       await waitFor(() => expect(screen.getAllByText(t(key)).length).toBeGreaterThan(0));

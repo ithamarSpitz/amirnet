@@ -2,12 +2,12 @@ import { useEffect, useState, type ReactNode } from "react";
 import { t } from "../i18n/index.ts";
 import { themeCountry, type ThemeCountry } from "./theme.ts";
 
-export type ShellItem = { name: string; key: string; href: string };
+export type ShellItem = { name: string; key: string; href: string; badge?: number };
 
 const GROUPS: { label: string; names: string[] }[] = [
   { label: "nav.section.daily", names: ["today", "journal"] },
   { label: "nav.section.learning", names: ["diagnosis", "writing"] },
-  { label: "nav.section.library", names: ["dictionary", "notebook", "settings"] },
+  { label: "nav.section.library", names: ["dictionary", "notebook", "fixes", "settings"] },
   { label: "nav.section.measure", names: ["progress", "simulation", "readiness"] },
 ];
 
@@ -24,6 +24,7 @@ const ICONS: Record<string, string> = {
   simulation: "⏱",
   readiness: "🎯",
   settings: "⚙",
+  fixes: "🛠",
   more: "⋯",
 };
 
@@ -116,6 +117,11 @@ export function Shell({
     >
       <i aria-hidden="true">{ICONS[item.name] ?? "•"}</i>
       <span>{t(item.key)}</span>
+      {item.badge !== undefined && item.badge > 0 && (
+        <b className="nav-badge" role="img" aria-label={`${t("fixes.badge")}: ${item.badge}`}>
+          {item.badge}
+        </b>
+      )}
     </a>
   );
 
@@ -201,6 +207,11 @@ export function Shell({
         >
           <i aria-hidden="true">{ICONS.more}</i>
           <span>{t("nav.more")}</span>
+          {rest.some((i) => (i.badge ?? 0) > 0) && (
+            <b className="nav-badge" role="img" aria-label={t("fixes.badge")}>
+              •
+            </b>
+          )}
         </button>
       </nav>
     </div>

@@ -7,6 +7,7 @@ export type Route =
   | { name: "dictionary"; query: string }
   | { name: "notebook" }
   | { name: "settings" }
+  | { name: "fixes" }
   | { name: "diagnosis" }
   | { name: "writing" }
   | { name: "play"; taskId: string }
@@ -30,6 +31,7 @@ function parse(hash: string): Route {
     case "progress":
     case "notebook":
     case "settings":
+    case "fixes":
     case "diagnosis":
     case "writing":
     case "simulation":

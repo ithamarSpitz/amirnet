@@ -36,6 +36,7 @@ import { SignUp } from "./screens/SignUp.tsx";
 import { Today, contentItemKinds, contentLemmas, contentSenses, contentShows } from "./screens/Today.tsx";
 
 // Screens off the first path load on first use, each as its own chunk.
+const Fixes = lazyScreen(() => import("./screens/Fixes.tsx").then((m) => m.Fixes));
 const Dictionary = lazyScreen(() => import("./screens/Dictionary.tsx").then((m) => m.Dictionary));
 const DailyReport = lazyScreen(() => import("./screens/DailyReport.tsx").then((m) => m.DailyReport));
 const DayAssessment = lazyScreen(() => import("./screens/DayAssessment.tsx").then((m) => m.DayAssessment));
@@ -62,6 +63,7 @@ const NAV: { name: Exclude<Route["name"], "play" | "set" | "signup" | "assessmen
     { name: "journal", key: "nav.journal" },
     { name: "dictionary", key: "nav.dictionary" },
     { name: "notebook", key: "nav.notebook" },
+    { name: "fixes", key: "nav.fixes" },
     { name: "diagnosis", key: "nav.diagnosis" },
     { name: "writing", key: "nav.writing" },
     { name: "simulation", key: "nav.simulation" },
@@ -402,6 +404,25 @@ function SignedIn({
     };
   }, [store, attempt]);
 
+  // The fix-page badge: read on load, on route change, after a thread is opened, and at most
+  // once a minute while the app is open.
+  const [fixUnread, setFixUnread] = useState(0);
+  const refreshFixUnread = useCallback(() => {
+    store.fixUnreadCount().then(
+      (n) => {
+        if (mounted.current) setFixUnread(n);
+      },
+      () => {},
+    );
+  }, [store]);
+  useEffect(() => {
+    refreshFixUnread();
+  }, [refreshFixUnread, route.name]);
+  useEffect(() => {
+    const id = window.setInterval(refreshFixUnread, 60_000);
+    return () => window.clearInterval(id);
+  }, [refreshFixUnread]);
+
   const goToday = useCallback(() => {
     window.location.hash = "#today";
   }, []);
@@ -464,6 +485,9 @@ function SignedIn({
         body = (
           <Dictionary pack={pack} store={store} initialQuery={route.query} />
         );
+        break;
+      case "fixes":
+        body = <Fixes store={store} onChanged={refreshFixUnread} />;
         break;
       case "notebook":
         body = <Notebook pack={pack} store={store} />;
@@ -583,7 +607,7 @@ function SignedIn({
 
   return (
     <Shell
-      items={VISIBLE_NAV.map((n) => ({ name: n.name, key: n.key, href: navHash(n.name) }))}
+      items={VISIBLE_NAV.map((n) => ({ name: n.name, key: n.key, href: navHash(n.name), ...(n.name === "fixes" ? { badge: fixUnread } : {}) }))}
       current={NAV_FOR_ROUTE[route.name] ?? route.name}
       countryId={currentCountry}
       onSignOut={
