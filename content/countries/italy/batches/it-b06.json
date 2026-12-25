@@ -795,7 +795,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Press this button to ___ the station display. (verb, starts with \"a\": to make a device start working)",
+      "prompt": "Press this button to ___ the station display. (verb, eight letters, starts with \"a\": to make a device start working)",
       "acceptedAnswers": [
         "activate"
       ]
@@ -894,7 +894,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "She kept a list of new ___ from the university tour. (noun, starts with \"v\": the words a person knows or that belong to a subject)",
+      "prompt": "She kept a list of new ___ from the university tour. (noun, ten letters, starts with \"v\": the words a person knows or that belong to a subject)",
       "acceptedAnswers": [
         "vocabulary"
       ]
@@ -1038,7 +1038,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Clear labels ___ the use of the archive. (verb, starts with \"f\": to make a process easier)",
+      "prompt": "Clear labels will ___ the use of the archive. (verb, starts with \"f\": to make a process easier)",
       "acceptedAnswers": [
         "facilitate"
       ]
@@ -1089,7 +1089,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The clinic compared the ___ of fever in spring and summer. (noun, starts with \"i\": how often something happens in a group or place)",
+      "prompt": "The clinic recorded a higher ___ of fever in summer than in spring. (noun, starts with \"i\": how often something happens in a group or place)",
       "acceptedAnswers": [
         "incidence"
       ]
@@ -1110,7 +1110,7 @@
         "attribution": "AmirNet"
       },
       "kind": "choice",
-      "passage": "After the summer floods, the physician in the hill town kept a careful record. In June only two villagers had a fever, but by September there were thirty. She wrote that the incidence of fever had risen sharply.",
+      "passage": "After the summer floods, the physician in the hill town kept a careful record. In June she recorded only two new cases of fever, but in September she recorded thirty. She wrote that the incidence of fever had risen sharply.",
       "prompt": "What does “incidence” mean in the last sentence?",
       "options": [
         "the cause of an illness",
@@ -1121,7 +1121,7 @@
       "correctIndex": 1,
       "evidence": {
         "start": 79,
-        "end": 211
+        "end": 223
       }
     },
     {
@@ -1140,7 +1140,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The old chart showed the balloon's curved ___ across the lake. (noun, starts with \"t\": the path of something moving through the air)",
+      "prompt": "The old chart showed the balloon's curved ___ across the lake. (noun, ten letters, starts with \"t\": the path of something moving through the air)",
       "acceptedAnswers": [
         "trajectory"
       ]
@@ -1191,7 +1191,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "She wore gloves before opening the medieval ___. (noun, starts with \"m\": an old text written by hand)",
+      "prompt": "She put on gloves before opening the medieval ___. (noun, starts with \"m\": an old text written by hand)",
       "acceptedAnswers": [
         "manuscript"
       ]
@@ -1216,7 +1216,7 @@
       "prompt": "In the journal sentence “The librarian placed the fragile manuscript beneath a glass cover.”, what does “manuscript” mean?",
       "options": [
         "a text written by hand, not printed",
-        "a printed newspaper from the same year",
+        "a printed newspaper sold at the station",
         "a map drawn on a large sheet",
         "a catalogue of every book in the library"
       ],
@@ -1357,7 +1357,7 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "In the journal sentence “The surveyor checked the accuracy of the journal's distances.”, what does “accuracy” mean?",
+      "prompt": "In the journal sentence “The surveyor checked the accuracy of the distances in the journal.”, what does “accuracy” mean?",
       "options": [
         "how quickly something was measured",
         "how many times something was measured",
@@ -1383,7 +1383,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The raised doorway was an ___ to frequent flooding. (noun, starts with \"ada\": a change that makes something suit new conditions)",
+      "prompt": "The raised doorway was an ___ to frequent flooding. (noun, ten letters, starts with \"ada\": a change that makes something suit new conditions)",
       "acceptedAnswers": [
         "adaptation"
       ]
@@ -1434,7 +1434,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The storm did ___ damage to the library, so the books stayed dry. (adjective, starts with \"m\" and ends in \"-al\": very small in amount)",
+      "prompt": "The storm did ___ damage to the library, so the books stayed dry. (adjective, seven letters, starts with \"m\" and ends in \"-al\": very small in amount)",
       "acceptedAnswers": [
         "minimal"
       ]
@@ -1482,7 +1482,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "They made a ___ search of the archive, checking every shelf in order. (adjective, starts with \"s\": done in an organised, step-by-step way)",
+      "prompt": "They made a ___ search of the archive, checking every shelf in order. (adjective, ten letters, starts with \"sys\": done in an organised, step-by-step way)",
       "acceptedAnswers": [
         "systematic"
       ]
@@ -1753,7 +1753,7 @@
       "prompt": "What does “emergence” mean in the second sentence?",
       "options": [
         "the gradual disappearance of something",
-        "the sudden loud arrival of something",
+        "the slow growth of something over many years",
         "the long-expected return of something",
         "the first appearance of something"
       ],
@@ -1827,7 +1827,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The recipe allows the ___ of local herbs for imported ones. (noun, starts with \"s\": the act of using one thing in place of another)",
+      "prompt": "The recipe allows the ___ of local herbs for imported ones. (noun, starts with \"sub\": the act of using one thing in place of another)",
       "acceptedAnswers": [
         "substitution"
       ]
@@ -2076,7 +2076,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Visitors can ___ with local students during the library tour. (verb, starts with \"i\": to talk or work with others and affect each other)",
+      "prompt": "Visitors can ___ with local students during the library tour. (verb, eight letters, starts with \"i\": to talk or work with others and affect each other)",
       "acceptedAnswers": [
         "interact"
       ]
@@ -2175,7 +2175,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Olive farming remains ___ to the village economy. (adjective, starts with \"int\": necessary as a basic part of the whole)",
+      "prompt": "Olive farming remains ___ to the village economy. (adjective, starts with \"integ\": necessary as a basic part of the whole)",
       "acceptedAnswers": [
         "integral"
       ]
@@ -2223,7 +2223,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Travelling in the hills changed her ___ of what a quiet village could be. (noun, starts with \"conc\" and ends in \"-ion\": the idea or understanding someone has of something)",
+      "prompt": "Travelling in the hills changed her ___ of what a quiet village could be. (noun, ten letters, starts with \"conc\" and ends in \"-ion\": the idea or understanding someone has of something)",
       "acceptedAnswers": [
         "conception"
       ]
@@ -2271,7 +2271,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The historian explained how ___ shaped the mapmaker's labels. (noun, starts with \"i\": a system of political or social beliefs)",
+      "prompt": "The historian explained how this ___ shaped the mapmaker's labels. (noun, starts with \"i\": a system of political or social beliefs)",
       "acceptedAnswers": [
         "ideology"
       ]
@@ -2319,7 +2319,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The report gives a ___ comparison of olive harvests in kilograms. (adjective, starts with \"q\": based on numbers or amounts)",
+      "prompt": "The report gives a ___ comparison of olive harvests in kilograms. (adjective, twelve letters, starts with \"q\": based on numbers or amounts)",
       "acceptedAnswers": [
         "quantitative"
       ]
@@ -2393,8 +2393,8 @@
       "options": [
         "a sign that shows something is happening",
         "the cause that produces something",
-        "a tool used to repair something",
-        "a person who inspects something"
+        "a rule saying what must be done",
+        "a record of past events kept for later"
       ],
       "correctIndex": 0,
       "evidence": {
@@ -2517,7 +2517,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Choosing records without any rule would be an ___ method. (adjective, starts with \"a\": based on chance or whim rather than a clear reason)",
+      "prompt": "Choosing records without any rule would be an ___ method. (adjective, starts with \"arb\": based on chance or whim rather than a clear reason)",
       "acceptedAnswers": [
         "arbitrary"
       ]
