@@ -14,3 +14,7 @@ coverage/
 
 # Supabase CLI link artifacts
 /supabase/.temp/
+
+# Operator downloads of learner screenshots (may show learner data)
+fix-downloads/
+.env.operator
