@@ -369,8 +369,8 @@
         "attribution": "AmirNet"
       },
       "kind": "choice",
-      "passage": "The ferry reached the port in a cold wind. We had packed one dry shirt at the top of the bag. After the long crossing, we put it on before walking into the busy streets.",
-      "prompt": "Which piece of clothing had we packed at the top of the bag?",
+      "passage": "The ferry reached the port in a cold wind. I had packed one dry shirt at the top of my bag. It was light, with a collar and buttons down the front. After the long crossing, I put it on before walking into the busy streets.",
+      "prompt": "Which piece of clothing had the writer packed at the top of the bag?",
       "options": [
         "A light top with a collar and buttons",
         "A pair of long trousers",
@@ -380,7 +380,7 @@
       "correctIndex": 0,
       "evidence": {
         "start": 43,
-        "end": 93
+        "end": 147
       }
     },
     {
@@ -402,10 +402,10 @@
       "passage": null,
       "prompt": "The station guide wore a clean white ___ with a collar and buttons down the front.",
       "options": [
-        "glove",
+        "scarf",
         "shirt",
-        "sock",
-        "hat"
+        "belt",
+        "skirt"
       ],
       "correctIndex": 1,
       "evidence": null
@@ -428,8 +428,7 @@
       "kind": "typed",
       "prompt": "Every room in the inn closes at night, with one ___: the tea room. (noun, starts with e: a case that does not follow the general rule)",
       "acceptedAnswers": [
-        "exception",
-        "exceptions"
+        "exception"
       ]
     },
     {
@@ -479,11 +478,11 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "Most shops in the old town close at six, but the tea house is an ___ and stays open late.",
+      "prompt": "Most shops in the old town close at six, but the tea house is an ___ to this rule and stays open late.",
       "options": [
-        "accident",
+        "answer",
         "example",
-        "excursion",
+        "reason",
         "exception"
       ],
       "correctIndex": 3,
@@ -505,10 +504,9 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "A giant ___ runs the railway and the shops in the station. (noun, starts with c, eleven letters: a very large business organisation)",
+      "prompt": "The ___ runs the railway and the shops in the station. (noun, starts with c, eleven letters: a company or business organisation)",
       "acceptedAnswers": [
-        "corporation",
-        "corporations"
+        "corporation"
       ]
     },
     {
@@ -562,8 +560,8 @@
       "options": [
         "temple",
         "corporation",
-        "garden",
-        "valley"
+        "museum",
+        "school"
       ],
       "correctIndex": 1,
       "evidence": null
@@ -584,10 +582,9 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "A ___ of wood flew off the axe at the mountain hut. (noun, 4 letters, starts with c: a small piece broken off something hard)",
+      "prompt": "A ___ of wood flew off the log as the axe came down at the mountain hut. (noun, 4 letters, starts with c: a small piece broken off something hard)",
       "acceptedAnswers": [
-        "chip",
-        "chips"
+        "chip"
       ]
     },
     {
@@ -641,7 +638,7 @@
       "options": [
         "stripe",
         "handle",
-        "lid",
+        "ribbon",
         "chip"
       ],
       "correctIndex": 3,
@@ -685,7 +682,7 @@
         "attribution": "AmirNet"
       },
       "kind": "choice",
-      "passage": "Twelve runners climbed the steep path to the hot spring village. The first to arrive had mud on both knees. That winner took home a bag of rice, but the runner behind got only a warm towel.",
+      "passage": "Twelve runners climbed the steep path to the hot spring village. The first to arrive had mud on both knees. The winner took home a bag of rice, but the runner behind got only a warm towel.",
       "prompt": "Who took home the bag of rice?",
       "options": [
         "The runner who finished first",
@@ -696,7 +693,7 @@
       "correctIndex": 0,
       "evidence": {
         "start": 65,
-        "end": 189
+        "end": 188
       }
     },
     {
@@ -720,8 +717,8 @@
       "options": [
         "judge",
         "winner",
-        "cook",
-        "guide"
+        "organiser",
+        "host"
       ],
       "correctIndex": 1,
       "evidence": null
@@ -744,10 +741,7 @@
       "kind": "typed",
       "prompt": "On the mountain path we may ___ deer or even a monkey. (verb, starts with e: to meet by chance)",
       "acceptedAnswers": [
-        "encounter",
-        "encounters",
-        "encountered",
-        "encountering"
+        "encounter"
       ]
     },
     {
@@ -877,9 +871,9 @@
       "passage": null,
       "prompt": "The deer in the park had soft ___ fur, the colour of a chestnut.",
       "options": [
-        "green",
+        "grey",
         "brown",
-        "purple",
+        "black",
         "white"
       ],
       "correctIndex": 1,
@@ -903,10 +897,7 @@
       "kind": "typed",
       "prompt": "The air on the mountain was so cold that it hurt to ___. (verb, starts with b: to take air in and out of the lungs)",
       "acceptedAnswers": [
-        "breathe",
-        "breathes",
-        "breathed",
-        "breathing"
+        "breathe"
       ]
     },
     {
@@ -956,11 +947,11 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "The doctor asked the patient to ___ in deeply through the nose.",
+      "prompt": "The doctor asked the patient to ___ deeply and slowly while she listened to his chest.",
       "options": [
         "swallow",
-        "cough",
-        "whistle",
+        "whisper",
+        "sneeze",
         "breathe"
       ],
       "correctIndex": 3,
@@ -984,8 +975,7 @@
       "kind": "typed",
       "prompt": "The driver gave a weak ___ for the late bus. (noun, starts with e, six letters: a reason given to explain a mistake or delay)",
       "acceptedAnswers": [
-        "excuse",
-        "excuses"
+        "excuse"
       ]
     },
     {
@@ -1004,18 +994,18 @@
         "attribution": "AmirNet"
       },
       "kind": "choice",
-      "passage": "We missed the first bus to the village. The driver said the snow was too deep, but the station worker said that was only an excuse. In fact, the driver had simply wanted a longer breakfast.",
+      "passage": "We missed the first bus to the village. The driver said the snow was too deep, but the station worker said that was only an excuse. In fact, the driver had set off early without waiting for the passengers, so the bus was gone before we reached the stop.",
       "prompt": "What did the station worker think about the driver's reason?",
       "options": [
         "It was not the true reason",
         "It was a sensible warning",
         "It was a joke",
-        "It was written in the timetable"
+        "It was a reason the passengers had given"
       ],
       "correctIndex": 0,
       "evidence": {
         "start": 40,
-        "end": 189
+        "end": 253
       }
     },
     {
@@ -1037,10 +1027,10 @@
       "passage": null,
       "prompt": "The late guest said sorry and made a weak ___ for being late, blaming a missing umbrella.",
       "options": [
-        "reward",
+        "plan",
         "excuse",
-        "ticket",
-        "silence"
+        "promise",
+        "complaint"
       ],
       "correctIndex": 1,
       "evidence": null
@@ -1116,8 +1106,8 @@
       "prompt": "The gate was ___ open, so we could see only half of the courtyard.",
       "options": [
         "fully",
-        "widely",
-        "suddenly",
+        "completely",
+        "quickly",
         "partly"
       ],
       "correctIndex": 3,
@@ -1166,7 +1156,7 @@
         "Tennis",
         "Golf",
         "Football",
-        "Swimming"
+        "Basketball"
       ],
       "correctIndex": 0,
       "evidence": {
@@ -1238,8 +1228,8 @@
         "attribution": "AmirNet"
       },
       "kind": "choice",
-      "passage": "We left the busy port by a fast train. For an hour the windows showed urban streets, shops and offices. Then the buildings grew fewer, and green fields appeared.",
-      "prompt": "What did the windows show during the first hour?",
+      "passage": "We left the busy port on a fast train. For an hour, through the windows we saw urban streets, shops and offices. Then the buildings grew fewer, and green fields appeared.",
+      "prompt": "What did we see through the windows during the first hour?",
       "options": [
         "Fields and farms",
         "A wide empty beach",
@@ -1249,7 +1239,7 @@
       "correctIndex": 2,
       "evidence": {
         "start": 39,
-        "end": 103
+        "end": 112
       }
     },
     {
@@ -1295,12 +1285,9 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The two station names sound so alike that they ___ visitors. (verb, starts with c: to make people unable to tell things apart)",
+      "prompt": "The two station names sound so alike that they ___ visitors. (verb, starts with c, seven letters: to make people unable to tell things apart)",
       "acceptedAnswers": [
-        "confuse",
-        "confuses",
-        "confused",
-        "confusing"
+        "confuse"
       ]
     },
     {
@@ -1319,7 +1306,7 @@
         "attribution": "AmirNet"
       },
       "kind": "choice",
-      "passage": "Two stations in the old capital have almost the same name. The map shows them on opposite sides of the river. Because of this, many visitors confuse them and wait at the wrong platform.",
+      "passage": "Two stations in the old capital have almost the same name, and the map shows them on opposite sides of the river. Because the names are so alike, many visitors confuse them and wait at the wrong platform.",
       "prompt": "Why do some visitors wait at the wrong platform?",
       "options": [
         "They mix up the two station names",
@@ -1330,7 +1317,7 @@
       "correctIndex": 0,
       "evidence": {
         "start": 0,
-        "end": 185
+        "end": 204
       }
     },
     {
@@ -1355,7 +1342,7 @@
         "welcome",
         "confuse",
         "protect",
-        "carry"
+        "teach"
       ],
       "correctIndex": 1,
       "evidence": null
@@ -1428,7 +1415,7 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "We left the cold north and travelled to the ___ coast, where it is warmer.",
+      "prompt": "We left the cold north and travelled to the ___ coast, at the other end of the country, where the winters are mild and it never snows.",
       "options": [
         "northern",
         "snowy",
@@ -1511,7 +1498,7 @@
       "options": [
         "quality",
         "output",
-        "reputation",
+        "price",
         "noise"
       ],
       "correctIndex": 1,
@@ -1587,7 +1574,7 @@
       "passage": null,
       "prompt": "We were silent for a moment, amazed by the ___ of the snow on the temple roofs.",
       "options": [
-        "price",
+        "temperature",
         "noise",
         "smell",
         "beauty"
@@ -1611,7 +1598,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "A ___ stone gate stood at the entrance to the old castle. (adjective, starts with m: extremely large and heavy)",
+      "prompt": "A ___ stone gate stood at the entrance to the old castle. (adjective, starts with m and ends with e: extremely large and heavy)",
       "acceptedAnswers": [
         "massive"
       ]
@@ -1691,10 +1678,8 @@
       "kind": "typed",
       "prompt": "The inn will ___ a new heater before the snow comes. (verb, starts with i: to put equipment in place and make it ready to use)",
       "acceptedAnswers": [
-        "install",
-        "installs",
-        "installed",
-        "installing"
+        "instal",
+        "install"
       ]
     },
     {
@@ -1747,7 +1732,7 @@
       "prompt": "The new ticket machine was working by evening because the technician had come to ___ it.",
       "options": [
         "sell",
-        "rename",
+        "empty",
         "paint",
         "install"
       ],
@@ -1772,10 +1757,7 @@
       "kind": "typed",
       "prompt": "We used a pencil to ___ the cost of the train tickets. (verb, starts with c, nine letters: to work out an amount with arithmetic)",
       "acceptedAnswers": [
-        "calculate",
-        "calculates",
-        "calculated",
-        "calculating"
+        "calculate"
       ]
     },
     {
@@ -1800,7 +1782,7 @@
         "By multiplying the weight by the price per kilo",
         "By asking us to guess",
         "By looking at the size of the box",
-        "By reading it from the ferry timetable"
+        "By reading it from a newspaper"
       ],
       "correctIndex": 0,
       "evidence": {
@@ -1825,7 +1807,7 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "The guide used a small machine to ___ the total cost of the trip by adding all the tickets and meals.",
+      "prompt": "The guide used a small machine to ___ the total cost of the trip by adding up the prices of all the tickets and meals.",
       "options": [
         "translate",
         "calculate",
@@ -1853,8 +1835,7 @@
       "kind": "typed",
       "prompt": "A small grey ___ ran across the floor of the old wooden hut. (noun, starts with m: a very small furry animal with a long tail)",
       "acceptedAnswers": [
-        "mouse",
-        "mice"
+        "mouse"
       ]
     },
     {
@@ -1930,10 +1911,9 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "I moved the ___ across the pad and clicked on the train timetable on the screen. (noun, starts with m: a small device moved by hand to control a computer)",
+      "prompt": "I moved this ___ across the pad and clicked on the train timetable on the screen. (noun, starts with m: a small device moved by hand to control a computer)",
       "acceptedAnswers": [
-        "mouse",
-        "mice"
+        "mouse"
       ]
     },
     {
@@ -1958,7 +1938,7 @@
         "The device that moves it was broken",
         "The screen was switched off",
         "The timetable page was missing",
-        "The desk was too far away"
+        "The keyboard was missing"
       ],
       "correctIndex": 0,
       "evidence": {
@@ -2113,7 +2093,7 @@
       "options": [
         "The higher floor",
         "The lower floor",
-        "The roof",
+        "The entrance hall",
         "The garden level"
       ],
       "correctIndex": 0,
@@ -2139,7 +2119,7 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "We left our bags on the ___ shelf because the lower ones were wet from the snow.",
+      "prompt": "We left our bags on the ___ shelf, because the shelves below it were wet from the snow.",
       "options": [
         "lower",
         "upper",
@@ -2178,7 +2158,7 @@
           "senseId": "exception-n"
         },
         {
-          "english": "a very large business organisation",
+          "english": "a company or business organisation",
           "senseId": "corporation-n"
         },
         {
@@ -2359,7 +2339,7 @@
       "kind": "match",
       "pairs": [
         {
-          "english": "a small hand device that controls a computer pointer",
+          "english": "a small device moved by hand to control a pointer on a computer screen",
           "senseId": "mouse-n-2"
         },
         {
