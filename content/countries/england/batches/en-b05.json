@@ -387,10 +387,9 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "She put a warm pie on a ___ and carried it to the window table. (noun, starts with p: a flat dish for food)",
+      "prompt": "She put a warm pie on a ___ and carried it to the window table. (5-letter noun, starts with p: a flat dish for food)",
       "acceptedAnswers": [
-        "plate",
-        "plates"
+        "plate"
       ]
     },
     {
@@ -410,12 +409,12 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "The waiter put a warm ___ of fish and chips in front of me.",
+      "prompt": "At each place setting, the waiter served fish and chips on the standard flat dish used for a main course: a dinner ___.",
       "options": [
         "plate",
-        "cup",
-        "jug",
-        "bottle"
+        "saucer",
+        "bowl",
+        "basket"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -436,12 +435,9 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The city plans to ___ smoking in all its parks, so nobody will be allowed to smoke there. (verb, starts with b: make illegal by an official rule)",
+      "prompt": "The city plans to ___ smoking in all its parks, so nobody will be allowed to smoke there. (3-letter verb, starts with b and ends with n: make illegal by an official rule)",
       "acceptedAnswers": [
-        "ban",
-        "bans",
-        "banned",
-        "banning"
+        "ban"
       ]
     },
     {
@@ -490,13 +486,9 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Thieves came at night to ___ money from the ticket office. (verb, starts with s: take something that is not yours, secretly)",
+      "prompt": "Thieves came at night to ___ money from the ticket office. (5-letter verb, starts with s and ends with al: take something without permission)",
       "acceptedAnswers": [
-        "steal",
-        "steals",
-        "stole",
-        "stolen",
-        "stealing"
+        "steal"
       ]
     },
     {
@@ -515,7 +507,7 @@
         "attribution": "AmirNet"
       },
       "kind": "choice",
-      "passage": "My journal said to watch my bag in the busy market. Last week a man tried to steal a woman's purse near the fruit stall. A stallholder shouted, and the man ran away. The woman got her purse back.",
+      "passage": "My travel guide advised me to watch my bag in the busy market. Last week a man tried to steal a woman's purse near the fruit stall. A stallholder shouted, and the man ran away. The woman got her purse back.",
       "prompt": "What did the man try to do?",
       "options": [
         "Take the woman's purse without permission",
@@ -525,8 +517,8 @@
       ],
       "correctIndex": 0,
       "evidence": {
-        "start": 52,
-        "end": 165
+        "start": 63,
+        "end": 176
       }
     },
     {
@@ -545,10 +537,9 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Hundreds of students joined a ___ against the higher bus fares. (noun, starts with p: a public event to show disagreement)",
+      "prompt": "Hundreds of students joined a ___ against the higher bus fares. (7-letter noun, starts with p: a public event to show disagreement)",
       "acceptedAnswers": [
-        "protest",
-        "protests"
+        "protest"
       ]
     },
     {
@@ -650,11 +641,9 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "The children felt ___ when the holiday ended and they had to leave the coast. (adjective, starts with s: unhappy)",
+      "prompt": "The children felt ___ when the holiday ended and they had to leave the coast. (3-letter adjective, starts with s: unhappy)",
       "acceptedAnswers": [
-        "sad",
-        "sadder",
-        "saddest"
+        "sad"
       ]
     },
     {
@@ -750,8 +739,7 @@
       "kind": "typed",
       "prompt": "The children sat in a ___ on the grass and passed the ball around. (noun, starts with c: a perfectly round shape)",
       "acceptedAnswers": [
-        "circle",
-        "circles"
+        "circle"
       ]
     },
     {
@@ -771,12 +759,12 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "The children held hands and formed a ___ around the fountain, so nobody could get close to it.",
+      "prompt": "The children held hands and formed a closed ___ around the fountain, with each child holding hands with two others.",
       "options": [
         "circle",
         "queue",
-        "pile",
-        "shelf"
+        "straight line",
+        "semicircle"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -847,8 +835,7 @@
       "kind": "typed",
       "prompt": "The captain gave a ___ and the sailors pulled in the ropes. (noun, starts with c: an order from someone in charge)",
       "acceptedAnswers": [
-        "command",
-        "commands"
+        "command"
       ]
     },
     {
@@ -947,9 +934,7 @@
       "kind": "typed",
       "prompt": "He stayed in bed all week because he was ___ with a cold. (adjective, starts with s: ill)",
       "acceptedAnswers": [
-        "sick",
-        "sicker",
-        "sickest"
+        "sick"
       ]
     },
     {
@@ -1000,8 +985,7 @@
       "kind": "typed",
       "prompt": "Her friendly smile made a good ___ on everyone at the meeting. (noun, starts with i: the feeling or opinion you get about someone)",
       "acceptedAnswers": [
-        "impression",
-        "impressions"
+        "impression"
       ]
     },
     {
@@ -1103,8 +1087,7 @@
       "kind": "typed",
       "prompt": "The guide told a funny ___ and the whole bus laughed. (noun, starts with j: something said to make people laugh)",
       "acceptedAnswers": [
-        "joke",
-        "jokes"
+        "joke"
       ]
     },
     {
@@ -1152,8 +1135,7 @@
       "kind": "typed",
       "prompt": "At night the ___ above the hills was full of stars. (noun, starts with s: the space above the Earth where clouds and stars appear)",
       "acceptedAnswers": [
-        "sky",
-        "skies"
+        "sky"
       ]
     },
     {
@@ -1173,12 +1155,12 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "The pilot said it was a clear day, with no clouds anywhere in the ___.",
+      "prompt": "The pilot looked up at the wide blue ___ above the horizon and saw no clouds.",
       "options": [
         "sky",
-        "sea",
-        "field",
-        "street"
+        "horizon",
+        "atmosphere",
+        "air"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -1201,8 +1183,7 @@
       "kind": "typed",
       "prompt": "A tall stone ___ stood in the middle of the town square. (noun, starts with c: a tall upright pillar)",
       "acceptedAnswers": [
-        "column",
-        "columns"
+        "column"
       ]
     },
     {
@@ -1222,12 +1203,12 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "In the middle of the square stood a tall stone ___ with a statue on top.",
+      "prompt": "In the middle of the square, a tall cylindrical stone ___ rose from a base, with a statue on top.",
       "options": [
         "column",
-        "bench",
-        "doorway",
-        "window"
+        "arch",
+        "wall",
+        "staircase"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -1250,8 +1231,7 @@
       "kind": "typed",
       "prompt": "My uncle writes a weekly ___ about trains for the local newspaper. (noun, starts with c: a regular article by the same writer)",
       "acceptedAnswers": [
-        "column",
-        "columns"
+        "column"
       ]
     },
     {
@@ -1300,7 +1280,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Many travellers now read ___ books on a small screen instead of paper ones. (adjective, starts with e: using computer chips and screens)",
+      "prompt": "Many travellers now read ___ books on a small screen instead of paper ones. (adjective, starts with e: stored and displayed digitally rather than printed on paper)",
       "acceptedAnswers": [
         "electronic"
       ]
@@ -1327,7 +1307,7 @@
         "A ticket stored on a phone and scanned at the gate",
         "A ticket printed on card and stamped by hand",
         "A ticket written by hand in a notebook",
-        "A ticket posted to your home address"
+        "A paper ticket mailed to your home and checked visually"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -1350,10 +1330,7 @@
       "kind": "typed",
       "prompt": "The government decided to ___ a new tax on cars entering the city. (verb, starts with im: force a rule or tax on people)",
       "acceptedAnswers": [
-        "impose",
-        "imposes",
-        "imposed",
-        "imposing"
+        "impose"
       ]
     },
     {
@@ -1516,7 +1493,7 @@
           "senseId": "ban-v"
         },
         {
-          "english": "to take something that is not yours",
+          "english": "to take something without the owner's permission",
           "senseId": "steal-v"
         },
         {
@@ -1576,7 +1553,7 @@
           "senseId": "attractive-adj"
         },
         {
-          "english": "not well, with a fever or a cold",
+          "english": "ill or not well",
           "senseId": "sick-adj"
         }
       ]
@@ -1650,7 +1627,7 @@
       "kind": "match",
       "pairs": [
         {
-          "english": "working with chips and screens",
+          "english": "using digital technology, such as computers and phones, rather than paper or mechanical parts",
           "senseId": "electronic-adj"
         },
         {
