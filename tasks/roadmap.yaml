@@ -769,3 +769,10 @@ sprints:
         file: tasks/sprint-23-fix-page/03-operator-cli.md
         stage: 2
         depends_on: [S23-T1]
+  sprint-23b-fix-page-polish:
+    name: Fix page follow-ups - nav returns to the list, Hebrew file button, e2e hook for team messages
+    tasks:
+      S23b-T1:
+        file: tasks/sprint-23b-fix-page-polish/01-fix-page-polish.md
+        stage: 1
+        depends_on: []
