@@ -274,7 +274,7 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "Which part of this sentence is in the wrong place? \"The young traveller opened slowly the old journal.\"",
+      "prompt": "Which word or phrase should move to the end of this sentence to make it correct? \"The young traveller opened slowly the old journal.\"",
       "options": [
         "The young traveller",
         "opened",
@@ -646,6 +646,12 @@
         "start": 52,
         "end": 155
       }
+    }
+  ],
+  "excluded_by_review": [
+    {
+      "id": "ch-g01-questions-6",
+      "finding": "sweep-claude-2026-12-25-ch-g01-ch-g01-questions-6: The evidence span ends at 155, but the passage is only 154 characters long, so the span runs past the end of the text (off by one)."
     }
   ]
 }

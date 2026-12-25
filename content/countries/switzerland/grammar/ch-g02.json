@@ -275,12 +275,12 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "Which part of the sentence is wrong? \"I was still packing my bag when the train was arriving.\"",
+      "prompt": "Which part of the sentence is wrong? \"Yesterday I was still packing my bag when the train arrives.\"",
       "options": [
         "was still packing",
         "my bag",
         "when",
-        "was arriving"
+        "arrives"
       ],
       "correctIndex": 3,
       "evidence": null

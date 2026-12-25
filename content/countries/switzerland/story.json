@@ -2,7 +2,7 @@
   "countryId": "switzerland",
   "version": 1,
   "review_status": "passed",
-  "opening": "This journal is old, and its pages smell of dust and pine. I found it in a shop, tied with a faded chain of string. The first writer, a traveller whose name has long faded, promised to explore every country one step at a time. I read slowly, the way a friendly guide would, and I treat the journal as a bright signal in the dark. Switzerland comes first: a train, a village, a workshop, a museum. I will follow the route, learn the words the writer used, and keep my commitment to finish each page. Perhaps the book will amaze me, or perhaps it will simply teach me to wake each morning with curiosity.",
+  "opening": "This journal is old, and its pages smell of dust and pine. I found it in a shop, tied shut with a thin brass chain and a piece of knotted string. The first writer, a traveller whose name has long faded, promised to explore every country one step at a time. I read slowly, as if a friendly guide were walking beside me, and to me the journal was a bright signal in the dark. Switzerland comes first: a train, a village, a workshop, a museum. I will follow the route, learn the words the writer used, and keep my commitment to finish each page. Perhaps the book will amaze me, or perhaps it will simply teach me to wake each morning with curiosity.",
   "chapters": [
     {
       "id": "ch-c1",
@@ -10,7 +10,7 @@
         "ch-b01",
         "ch-b02"
       ],
-      "passage": "The night train slowly crossed the border, and I woke to a bright signal lamp on the platform. The first page of the journal told me to explore the old town on foot. A friendly resident pointed west across a bridge, where plenty of narrow streets climbed toward a forest. I held the secure frame of my bag and followed the road. Everything amazed me, and I entirely forgot the long ride.",
+      "passage": "The night train slowly crossed the border, and I woke to a bright signal lamp on the platform. The first page of the journal told me to explore the old town on foot. A friendly resident pointed west across a bridge, where plenty of narrow streets climbed toward a forest. I kept a secure grip on the frame of my bag and followed the road. Everything amazed me, and I entirely forgot about the long ride.",
       "stations": [
         {
           "id": "ch-c1-s1",
@@ -297,7 +297,7 @@
       "batchIds": [
         "ch-b03"
       ],
-      "passage": "The mountain village consisted of one street, a wooden church and a small school. Ice hung from every roof. I had previously read that the weather would change quickly, and the innkeeper insisted that I rent warm boots for a reasonable price. Nevertheless, I was largely unprepared. The cold was definitely a good teacher, and the protection of a thick coat gave me a calm appearance in the market.",
+      "passage": "The mountain village consisted of one street, a wooden church and a small school. Ice hung from every roof. I had previously read that the weather would change quickly, and the innkeeper insisted that I rent warm boots for a reasonable price. Nevertheless, I was largely unprepared. The cold was definitely a good teacher, and the protection of a thick coat gave me a calm appearance on that icy street.",
       "stations": [
         {
           "id": "ch-c2-s1",
@@ -450,7 +450,7 @@
         "ch-b04",
         "ch-b05"
       ],
-      "passage": "In the lake town a watchmaker led me into his workshop. At a narrow desk he worked seriously with a tiny instrument, and he guaranteed that every watch was unique. The room had a quiet atmosphere and smelled of soft oil. He served hot tea, and I took a deep breath. A lovely clock on the shelf, he said, was his proudest work, and he relied on patience to succeed.",
+      "passage": "In the lake town a watchmaker led me into his workshop. At a narrow desk he took his work seriously, using a tiny instrument, and he guaranteed that every watch was unique. The room had a quiet atmosphere and a soft glow, and it smelled of oil. He served hot tea, and I took a deep breath. A lovely clock on the shelf, he said, was his proudest work, and he relied on patience to succeed.",
       "stations": [
         {
           "id": "ch-c3-s1",
@@ -703,7 +703,7 @@
       "batchIds": [
         "ch-b06"
       ],
-      "passage": "The university museum stood beside the lake. A curator showed me a graph that denoted the impact of the glacier on the valley over many years. Each aspect of the display was published in a small book, and I obtained a copy. A robot guided visitors through a simulation of the ice, and the correlation between warm summers and melting was clear. The authority of the exhibit impressed me.",
+      "passage": "The university museum stood beside the lake. A curator showed me a graph in which a red line denoted the impact of the glacier on the valley over many years. Each aspect of the display was explained in a small book that the museum published, and I obtained a copy. A robot guided visitors through a simulation of the ice, and the correlation between warm summers and melting was clear. The curator's authority on the subject impressed me.",
       "stations": [
         {
           "id": "ch-c4-s1",
@@ -909,5 +909,5 @@
       ]
     }
   ],
-  "summary": "I have reached the last page about Switzerland. The train carried me west across a bridge, the village taught me to rely on warm boots, the watchmaker showed me that a unique instrument needs patience, and the museum opened a new domain of graphs and ideas. Many words were new, but I met them one scene at a time, and nothing here depended on a perfect score. Now this country is written into my saved journal page, where I can return to it whenever I wish. Another country waits for me tomorrow, with its own forest, its own bridge and plenty of friendly residents."
+  "summary": "I have reached the last page about Switzerland. The train carried me across the border, I walked west over a bridge, the village taught me to respect the cold and trust a thick coat, the watchmaker showed me that unique watches need patience, and the museum opened a new domain of knowledge, full of graphs and ideas. Many words were new, but I met them one scene at a time, and nothing here depended on a perfect score. Now I have read this country's pages of the journal, and I can return to them whenever I wish. Another country waits for me tomorrow, with its own forest, its own bridge and plenty of friendly residents."
 }

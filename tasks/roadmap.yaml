@@ -902,3 +902,30 @@ sprints:
         file: tasks/sprint-24-second-opinion-fixes/29-jp-story.md
         stage: 1
         depends_on: []
+  sprint-25-swiss-second-opinion:
+    name: Second-opinion (Claude) sweep of Switzerland - fix or reject every finding
+    tasks:
+      S25-T1:
+        file: tasks/sprint-25-swiss-second-opinion/01-ch-b04.md
+        stage: 1
+        depends_on: []
+      S25-T2:
+        file: tasks/sprint-25-swiss-second-opinion/02-ch-b05.md
+        stage: 1
+        depends_on: []
+      S25-T3:
+        file: tasks/sprint-25-swiss-second-opinion/03-ch-g01.md
+        stage: 1
+        depends_on: []
+      S25-T4:
+        file: tasks/sprint-25-swiss-second-opinion/04-ch-g02.md
+        stage: 1
+        depends_on: []
+      S25-T5:
+        file: tasks/sprint-25-swiss-second-opinion/05-ch-g03.md
+        stage: 1
+        depends_on: []
+      S25-T6:
+        file: tasks/sprint-25-swiss-second-opinion/06-ch-story.md
+        stage: 1
+        depends_on: []
