@@ -10,7 +10,7 @@ import type { SignUpPort } from "./auth/signUp.ts";
 import { openCountries, ROUTE, type CountryId } from "./content/route.ts";
 import { loadSamplePack, type SamplePack } from "./content/samplePack.ts";
 import type { UnlockEntry } from "./core/gate.ts";
-import { createMemoryStore } from "./data/memoryStore.ts";
+import { createMemoryStore, type MemoryStore } from "./data/memoryStore.ts";
 import {
   StoreError,
   type LearningStore,
@@ -107,9 +107,9 @@ const NEEDS_PACKS = new Set<Route["name"]>([
 const WAITS_FOR_NEW_COUNTRY = new Set<Route["name"]>(["today", "journal", "report"]);
 
 function navHash(name: (typeof NAV)[number]["name"]): string {
-  return name === "today"
-    ? "#today"
-    : routeToHash({ name, query: "" } as Route);
+  if (name === "today") return "#today";
+  if (name === "fixes") return "#fixes";
+  return routeToHash({ name, query: "" } as Route);
 }
 
 function useRoute(): Route {
@@ -423,6 +423,24 @@ function SignedIn({
     return () => window.clearInterval(id);
   }, [refreshFixUnread]);
 
+  // Local end-to-end checks only (`vite build --mode e2e`, demo mode): lets a browser test
+  // play the team side. Absent from production builds; `check:dist` enforces it.
+  useEffect(() => {
+    if (import.meta.env.MODE !== "e2e" || !demo || !("teamPostFixMessage" in store)) return;
+    const memory = store as unknown as Pick<MemoryStore, "teamPostFixMessage">;
+    const w = window as unknown as { __amirnetE2E?: unknown };
+    w.__amirnetE2E = {
+      teamPostFixMessage: async (m: Parameters<MemoryStore["teamPostFixMessage"]>[0]) => {
+        const id = await memory.teamPostFixMessage(m);
+        refreshFixUnread();
+        return id;
+      },
+    };
+    return () => {
+      delete w.__amirnetE2E;
+    };
+  }, [demo, store, refreshFixUnread]);
+
   const goToday = useCallback(() => {
     window.location.hash = "#today";
   }, []);
@@ -487,7 +505,7 @@ function SignedIn({
         );
         break;
       case "fixes":
-        body = <Fixes store={store} onChanged={refreshFixUnread} />;
+        body = <Fixes store={store} onChanged={refreshFixUnread} view={route.view} />;
         break;
       case "notebook":
         body = <Notebook pack={pack} store={store} />;

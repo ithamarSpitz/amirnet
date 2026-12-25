@@ -24,6 +24,8 @@
   "fixes.form.sending": "שולחים…",
   "fixes.form.cancel": "ביטול",
   "fixes.form.error": "השליחה נכשלה. נסו שוב.",
+  "fixes.file.choose": "בחירת תמונה",
+  "fixes.file.none": "לא נבחרה תמונה",
   "fixes.image.invalid": "הקובץ חייב להיות PNG, JPEG או WebP, עד 5MB.",
   "fixes.image.preview": "תצוגה מקדימה של התמונה",
   "fixes.image.remove": "הסרת התמונה",

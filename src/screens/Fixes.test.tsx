@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
-import { cleanup, fireEvent, render, screen, waitFor, within } from "@testing-library/react";
-import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import { act, cleanup, fireEvent, render, screen, waitFor, within } from "@testing-library/react";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { App } from "../App.tsx";
 import { createMemoryStore } from "../data/memoryStore.ts";
 import { t } from "../i18n/index.ts";
@@ -13,6 +13,7 @@ beforeEach(() => {
 
 afterEach(() => {
   cleanup();
+  vi.unstubAllEnvs();
   window.location.hash = "";
 });
 
@@ -144,5 +145,106 @@ describe("Fixes badge in the app", () => {
     await screen.findByText("team answer");
     await waitFor(() => expect(screen.queryAllByRole("img", { name })).toHaveLength(0));
     expect(document.body.textContent).not.toContain("[[");
+  });
+});
+
+describe("Fixes file button", () => {
+  it("shows a Hebrew button, the file name, and removes it", async () => {
+    render(<Fixes store={mk()} onChanged={() => {}} />);
+    fireEvent.click(await screen.findByRole("button", { name: t("fixes.new") }));
+    expect(screen.getByText(t("fixes.file.choose"))).toBeTruthy();
+    expect(screen.getByText(t("fixes.file.none"))).toBeTruthy();
+    const input = screen.getByLabelText(t("fixes.form.screenshot")) as HTMLInputElement;
+    expect(input.type).toBe("file");
+    fireEvent.change(input, { target: { files: [png("my shot.png")] } });
+    const name = screen.getByText("my shot.png");
+    expect(name.getAttribute("dir")).toBe("auto");
+    expect(screen.queryByText(t("fixes.file.none"))).toBeNull();
+    fireEvent.click(screen.getByRole("button", { name: t("fixes.image.remove") }));
+    expect(screen.queryByText("my shot.png")).toBeNull();
+    expect(screen.getByText(t("fixes.file.none"))).toBeTruthy();
+    expect(screen.getByLabelText(t("fixes.form.screenshot"))).toBeTruthy();
+  });
+});
+
+describe("Fixes routes in the app", () => {
+  async function setup() {
+    const store = mk();
+    await store.saveSettings({ examDate: null, simulationWeekday: 5, reminderTime: "20:00" });
+    const id = await store.submitFixReport({ kind: "bug", body: "broken thing" });
+    return { store, id };
+  }
+  const navLink = () =>
+    within(screen.getByRole("navigation", { name: t("app.nav") })).getByRole("link", { name: new RegExp(t("nav.fixes")) });
+
+  it("the nav item returns from a thread to the list; the item stays highlighted", async () => {
+    const { store } = await setup();
+    window.location.hash = "#fixes";
+    render(<App store={store} />);
+    fireEvent.click(await screen.findByRole("button", { name: /broken thing/ }));
+    await screen.findByText(t("fixes.thread.back"));
+    expect(window.location.hash).toMatch(/^#fixes\/.+/);
+    expect(navLink().getAttribute("aria-current")).toBe("page");
+    fireEvent.click(navLink());
+    window.dispatchEvent(new HashChangeEvent("hashchange"));
+    await screen.findByText(t("fixes.intro"));
+    expect(window.location.hash).toBe("#fixes");
+  });
+
+  it("a reload on #fixes/<id> shows the thread, and Back to list works", async () => {
+    const { store, id } = await setup();
+    window.location.hash = `#fixes/${id}`;
+    render(<App store={store} />);
+    await screen.findByText("broken thing");
+    fireEvent.click(await screen.findByText(t("fixes.thread.back")));
+    await screen.findByText(t("fixes.intro"));
+    expect(window.location.hash).toBe("#fixes");
+  });
+
+  it("the browser Back button returns from a thread to the list", async () => {
+    const { store } = await setup();
+    window.history.replaceState(null, "", "#fixes");
+    render(<App store={store} />);
+    fireEvent.click(await screen.findByRole("button", { name: /broken thing/ }));
+    await screen.findByText(t("fixes.thread.back"));
+    expect(window.location.hash).toMatch(/^#fixes\/.+/);
+    await act(async () => window.history.back());
+    await waitFor(() => expect(window.location.hash).toBe("#fixes"));
+    expect(await screen.findByText(t("fixes.intro"))).toBeTruthy();
+  });
+
+  it("does not expose the e2e hook in the default mode, including in demo mode", async () => {
+    window.location.hash = "#fixes";
+    render(<App />);
+    await screen.findByText(t("app.demo"));
+    expect((window as unknown as { __amirnetE2E?: unknown }).__amirnetE2E).toBeUndefined();
+  });
+
+  it("the e2e demo hook delegates a team message and refreshes the badge without reload", async () => {
+    vi.stubEnv("MODE", "e2e");
+    window.location.hash = "#fixes";
+    render(<App />);
+    await screen.findByText(t("setup.title"));
+    fireEvent.change(screen.getByLabelText(t("setup.weekday")), { target: { value: "5" } });
+    fireEvent.change(screen.getByLabelText(t("setup.reminder")), { target: { value: "20:00" } });
+    fireEvent.click(screen.getByRole("button", { name: t("setup.save") }));
+    fireEvent.click(await screen.findByRole("button", { name: t("fixes.new") }));
+    fireEvent.change(screen.getByLabelText(t("fixes.form.body")), { target: { value: "demo report" } });
+    fireEvent.click(screen.getByRole("button", { name: t("fixes.form.send") }));
+    await screen.findByText(t("fixes.thread.back"));
+    const reportId = window.location.hash.slice("#fixes/".length);
+    expect(reportId).toMatch(/^[0-9a-f-]{36}$/);
+    const hook = await waitFor(() => {
+      const h = (window as unknown as { __amirnetE2E?: { teamPostFixMessage(m: object): Promise<string> } }).__amirnetE2E;
+      expect(h).toBeDefined();
+      return h!;
+    });
+    const messageId = await hook.teamPostFixMessage({ reportId, kind: "reply", body: "team answer" });
+    expect(messageId).toMatch(/^[0-9a-f-]{36}$/);
+    const badgeName = `${t("fixes.badge")}: 1`;
+    await waitFor(() => expect(screen.getAllByRole("img", { name: badgeName }).length).toBeGreaterThan(0));
+    fireEvent.click(screen.getByText(t("fixes.thread.back")));
+    fireEvent.click(await screen.findByRole("button", { name: /demo report/ }));
+    expect(await screen.findByText("team answer")).toBeTruthy();
   });
 });

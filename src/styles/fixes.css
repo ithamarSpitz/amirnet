@@ -114,3 +114,28 @@
   clip-path: inset(50%);
   white-space: nowrap;
 }
+.fix-file {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+.fix-file-button {
+  display: inline-block;
+  flex: none;
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: 1px solid currentColor;
+  cursor: pointer;
+  font-weight: 600;
+}
+.fix-file input:focus-visible + .fix-file-button {
+  outline: 3px solid currentColor;
+  outline-offset: 2px;
+}
+.fix-file-name {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

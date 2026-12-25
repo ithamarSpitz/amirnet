@@ -62,3 +62,15 @@ describe("routeToHash", () => {
     for (const r of all) expect(parseHash(routeToHash(r))).toEqual(r);
   });
 });
+
+describe("fixes routes", () => {
+  it("parses list, new and thread", () => {
+    expect(parseHash("#fixes")).toEqual({ name: "fixes", view: { kind: "list" } });
+    expect(parseHash("#fixes/new")).toEqual({ name: "fixes", view: { kind: "new" } });
+    expect(parseHash("#fixes/ab-12")).toEqual({ name: "fixes", view: { kind: "thread", id: "ab-12" } });
+    expect(parseHash("#fixes/a%20b")).toEqual({ name: "fixes", view: { kind: "list" } });
+  });
+  it("round-trips", () => {
+    for (const h of ["#fixes", "#fixes/new", "#fixes/ab-12"]) expect(routeToHash(parseHash(h))).toBe(h);
+  });
+});

@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState, type FormEvent } from "react";
+import { useCallback, useEffect, useId, useRef, useState, type FormEvent } from "react";
 import {
   FIX_BODY_MAX,
   fixImageExtension,
@@ -9,6 +9,7 @@ import {
   type FixThread,
   type LearningStore,
 } from "../data/learningStore.ts";
+import { routeToHash, type FixView } from "../app/router.ts";
 import { t } from "../i18n/index.ts";
 import "../styles/fixes.css";
 
@@ -19,6 +20,8 @@ type Props = {
   store: LearningStore;
   /** Called after anything that can change the unread count. */
   onChanged(): void;
+  /** The view from the route (`#fixes`, `#fixes/new`, `#fixes/<id>`); the screen follows it. */
+  view?: FixView;
 };
 
 /** Plain text in any language, never HTML. */
@@ -47,6 +50,9 @@ function ImagePicker({
   const [error, setError] = useState(false);
   const [url, setUrl] = useState<string | null>(null);
   const input = useRef<HTMLInputElement>(null);
+  const uid = useId();
+  const labelId = `${uid}-label`;
+  const inputId = `${uid}-input`;
   useEffect(() => {
     if (!file || typeof URL.createObjectURL !== "function") {
       setUrl(null);
@@ -64,11 +70,16 @@ function ImagePicker({
   }, [file]);
   return (
     <div className="fix-picker">
-      <label>
+      <span id={labelId} className="fix-picker-label">
         {label}
+      </span>
+      <div className="fix-file">
         <input
           ref={input}
+          id={inputId}
+          className="sr-only"
           type="file"
+          aria-labelledby={labelId}
           accept={ACCEPT}
           onChange={(e) => {
             const f = e.target.files?.[0] ?? null;
@@ -84,7 +95,13 @@ function ImagePicker({
             onFile(f);
           }}
         />
-      </label>
+        <label htmlFor={inputId} className="fix-file-button secondary">
+          {t("fixes.file.choose")}
+        </label>
+        <span className={`fix-file-name${file ? "" : " muted"}`} dir="auto">
+          {file ? file.name : t("fixes.file.none")}
+        </span>
+      </div>
       {error && <p role="alert">{t("fixes.image.invalid")}</p>}
       {file && (
         <div className="fix-preview">
@@ -363,12 +380,23 @@ function Thread({
   );
 }
 
-export function Fixes({ store, onChanged }: Props) {
-  const [view, setView] = useState<{ name: "list" } | { name: "new" } | { name: "thread"; id: string }>({ name: "list" });
+export function Fixes({ store, onChanged, view: routeView }: Props) {
+  const [view, setView] = useState<FixView>(routeView ?? { kind: "list" });
+  const routeKey = routeView ? routeToHash({ name: "fixes", view: routeView }) : null;
+  useEffect(() => {
+    if (routeView) setView(routeView);
+  }, [routeKey]);
+  /** Every view has its own address, so Back and reload work. */
+  const go = (v: FixView, replace = false) => {
+    setView(v);
+    const h = routeToHash({ name: "fixes", view: v });
+    if (replace) window.location.replace(h);
+    else window.location.hash = h;
+  };
   const [reports, setReports] = useState<FixReportSummary[] | null>(null);
   const [failed, setFailed] = useState(false);
   const [attempt, setAttempt] = useState(0);
-  const listView = view.name === "list";
+  const listView = view.kind === "list";
   useEffect(() => {
     if (!listView) return;
     let live = true;
@@ -386,17 +414,26 @@ export function Fixes({ store, onChanged }: Props) {
     };
   }, [store, listView, attempt]);
 
-  if (view.name === "new") {
-    return <NewReport store={store} onCancel={() => setView({ name: "list" })} onSent={(id) => { onChanged(); setView({ name: "thread", id }); }} />;
+  if (view.kind === "new") {
+    return (
+      <NewReport
+        store={store}
+        onCancel={() => go({ kind: "list" })}
+        onSent={(id) => {
+          onChanged();
+          go({ kind: "thread", id }, true);
+        }}
+      />
+    );
   }
-  if (view.name === "thread") {
-    return <Thread store={store} id={view.id} onBack={() => setView({ name: "list" })} onChanged={onChanged} />;
+  if (view.kind === "thread") {
+    return <Thread key={view.id} store={store} id={view.id} onBack={() => go({ kind: "list" })} onChanged={onChanged} />;
   }
   return (
     <section className="fixes">
       <h1>{t("fixes.title")}</h1>
       <p className="muted">{t("fixes.intro")}</p>
-      <button type="button" onClick={() => setView({ name: "new" })}>
+      <button type="button" onClick={() => go({ kind: "new" })}>
         {t("fixes.new")}
       </button>
       {failed && !reports && (
@@ -421,7 +458,7 @@ export function Fixes({ store, onChanged }: Props) {
         <ul className="fix-list" aria-label={t("fixes.list")}>
           {reports.map((r) => (
             <li key={r.id}>
-              <button type="button" className="card fix-item" onClick={() => setView({ name: "thread", id: r.id })}>
+              <button type="button" className="card fix-item" onClick={() => go({ kind: "thread", id: r.id })}>
                 <span className="fix-row">
                   <span className="tag">{t(`fixes.kind.${r.kind}`)}</span>
                   <StatusChip status={r.status} />
