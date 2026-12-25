@@ -61,7 +61,7 @@
     {
       "id": "it-b01-properly-adv-1", "version": 1, "familyId": "properly-adv-f1", "senseIds": ["properly-adv"], "evidenceType": "recall", "skill": "vocabulary", "template": "word_factory",
       "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "typed",
-      "prompt": "The station clock is working ___ now; it shows the correct time. (adverb, starts with p: in the correct way)", "acceptedAnswers": ["properly"]
+      "prompt": "The station clock is working ___ now; it shows the correct time. (adverb, starts with p, 8 letters: in the correct way)", "acceptedAnswers": ["properly"]
     },
     {
       "id": "it-b01-properly-adv-2", "version": 1, "familyId": "properly-adv-f2", "senseIds": ["properly-adv"], "evidenceType": "comprehension", "skill": "vocabulary", "template": "cafe",
@@ -71,7 +71,7 @@
     {
       "id": "it-b01-ancient-adj-1", "version": 1, "familyId": "ancient-adj-f1", "senseIds": ["ancient-adj"], "evidenceType": "recall", "skill": "vocabulary", "template": "word_factory",
       "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "typed",
-      "prompt": "The town gate is ___; it was built nearly two thousand years ago. (adjective, starts with a: extremely old)", "acceptedAnswers": ["ancient"]
+      "prompt": "The town gate is ___; it was built nearly two thousand years ago. (adjective, starts with a, 7 letters: extremely old)", "acceptedAnswers": ["ancient"]
     },
     {
       "id": "it-b01-ancient-adj-2", "version": 1, "familyId": "ancient-adj-f2", "senseIds": ["ancient-adj"], "evidenceType": "comprehension", "skill": "reading", "template": "archive",
@@ -82,7 +82,7 @@
     {
       "id": "it-b01-coast-n-1", "version": 1, "familyId": "coast-n-f1", "senseIds": ["coast-n"], "evidenceType": "recall", "skill": "vocabulary", "template": "word_factory",
       "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "typed",
-      "prompt": "From the train we saw the ___ beside the blue sea. (noun, starts with c: land beside the sea)", "acceptedAnswers": ["coast"]
+      "prompt": "From the train we saw the ___ beside the blue sea. (noun, starts with c, 5 letters: land beside the sea)", "acceptedAnswers": ["coast"]
     },
     {
       "id": "it-b01-coast-n-2", "version": 1, "familyId": "coast-n-f2", "senseIds": ["coast-n"], "evidenceType": "comprehension", "skill": "reading", "template": "archive",
@@ -93,7 +93,7 @@
     {
       "id": "it-b01-ill-adj-1", "version": 1, "familyId": "ill-adj-f1", "senseIds": ["ill-adj"], "evidenceType": "recall", "skill": "vocabulary", "template": "word_factory",
       "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "typed",
-      "prompt": "Luca felt ___ and stayed in his room. (adjective, starts with i: sick)", "acceptedAnswers": ["ill"]
+      "prompt": "Luca felt ___ and stayed in his room. (adjective, starts with i, 3 letters: sick)", "acceptedAnswers": ["ill"]
     },
     {
       "id": "it-b01-ill-adj-2", "version": 1, "familyId": "ill-adj-f2", "senseIds": ["ill-adj"], "evidenceType": "comprehension", "skill": "vocabulary", "template": "cafe",
@@ -133,7 +133,7 @@
     {
       "id": "it-b01-yield-v-1", "version": 1, "familyId": "yield-v-f1", "senseIds": ["yield-v"], "evidenceType": "recall", "skill": "vocabulary", "template": "word_factory",
       "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "typed",
-      "prompt": "Healthy olive trees ___ more fruit after a wet spring. (verb, starts with y: produce)", "acceptedAnswers": ["yield"]
+      "prompt": "Healthy olive trees often ___ more fruit after a wet spring. (verb, base form, starts with y: produce)", "acceptedAnswers": ["yield"]
     },
     {
       "id": "it-b01-yield-v-2", "version": 1, "familyId": "yield-v-f2", "senseIds": ["yield-v"], "evidenceType": "comprehension", "skill": "vocabulary", "template": "cafe",
@@ -169,12 +169,12 @@
       "id": "it-b01-legislation-n-2", "version": 1, "familyId": "legislation-n-f2", "senseIds": ["legislation-n"], "evidenceType": "comprehension", "skill": "reading", "template": "archive",
       "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "choice",
       "passage": "Builders once replaced old village houses without permission. A law passed in 1998 now requires official approval before any historic outer wall is changed.",
-      "prompt": "What did the legislation do?", "options": ["It introduced a legal approval requirement.", "It paid builders to replace every old house.", "It turned private houses into libraries.", "It removed official control of building work."], "correctIndex": 0, "evidence": { "start": 0, "end": 156 }
+      "prompt": "What did the legislation do?", "options": ["It introduced a legal approval requirement.", "It paid builders to replace every old house.", "It banned all repairs to village houses.", "It removed official control of building work."], "correctIndex": 0, "evidence": { "start": 0, "end": 156 }
     },
     {
       "id": "it-b01-county-n-1", "version": 1, "familyId": "county-n-f1", "senseIds": ["county-n"], "evidenceType": "recall", "skill": "vocabulary", "template": "word_factory",
       "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "typed",
-      "prompt": "The English journal calls the region a ___. (noun, starts with c: an administrative area containing several towns)", "acceptedAnswers": ["county"]
+      "prompt": "The English journal compared the Italian province with the English ___ at home. (noun, starts with c: an administrative area containing several towns)", "acceptedAnswers": ["county"]
     },
     {
       "id": "it-b01-county-n-2", "version": 1, "familyId": "county-n-f2", "senseIds": ["county-n"], "evidenceType": "comprehension", "skill": "reading", "template": "archive",
@@ -190,7 +190,7 @@
     {
       "id": "it-b01-unlike-prep-2", "version": 1, "familyId": "unlike-prep-f2", "senseIds": ["unlike-prep"], "evidenceType": "comprehension", "skill": "vocabulary", "template": "cafe",
       "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "choice", "passage": null,
-      "prompt": "Unlike the old map, the new map shows the railway. What does unlike signal?", "options": ["A difference between the maps", "The exact age of both maps", "The place where both maps were printed", "A similarity between the maps"], "correctIndex": 0, "evidence": null
+      "prompt": "Unlike the old map, the new map shows the railway. What does unlike signal?", "options": ["A difference between the maps", "The exact age of both maps", "The person who drew both maps", "A similarity between the maps"], "correctIndex": 0, "evidence": null
     },
     {
       "id": "it-b01-mobile-adj-1", "version": 1, "familyId": "mobile-adj-f1", "senseIds": ["mobile-adj"], "evidenceType": "recall", "skill": "vocabulary", "template": "word_factory",
@@ -225,12 +225,12 @@
     {
       "id": "it-b01-implement-n-2-1", "version": 1, "familyId": "implement-n-2-f1", "senseIds": ["implement-n-2"], "evidenceType": "recall", "skill": "vocabulary", "template": "word_factory",
       "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "typed",
-      "prompt": "The farmer used a wooden ___ to gather olives. (noun, starts with i: a tool used for a task)", "acceptedAnswers": ["implement"]
+      "prompt": "The farmer used a wooden ___ to gather olives. (noun, starts with i, 9 letters: a tool used for a task)", "acceptedAnswers": ["implement"]
     },
     {
       "id": "it-b01-implement-n-2-2", "version": 1, "familyId": "implement-n-2-f2", "senseIds": ["implement-n-2"], "evidenceType": "comprehension", "skill": "vocabulary", "template": "cafe",
       "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "choice", "passage": null,
-      "prompt": "Before work began, the farmer picked up the implement beside the olive baskets and used it to pull olives from the branches. What did implement mean here?", "options": ["A tool used for the job", "A worker hired for the job", "A schedule for the job", "The crop produced by the job"], "correctIndex": 0, "evidence": null
+      "prompt": "Before work began, the farmer picked up the implement beside the olive baskets and used it to pull olives from the branches. What did implement mean here?", "options": ["A tool used for the job", "A basket that holds the harvest", "A sack of olives from last year", "A jar of olive oil from the press"], "correctIndex": 0, "evidence": null
     },
     {
       "id": "it-b01-chart-n-1", "version": 1, "familyId": "chart-n-f1", "senseIds": ["chart-n"], "evidenceType": "recall", "skill": "vocabulary", "template": "word_factory",
@@ -240,12 +240,12 @@
     {
       "id": "it-b01-chart-n-2", "version": 1, "familyId": "chart-n-f2", "senseIds": ["chart-n"], "evidenceType": "comprehension", "skill": "vocabulary", "template": "cafe",
       "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "choice", "passage": null,
-      "prompt": "Which item is a chart?", "options": ["A diagram comparing rainfall in different months", "A paragraph describing one rainy afternoon", "A ticket for a boat across the lake", "A wooden tool for collecting olives"], "correctIndex": 0, "evidence": null
+      "prompt": "Which item is a chart?", "options": ["A diagram comparing rainfall in different months", "A paragraph describing one rainy afternoon", "A ticket for a boat across the lake", "A list of names in alphabetical order"], "correctIndex": 0, "evidence": null
     },
     {
       "id": "it-b01-attach-v-1", "version": 1, "familyId": "attach-v-f1", "senseIds": ["attach-v"], "evidenceType": "recall", "skill": "vocabulary", "template": "word_factory",
       "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "typed",
-      "prompt": "Use this pin to ___ the note to the map. (verb, starts with a: fasten one thing to another)", "acceptedAnswers": ["attach"]
+      "prompt": "Use this pin to ___ the note to the map. (verb, starts with a, 6 letters: fasten one thing to another)", "acceptedAnswers": ["attach"]
     },
     {
       "id": "it-b01-attach-v-2", "version": 1, "familyId": "attach-v-f2", "senseIds": ["attach-v"], "evidenceType": "comprehension", "skill": "vocabulary", "template": "cafe",
@@ -265,7 +265,7 @@
     {
       "id": "it-b01-everywhere-adv-1", "version": 1, "familyId": "everywhere-adv-f1", "senseIds": ["everywhere-adv"], "evidenceType": "recall", "skill": "vocabulary", "template": "word_factory",
       "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "typed",
-      "prompt": "After the storm, wet leaves lay ___ in the square. (adverb, starts with e: in every place)", "acceptedAnswers": ["everywhere"]
+      "prompt": "After the storm, wet leaves lay ___ in the square. (adverb, starts with e and ends with -where: in every place)", "acceptedAnswers": ["everywhere"]
     },
     {
       "id": "it-b01-everywhere-adv-2", "version": 1, "familyId": "everywhere-adv-f2", "senseIds": ["everywhere-adv"], "evidenceType": "comprehension", "skill": "vocabulary", "template": "cafe",
@@ -280,7 +280,7 @@
     {
       "id": "it-b01-advise-v-2", "version": 1, "familyId": "advise-v-f2", "senseIds": ["advise-v"], "evidenceType": "comprehension", "skill": "vocabulary", "template": "cafe",
       "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "choice", "passage": null,
-      "prompt": "The guide advised us to leave before the storm. What did the guide do?", "options": ["Recommended that we leave early", "Ordered us to stay outdoors", "Promised that no storm would come", "Asked us where the storm began"], "correctIndex": 0, "evidence": null
+      "prompt": "The guide advised us to leave before the storm. What did the guide do?", "options": ["Recommended that we leave before the storm", "Ordered us to stay outdoors", "Promised that no storm would come", "Asked us where the storm began"], "correctIndex": 0, "evidence": null
     },
     {
       "id": "it-b01-household-n-1", "version": 1, "familyId": "household-n-f1", "senseIds": ["household-n"], "evidenceType": "recall", "skill": "vocabulary", "template": "word_factory",
@@ -302,12 +302,12 @@
       "id": "it-b01-acknowledge-v-2", "version": 1, "familyId": "acknowledge-v-f2", "senseIds": ["acknowledge-v"], "evidenceType": "comprehension", "skill": "reading", "template": "archive",
       "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "choice",
       "passage": "The curator first defended the date printed beside the map. After checking the archive, she acknowledged that the correct date was ten years earlier.",
-      "prompt": "What did the curator acknowledge?", "options": ["The printed date was wrong.", "The map belonged in another library.", "The archive had closed ten years earlier.", "The map had never been checked."], "correctIndex": 0, "evidence": { "start": 0, "end": 149 }
+      "prompt": "What did the curator acknowledge?", "options": ["The printed date was wrong.", "The map belonged in another library.", "The archive had closed ten years earlier.", "The printed date had never been checked."], "correctIndex": 0, "evidence": { "start": 0, "end": 149 }
     },
     {
       "id": "it-b01-reward-n-1", "version": 1, "familyId": "reward-n-f1", "senseIds": ["reward-n"], "evidenceType": "recall", "skill": "vocabulary", "template": "word_factory",
       "licence": { "source": "amirnet-original", "licence": "original", "attribution": "AmirNet" }, "kind": "typed",
-      "prompt": "The lake view was our ___ after the difficult climb. (noun, starts with r: something pleasant received for an effort)", "acceptedAnswers": ["reward"]
+      "prompt": "The lake view was our ___ after the difficult climb. (noun, starts with r, 6 letters: something pleasant received for an effort)", "acceptedAnswers": ["reward"]
     },
     {
       "id": "it-b01-reward-n-2", "version": 1, "familyId": "reward-n-f2", "senseIds": ["reward-n"], "evidenceType": "comprehension", "skill": "reading", "template": "archive",
