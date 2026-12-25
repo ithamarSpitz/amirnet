@@ -368,7 +368,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (starts with ti): The fisherman's cottage was so ___ that only two chairs fitted inside.",
+      "prompt": "Type the word (starts with ti, four letters): The fisherman's cottage was so ___ that only two chairs fitted inside.",
       "acceptedAnswers": [
         "tiny"
       ]
@@ -448,7 +448,7 @@
       "correctIndex": 1,
       "evidence": {
         "start": 59,
-        "end": 157
+        "end": 187
       }
     },
     {
@@ -467,7 +467,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (starts with su): Thin sandals are not ___ for walking along a frozen canal path.",
+      "prompt": "Type the word (starts with su, eight letters): Thin sandals are not ___ footwear for a frozen canal path, so wear boots.",
       "acceptedAnswers": [
         "suitable"
       ]
@@ -489,7 +489,7 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "Complete: \"The old hall is ___ for a concert because it has room for two hundred people.\"",
+      "prompt": "Complete: \"The old hall is ___ for a concert because it has a big stage and seats for a thousand people.\"",
       "options": [
         "tiny",
         "terrible",
@@ -643,7 +643,7 @@
         "Clean it so that it looks clear.",
         "Study it carefully to find out what is in it.",
         "Pour it back into the canal.",
-        "Carry it to the museum."
+        "Keep it in a bottle on a shelf."
       ],
       "correctIndex": 1,
       "evidence": null
@@ -742,7 +742,7 @@
         "A train ticket",
         "A map of the village",
         "Her letters",
-        "A room for the night"
+        "Stamps for a postcard"
       ],
       "correctIndex": 2,
       "evidence": {
@@ -766,7 +766,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (starts with te): The weather was so ___ that nobody left the guesthouse all day.",
+      "prompt": "Type the word (starts with te, eight letters): The weather was so ___ that the roads flooded and nobody left the guesthouse all day.",
       "acceptedAnswers": [
         "terrible"
       ]
@@ -792,7 +792,7 @@
       "options": [
         "It was too hot.",
         "It was very bad.",
-        "It was too small.",
+        "The portion was too small.",
         "It was very cheap."
       ],
       "correctIndex": 1,
@@ -964,7 +964,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (starts with any): The fog was so thick that we could not see the sea ___.",
+      "prompt": "Type the word (starts with anyw, eight letters): The fog was so thick that we could not see the sea ___ along the coast.",
       "acceptedAnswers": [
         "anywhere"
       ]
@@ -1012,7 +1012,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (starts with me): Doing a puzzle every morning is a kind of ___ exercise for the brain.",
+      "prompt": "Type the word (starts with me): Football is a physical sport, but chess is a ___ one.",
       "acceptedAnswers": [
         "mental"
       ]
@@ -1060,7 +1060,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (starts with pa): Each ___ in the quiz received a small prize for taking part.",
+      "prompt": "Type the word (starts with pa, eleven letters): Each ___ in the quiz received a small prize for taking part.",
       "acceptedAnswers": [
         "participant"
       ]
@@ -1159,7 +1159,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (starts with pe): Her kind and cheerful ___ made her popular in the village.",
+      "prompt": "Type the word (starts with pe, eleven letters): Her kind and cheerful ___ made her popular in the village.",
       "acceptedAnswers": [
         "personality"
       ]
@@ -1257,7 +1257,8 @@
       "kind": "typed",
       "prompt": "Type the word (starts with fa): Butter and cream contain a lot of ___, so doctors say we should not eat too much of them.",
       "acceptedAnswers": [
-        "fat"
+        "fat",
+        "fats"
       ]
     },
     {
@@ -1375,7 +1376,7 @@
       "passage": "The old journal lay open on the library table. The last entry was dated 4 June, and it described a storm at sea. After that, the pages were empty.",
       "prompt": "What does the word \"entry\" mean in this passage?",
       "options": [
-        "A short piece of writing for one day",
+        "A piece of writing in a journal",
         "A door that people go in through",
         "A ticket for a show",
         "A prize in a race"
@@ -1402,7 +1403,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "Type the word (starts with fe): She spoke to a ___ traveller who was also waiting for the late train.",
+      "prompt": "Type the word (starts with fel): She spoke to a ___ traveller who was also waiting for the late train.",
       "acceptedAnswers": [
         "fellow"
       ]
@@ -1429,7 +1430,7 @@
         "A teacher at the university",
         "A guard who checked tickets",
         "A stranger who was not a student",
-        "Another student, like her"
+        "Another student, like the writer"
       ],
       "correctIndex": 3,
       "evidence": null
@@ -1571,7 +1572,7 @@
       "prompt": "What did the painter want to do?",
       "options": [
         "Sell her painting in the village",
-        "Find a quiet place to sleep",
+        "Paint the village in the evening light",
         "Show the colour of the sky in a picture",
         "Finish a painting of the harbour boats"
       ],
@@ -1614,7 +1615,7 @@
           "senseId": "suitable-adj"
         },
         {
-          "english": "known or spoken from birth, as a first language",
+          "english": "relating to the first language a person learned as a young child",
           "senseId": "native-adj"
         }
       ]
@@ -1640,7 +1641,7 @@
       "kind": "match",
       "pairs": [
         {
-          "english": "sweet food that grows on trees and bushes",
+          "english": "the part of a plant that holds seeds and is eaten as food, such as an apple or a lemon",
           "senseId": "fruit-n"
         },
         {
@@ -1793,7 +1794,7 @@
       "kind": "match",
       "pairs": [
         {
-          "english": "a short note written in a diary or journal",
+          "english": "a piece of writing added to a diary or journal",
           "senseId": "entry-n-2"
         },
         {
@@ -1801,7 +1802,7 @@
           "senseId": "fellow-adj"
         },
         {
-          "english": "a substance used in or made by chemistry",
+          "english": "a substance used in chemistry or produced by a chemical process",
           "senseId": "chemical-n"
         },
         {
