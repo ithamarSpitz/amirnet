@@ -2,7 +2,7 @@
   "countryId": "switzerland",
   "version": 1,
   "review_status": "passed",
-  "opening": "This journal is old, and its pages smell of dust and pine. I found it in a shop, tied shut with a chain of knotted string. The first writer, a traveller whose name has long faded, promised to explore every country one step at a time. I read slowly, as if a friendly guide were walking beside me, and I treat the journal as a bright signal in the dark. Switzerland comes first: a train, a village, a workshop, a museum. I will follow the route, learn the words the writer used, and keep my commitment to finish each page. Perhaps the book will amaze me, or perhaps it will simply teach me to wake each morning with curiosity.",
+  "opening": "This journal is old, and its pages smell of dust and pine. I found it in a shop, tied shut with a thin brass chain and a piece of knotted string. The first writer, a traveller whose name has long faded, promised to explore every country one step at a time. I read slowly, as if a friendly guide were walking beside me, and to me the journal was a bright signal in the dark. Switzerland comes first: a train, a village, a workshop, a museum. I will follow the route, learn the words the writer used, and keep my commitment to finish each page. Perhaps the book will amaze me, or perhaps it will simply teach me to wake each morning with curiosity.",
   "chapters": [
     {
       "id": "ch-c1",
@@ -909,5 +909,5 @@
       ]
     }
   ],
-  "summary": "I have reached the last page about Switzerland. The train carried me across the border, I walked west over a bridge, the village taught me to respect the cold and trust a thick coat, the watchmaker showed me that unique watches need patience, and the museum opened a new domain of graphs and ideas. Many words were new, but I met them one scene at a time, and nothing here depended on a perfect score. Now this country is written into the journal, where I can return to its pages whenever I wish. Another country waits for me tomorrow, with its own forest, its own bridge and plenty of friendly residents."
+  "summary": "I have reached the last page about Switzerland. The train carried me across the border, I walked west over a bridge, the village taught me to respect the cold and trust a thick coat, the watchmaker showed me that unique watches need patience, and the museum opened a new domain of knowledge, full of graphs and ideas. Many words were new, but I met them one scene at a time, and nothing here depended on a perfect score. Now I have read this country's pages of the journal, and I can return to them whenever I wish. Another country waits for me tomorrow, with its own forest, its own bridge and plenty of friendly residents."
 }

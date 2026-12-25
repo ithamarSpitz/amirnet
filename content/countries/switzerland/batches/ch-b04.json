@@ -3,7 +3,16 @@
   "countryId": "switzerland",
   "version": 1,
   "review_status": "passed",
-  "excluded_by_review": [],
+  "excluded_by_review": [
+    {
+      "id": "ch-b04-guarantee-v-4",
+      "finding": "sweep-claude-2026-12-25-ch-b04-ch-b04-guarantee-v-4: Two match items are the same word, \"succeed\" (succeed-v and succeed-v-2), so a learner can't tell which \"succeed\" goes with which definition."
+    },
+    {
+      "id": "ch-b04-judgment-n-4",
+      "finding": "sweep-claude-2026-12-25-ch-b04-ch-b04-judgment-n-4: Two match items are the same word, \"atmosphere\" (atmosphere-n and atmosphere-n-2), so a learner can't tell which \"atmosphere\" goes with which definition."
+    }
+  ],
   "source": {
     "list": "NGSL 1.2",
     "ranks": [
