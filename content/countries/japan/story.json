@@ -2,7 +2,7 @@
   "countryId": "japan",
   "version": 1,
   "review_status": "passed",
-  "opening": "This old journal came to me wrapped in cloth, its corners worn soft by many hands. It has a fine reputation among the few who have read it, and it deserves a slow reading. The writer went abroad, reached Japan by ferry, and went on by fast train and on foot along quiet roads. As you read, you follow that same road, one short station at a time. Each page holds ordinary things: a bowl of hot noodles cooked in the classic way, a busy clerk, a single lamp in a quiet library room. Do not hurry. Some words will seem unusual at first, but they will return, and each time they will feel more familiar. Take your time, keep up a steady discipline, and turn the first page when you are ready.",
+  "opening": "This old journal came to me wrapped in cloth, its corners worn soft by many hands. It has a fine reputation among the few who have read it, and it deserves a slow reading. The writer went abroad, reached Japan by ferry, and went on by fast train and on foot along quiet roads. As you read, you follow that same road, one short station at a time. Each page holds ordinary things: a bowl of hot noodles cooked in the classic way, a busy clerk, a single lamp in a quiet library room. Do not hurry. Some words will seem unusual at first, but they will return, and each time they will feel more familiar. Take your time, maintain the discipline of regular reading, and turn the first page when you are ready.",
   "chapters": [
     {
       "id": "jp-c1",
@@ -10,7 +10,7 @@
         "jp-b01",
         "jp-b02"
       ],
-      "passage": "We crossed on the early ferry, and the sea was gray under a sharp wind. At the busy port a clerk kept an appointment book, and the harbour boss shouted over the cranes. I bought a dish of hot noodles, then boarded the fast train inland. Its motion was smooth, and the maximum speed turned the fields into a blur. A lucky seat by the window gave me room to write. Many passengers wore a warm coat, and I had borrowed one too, because the passage along the platform was cold. Elsewhere in the carriage a man slept, and I did not bother him.",
+      "passage": "We crossed on the early ferry, and the sea was gray under a sharp wind. At the busy port a clerk kept an appointment book, and the harbour boss shouted over the cranes. I bought a dish of hot noodles, then boarded the fast train inland. Its motion was smooth, and at maximum speed it turned the fields into a blur. I was lucky to find a seat by the window, which gave me room to write. Many passengers wore a warm coat, and I had borrowed one too, because the passage leading to the platform was cold. Elsewhere in the carriage a man slept, and I did not bother him.",
       "stations": [
         {
           "id": "jp-c1-s1",
@@ -803,7 +803,7 @@
       "batchIds": [
         "jp-b06"
       ],
-      "passage": "In the modern city, the university museum stood among towers of glass. Inside, a diagram on the wall explained the migration of birds, and an array of old tools lay in cases. A guide gave her careful estimation of the age of each object, and she pointed to a vertical shaft of light that fell from the roof. Visitors of diverse ages walked through the halls simultaneously, speaking softly. The compact gallery at the end held a display of maps comparable in age to the old tools, and I stayed there until closing time.",
+      "passage": "In the modern city, the university museum stood among towers of glass. Inside, a diagram on the wall explained the migration of birds, and an array of old tools lay in cases. Using careful estimation, a guide gave the age of each object, and she pointed to a vertical shaft of light that fell from the roof. Two tours ran simultaneously in the halls, bringing together a diverse group of visitors, young and old, who spoke softly. The compact gallery at the end held a display of maps comparable in age to the old tools, and I stayed there until closing time.",
       "stations": [
         {
           "id": "jp-c4-s1",
@@ -1047,5 +1047,5 @@
       ]
     }
   ],
-  "summary": "Here the Japan pages of this journal come to an end. The writer crossed the sea on a ferry, rode a fast train inland, and walked among the temples of an old capital. Later came a mountain village with a hot spring, and last, a museum in a modern city. Along the way you met a loud harbour boss, a proud monk, and an innkeeper with a warm room, and you gathered many new words. Some were common and simple; others were rare and unusual. Your effort deserves a rest, so look back over the pages slowly. Everything you learned here is kept on your saved journal page, ready to be read again whenever you wish. The road goes on elsewhere, but this page is yours."
+  "summary": "Here the Japan pages of this journal come to an end. The writer crossed the sea on a ferry, rode a fast train inland, and walked among the temples of an old capital. Later came a mountain village with a hot spring, and last, a museum in a modern city. Along the way you met a loud harbour boss, a proud monk, and an innkeeper with a warm room, and you gathered many new words. Some were common and simple; others were rare and unusual. After all your effort, you deserve a rest, so look back over the pages slowly. Everything you learned here is kept on your saved journal page, ready to be read again whenever you wish. The road goes on elsewhere, but this page is yours."
 }
