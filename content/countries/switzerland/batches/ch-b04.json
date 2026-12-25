@@ -818,8 +818,8 @@
       "options": [
         "It is greater than ten.",
         "It cannot be divided evenly by two.",
-        "It has an even number of digits.",
-        "It has two digits."
+        "It can be divided evenly by two.",
+        "It ends in the digit zero."
       ],
       "correctIndex": 1,
       "evidence": {
