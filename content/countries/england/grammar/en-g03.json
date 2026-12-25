@@ -93,7 +93,7 @@
         "freshest",
         "more fresh",
         "fresher",
-        "most fresh"
+        "freshly"
       ],
       "correctIndex": 0,
       "evidence": null
@@ -115,10 +115,10 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "The journal calls York the ___ town on this part of the journey.",
+      "prompt": "York is the ___ of all the towns on this part of the journey.",
       "options": [
         "more beautiful",
-        "beautifullest",
+        "beautifully",
         "most beautiful",
         "beautiful"
       ],
@@ -142,11 +142,11 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "The rain grew ___ as the train left the coast.",
+      "prompt": "The rain grew much ___ as the train left the coast.",
       "options": [
-        "more bad",
+        "badly",
         "worst",
-        "badder",
+        "bad",
         "worse"
       ],
       "correctIndex": 3,
@@ -171,10 +171,10 @@
       "passage": "At dawn we compared two views from the hill. The harbour was ___ than the market square below.",
       "prompt": "Which option completes the passage?",
       "options": [
-        "beautifuler",
+        "beautiful",
         "most beautiful",
         "more beautiful",
-        "beautifullest"
+        "beautifully"
       ],
       "correctIndex": 2,
       "evidence": {
@@ -244,7 +244,7 @@
       "prompt": "The inn was not as expensive ___ the hotel near the castle.",
       "options": [
         "than",
-        "from",
+        "that",
         "as",
         "like"
       ],
@@ -300,7 +300,7 @@
         "than",
         "more",
         "as",
-        "most"
+        "very"
       ],
       "correctIndex": 2,
       "evidence": null
@@ -321,7 +321,7 @@
         "attribution": "AmirNet"
       },
       "kind": "choice",
-      "passage": "The journal measured both journeys from the market square. The walk to the lighthouse was ___ longer than the walk to the station.",
+      "passage": "The journal recorded both walks from the market square. The walk to the lighthouse was ___ longer than the walk to the station.",
       "prompt": "Which option completes the passage?",
       "options": [
         "many",
@@ -332,7 +332,7 @@
       "correctIndex": 1,
       "evidence": {
         "start": 0,
-        "end": 130
+        "end": 127
       }
     },
     {
@@ -351,7 +351,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "On Sundays, the clerk ___ the office because it is closed. (open)",
+      "prompt": "On Sundays, the clerk ___ the office. He stays at home. (open; use does)",
       "acceptedAnswers": [
         "does not open",
         "doesn't open"
@@ -373,7 +373,7 @@
         "attribution": "AmirNet"
       },
       "kind": "typed",
-      "prompt": "We searched every stall, but we ___ any bread. (find)",
+      "prompt": "We searched every stall, but we ___ any bread. (find; use did)",
       "acceptedAnswers": [
         "did not find",
         "didn't find"
@@ -396,10 +396,10 @@
       },
       "kind": "choice",
       "passage": null,
-      "prompt": "The sailors ___ the old map because its ink is unclear.",
+      "prompt": "The sailors ___ the old map because its ink is faded.",
       "options": [
         "does not trust",
-        "do not trusts",
+        "do not trusting",
         "not trust",
         "do not trust"
       ],
@@ -428,7 +428,7 @@
         "not",
         "any",
         "no",
-        "never"
+        "none"
       ],
       "correctIndex": 2,
       "evidence": null
@@ -453,9 +453,9 @@
       "prompt": "The market was ___ open when our late train arrived.",
       "options": [
         "no",
-        "did not",
+        "nor",
         "not",
-        "does not"
+        "none"
       ],
       "correctIndex": 2,
       "evidence": null
@@ -480,9 +480,9 @@
       "prompt": "Which option completes the passage?",
       "options": [
         "does not never stop",
-        "no ever stops",
+        "do not ever stop",
         "does not ever stop",
-        "not stops ever"
+        "does not ever stops"
       ],
       "correctIndex": 2,
       "evidence": {
@@ -492,7 +492,13 @@
     }
   ],
   "excluded_by_review": [
-    {"id": "en-g03-negation-1", "finding": "sweep-claude-2026-12-22-en-g03-en-g03-negation-1: \"doesn't open the office because it is closed\" is circular, and \"cannot open\" or \"won't open\" fits just as well but is not accepted"},
-    {"id": "en-g03-negation-2", "finding": "sweep-claude-2026-12-22-en-g03-en-g03-negation-2: \"couldn't find\" / \"could not find\" is just as correct (and more natural after \"We searched every stall\") but is not accepted"}
+    {
+      "id": "en-g03-negation-1",
+      "finding": "sweep-claude-2026-12-22-en-g03-en-g03-negation-1: \"doesn't open the office because it is closed\" is circular, and \"cannot open\" or \"won't open\" fits just as well but is not accepted"
+    },
+    {
+      "id": "en-g03-negation-2",
+      "finding": "sweep-claude-2026-12-22-en-g03-en-g03-negation-2: \"couldn't find\" / \"could not find\" is just as correct (and more natural after \"We searched every stall\") but is not accepted"
+    }
   ]
 }
