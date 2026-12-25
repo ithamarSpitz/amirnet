@@ -754,3 +754,18 @@ sprints:
         file: tasks/sprint-22-code-split/01-lazy-packs-and-screens.md
         stage: 1
         depends_on: []
+  sprint-23-fix-page:
+    name: Fix page - learner bug reports and suggestions with a status thread, badge and operator CLI
+    tasks:
+      S23-T1:
+        file: tasks/sprint-23-fix-page/01-fix-reports-data.md
+        stage: 1
+        depends_on: []
+      S23-T2:
+        file: tasks/sprint-23-fix-page/02-fix-page-ui.md
+        stage: 2
+        depends_on: [S23-T1]
+      S23-T3:
+        file: tasks/sprint-23-fix-page/03-operator-cli.md
+        stage: 2
+        depends_on: [S23-T1]
