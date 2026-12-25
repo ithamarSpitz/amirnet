@@ -14,7 +14,8 @@
     "test:journey-full": "JOURNEY_FULL=1 vitest run src/journey.test.ts",
     "check:dist": "node scripts/check-dist.ts",
     "check:migrations": "node scripts/check-migrations.ts",
-    "check:hebrew": "node scripts/check-hebrew.ts"
+    "check:hebrew": "node scripts/check-hebrew.ts",
+    "fix-reports": "node scripts/fix-reports.ts"
   },
   "dependencies": {
     "@supabase/supabase-js": "2.120.0",
